@@ -6018,7 +6018,7 @@ const INITIAL_COLLEGES = [
     "roomAndBoardUSD": 13500,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
     "intlFriendlyRating": "High",
-    "intlRosterPct": "要確認",
+    "intlRosterPct": "14% (5/37名)",
     "notes": "Frazier Stadium in Louisville Kentucky.",
     "tags": [
       "ASUN",
@@ -6026,8 +6026,8 @@ const INITIAL_COLLEGES = [
       "Knights",
       "D1 Men's Soccer"
     ],
-    "japanesePlayers": "未確認 (要問合せ)",
-    "rosterStats": "要確認",
+    "japanesePlayers": "1名 (公式ロスター確認) Kanata Taira",
+    "rosterStats": "公式ロスター全37名 / 留学生5名 / MF 14名 (Sr・Gr 3名)",
     "questionnaireUrl": "https://www.google.com/search?q=Bellarmine+University+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=Bellarmine+University+Soccer+ID+Camp",
     "strengthLevel": 1,
@@ -6156,7 +6156,7 @@ const INITIAL_COLLEGES = [
     "roomAndBoardUSD": 14900,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
     "intlFriendlyRating": "High",
-    "intlRosterPct": "要確認",
+    "intlRosterPct": "41% (14/34名)",
     "notes": "Dickson Field in Charlotte NC.",
     "tags": [
       "ASUN",
@@ -6164,8 +6164,8 @@ const INITIAL_COLLEGES = [
       "Royals",
       "D1 Men's Soccer"
     ],
-    "japanesePlayers": "未確認 (要問合せ)",
-    "rosterStats": "要確認",
+    "japanesePlayers": "0名 (公式ロスター確認)",
+    "rosterStats": "公式ロスター全34名 / 留学生14名 / MF 11名 (Sr・Gr 4名)",
     "questionnaireUrl": "https://www.google.com/search?q=Queens+University+of+Charlotte+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=Queens+University+of+Charlotte+Soccer+ID+Camp",
     "strengthLevel": 1,
@@ -6227,7 +6227,7 @@ const INITIAL_COLLEGES = [
     "roomAndBoardUSD": 16900,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
     "intlFriendlyRating": "High",
-    "intlRosterPct": "要確認",
+    "intlRosterPct": "52% (15/29名)",
     "notes": "Quinnipiac Soccer Stadium. 2022 MAAC Champions.",
     "tags": [
       "Metro",
@@ -6235,8 +6235,8 @@ const INITIAL_COLLEGES = [
       "Bobcats",
       "D1 Men's Soccer"
     ],
-    "japanesePlayers": "未確認 (要問合せ)",
-    "rosterStats": "要確認",
+    "japanesePlayers": "0名 (公式ロスター確認)",
+    "rosterStats": "公式ロスター全29名 / 留学生15名 / 出身地不明1名 / MF 5名 (Sr・Gr 1名)",
     "questionnaireUrl": "https://www.google.com/search?q=Quinnipiac+University+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=Quinnipiac+University+Soccer+ID+Camp",
     "strengthLevel": 1,
@@ -6443,7 +6443,7 @@ const INITIAL_COLLEGES = [
     "roomAndBoardUSD": 14900,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
     "intlFriendlyRating": "High",
-    "intlRosterPct": "要確認",
+    "intlRosterPct": "33% (15/45名)",
     "notes": "Waldron Family Stadium in Maryland.",
     "tags": [
       "Metro",
@@ -6451,8 +6451,8 @@ const INITIAL_COLLEGES = [
       "Mountaineers",
       "D1 Men's Soccer"
     ],
-    "japanesePlayers": "未確認 (要問合せ)",
-    "rosterStats": "要確認",
+    "japanesePlayers": "0名 (公式ロスター確認)",
+    "rosterStats": "公式ロスター全45名 / 留学生15名 / MF 18名 (Sr・Gr 1名)",
     "questionnaireUrl": "https://www.google.com/search?q=Mount+St.+Mary's+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=Mount+St.+Mary's+Soccer+ID+Camp",
     "strengthLevel": 1,
@@ -6739,7 +6739,7 @@ const INITIAL_COLLEGES = [
     "roomAndBoardUSD": 13900,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
     "intlFriendlyRating": "High",
-    "intlRosterPct": "要確認",
+    "intlRosterPct": "26% (7/27名)",
     "notes": "CCSU Soccer Field. Affordable Northeast D1 education.",
     "tags": [
       "NEC",
@@ -6747,8 +6747,8 @@ const INITIAL_COLLEGES = [
       "Blue Devils",
       "D1 Men's Soccer"
     ],
-    "japanesePlayers": "未確認 (要問合せ)",
-    "rosterStats": "要確認",
+    "japanesePlayers": "0名 (公式ロスター確認)",
+    "rosterStats": "公式ロスター全27名 / 留学生7名 / MF 8名 (Sr・Gr 2名)",
     "questionnaireUrl": "https://www.google.com/search?q=Central+Connecticut+State+(CCSU)+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=Central+Connecticut+State+(CCSU)+Soccer+ID+Camp",
     "strengthLevel": 1,
@@ -6888,7 +6888,7 @@ const INITIAL_COLLEGES = [
     "roomAndBoardUSD": 14900,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
     "intlFriendlyRating": "High",
-    "intlRosterPct": "要確認",
+    "intlRosterPct": "49% (29/59名)",
     "notes": "Saxon Stadium in Erie PA. 【参考】2024-25からNCAA D1へ移行中（正式なD1会員は2027-28の見込み）。",
     "tags": [
       "NEC",
@@ -6896,8 +6896,8 @@ const INITIAL_COLLEGES = [
       "Lakers",
       "D1 Men's Soccer"
     ],
-    "japanesePlayers": "未確認 (要問合せ)",
-    "rosterStats": "要確認",
+    "japanesePlayers": "1名 (公式ロスター確認) Jo Hanamoto",
+    "rosterStats": "公式ロスター全59名 / 留学生29名 / 出身地不明2名 / MF 18名 (Sr・Gr 4名)",
     "questionnaireUrl": "https://www.google.com/search?q=Mercyhurst+University+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=Mercyhurst+University+Soccer+ID+Camp",
     "strengthLevel": 1,
@@ -7988,12 +7988,12 @@ const INITIAL_COLLEGES = [
     "mascot": "Reivers",
     "headCoach": "Mike Brown",
     "coachEmail": "mbrown@iwcc.edu",
-    "annualTuitionUSD": 9200,
-    "roomAndBoardUSD": 8400,
+    "annualTuitionUSD": 7500,
+    "roomAndBoardUSD": 9450,
     "scholarshipMax": "Max 18.0 full scholarships (NJCAA D1 Full Ride possible)",
     "intlFriendlyRating": "Extremely High",
     "intlRosterPct": "77% (33/43名)",
-    "notes": "Multiple NJCAA National Champions (2013, 2021, 2022). #1 junior college transfer pipeline to NCAA D1 universities. 2年制のため「2年生以上」を卒業見込みとして集計。",
+    "notes": "Multiple NJCAA National Champions (2013, 2021, 2022). #1 junior college transfer pipeline to NCAA D1 universities. 2年制のため「2年生以上」を卒業見込みとして集計。 【費用】公式2026-27年度(推定・非居住者/留学生)。学費=授業料+諸費$7,500(アイオワ州民は$7,350)、寮費食費=スイートルーム+食事付き$9,450。別途 教科書等$1,500・個人費$3,078・交通費$2,331(公式の概算)。出典 iwcc.edu/financial-aid/cost-of-attendance/",
     "tags": [
       "NJCAA D1 Powerhouse",
       "Full Scholarships",
@@ -8021,12 +8021,12 @@ const INITIAL_COLLEGES = [
     "mascot": "Apaches",
     "headCoach": "Steve Clements",
     "coachEmail": "sclements@tjc.edu",
-    "annualTuitionUSD": 6800,
-    "roomAndBoardUSD": 7800,
+    "annualTuitionUSD": 5752,
+    "roomAndBoardUSD": 9684,
     "scholarshipMax": "Max 18.0 scholarships",
     "intlFriendlyRating": "Extremely High",
     "intlRosterPct": "要確認",
-    "notes": "6x NJCAA National Champions. Unbelievable coaching legacy and direct springboard to NCAA D1 & MLS draft.",
+    "notes": "6x NJCAA National Champions. Unbelievable coaching legacy and direct springboard to NCAA D1 & MLS draft. 【費用】公式2026-27年度(州外学生・15単位・学内寮)。学費=授業料+諸費$5,752(テキサス州民・学区内は$3,112、州内学区外は$5,002)、寮費食費=住居$5,940+食費$3,744=$9,684。別途 教科書等$1,084・個人費$3,690・交通費$2,340(公式の概算)。出典 tjc.edu/paying-for-college/tuition/cost-of-attendance/",
     "tags": [
       "6x National Champion",
       "Texas",
@@ -8054,12 +8054,12 @@ const INITIAL_COLLEGES = [
     "mascot": "Mustangs",
     "headCoach": "Marcus DiBernardo",
     "coachEmail": "mdibernardo@monroeu.edu",
-    "annualTuitionUSD": 16500,
-    "roomAndBoardUSD": 11000,
+    "annualTuitionUSD": 19600,
+    "roomAndBoardUSD": 11100,
     "scholarshipMax": "Max 18.0 full scholarships (NJCAA D1 Full Ride possible)",
     "intlFriendlyRating": "Extremely High",
     "intlRosterPct": "65% (39/60名)",
-    "notes": "現在はNJCAA D1。NCAA Division IIへは2026年に加盟申請中で、承認されれば2027-28からCACC(Central Atlantic Collegiate Conference)に加盟予定。旧称 Monroe College → 現 Monroe University。NJCAA D1 全米王者2回(2019, 2022)の実績。NYC近郊。D2承認後の奨学金枠・編入規定は要確認。",
+    "notes": "現在はNJCAA D1。NCAA Division IIへは2026年に加盟申請中で、承認されれば2027-28からCACC(Central Atlantic Collegiate Conference)に加盟予定。旧称 Monroe College → 現 Monroe University。NJCAA D1 全米王者2回(2019, 2022)の実績。NYC近郊。D2承認後の奨学金枠・編入規定は要確認。 【費用】公式2026-27年度(学部・フルタイム12〜18単位×2学期)。学費=授業料$8,700/学期×2=$17,400+管理費$900/学期×2=$1,800+教材費$200/学期×2=$400=$19,600。寮費食費=公式Cost of Attendanceの寮生の年間予算(住居$7,100+食費$4,000=$11,100)で、実際の請求額ではなく予算額。留学生は別途 留学生のNo Start Fee $1,000・受入確認費$100・出願料$35・寮の申請料$150が必要。出典 monroeu.edu/admissions-and-aid/tuition-and-fees(学部の料金表PDF・2026-27 Cost of Attendance PDF)",
     "tags": [
       "NYC Metro",
       "NJCAA Champion",
@@ -8127,12 +8127,12 @@ const INITIAL_COLLEGES = [
     "mascot": "Bruins",
     "headCoach": "Mark Davis",
     "coachEmail": "mark.davis@slcc.edu",
-    "annualTuitionUSD": 10400,
-    "roomAndBoardUSD": 8500,
+    "annualTuitionUSD": 15229,
+    "roomAndBoardUSD": 17323,
     "scholarshipMax": "Max 18.0 scholarships",
     "intlFriendlyRating": "Extremely High",
     "intlRosterPct": "52% (15/29名)",
-    "notes": "2026 NJCAA D1 全米準優勝。2020 NJCAA D1 National Champions. High performance training facilities partnering with Real Salt Lake (MLS).",
+    "notes": "2026 NJCAA D1 全米準優勝。2020 NJCAA D1 National Champions. High performance training facilities partnering with Real Salt Lake (MLS). 【費用】公式2026-27年度(Fall 26-Spring 27・非居住者)。学費=授業料+諸費$15,229(ユタ州民は$4,648)。留学生は別途 管理費$125/学期と健康保険料がかかる場合あり。住居・食費$17,323は公式の予算額(家族と同居しない場合。同居の場合は$4,185)。別途 教科書等$860・交通費$2,554・個人費$2,619(公式の概算)。出典 slcc.edu/financialaid/educational-expenses.aspx、slcc.edu/student/financial/tuition-fees.aspx",
     "tags": [
       "NJCAA 2026 全米準優勝",
       "Utah",
@@ -8160,12 +8160,12 @@ const INITIAL_COLLEGES = [
     "mascot": "Cougars",
     "headCoach": "Rafael Simmons",
     "coachEmail": "bartonsoccer@bartonccc.edu",
-    "annualTuitionUSD": 5800,
-    "roomAndBoardUSD": 6900,
+    "annualTuitionUSD": 6900,
+    "roomAndBoardUSD": 7036,
     "scholarshipMax": "Max 18.0 scholarships",
     "intlFriendlyRating": "Extremely High",
     "intlRosterPct": "82% (32/39名)",
-    "notes": "2023 NJCAA D1 National Runner-up. Jayhawk Conference powerhouse with heavy international recruitment. 2年制のため「2年生以上」を卒業見込みとして集計。",
+    "notes": "2023 NJCAA D1 National Runner-up. Jayhawk Conference powerhouse with heavy international recruitment. 2年制のため「2年生以上」を卒業見込みとして集計。 【費用】公式2026-27年度(留学生・15単位×2学期)。学費=授業料$180+諸費$50=$230/単位×30単位=$6,900(カンザス州外の米国学生は$167/単位、州民は$138/単位)。寮費食費=19食プラン・2人部屋(Bison/Meadowlark)$7,036(Twin Suite・共用バスは$7,757)。留学生は別途 初回の申請・入学手数料$150と寮の申請料$120、健康保険が必要(12単位以上かつ取得24単位未満の学生は入寮が原則必須)。出典 bartonccc.edu/enrollment/cost、bartonccc.edu/housing、bartonccc.edu/admission/international",
     "tags": [
       "NJCAA Elite",
       "Kansas",
@@ -12221,12 +12221,12 @@ const INITIAL_COLLEGES = [
     "mascot": "Falcons",
     "headCoach": "Joe Avallone",
     "coachEmail": "Joe.Avallone@DaytonaState.edu",
-    "annualTuitionUSD": 0,
-    "roomAndBoardUSD": 0,
+    "annualTuitionUSD": 11960,
+    "roomAndBoardUSD": 10525,
     "scholarshipMax": "Max 18.0 scholarships",
     "intlFriendlyRating": "Extremely High",
     "intlRosterPct": "50% (14/28名)",
-    "notes": "NJCAA D1 全米大会出場校。学費・寮費・カンファレンスは未確認 (公式サイトで要確認)。2年制のため「2年生以上」を卒業見込みとして集計。",
+    "notes": "NJCAA D1 全米大会出場校。カンファレンスは未確認 (公式サイトで要確認)。2年制のため「2年生以上」を卒業見込みとして集計。 【費用】公式2026-27年度(非居住者/留学生・AA/AS課程・15単位×2学期)。学費=$398.65/単位×30単位≒$11,960(フロリダ州民は$102.38/単位)。留学生は別途 初回学期のみ出願料$60。寮費食費=学生寮の最安ダブルスイート(4人・共用バス)$6,175+最低ミールプラン(Bronze)$4,350=$10,525(シングルスイート$7,050、個室$7,470、ミールプランはSilver$5,062・Gold$5,156)。寮生はミールプラン加入が必須。出典 daytonastate.edu/tuition-and-fees/、daytonastate.edu/on-campus/housing/",
     "tags": [
       "NJCAA全米大会出場",
       "FL"
@@ -12254,12 +12254,12 @@ const INITIAL_COLLEGES = [
     "mascot": "Titans",
     "headCoach": "Bart Sasnett",
     "coachEmail": "sasnettb@easternflorida.edu",
-    "annualTuitionUSD": 0,
-    "roomAndBoardUSD": 0,
+    "annualTuitionUSD": 12193,
+    "roomAndBoardUSD": 11834,
     "scholarshipMax": "Max 18.0 scholarships",
     "intlFriendlyRating": "Extremely High",
     "intlRosterPct": "72% (23/32名)",
-    "notes": "NJCAA D1 全米大会出場校。学費・寮費・カンファレンスは未確認 (公式サイトで要確認)。2年制のため「2年生以上」を卒業見込みとして集計。",
+    "notes": "NJCAA D1 全米大会出場校。カンファレンスは未確認 (公式サイトで要確認)。2年制のため「2年生以上」を卒業見込みとして集計。 【費用】公式2026-27年度(非居住者/留学生・A.A./A.S.課程・15単位×2学期)。学費=$405.76/単位×30単位=$12,173+諸費の目安$20(フロリダ州民は$104.00/単位)。寮費食費=学生寮(4人スイート・台所付き)の2学期分$7,730+食費$4,104。食費は2026-27年度の公開値がなく、公式Cost of Attendanceの2025-26年度の予算額を使用(寮に食事は含まれない)。別途 寮の保証金$500と申請料$75。出典 easternflorida.edu/tuition-and-fees/、easternflorida.edu/student-housing/payment-options.php、easternflorida.edu/financial-aid/attendance-cost.php",
     "tags": [
       "NJCAA全米大会出場",
       "FL"
@@ -12287,12 +12287,12 @@ const INITIAL_COLLEGES = [
     "mascot": "Matadors",
     "headCoach": "Kenny Dale",
     "coachEmail": "kenny.dale@azwestern.edu",
-    "annualTuitionUSD": 0,
-    "roomAndBoardUSD": 0,
+    "annualTuitionUSD": 4950,
+    "roomAndBoardUSD": 8840,
     "scholarshipMax": "Max 18.0 scholarships",
     "intlFriendlyRating": "Extremely High",
     "intlRosterPct": "82% (27/33名)",
-    "notes": "2026 NJCAA D1 全米優勝 (校史上初・延長戦の末)。NJCAA D1 全米大会出場校。学費・寮費・カンファレンスは未確認 (公式サイトで要確認)。2年制のため「2年生以上」を卒業見込みとして集計。",
+    "notes": "2026 NJCAA D1 全米優勝 (校史上初・延長戦の末)。NJCAA D1 全米大会出場校。カンファレンスは未確認 (公式サイトで要確認)。2年制のため「2年生以上」を卒業見込みとして集計。 【費用】公式2026-27年度(アリゾナ州外・15単位×2学期)。学費=授業料$2,400×2学期=$4,800+技術料$5/単位×30単位=$150=$4,950(アリゾナ州民は$1,575/学期、WUE対象州は$2,370/学期)。寮費食費=Kino/Garces棟ダブル$1,210+Regularミールプラン$3,210=$4,420/学期×2=$8,840(DeAnza棟のダブルは$1,387〜$1,450、個室$3,460、High食事プランは$3,530/学期)。寮生はミールプラン加入が必須。別途 寮の申請料$50/学期。出典 azwestern.edu/tuition-and-fees、azwestern.edu/student-life/on-campus-housing",
     "tags": [
       "NJCAA 2026 全米優勝",
       "NJCAA全米大会出場",
@@ -12321,12 +12321,12 @@ const INITIAL_COLLEGES = [
     "mascot": "Trailblazers",
     "headCoach": "John Dunn",
     "coachEmail": "",
-    "annualTuitionUSD": 0,
+    "annualTuitionUSD": 9060,
     "roomAndBoardUSD": 0,
     "scholarshipMax": "Max 18.0 scholarships",
     "intlFriendlyRating": "Extremely High",
     "intlRosterPct": "83% (24/29名)",
-    "notes": "NJCAA D1 全米大会出場校。学費・寮費・カンファレンスは未確認 (公式サイトで要確認)。2年制のため「2年生以上」を卒業見込みとして集計。",
+    "notes": "NJCAA D1 全米大会出場校。カンファレンスは未確認 (公式サイトで要確認)。2年制のため「2年生以上」を卒業見込みとして集計。 【費用】公式2026-27年度(国際学生・15単位×2学期)。学費=授業料$272/単位+必須諸費$30/単位(学生活動$3・運動$14・技術$11・環境$2)=$302/単位×30単位=$9,060(イリノイ州の学区内は$136/単位)。学生寮はなく、寮費食費は0で表示(公式は学費と生活費の合計を年$20,000と見積り。住居の斡旋もなし)。留学生は別途 SEVIS I-901手数料$350が必要。出典 lc.edu/pay-for-college/tuition.html、lc.edu/admissions/apply/international-students.html",
     "tags": [
       "NJCAA全米大会出場",
       "IL"
@@ -12354,12 +12354,12 @@ const INITIAL_COLLEGES = [
     "mascot": "Tigers",
     "headCoach": "Marcos Vinicius Longo Ribeiro",
     "coachEmail": "marcos.ribeiro@cowley.edu",
-    "annualTuitionUSD": 0,
-    "roomAndBoardUSD": 0,
+    "annualTuitionUSD": 7230,
+    "roomAndBoardUSD": 7800,
     "scholarshipMax": "Max 18.0 scholarships",
     "intlFriendlyRating": "Extremely High",
     "intlRosterPct": "70% (19/27名)",
-    "notes": "NJCAA D1 全米大会出場校。学費・寮費・カンファレンスは未確認 (公式サイトで要確認)。2年制のため「2年生以上」を卒業見込みとして集計。",
+    "notes": "NJCAA D1 全米大会出場校。カンファレンスは未確認 (公式サイトで要確認)。2年制のため「2年生以上」を卒業見込みとして集計。 【費用】公式2026-27年度(国際学生・16単位×2学期)。学費=公式の年間見積り$7,230(国際学生・16単位×2学期)。公式の単価表は国際学生$275/単位(授業料$185+一般諸費$60+技術$25+活動$5)で、32単位だと$8,800になり見積りと差があるため、実際の請求額は要確認(カンザス州外の米国学生は見積り$5,950、州民は$5,630)。寮費食費=公式の年間見積り$7,800(ダブルルーム+Goldミールプラン+週末分$350/学期)。別途 教科書等$1,500・交通費$3,200・その他$1,500(公式の概算)。出典 cowley.edu/paying-for-college/tuition-and-fees/",
     "tags": [
       "NJCAA全米大会出場",
       "KS"
@@ -12387,12 +12387,12 @@ const INITIAL_COLLEGES = [
     "mascot": "Cardinals",
     "headCoach": "Brad Williams",
     "coachEmail": "brad.williams@nic.edu",
-    "annualTuitionUSD": 0,
-    "roomAndBoardUSD": 0,
+    "annualTuitionUSD": 11250,
+    "roomAndBoardUSD": 8500,
     "scholarshipMax": "Max 18.0 scholarships",
     "intlFriendlyRating": "Extremely High",
     "intlRosterPct": "50% (16/32名)",
-    "notes": "NJCAA D1 全米大会出場校。学費・寮費・カンファレンスは未確認 (公式サイトで要確認)。2年制のため「2年生以上」を卒業見込みとして集計。",
+    "notes": "NJCAA D1 全米大会出場校。カンファレンスは未確認 (公式サイトで要確認)。2年制のため「2年生以上」を卒業見込みとして集計。 【費用】公式2026-27年度(非居住者・留学生・15単位×2学期)。学費=$5,625/学期×2=$11,250(授業料と一般諸費を含む。アイダホ州民は$2,280/学期、WUE対象州は$4,470/学期)。寮費食費=ダブルルーム$2,350/学期+最低の食事プラン(All Flex $1,900)=年$8,500(個室+Flex$1,900は年$11,000)。留学生は国際学生保険への加入が必要。公式は留学生に年間$26,600程度の資金証明を求める。別途 寮の保証金$200。出典 nic.edu/tuition/、nic.edu/residencehall/rooms-and-cost/、nic.edu/international/",
     "tags": [
       "NJCAA全米大会出場",
       "ID"
@@ -12420,12 +12420,12 @@ const INITIAL_COLLEGES = [
     "mascot": "Broncbusters",
     "headCoach": "Oscar Zelaya",
     "coachEmail": "oscar.zelaya@gcccks.edu",
-    "annualTuitionUSD": 0,
-    "roomAndBoardUSD": 0,
+    "annualTuitionUSD": 5400,
+    "roomAndBoardUSD": 7590,
     "scholarshipMax": "Max 18.0 scholarships",
     "intlFriendlyRating": "Extremely High",
     "intlRosterPct": "80% (32/40名)",
-    "notes": "NJCAA D1 全米大会出場校。学費・寮費・カンファレンスは未確認 (公式サイトで要確認)。2年制のため「2年生以上」を卒業見込みとして集計。",
+    "notes": "NJCAA D1 全米大会出場校。カンファレンスは未確認 (公式サイトで要確認)。2年制のため「2年生以上」を卒業見込みとして集計。 【費用】公式2026-27年度(国際学生・15単位×2学期)。学費=授業料$108+諸費$72=$180/単位×30単位=$5,400(カンザス州民は$138/単位、州外の米国学生は$159/単位)。寮費食費=最安のEast Units(19食/週の食事込み)$7,590(West Units$7,725、Broncbuster Houses/Apartments$8,950、Suites$9,275)。1年生の入寮は必須ではない。公式の概算表の教科書代は$0。出典 gcccks.edu/admissions/estimate-cost-of-attendance.html",
     "tags": [
       "NJCAA全米大会出場",
       "KS"
@@ -12453,12 +12453,12 @@ const INITIAL_COLLEGES = [
     "mascot": "Trappers",
     "headCoach": "Rob Hill",
     "coachEmail": "rob.hill@nwc.edu",
-    "annualTuitionUSD": 0,
-    "roomAndBoardUSD": 0,
+    "annualTuitionUSD": 12525,
+    "roomAndBoardUSD": 7520,
     "scholarshipMax": "Max 18.0 scholarships",
     "intlFriendlyRating": "Extremely High",
     "intlRosterPct": "94% (31/33名)",
-    "notes": "NJCAA D1 全米大会出場校。学費・寮費・カンファレンスは未確認 (公式サイトで要確認)。2年制のため「2年生以上」を卒業見込みとして集計。",
+    "notes": "NJCAA D1 全米大会出場校。カンファレンスは未確認 (公式サイトで要確認)。2年制のため「2年生以上」を卒業見込みとして集計。 【費用】公式2026-27年度(国際学生の年間見積り・15単位×2学期、I-20記載額)。学費=$12,525(非居住者の授業料と諸費。初回学期のみの留学生手数料$500を含む)。寮費食費=個室の寮$3,360+食事プラン$4,160=$7,520(公式表記は「単一占有室の見積り」だが、$3,360は寮の料金表のダブル$1,625×2学期=$3,250に近く、個室$1,960〜$2,055/学期とは一致しない。実際の請求は要確認。寮生の食事プランは$2,080〜$2,234/学期から選択。1年生は原則入寮必須。全留学生はWelcome to Wyoming奨学金(授業料免除・最大年$4,600、GPA2.0以上)の対象。健康保険は必須で別途費用。出典 nwc.edu/international/expenses.html、nwc.edu/cost/housing-plans.html、nwc.edu/cost/meal-plans.html",
     "tags": [
       "NJCAA全米大会出場",
       "WY"
@@ -12486,12 +12486,12 @@ const INITIAL_COLLEGES = [
     "mascot": "Rebels",
     "headCoach": "Ivan Franco",
     "coachEmail": "ifranco@hillcollege.edu",
-    "annualTuitionUSD": 0,
-    "roomAndBoardUSD": 0,
+    "annualTuitionUSD": 4720,
+    "roomAndBoardUSD": 4670,
     "scholarshipMax": "Max 18.0 scholarships",
     "intlFriendlyRating": "要確認",
     "intlRosterPct": "要確認 (ホームタウン非公開)",
-    "notes": "NJCAA D1 全米大会出場校。学費・寮費・カンファレンスは未確認 (公式サイトで要確認)。2年制のため「2年生以上」を卒業見込みとして集計。",
+    "notes": "NJCAA D1 全米大会出場校。カンファレンスは未確認 (公式サイトで要確認)。2年制のため「2年生以上」を卒業見込みとして集計。 【費用】公式2026-27年度(テキサス州外の学生・15単位×2学期)。学費=授業料+各種諸費$2,360/学期(Fall 2026・Spring 2027の公式料金表)×2=$4,720(諸費に非居住者料金・マトリキュレーション$15を含む)。寮費食費=Hill County Campusの寮(ダブル)$600/学期+食事$1,735/学期=年$1,200+$3,470=$4,670(寮費・食事は公式Residential Lifeページの記載で年度表記なし)。公式の国際学生向け見積り(寮生)は約$7,007.50/学期(教科書等含む)。寮は12単位以上が必要。別途 保証金$300(うち$250は返金)・寮の申請料$50・SEVIS手数料$200・健康保険。Johnson County/Burlesonのキャンパスに寮はない。出典 hillcollege.edu/Business/Tuition-Fees/、hillcollege.edu/Residential Life/Index.html、hillcollege.edu/Admissions_Aid/Admissions/International.html",
     "tags": [
       "NJCAA全米大会出場",
       "TX"
@@ -13781,16 +13781,16 @@ const INITIAL_COLLEGES = [
     "headCoach": "Kevin Robson",
     "coachEmail": "krobson@luc.edu",
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
-    "intlRosterPct": "要確認",
-    "notes": "NCAA D1 / Atlantic 10。私立(カトリック)。 【費用】IPEDS 2023-24年度の公式値(私立)。学費=授業料+諸費、寮費=住居+食費。最新年度の金額・留学生追加費用・保険は公式サイトで要確認。留学生比率・ロースター(日本人在籍)も未確認のため要確認。",
+    "intlRosterPct": "18% (5/28名)",
+    "notes": "NCAA D1 / Atlantic 10。私立(カトリック)。 【費用】IPEDS 2023-24年度の公式値(私立)。学費=授業料+諸費、寮費=住居+食費。最新年度の金額・留学生追加費用・保険は公式サイトで要確認。",
     "tags": [
       "Atlantic 10",
       "Midwest",
       "Ramblers",
       "D1 Men's Soccer"
     ],
-    "japanesePlayers": "未確認 (要問合せ)",
-    "rosterStats": "要確認",
+    "japanesePlayers": "0名 (公式ロスター確認)",
+    "rosterStats": "公式ロスター全28名 / 留学生5名 / MF 11名 (Sr・Gr 3名)",
     "questionnaireUrl": "https://www.google.com/search?q=Loyola+University+Chicago+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=Loyola+University+Chicago+Soccer+ID+Camp",
     "siteUrl": "https://loyolaramblers.com/sports/mens-soccer",
@@ -13798,7 +13798,9 @@ const INITIAL_COLLEGES = [
     "strengthLevel": 2,
     "strengthNote": "平均127位 (2026年 106位 / 2025年 151位 / 2024年 124位)",
     "annualTuitionUSD": 51716,
-    "roomAndBoardUSD": 16894
+    "roomAndBoardUSD": 16894,
+    "financialRisk": 1,
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
   },
   {
     "id": "northwesternuniversi-mens",
@@ -13813,16 +13815,16 @@ const INITIAL_COLLEGES = [
     "headCoach": "Russell Payne",
     "coachEmail": "msoccer@northwestern.edu",
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
-    "intlRosterPct": "要確認",
-    "notes": "NCAA D1 / Big Ten。私立(アカデミックの難度が高い)。 【費用】IPEDS 2023-24年度の公式値(私立)。学費=授業料+諸費、寮費=住居+食費。最新年度の金額・留学生追加費用・保険は公式サイトで要確認。留学生比率・ロースター(日本人在籍)も未確認のため要確認。",
+    "intlRosterPct": "13% (4/31名)",
+    "notes": "NCAA D1 / Big Ten。私立(アカデミックの難度が高い)。 【費用】IPEDS 2023-24年度の公式値(私立)。学費=授業料+諸費、寮費=住居+食費。最新年度の金額・留学生追加費用・保険は公式サイトで要確認。",
     "tags": [
       "Big Ten",
       "Midwest",
       "Wildcats",
       "D1 Men's Soccer"
     ],
-    "japanesePlayers": "未確認 (要問合せ)",
-    "rosterStats": "要確認",
+    "japanesePlayers": "0名 (公式ロスター確認)",
+    "rosterStats": "公式ロスター全31名 / 留学生4名 / MF 13名 (Sr・Gr 4名)",
     "questionnaireUrl": "https://www.google.com/search?q=Northwestern+University+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=Northwestern+University+Soccer+ID+Camp",
     "siteUrl": "https://nusports.com/sports/mens-soccer",
@@ -13830,7 +13832,9 @@ const INITIAL_COLLEGES = [
     "strengthLevel": 4,
     "strengthNote": "平均54位 (2026年 50位 / 2025年 66位 / 2024年 47位)",
     "annualTuitionUSD": 65997,
-    "roomAndBoardUSD": 20334
+    "roomAndBoardUSD": 20334,
+    "financialRisk": 1,
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
   },
   {
     "id": "merrimackcollege-mens",
@@ -13845,16 +13849,16 @@ const INITIAL_COLLEGES = [
     "headCoach": "Tony Martone",
     "coachEmail": "martonea@merrimack.edu",
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
-    "intlRosterPct": "要確認",
-    "notes": "NCAA D1 / Metro。私立(カトリック)。2024-25にNCAA D1(旧MAAC、現Metro)へ昇格。 【費用】IPEDS 2023-24年度の公式値(私立)。学費=授業料+諸費、寮費=住居+食費。最新年度の金額・留学生追加費用・保険は公式サイトで要確認。留学生比率・ロースター(日本人在籍)も未確認のため要確認。",
+    "intlRosterPct": "52% (15/29名)",
+    "notes": "NCAA D1 / Metro。私立(カトリック)。2024-25にNCAA D1(旧MAAC、現Metro)へ昇格。 【費用】IPEDS 2023-24年度の公式値(私立)。学費=授業料+諸費、寮費=住居+食費。最新年度の金額・留学生追加費用・保険は公式サイトで要確認。",
     "tags": [
       "Metro",
       "Northeast",
       "Warriors",
       "D1 Men's Soccer"
     ],
-    "japanesePlayers": "未確認 (要問合せ)",
-    "rosterStats": "要確認",
+    "japanesePlayers": "0名 (公式ロスター確認)",
+    "rosterStats": "公式ロスター全29名 / 留学生15名 / MF 11名 (Sr・Gr 2名)",
     "questionnaireUrl": "https://www.google.com/search?q=Merrimack+College+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=Merrimack+College+Soccer+ID+Camp",
     "siteUrl": "https://merrimackathletics.com/sports/mens-soccer",
@@ -13862,7 +13866,9 @@ const INITIAL_COLLEGES = [
     "strengthLevel": 1,
     "strengthNote": "平均183位 (2026年 146位 / 2025年 201位 / 2024年 203位)",
     "annualTuitionUSD": 51786,
-    "roomAndBoardUSD": 19995
+    "roomAndBoardUSD": 19995,
+    "financialRisk": 1,
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
   },
   {
     "id": "iuindy-mens",
@@ -13877,16 +13883,16 @@ const INITIAL_COLLEGES = [
     "headCoach": "Keegan Boom",
     "coachEmail": "kboom@iu.edu",
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
-    "intlRosterPct": "要確認",
-    "notes": "NCAA D1 / Horizon League。州立。旧IUPUIの運動部を2024年7月に引き継いだ。 【費用】IPEDS 2023-24年度の公式値(州立・州外学生)。学費=授業料+諸費、寮費=住居+食費。最新年度の金額・留学生追加費用・保険は公式サイトで要確認。留学生比率・ロースター(日本人在籍)も未確認のため要確認。",
+    "intlRosterPct": "12% (3/26名)",
+    "notes": "NCAA D1 / Horizon League。州立。旧IUPUIの運動部を2024年7月に引き継いだ。 【費用】IPEDS 2023-24年度の公式値(州立・州外学生)。学費=授業料+諸費、寮費=住居+食費。最新年度の金額・留学生追加費用・保険は公式サイトで要確認。",
     "tags": [
       "Horizon League",
       "Midwest",
       "Jaguars",
       "D1 Men's Soccer"
     ],
-    "japanesePlayers": "未確認 (要問合せ)",
-    "rosterStats": "要確認",
+    "japanesePlayers": "0名 (公式ロスター確認)",
+    "rosterStats": "公式ロスター全26名 / 留学生3名 / MF 7名 (Sr・Gr 0名)",
     "questionnaireUrl": "https://www.google.com/search?q=IU+Indy+(Indiana+University+Indianapolis)+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=IU+Indy+(Indiana+University+Indianapolis)+Soccer+ID+Camp",
     "siteUrl": "https://iuindyjags.com/sports/mens-soccer",
@@ -13909,24 +13915,25 @@ const INITIAL_COLLEGES = [
     "headCoach": "Jonny Broadhead",
     "coachEmail": "jonny.broadhead@utahtech.edu",
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
-    "intlRosterPct": "要確認",
-    "notes": "NCAA D1 / Mountain West。州立。男子サッカーは2026-27からMountain West。 【費用】IPEDS 2023-24年度の公式値(州立・州外学生)。学費=授業料+諸費、寮費=住居+食費。最新年度の金額・留学生追加費用・保険は公式サイトで要確認。留学生比率・ロースター(日本人在籍)も未確認のため要確認。",
+    "intlRosterPct": "21% (6/28名)",
+    "notes": "NCAA D1 / Mountain West。州立。男子サッカーは2026-27からMountain West。 【費用】公式2026-27年度 非居住者・留学生(9か月)。学費=授業料$18,576($9,288.12×2学期)+学生諸費$852($426×2学期)+留学生手数料$200=$19,628。寮費=住居(共用室 Campus View Suites I)$4,450($2,225×2学期)+食費(Meal Plan C)$3,300($1,650×2学期)=$7,750。別途 健康保険の目安$500・教科書$1,000・生活費$3,500(公式の概算。個人差あり)。州内学生はこれより安い。出典 admissions.utahtech.edu/tuition-costs、international.utahtech.edu/prospective-estimated-cost-of-attendance、housing.utahtech.edu/rent-rates 【入学条件】公式FAQによると、オープンエンロールメントで最低GPAの要件はなく、英語力の証明のみ必須。TOEFLは2025年12月まで総合68以上(Reading22以上・Writing24以上)、2026年1月以降は新スケールで総合4.0以上(Reading4.0以上・Writing4.5以上)。IELTS 6.0以上、Duolingo 95以上、または他の米国大学で取得した24単位以上(ESL単位は除く)でも可。受験日は過去2年以内。基準を満たさない場合はESLプログラムのI-20のみ発給。",
     "tags": [
       "Mountain West",
       "West",
       "Trailblazers",
       "D1 Men's Soccer"
     ],
-    "japanesePlayers": "未確認 (要問合せ)",
-    "rosterStats": "要確認",
+    "japanesePlayers": "0名 (公式ロスター確認)",
+    "rosterStats": "公式ロスター全28名 / 留学生6名 (カナダ5・ベネズエラ1) / GK 3名・DF 8名・MF 7名・FW 8名・DF/FW 1名・MF/FW 1名 / Sr 2名",
     "questionnaireUrl": "https://www.google.com/search?q=Utah+Tech+University+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=Utah+Tech+University+Soccer+ID+Camp",
     "siteUrl": "https://utahtechtrailblazers.com/sports/mens-soccer",
     "coachVerified": true,
     "strengthLevel": 1,
     "strengthNote": "平均178位 (2026年 205位 / 2025年 152位 / 2024年 177位)",
-    "annualTuitionUSD": 17644,
-    "roomAndBoardUSD": 9308
+    "annualTuitionUSD": 19628,
+    "roomAndBoardUSD": 7750,
+    "intlFriendlyRating": "High"
   },
   {
     "id": "loyolamarymountunive-mens",
@@ -13941,16 +13948,16 @@ const INITIAL_COLLEGES = [
     "headCoach": "Kyle Schmid",
     "coachEmail": "msoccer@lmu.edu",
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
-    "intlRosterPct": "要確認",
-    "notes": "NCAA D1 / WCC。私立(カトリック)。 【費用】IPEDS 2023-24年度の公式値(私立)。学費=授業料+諸費、寮費=住居+食費。最新年度の金額・留学生追加費用・保険は公式サイトで要確認。留学生比率・ロースター(日本人在籍)も未確認のため要確認。",
+    "intlRosterPct": "33% (10/30名)",
+    "notes": "NCAA D1 / WCC。私立(カトリック)。 【費用】IPEDS 2023-24年度の公式値(私立)。学費=授業料+諸費、寮費=住居+食費。最新年度の金額・留学生追加費用・保険は公式サイトで要確認。",
     "tags": [
       "WCC",
       "West",
       "Lions",
       "D1 Men's Soccer"
     ],
-    "japanesePlayers": "未確認 (要問合せ)",
-    "rosterStats": "要確認",
+    "japanesePlayers": "0名 (公式ロスター確認)",
+    "rosterStats": "公式ロスター全30名 / 留学生10名 / MF 7名 (Sr・Gr 3名)",
     "questionnaireUrl": "https://www.google.com/search?q=Loyola+Marymount+University+(LMU)+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=Loyola+Marymount+University+(LMU)+Soccer+ID+Camp",
     "siteUrl": "https://lmulions.com/sports/mens-soccer",
@@ -13958,7 +13965,9 @@ const INITIAL_COLLEGES = [
     "strengthLevel": 2,
     "strengthNote": "平均125位 (2026年 153位 / 2025年 105位 / 2024年 118位)",
     "annualTuitionUSD": 58489,
-    "roomAndBoardUSD": 20713
+    "roomAndBoardUSD": 20713,
+    "financialRisk": 1,
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
   }
 ];
 
@@ -19979,16 +19988,16 @@ const COLLEGE_DATA_FIXES = {
       null
     ],
     "intlRosterPct": [
-      "35%",
-      "要確認"
+      "要確認",
+      "14% (5/37名)"
     ],
     "rosterStats": [
-      "留学生比率 約35%",
-      "要確認"
+      "要確認",
+      "公式ロスター全37名 / 留学生5名 / MF 14名 (Sr・Gr 3名)"
     ],
     "japanesePlayers": [
-      "0名 (要問合せ)",
-      "未確認 (要問合せ)"
+      "未確認 (要問合せ)",
+      "1名 (公式ロスター確認) Kanata Taira"
     ],
     "financialRisk": [
       null,
@@ -20111,16 +20120,16 @@ const COLLEGE_DATA_FIXES = {
       null
     ],
     "intlRosterPct": [
-      "35%",
-      "要確認"
+      "要確認",
+      "41% (14/34名)"
     ],
     "rosterStats": [
-      "留学生比率 約35%",
-      "要確認"
+      "要確認",
+      "公式ロスター全34名 / 留学生14名 / MF 11名 (Sr・Gr 4名)"
     ],
     "japanesePlayers": [
-      "0名 (要問合せ)",
-      "未確認 (要問合せ)"
+      "未確認 (要問合せ)",
+      "0名 (公式ロスター確認)"
     ],
     "financialRisk": [
       null,
@@ -20197,16 +20206,16 @@ const COLLEGE_DATA_FIXES = {
       null
     ],
     "intlRosterPct": [
-      "35%",
-      "要確認"
+      "要確認",
+      "52% (15/29名)"
     ],
     "rosterStats": [
-      "留学生比率 約35%",
-      "要確認"
+      "要確認",
+      "公式ロスター全29名 / 留学生15名 / 出身地不明1名 / MF 5名 (Sr・Gr 1名)"
     ],
     "japanesePlayers": [
-      "0名 (要問合せ)",
-      "未確認 (要問合せ)"
+      "未確認 (要問合せ)",
+      "0名 (公式ロスター確認)"
     ],
     "financialRisk": [
       null,
@@ -20533,16 +20542,16 @@ const COLLEGE_DATA_FIXES = {
       null
     ],
     "intlRosterPct": [
-      "35%",
-      "要確認"
+      "要確認",
+      "33% (15/45名)"
     ],
     "rosterStats": [
-      "留学生比率 約35%",
-      "要確認"
+      "要確認",
+      "公式ロスター全45名 / 留学生15名 / MF 18名 (Sr・Gr 1名)"
     ],
     "japanesePlayers": [
-      "0名 (要問合せ)",
-      "未確認 (要問合せ)"
+      "未確認 (要問合せ)",
+      "0名 (公式ロスター確認)"
     ],
     "financialRisk": [
       null,
@@ -20981,16 +20990,16 @@ const COLLEGE_DATA_FIXES = {
       null
     ],
     "intlRosterPct": [
-      "35%",
-      "要確認"
+      "要確認",
+      "26% (7/27名)"
     ],
     "rosterStats": [
-      "留学生比率 約35%",
-      "要確認"
+      "要確認",
+      "公式ロスター全27名 / 留学生7名 / MF 8名 (Sr・Gr 2名)"
     ],
     "japanesePlayers": [
-      "0名 (要問合せ)",
-      "未確認 (要問合せ)"
+      "未確認 (要問合せ)",
+      "0名 (公式ロスター確認)"
     ],
     "coachVerified": [
       null,
@@ -21129,16 +21138,16 @@ const COLLEGE_DATA_FIXES = {
       null
     ],
     "intlRosterPct": [
-      "35%",
-      "要確認"
+      "要確認",
+      "49% (29/59名)"
     ],
     "rosterStats": [
-      "留学生比率 約35%",
-      "要確認"
+      "要確認",
+      "公式ロスター全59名 / 留学生29名 / 出身地不明2名 / MF 18名 (Sr・Gr 4名)"
     ],
     "japanesePlayers": [
-      "0名 (要問合せ)",
-      "未確認 (要問合せ)"
+      "未確認 (要問合せ)",
+      "1名 (公式ロスター確認) Jo Hanamoto"
     ],
     "financialRisk": [
       null,
@@ -22161,12 +22170,20 @@ const COLLEGE_DATA_FIXES = {
       "FW 8名 / 全43名 (19%)"
     ],
     "notes": [
-      "Multiple NJCAA National Champions (2013, 2021, 2022). #1 junior college transfer pipeline to NCAA D1 universities.",
-      "Multiple NJCAA National Champions (2013, 2021, 2022). #1 junior college transfer pipeline to NCAA D1 universities. 2年制のため「2年生以上」を卒業見込みとして集計。"
+      "Multiple NJCAA National Champions (2013, 2021, 2022). #1 junior college transfer pipeline to NCAA D1 universities. 2年制のため「2年生以上」を卒業見込みとして集計。",
+      "Multiple NJCAA National Champions (2013, 2021, 2022). #1 junior college transfer pipeline to NCAA D1 universities. 2年制のため「2年生以上」を卒業見込みとして集計。 【費用】公式2026-27年度(推定・非居住者/留学生)。学費=授業料+諸費$7,500(アイオワ州民は$7,350)、寮費食費=スイートルーム+食事付き$9,450。別途 教科書等$1,500・個人費$3,078・交通費$2,331(公式の概算)。出典 iwcc.edu/financial-aid/cost-of-attendance/"
     ],
     "siteUrl": [
       null,
       "https://goreivers.com/sports/msoc"
+    ],
+    "annualTuitionUSD": [
+      9200,
+      7500
+    ],
+    "roomAndBoardUSD": [
+      8400,
+      9450
     ]
   },
   "tylerjc-mens": {
@@ -22201,6 +22218,18 @@ const COLLEGE_DATA_FIXES = {
     "siteUrl": [
       null,
       "https://www.apacheathletics.com/sports/mens-soccer"
+    ],
+    "annualTuitionUSD": [
+      6800,
+      5752
+    ],
+    "roomAndBoardUSD": [
+      7800,
+      9684
+    ],
+    "notes": [
+      "6x NJCAA National Champions. Unbelievable coaching legacy and direct springboard to NCAA D1 & MLS draft.",
+      "6x NJCAA National Champions. Unbelievable coaching legacy and direct springboard to NCAA D1 & MLS draft. 【費用】公式2026-27年度(州外学生・15単位・学内寮)。学費=授業料+諸費$5,752(テキサス州民・学区内は$3,112、州内学区外は$5,002)、寮費食費=住居$5,940+食費$3,744=$9,684。別途 教科書等$1,084・個人費$3,690・交通費$2,340(公式の概算)。出典 tjc.edu/paying-for-college/tuition/cost-of-attendance/"
     ]
   },
   "monroe-mens": {
@@ -22257,8 +22286,8 @@ const COLLEGE_DATA_FIXES = {
       "Max 18.0 full scholarships (NJCAA D1 Full Ride possible)"
     ],
     "notes": [
-      "2026-27シーズンからNJCAA D1よりNCAA Division IIへ移行（旧称 Monroe College → 現 Monroe University）。NJCAA D1 全米王者2回(2019, 2022)の実績。NYC近郊。D2のため奨学金枠・編入規定は要確認。",
-      "現在はNJCAA D1。NCAA Division IIへは2026年に加盟申請中で、承認されれば2027-28からCACC(Central Atlantic Collegiate Conference)に加盟予定。旧称 Monroe College → 現 Monroe University。NJCAA D1 全米王者2回(2019, 2022)の実績。NYC近郊。D2承認後の奨学金枠・編入規定は要確認。"
+      "現在はNJCAA D1。NCAA Division IIへは2026年に加盟申請中で、承認されれば2027-28からCACC(Central Atlantic Collegiate Conference)に加盟予定。旧称 Monroe College → 現 Monroe University。NJCAA D1 全米王者2回(2019, 2022)の実績。NYC近郊。D2承認後の奨学金枠・編入規定は要確認。",
+      "現在はNJCAA D1。NCAA Division IIへは2026年に加盟申請中で、承認されれば2027-28からCACC(Central Atlantic Collegiate Conference)に加盟予定。旧称 Monroe College → 現 Monroe University。NJCAA D1 全米王者2回(2019, 2022)の実績。NYC近郊。D2承認後の奨学金枠・編入規定は要確認。 【費用】公式2026-27年度(学部・フルタイム12〜18単位×2学期)。学費=授業料$8,700/学期×2=$17,400+管理費$900/学期×2=$1,800+教材費$200/学期×2=$400=$19,600。寮費食費=公式Cost of Attendanceの寮生の年間予算(住居$7,100+食費$4,000=$11,100)で、実際の請求額ではなく予算額。留学生は別途 留学生のNo Start Fee $1,000・受入確認費$100・出願料$35・寮の申請料$150が必要。出典 monroeu.edu/admissions-and-aid/tuition-and-fees(学部の料金表PDF・2026-27 Cost of Attendance PDF)"
     ],
     "questionnaireUrl": [
       "https://www.google.com/search?q=Monroe+College+(New+York)+Men's+Soccer+Recruiting+Questionnaire",
@@ -22281,6 +22310,14 @@ const COLLEGE_DATA_FIXES = {
         "High Pro Output",
         "D2申請中"
       ]
+    ],
+    "annualTuitionUSD": [
+      16500,
+      19600
+    ],
+    "roomAndBoardUSD": [
+      11000,
+      11100
     ]
   },
   "saltlake-mens": {
@@ -22328,8 +22365,16 @@ const COLLEGE_DATA_FIXES = {
       ]
     ],
     "notes": [
-      "2020 NJCAA D1 National Champions. High performance training facilities partnering with Real Salt Lake (MLS).",
-      "2026 NJCAA D1 全米準優勝。2020 NJCAA D1 National Champions. High performance training facilities partnering with Real Salt Lake (MLS)."
+      "2026 NJCAA D1 全米準優勝。2020 NJCAA D1 National Champions. High performance training facilities partnering with Real Salt Lake (MLS).",
+      "2026 NJCAA D1 全米準優勝。2020 NJCAA D1 National Champions. High performance training facilities partnering with Real Salt Lake (MLS). 【費用】公式2026-27年度(Fall 26-Spring 27・非居住者)。学費=授業料+諸費$15,229(ユタ州民は$4,648)。留学生は別途 管理費$125/学期と健康保険料がかかる場合あり。住居・食費$17,323は公式の予算額(家族と同居しない場合。同居の場合は$4,185)。別途 教科書等$860・交通費$2,554・個人費$2,619(公式の概算)。出典 slcc.edu/financialaid/educational-expenses.aspx、slcc.edu/student/financial/tuition-fees.aspx"
+    ],
+    "annualTuitionUSD": [
+      10400,
+      15229
+    ],
+    "roomAndBoardUSD": [
+      8500,
+      17323
     ]
   },
   "barton-mens": {
@@ -22362,12 +22407,20 @@ const COLLEGE_DATA_FIXES = {
       "FW 11名 / 全39名 (28%)"
     ],
     "notes": [
-      "2023 NJCAA D1 National Runner-up. Jayhawk Conference powerhouse with heavy international recruitment.",
-      "2023 NJCAA D1 National Runner-up. Jayhawk Conference powerhouse with heavy international recruitment. 2年制のため「2年生以上」を卒業見込みとして集計。"
+      "2023 NJCAA D1 National Runner-up. Jayhawk Conference powerhouse with heavy international recruitment. 2年制のため「2年生以上」を卒業見込みとして集計。",
+      "2023 NJCAA D1 National Runner-up. Jayhawk Conference powerhouse with heavy international recruitment. 2年制のため「2年生以上」を卒業見込みとして集計。 【費用】公式2026-27年度(留学生・15単位×2学期)。学費=授業料$180+諸費$50=$230/単位×30単位=$6,900(カンザス州外の米国学生は$167/単位、州民は$138/単位)。寮費食費=19食プラン・2人部屋(Bison/Meadowlark)$7,036(Twin Suite・共用バスは$7,757)。留学生は別途 初回の申請・入学手数料$150と寮の申請料$120、健康保険が必要(12単位以上かつ取得24単位未満の学生は入寮が原則必須)。出典 bartonccc.edu/enrollment/cost、bartonccc.edu/housing、bartonccc.edu/admission/international"
     ],
     "siteUrl": [
       null,
       "https://www.bartonsports.com/sports/msoc"
+    ],
+    "annualTuitionUSD": [
+      5800,
+      6900
+    ],
+    "roomAndBoardUSD": [
+      6900,
+      7036
     ]
   },
   "southeastern-mens": {
@@ -26504,6 +26557,18 @@ const COLLEGE_DATA_FIXES = {
     "fwStats": [
       null,
       "FW 8名 / 全27名 (30%)"
+    ],
+    "annualTuitionUSD": [
+      0,
+      7230
+    ],
+    "roomAndBoardUSD": [
+      0,
+      7800
+    ],
+    "notes": [
+      "NJCAA D1 全米大会出場校。学費・寮費・カンファレンスは未確認 (公式サイトで要確認)。2年制のため「2年生以上」を卒業見込みとして集計。",
+      "NJCAA D1 全米大会出場校。カンファレンスは未確認 (公式サイトで要確認)。2年制のため「2年生以上」を卒業見込みとして集計。 【費用】公式2026-27年度(国際学生・16単位×2学期)。学費=公式の年間見積り$7,230(国際学生・16単位×2学期)。公式の単価表は国際学生$275/単位(授業料$185+一般諸費$60+技術$25+活動$5)で、32単位だと$8,800になり見積りと差があるため、実際の請求額は要確認(カンザス州外の米国学生は見積り$5,950、州民は$5,630)。寮費食費=公式の年間見積り$7,800(ダブルルーム+Goldミールプラン+週末分$350/学期)。別途 教科書等$1,500・交通費$3,200・その他$1,500(公式の概算)。出典 cowley.edu/paying-for-college/tuition-and-fees/"
     ]
   },
   "daytonastate-mens": {
@@ -26514,6 +26579,18 @@ const COLLEGE_DATA_FIXES = {
     "fwStats": [
       null,
       "FW 7名 / 全28名 (25%)"
+    ],
+    "annualTuitionUSD": [
+      0,
+      11960
+    ],
+    "roomAndBoardUSD": [
+      0,
+      10525
+    ],
+    "notes": [
+      "NJCAA D1 全米大会出場校。学費・寮費・カンファレンスは未確認 (公式サイトで要確認)。2年制のため「2年生以上」を卒業見込みとして集計。",
+      "NJCAA D1 全米大会出場校。カンファレンスは未確認 (公式サイトで要確認)。2年制のため「2年生以上」を卒業見込みとして集計。 【費用】公式2026-27年度(非居住者/留学生・AA/AS課程・15単位×2学期)。学費=$398.65/単位×30単位≒$11,960(フロリダ州民は$102.38/単位)。留学生は別途 初回学期のみ出願料$60。寮費食費=学生寮の最安ダブルスイート(4人・共用バス)$6,175+最低ミールプラン(Bronze)$4,350=$10,525(シングルスイート$7,050、個室$7,470、ミールプランはSilver$5,062・Gold$5,156)。寮生はミールプラン加入が必須。出典 daytonastate.edu/tuition-and-fees/、daytonastate.edu/on-campus/housing/"
     ]
   },
   "easternflorida-mens": {
@@ -26524,6 +26601,18 @@ const COLLEGE_DATA_FIXES = {
     "fwStats": [
       null,
       "FW 8名 / 全32名 (25%)"
+    ],
+    "annualTuitionUSD": [
+      0,
+      12193
+    ],
+    "roomAndBoardUSD": [
+      0,
+      11834
+    ],
+    "notes": [
+      "NJCAA D1 全米大会出場校。学費・寮費・カンファレンスは未確認 (公式サイトで要確認)。2年制のため「2年生以上」を卒業見込みとして集計。",
+      "NJCAA D1 全米大会出場校。カンファレンスは未確認 (公式サイトで要確認)。2年制のため「2年生以上」を卒業見込みとして集計。 【費用】公式2026-27年度(非居住者/留学生・A.A./A.S.課程・15単位×2学期)。学費=$405.76/単位×30単位=$12,173+諸費の目安$20(フロリダ州民は$104.00/単位)。寮費食費=学生寮(4人スイート・台所付き)の2学期分$7,730+食費$4,104。食費は2026-27年度の公開値がなく、公式Cost of Attendanceの2025-26年度の予算額を使用(寮に食事は含まれない)。別途 寮の保証金$500と申請料$75。出典 easternflorida.edu/tuition-and-fees/、easternflorida.edu/student-housing/payment-options.php、easternflorida.edu/financial-aid/attendance-cost.php"
     ]
   },
   "arizonawestern-mens": {
@@ -26547,8 +26636,16 @@ const COLLEGE_DATA_FIXES = {
       ]
     ],
     "notes": [
-      "NJCAA D1 全米大会出場校。学費・寮費・カンファレンスは未確認 (公式サイトで要確認)。2年制のため「2年生以上」を卒業見込みとして集計。",
-      "2026 NJCAA D1 全米優勝 (校史上初・延長戦の末)。NJCAA D1 全米大会出場校。学費・寮費・カンファレンスは未確認 (公式サイトで要確認)。2年制のため「2年生以上」を卒業見込みとして集計。"
+      "2026 NJCAA D1 全米優勝 (校史上初・延長戦の末)。NJCAA D1 全米大会出場校。学費・寮費・カンファレンスは未確認 (公式サイトで要確認)。2年制のため「2年生以上」を卒業見込みとして集計。",
+      "2026 NJCAA D1 全米優勝 (校史上初・延長戦の末)。NJCAA D1 全米大会出場校。カンファレンスは未確認 (公式サイトで要確認)。2年制のため「2年生以上」を卒業見込みとして集計。 【費用】公式2026-27年度(アリゾナ州外・15単位×2学期)。学費=授業料$2,400×2学期=$4,800+技術料$5/単位×30単位=$150=$4,950(アリゾナ州民は$1,575/学期、WUE対象州は$2,370/学期)。寮費食費=Kino/Garces棟ダブル$1,210+Regularミールプラン$3,210=$4,420/学期×2=$8,840(DeAnza棟のダブルは$1,387〜$1,450、個室$3,460、High食事プランは$3,530/学期)。寮生はミールプラン加入が必須。別途 寮の申請料$50/学期。出典 azwestern.edu/tuition-and-fees、azwestern.edu/student-life/on-campus-housing"
+    ],
+    "annualTuitionUSD": [
+      0,
+      4950
+    ],
+    "roomAndBoardUSD": [
+      0,
+      8840
     ]
   },
   "lewisandclark-mens": {
@@ -26559,6 +26656,14 @@ const COLLEGE_DATA_FIXES = {
     "fwStats": [
       null,
       "FW 9名 / 全29名 (31%)"
+    ],
+    "annualTuitionUSD": [
+      0,
+      9060
+    ],
+    "notes": [
+      "NJCAA D1 全米大会出場校。学費・寮費・カンファレンスは未確認 (公式サイトで要確認)。2年制のため「2年生以上」を卒業見込みとして集計。",
+      "NJCAA D1 全米大会出場校。カンファレンスは未確認 (公式サイトで要確認)。2年制のため「2年生以上」を卒業見込みとして集計。 【費用】公式2026-27年度(国際学生・15単位×2学期)。学費=授業料$272/単位+必須諸費$30/単位(学生活動$3・運動$14・技術$11・環境$2)=$302/単位×30単位=$9,060(イリノイ州の学区内は$136/単位)。学生寮はなく、寮費食費は0で表示(公式は学費と生活費の合計を年$20,000と見積り。住居の斡旋もなし)。留学生は別途 SEVIS I-901手数料$350が必要。出典 lc.edu/pay-for-college/tuition.html、lc.edu/admissions/apply/international-students.html"
     ]
   },
   "northidaho-mens": {
@@ -26569,6 +26674,18 @@ const COLLEGE_DATA_FIXES = {
     "fwStats": [
       null,
       "FW 6名 / 全32名 (19%)"
+    ],
+    "annualTuitionUSD": [
+      0,
+      11250
+    ],
+    "roomAndBoardUSD": [
+      0,
+      8500
+    ],
+    "notes": [
+      "NJCAA D1 全米大会出場校。学費・寮費・カンファレンスは未確認 (公式サイトで要確認)。2年制のため「2年生以上」を卒業見込みとして集計。",
+      "NJCAA D1 全米大会出場校。カンファレンスは未確認 (公式サイトで要確認)。2年制のため「2年生以上」を卒業見込みとして集計。 【費用】公式2026-27年度(非居住者・留学生・15単位×2学期)。学費=$5,625/学期×2=$11,250(授業料と一般諸費を含む。アイダホ州民は$2,280/学期、WUE対象州は$4,470/学期)。寮費食費=ダブルルーム$2,350/学期+最低の食事プラン(All Flex $1,900)=年$8,500(個室+Flex$1,900は年$11,000)。留学生は国際学生保険への加入が必要。公式は留学生に年間$26,600程度の資金証明を求める。別途 寮の保証金$200。出典 nic.edu/tuition/、nic.edu/residencehall/rooms-and-cost/、nic.edu/international/"
     ]
   },
   "gardencity-mens": {
@@ -26579,6 +26696,18 @@ const COLLEGE_DATA_FIXES = {
     "fwStats": [
       null,
       "FW表記なし (公式ロスターはMF/DF/GKのみ)"
+    ],
+    "annualTuitionUSD": [
+      0,
+      5400
+    ],
+    "roomAndBoardUSD": [
+      0,
+      7590
+    ],
+    "notes": [
+      "NJCAA D1 全米大会出場校。学費・寮費・カンファレンスは未確認 (公式サイトで要確認)。2年制のため「2年生以上」を卒業見込みとして集計。",
+      "NJCAA D1 全米大会出場校。カンファレンスは未確認 (公式サイトで要確認)。2年制のため「2年生以上」を卒業見込みとして集計。 【費用】公式2026-27年度(国際学生・15単位×2学期)。学費=授業料$108+諸費$72=$180/単位×30単位=$5,400(カンザス州民は$138/単位、州外の米国学生は$159/単位)。寮費食費=最安のEast Units(19食/週の食事込み)$7,590(West Units$7,725、Broncbuster Houses/Apartments$8,950、Suites$9,275)。1年生の入寮は必須ではない。公式の概算表の教科書代は$0。出典 gcccks.edu/admissions/estimate-cost-of-attendance.html"
     ]
   },
   "northwest-mens": {
@@ -26589,6 +26718,18 @@ const COLLEGE_DATA_FIXES = {
     "fwStats": [
       null,
       "FW 8名 / 全33名 (24%)"
+    ],
+    "annualTuitionUSD": [
+      0,
+      12525
+    ],
+    "roomAndBoardUSD": [
+      0,
+      7520
+    ],
+    "notes": [
+      "NJCAA D1 全米大会出場校。学費・寮費・カンファレンスは未確認 (公式サイトで要確認)。2年制のため「2年生以上」を卒業見込みとして集計。",
+      "NJCAA D1 全米大会出場校。カンファレンスは未確認 (公式サイトで要確認)。2年制のため「2年生以上」を卒業見込みとして集計。 【費用】公式2026-27年度(国際学生の年間見積り・15単位×2学期、I-20記載額)。学費=$12,525(非居住者の授業料と諸費。初回学期のみの留学生手数料$500を含む)。寮費食費=個室の寮$3,360+食事プラン$4,160=$7,520(公式表記は「単一占有室の見積り」だが、$3,360は寮の料金表のダブル$1,625×2学期=$3,250に近く、個室$1,960〜$2,055/学期とは一致しない。実際の請求は要確認。寮生の食事プランは$2,080〜$2,234/学期から選択。1年生は原則入寮必須。全留学生はWelcome to Wyoming奨学金(授業料免除・最大年$4,600、GPA2.0以上)の対象。健康保険は必須で別途費用。出典 nwc.edu/international/expenses.html、nwc.edu/cost/housing-plans.html、nwc.edu/cost/meal-plans.html"
     ]
   },
   "hill-mens": {
@@ -26599,6 +26740,18 @@ const COLLEGE_DATA_FIXES = {
     "fwStats": [
       null,
       "FW 8名 / 全28名 (29%)"
+    ],
+    "annualTuitionUSD": [
+      0,
+      4720
+    ],
+    "roomAndBoardUSD": [
+      0,
+      4670
+    ],
+    "notes": [
+      "NJCAA D1 全米大会出場校。学費・寮費・カンファレンスは未確認 (公式サイトで要確認)。2年制のため「2年生以上」を卒業見込みとして集計。",
+      "NJCAA D1 全米大会出場校。カンファレンスは未確認 (公式サイトで要確認)。2年制のため「2年生以上」を卒業見込みとして集計。 【費用】公式2026-27年度(テキサス州外の学生・15単位×2学期)。学費=授業料+各種諸費$2,360/学期(Fall 2026・Spring 2027の公式料金表)×2=$4,720(諸費に非居住者料金・マトリキュレーション$15を含む)。寮費食費=Hill County Campusの寮(ダブル)$600/学期+食事$1,735/学期=年$1,200+$3,470=$4,670(寮費・食事は公式Residential Lifeページの記載で年度表記なし)。公式の国際学生向け見積り(寮生)は約$7,007.50/学期(教科書等含む)。寮は12単位以上が必要。別途 保証金$300(うち$250は返金)・寮の申請料$50・SEVIS手数料$200・健康保険。Johnson County/Burlesonのキャンパスに寮はない。出典 hillcollege.edu/Business/Tuition-Fees/、hillcollege.edu/Residential Life/Index.html、hillcollege.edu/Admissions_Aid/Admissions/International.html"
     ]
   },
   "iowalakes-mens": {
@@ -27015,6 +27168,128 @@ const COLLEGE_DATA_FIXES = {
     "notes": [
       "NAIA 2025全米大会(男子サッカー)出場校 (California Pacific Conference / Tournament Champion)。学費・寮費は未確認 (公式サイトで要確認)。ロスターは公式サイトの現行(2026シーズン)ロスターから集計。",
       "NAIA 2025全米大会(男子サッカー)出場校 (California Pacific Conference / Tournament Champion)。学費・寮費は未確認 (公式サイトで要確認)。ロスターは公式サイトの現行(2026シーズン)ロスターから集計。 【費用】公式F-1留学生(学士)の年間授業料。寮費は公式に住居・食費の内訳がなく(Housing, Living Expenses, Transportation 合計$20,616のみ)、算入せず0のまま。留学生手数料・保険は記載なし(別途かかる可能性)。出典 westcliff.edu/admissions/international-students/"
+    ]
+  },
+  "loyolauniversitychic-mens": {
+    "intlRosterPct": [
+      "要確認",
+      "18% (5/28名)"
+    ],
+    "rosterStats": [
+      "要確認",
+      "公式ロスター全28名 / 留学生5名 / MF 11名 (Sr・Gr 3名)"
+    ],
+    "japanesePlayers": [
+      "未確認 (要問合せ)",
+      "0名 (公式ロスター確認)"
+    ],
+    "notes": [
+      "NCAA D1 / Atlantic 10。私立(カトリック)。 【費用】IPEDS 2023-24年度の公式値(私立)。学費=授業料+諸費、寮費=住居+食費。最新年度の金額・留学生追加費用・保険は公式サイトで要確認。留学生比率・ロースター(日本人在籍)も未確認のため要確認。",
+      "NCAA D1 / Atlantic 10。私立(カトリック)。 【費用】IPEDS 2023-24年度の公式値(私立)。学費=授業料+諸費、寮費=住居+食費。最新年度の金額・留学生追加費用・保険は公式サイトで要確認。"
+    ],
+    "financialRisk": [
+      null,
+      1
+    ],
+    "financialNote": [
+      null,
+      "指標上は問題なし / IPEDS 2020-21～2022-23"
+    ]
+  },
+  "northwesternuniversi-mens": {
+    "intlRosterPct": [
+      "要確認",
+      "13% (4/31名)"
+    ],
+    "rosterStats": [
+      "要確認",
+      "公式ロスター全31名 / 留学生4名 / MF 13名 (Sr・Gr 4名)"
+    ],
+    "japanesePlayers": [
+      "未確認 (要問合せ)",
+      "0名 (公式ロスター確認)"
+    ],
+    "notes": [
+      "NCAA D1 / Big Ten。私立(アカデミックの難度が高い)。 【費用】IPEDS 2023-24年度の公式値(私立)。学費=授業料+諸費、寮費=住居+食費。最新年度の金額・留学生追加費用・保険は公式サイトで要確認。留学生比率・ロースター(日本人在籍)も未確認のため要確認。",
+      "NCAA D1 / Big Ten。私立(アカデミックの難度が高い)。 【費用】IPEDS 2023-24年度の公式値(私立)。学費=授業料+諸費、寮費=住居+食費。最新年度の金額・留学生追加費用・保険は公式サイトで要確認。"
+    ],
+    "financialRisk": [
+      null,
+      1
+    ],
+    "financialNote": [
+      null,
+      "指標上は問題なし / IPEDS 2020-21～2022-23"
+    ]
+  },
+  "merrimackcollege-mens": {
+    "intlRosterPct": [
+      "要確認",
+      "52% (15/29名)"
+    ],
+    "rosterStats": [
+      "要確認",
+      "公式ロスター全29名 / 留学生15名 / MF 11名 (Sr・Gr 2名)"
+    ],
+    "japanesePlayers": [
+      "未確認 (要問合せ)",
+      "0名 (公式ロスター確認)"
+    ],
+    "notes": [
+      "NCAA D1 / Metro。私立(カトリック)。2024-25にNCAA D1(旧MAAC、現Metro)へ昇格。 【費用】IPEDS 2023-24年度の公式値(私立)。学費=授業料+諸費、寮費=住居+食費。最新年度の金額・留学生追加費用・保険は公式サイトで要確認。留学生比率・ロースター(日本人在籍)も未確認のため要確認。",
+      "NCAA D1 / Metro。私立(カトリック)。2024-25にNCAA D1(旧MAAC、現Metro)へ昇格。 【費用】IPEDS 2023-24年度の公式値(私立)。学費=授業料+諸費、寮費=住居+食費。最新年度の金額・留学生追加費用・保険は公式サイトで要確認。"
+    ],
+    "financialRisk": [
+      null,
+      1
+    ],
+    "financialNote": [
+      null,
+      "指標上は問題なし / IPEDS 2020-21～2022-23"
+    ]
+  },
+  "iuindy-mens": {
+    "intlRosterPct": [
+      "要確認",
+      "12% (3/26名)"
+    ],
+    "rosterStats": [
+      "要確認",
+      "公式ロスター全26名 / 留学生3名 / MF 7名 (Sr・Gr 0名)"
+    ],
+    "japanesePlayers": [
+      "未確認 (要問合せ)",
+      "0名 (公式ロスター確認)"
+    ],
+    "notes": [
+      "NCAA D1 / Horizon League。州立。旧IUPUIの運動部を2024年7月に引き継いだ。 【費用】IPEDS 2023-24年度の公式値(州立・州外学生)。学費=授業料+諸費、寮費=住居+食費。最新年度の金額・留学生追加費用・保険は公式サイトで要確認。留学生比率・ロースター(日本人在籍)も未確認のため要確認。",
+      "NCAA D1 / Horizon League。州立。旧IUPUIの運動部を2024年7月に引き継いだ。 【費用】IPEDS 2023-24年度の公式値(州立・州外学生)。学費=授業料+諸費、寮費=住居+食費。最新年度の金額・留学生追加費用・保険は公式サイトで要確認。"
+    ]
+  },
+  "loyolamarymountunive-mens": {
+    "intlRosterPct": [
+      "要確認",
+      "33% (10/30名)"
+    ],
+    "rosterStats": [
+      "要確認",
+      "公式ロスター全30名 / 留学生10名 / MF 7名 (Sr・Gr 3名)"
+    ],
+    "japanesePlayers": [
+      "未確認 (要問合せ)",
+      "0名 (公式ロスター確認)"
+    ],
+    "notes": [
+      "NCAA D1 / WCC。私立(カトリック)。 【費用】IPEDS 2023-24年度の公式値(私立)。学費=授業料+諸費、寮費=住居+食費。最新年度の金額・留学生追加費用・保険は公式サイトで要確認。留学生比率・ロースター(日本人在籍)も未確認のため要確認。",
+      "NCAA D1 / WCC。私立(カトリック)。 【費用】IPEDS 2023-24年度の公式値(私立)。学費=授業料+諸費、寮費=住居+食費。最新年度の金額・留学生追加費用・保険は公式サイトで要確認。"
+    ],
+    "financialRisk": [
+      null,
+      1
+    ],
+    "financialNote": [
+      null,
+      "指標上は問題なし / IPEDS 2020-21～2022-23"
     ]
   }
 };

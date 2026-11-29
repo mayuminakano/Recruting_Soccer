@@ -30,6 +30,8 @@ let state = {
     region: "ALL",
     strength: "ALL",
     finRisk: "ALL",
+    maxTuition: "ALL",
+    minIntl: "ALL",
     gender: "ALL",
     search: "",
     sort: "DEFAULT"
@@ -72,6 +74,16 @@ function hasJapanesePlayers(col) {
   return /^\s*[1-9]\d*名/.test(t) || t.includes("在籍");
 }
 
+// Sort key for "Japanese players present": confirmed players first (more = earlier), then colleges where it is unknown
+// (unknown hometown on the roster / roster not checked), and last only the colleges confirmed to have none ("0名" with no unknown hometown).
+function japaneseSortKey(col) {
+  const t = col.japanesePlayers || "";
+  const confirmedNone = /^\s*0名/.test(t) && !t.includes("出身地不明");
+  if (confirmedNone) return 1;
+  const m = /^\s*(\d+)名/.exec(t);
+  return -(m ? Number(m[1]) : 0);
+}
+
 // Safe string literal for use inside a double-quoted inline handler attribute, e.g. onclick="fn(${jsArg(id)})"
 function jsArg(value) {
   return esc(JSON.stringify(String(value ?? "")));
@@ -87,6 +99,24 @@ function safeUrl(url) {
 function collegeSiteHref(col) {
   return safeUrl(col.siteUrl) ||
     "https://www.google.com/search?q=" + encodeURIComponent(`${col.name} ${col.gender === "Women" ? "Women's" : "Men's"} Soccer`);
+}
+
+// Roster page for a college: derived from the official men's/women's soccer page (Sidearm-style ".../sports/mens-soccer[/2026-27]/roster"),
+// otherwise a Google search, because some siteUrl values are not a sport page (news/event pages) and some colleges have none
+function collegeRosterHref(col) {
+  const site = safeUrl(col.siteUrl);
+  const m = /^(https?:\/\/[^/]+\/sports\/(?:mens-soccer|womens-soccer|msoc|wsoc)(?:\/\d{4}-\d{2})?)(?:\/index)?\/?(?:[?#].*)?$/i.exec(site);
+  if (m) return `${m[1]}/roster`;
+  return "https://www.google.com/search?q=" + encodeURIComponent(`${col.name} ${col.gender === "Women" ? "Women's" : "Men's"} Soccer Roster`);
+}
+
+// Japanese-player status text; becomes a link to the roster when there is a Japanese player or players with unknown hometown to check
+function japanesePlayersHtml(col, fallbackText) {
+  const text = col.japanesePlayers || col.japaneseRosterInfo || fallbackText;
+  const needsRoster = hasJapanesePlayers(col) || /出身地不明/.test(col.japanesePlayers || "");
+  if (!needsRoster) return esc(text);
+  const official = collegeRosterHref(col).includes("/roster");
+  return `<a href="${esc(collegeRosterHref(col))}" target="_blank" rel="noopener noreferrer" class="underline decoration-dotted underline-offset-2 hover:text-sky-300" title="${official ? "公式ロスターを開く" : "ロスターをGoogleで検索"}">${esc(text)} ↗</a>`;
 }
 
 // College name rendered as a link to the soccer program's homepage
@@ -397,8 +427,10 @@ function saveState(key) {
     if (key === "pipeline" || !key) localStorage.setItem(STORAGE_KEYS.PIPELINE, JSON.stringify(state.pipeline));
     if (key === "roadmap" || !key) localStorage.setItem(STORAGE_KEYS.ROADMAP, JSON.stringify(state.roadmap));
     if (key === "calculator" || !key) localStorage.setItem(STORAGE_KEYS.CALCULATOR, JSON.stringify(state.calculator));
+    return true;
   } catch (e) {
     console.error("Error saving state:", e);
+    return false;
   }
 }
 
@@ -549,6 +581,22 @@ function setupEventListeners() {
     });
   }
 
+  const maxTuitionFilter = document.getElementById("filter-maxtuition");
+  if (maxTuitionFilter) {
+    maxTuitionFilter.addEventListener("change", (e) => {
+      state.filters.maxTuition = e.target.value;
+      renderExplorer();
+    });
+  }
+
+  const minIntlFilter = document.getElementById("filter-minintl");
+  if (minIntlFilter) {
+    minIntlFilter.addEventListener("change", (e) => {
+      state.filters.minIntl = e.target.value;
+      renderExplorer();
+    });
+  }
+
   const genderFilter = document.getElementById("filter-gender");
   if (genderFilter) {
     genderFilter.addEventListener("change", (e) => {
@@ -596,11 +644,50 @@ function setupEventListeners() {
   if (profileForm) {
     profileForm.addEventListener("input", () => {
       syncProfileFromForm(false, false);
+      scheduleProfileAutosave();
     });
     profileForm.addEventListener("change", () => {
       syncProfileFromForm(true, false);
     });
   }
+
+  // Never lose typed-but-unsaved profile edits when the tab is hidden or closed
+  document.addEventListener("visibilitychange", () => {
+    if (document.visibilityState === "hidden") flushProfileAutosave();
+  });
+  window.addEventListener("pagehide", flushProfileAutosave);
+}
+
+// Profile autosave: save 2s after the user stops typing, and show the save status next to the save button
+const PROFILE_AUTOSAVE_DELAY_MS = 2000;
+let profileAutosaveTimer = null;
+let profileDirty = false;
+
+function setProfileSaveStatus(status) {
+  const el = document.getElementById("profile-save-status");
+  if (!el) return;
+  const time = new Date().toLocaleTimeString("ja-JP", { hour: "2-digit", minute: "2-digit" });
+  const view = {
+    dirty: ["● 未保存の変更あり（自動で保存します）", "text-amber-300"],
+    saved: [`✓ 保存済み ${time}`, "text-emerald-400"],
+    error: ["⚠ 保存に失敗しました。「ファイルに保存」で書き出してください", "text-red-400"]
+  }[status];
+  el.textContent = view[0];
+  el.className = `text-[11px] font-medium ${view[1]}`;
+}
+
+function scheduleProfileAutosave() {
+  if (state.profileBypassed) return;
+  profileDirty = true;
+  setProfileSaveStatus("dirty");
+  clearTimeout(profileAutosaveTimer);
+  profileAutosaveTimer = setTimeout(flushProfileAutosave, PROFILE_AUTOSAVE_DELAY_MS);
+}
+
+function flushProfileAutosave() {
+  clearTimeout(profileAutosaveTimer);
+  if (!profileDirty || state.profileBypassed) return;
+  syncProfileFromForm(true, false);
 }
 
 // Render All Components
@@ -639,14 +726,42 @@ function renderProfileHeader() {
   if (subEl) subEl.textContent = `Transfer ${p.transferTerm || '-'} (Rising Junior) | ${p.primaryPosition || '-'} | College GPA ${p.gpa || '-'} | NCAA #${p.ncaaEligibilityId || '未登録'}`;
 }
 
+// Set when the user tried to add / pass a college without a profile; shown in the profile tab banner until the profile is saved
+let profileRequiredReason = "";
+
+// Guard for "add to pipeline" / "pass on" actions: without a profile, send the user to the profile tab and ask them to save one.
+// Returns true when the action may proceed.
+function requireProfileFor(actionLabel, collegeName) {
+  if (hasProfile()) return true;
+  profileRequiredReason = `「${collegeName}」を${actionLabel}する前に、選手プロフィールを作成して保存してください。`;
+  // Browsing without a profile and nothing saved: leave that mode, otherwise the form could never be saved
+  if (state.profileBypassed && !getSavedProfileName()) {
+    state.profileBypassed = false;
+    state.profile = cloneData(DEFAULT_ATHLETE_PROFILE);
+    renderAll();
+  }
+  closeCollegeDetailModal();
+  switchTab("profile");
+  renderProfileNotice();
+  lucide.createIcons();
+  showToast("先にプロフィールを作成して保存してください", "error");
+  const nameInput = document.getElementById("prof-fullNameEng");
+  if (nameInput && !state.profileBypassed) setTimeout(() => nameInput.focus(), 100);
+  return false;
+}
+
 // Banner at the top of the profile tab: explains where the profile is stored and prompts creation when empty
 function renderProfileNotice() {
   const el = document.getElementById("profile-notice");
   if (!el) return;
+  const reasonHtml = profileRequiredReason
+    ? `<p class="font-bold text-amber-300">${esc(profileRequiredReason)}</p>`
+    : "";
   if (state.profileBypassed) {
     el.className = "no-print bg-amber-950/40 border border-amber-700/60 rounded-xl px-4 py-3 text-xs text-amber-100 flex items-start gap-2";
     el.innerHTML = `<i data-lucide="eye-off" class="w-4 h-4 text-amber-300 shrink-0 mt-0.5"></i>
       <div class="space-y-1.5">
+        ${reasonHtml}
         <p>現在は<strong>プロフィールを適用せずに</strong>大学を検索中です。保存済みのプロフィールは削除されておらず、この端末に残っています。</p>
         ${getSavedProfileName() ? `<p>保存済みプロフィール: <strong class="text-white">${esc(getSavedProfileName())}</strong></p>` : ""}
         <button onclick="applySavedProfile()" class="px-3 py-1 text-xs font-bold bg-sky-600 hover:bg-sky-500 text-white rounded-lg transition">保存済みのプロフィールを適用する</button>
@@ -661,6 +776,7 @@ function renderProfileNotice() {
     el.className = "no-print bg-sky-950/60 border border-sky-700 rounded-xl px-4 py-3 text-sm text-sky-100 flex items-start gap-2";
     el.innerHTML = `<i data-lucide="user-plus" class="w-5 h-5 text-sky-300 shrink-0 mt-0.5"></i>
       <div class="space-y-1">
+        ${reasonHtml}
         <p class="font-bold">はじめに、選手プロフィールを作成してください</p>
         <p class="text-xs text-sky-200">氏名などを入力して「プロフィールを保存」を押すと、この端末（PC / スマホ）のブラウザにのみ保存されます。サーバー・GitHubには送信されません。</p>
         <p class="text-xs text-sky-300">作成済みのプロフィールファイルがある場合は、上の「ファイルから読み込む」で復元できます（キャッシュ削除後・別端末）。</p>
@@ -964,6 +1080,7 @@ function importProfileFile(event) {
       state.profileBypassed = false;
       state.profile = { ...cloneData(DEFAULT_ATHLETE_PROFILE), ...prof };
       saveState("profile");
+      profileRequiredReason = "";
       renderAll();
       closeProfileCheck(null);
       showToast("プロフィールをファイルから読み込みました");
@@ -1023,18 +1140,24 @@ function syncProfileFromForm(shouldSave = true, showNotification = false) {
   };
 
   if (shouldSave) {
-    saveState("profile");
+    clearTimeout(profileAutosaveTimer);
+    const saved = saveState("profile");
+    profileDirty = !saved;
+    setProfileSaveStatus(saved ? "saved" : "error");
   }
   renderProfileHeader();
   renderResumePreview();
+  // Once the profile is really saved, the "create a profile first" prompt has done its job
+  const promptCleared = shouldSave && profileRequiredReason && hasProfile() && !profileDirty;
+  if (promptCleared) profileRequiredReason = "";
   // Refresh the notice only when the created/empty state flips, so typing never re-renders the banner
-  if (wasCreated !== hasProfile()) {
+  if (wasCreated !== hasProfile() || promptCleared) {
     renderProfileNotice();
     lucide.createIcons();
   }
 
   if (showNotification) {
-    showToast("プロフィールを保存しました！");
+    showToast(promptCleared ? "プロフィールを保存しました！大学の一覧に戻って「追加」「見送り」を押せます" : "プロフィールを保存しました！");
   }
 }
 
@@ -1210,7 +1333,7 @@ function renderExplorer() {
   if (!container) return;
 
   renderCompareBar();
-  const { division, region, strength, finRisk, gender, search, sort } = state.filters;
+  const { division, region, strength, finRisk, maxTuition, minIntl, gender, search, sort } = state.filters;
 
   // Colleges closed in the pipeline (見送り・不合格) live in their own tab, not in the search results
   const closedIds = closedCollegeIds();
@@ -1237,6 +1360,12 @@ function renderExplorer() {
       else if (finRisk === "HIDE") { if (lv !== null && lv >= 2) return false; }
       else if (lv === null || lv < Number(finRisk)) return false;
     }
+    // Tuition cap / international-share floor: colleges with no value on file are excluded while the filter is active
+    if (maxTuition !== "ALL" && !(col.annualTuitionUSD > 0 && col.annualTuitionUSD <= Number(maxTuition))) return false;
+    if (minIntl !== "ALL") {
+      const m = /(\d+(?:\.\d+)?)%\s*\((\d+)\/(\d+)/.exec(col.intlRosterPct || "");
+      if (!m || Number(m[1]) < Number(minIntl)) return false;
+    }
     if (gender !== "ALL" && col.gender !== gender) return false;
     if (search) {
       const q = search.toLowerCase();
@@ -1255,14 +1384,28 @@ function renderExplorer() {
     const m = /(\d+(?:\.\d+)?)%\s*\((\d+)\/(\d+)/.exec(c.intlRosterPct || "");
     return m ? { pct: Number(m[1]), num: Number(m[2]) } : null;
   };
+  // Combined score: rank by tuition (cheap = good) + rank by international share (high = good) within the current results; lower sum = better.
+  // Colleges missing either value get no score and go last.
+  const comboScore = new Map();
+  {
+    const both = filtered.filter(c => c.annualTuitionUSD > 0 && intlOf(c));
+    const rankOf = (arr, key, dir) => {
+      const sorted = arr.map(key).sort((x, y) => (x - y) * dir);
+      return c => sorted.indexOf(key(c));
+    };
+    const tuitionRank = rankOf(both, c => c.annualTuitionUSD, 1);
+    const intlRank = rankOf(both, c => intlOf(c).pct, -1);
+    both.forEach(c => comboScore.set(c.id, tuitionRank(c) + intlRank(c)));
+  }
   const costSort = {
+    VALUE_COMBO: { val: c => (comboScore.has(c.id) ? comboScore.get(c.id) : null), dir: 1 },
     TUITION_ASC: { val: c => (c.annualTuitionUSD > 0 ? c.annualTuitionUSD : null), dir: 1 },
     TUITION_DESC: { val: c => (c.annualTuitionUSD > 0 ? c.annualTuitionUSD : null), dir: -1 },
     TOTAL_ASC: { val: c => (c.annualTuitionUSD > 0 ? c.annualTuitionUSD + (c.roomAndBoardUSD || 0) : null), dir: 1 },
     TOTAL_DESC: { val: c => (c.annualTuitionUSD > 0 ? c.annualTuitionUSD + (c.roomAndBoardUSD || 0) : null), dir: -1 },
     INTL_PCT_DESC: { val: c => (intlOf(c) ? intlOf(c).pct : null), dir: -1 },
     INTL_PCT_ASC: { val: c => (intlOf(c) ? intlOf(c).pct : null), dir: 1 },
-    INTL_NUM_DESC: { val: c => (intlOf(c) ? intlOf(c).num : null), dir: -1 }
+    JP_PRESENT: { val: japaneseSortKey, dir: 1 }
   }[sort];
   if (costSort) {
     filtered.sort((a, b) => {
@@ -1435,7 +1578,7 @@ function renderExplorer() {
               <span>🇯🇵</span> 日本人選手:
             </span>
             <span class="font-bold text-amber-100 truncate max-w-[210px] text-[11px]" title="${esc(col.japanesePlayers || col.japaneseRosterInfo || '')}">
-              ${esc(col.japanesePlayers || col.japaneseRosterInfo || '受入実績あり / 門戸開放')}
+              ${japanesePlayersHtml(col, '受入実績あり / 門戸開放')}
             </span>
           </div>
 
@@ -1683,7 +1826,7 @@ function openCollegeDetailModal(collegeId) {
           </span>
           <span class="text-[10px] px-2 py-0.5 rounded bg-amber-500/20 text-amber-300 border border-amber-500/40 font-bold">${(col.japanesePlayers || '').includes('未確認') ? '要確認 (公式ロスターで確認)' : '公式ロスター確認データ'}</span>
         </div>
-        <p class="text-slate-100 font-medium leading-relaxed pl-1">${esc(col.japanesePlayers || col.japaneseRosterInfo || '日本人選手受入実績あり（留学生枠・一般枠双方でオープン / 英語・学業基準クリアで積極スカウト対象）')}</p>
+        <p class="text-slate-100 font-medium leading-relaxed pl-1">${japanesePlayersHtml(col, '日本人選手受入実績あり（留学生枠・一般枠双方でオープン / 英語・学業基準クリアで積極スカウト対象）')}</p>
       </div>
 
       <!-- Direct Action Links: Questionnaire & Camp -->
@@ -2123,6 +2266,7 @@ function reopenClosedCollege(pipeId) {
 function closeCollegeDirect(collegeId, fromModal = false) {
   const col = state.colleges.find(c => c.id === collegeId);
   if (!col) return;
+  if (!requireProfileFor("見送り", col.name)) return;
   if (state.pipeline.some(p => p.collegeId === collegeId)) {
     alert("この大学は既にパイプラインに追加されています。ステータスは「リクルート選考管理」から変更してください。");
     return;
@@ -2155,6 +2299,7 @@ function closeCollegeDirect(collegeId, fromModal = false) {
 function addToPipelinePrompt(collegeId) {
   const col = state.colleges.find(c => c.id === collegeId);
   if (!col) return;
+  if (!requireProfileFor("パイプラインに追加", col.name)) return;
 
   const existing = state.pipeline.find(p => p.collegeId === collegeId);
   if (existing) {
