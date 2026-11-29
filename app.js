@@ -1569,6 +1569,15 @@ function renderExplorer() {
               <span class="text-slate-500 block">FW選手数 / 比率</span>
               <span class="font-semibold text-violet-300">${esc(col.fwStats)}</span>
             </div>` : ""}
+            ${col.graduatingStats ? `
+            <div>
+              <span class="text-slate-500 block">卒業見込み (2年生以上)</span>
+              <span class="font-semibold text-emerald-300">${esc(col.graduatingStats)}</span>
+            </div>
+            <div>
+              <span class="text-slate-500 block">日本人の卒業見込み</span>
+              <span class="font-semibold text-emerald-300">${esc(col.japaneseGraduating || '-')}</span>
+            </div>` : ""}
           </div>
 
           ${financialRiskDetail(col)}
@@ -1816,6 +1825,7 @@ function openCollegeDetailModal(collegeId) {
         <p class="text-xs text-slate-400 mt-1">留学生比率: <strong class="text-slate-200">${esc(col.intlRosterPct || '35%')}</strong> | <span class="text-sky-300">${esc(col.rosterStats || col.intlFriendlyRating || 'High')}</span></p>
         <p class="text-xs text-slate-400 mt-1">MF比率: <strong class="text-violet-300">${(() => { const mi = mfInfo(col); return mi ? "MF " + mi.mf + "名 / 全" + mi.total + "名 (" + mi.pct + "%)" : "不明"; })()}</strong></p>
         ${col.fwStats ? `<p class="text-xs text-slate-400 mt-1">FW比率: <strong class="text-violet-300">${esc(col.fwStats)}</strong> | 日本人比率: <strong class="text-rose-300">${esc(col.japanesePct || '-')}</strong></p>` : ""}
+        ${col.graduatingStats ? `<p class="text-xs text-slate-400 mt-1">卒業見込み: <strong class="text-emerald-300">${esc(col.graduatingStats)}</strong> | 日本人: <strong class="text-emerald-300">${esc(col.japaneseGraduating || '-')}</strong></p>` : ""}
       </div>
 
       <!-- Japanese Player History & Recruiting Intel -->
