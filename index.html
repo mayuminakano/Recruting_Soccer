@@ -574,17 +574,25 @@
               </div>
             </div>
 
-            <!-- Filters Grid -->
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-3">
-              <!-- Search text -->
-              <div>
+            <!-- Search + filter toggle (mobile) + reset -->
+            <div class="flex flex-wrap items-end gap-2">
+              <div class="flex-1 min-w-[200px]">
                 <label class="text-[11px] font-bold text-slate-400 block mb-1">大学名・地域・コーチ名 検索</label>
                 <div class="relative">
                   <input type="text" id="search-college" placeholder="例: Indiana, Clemson, ACC..." class="w-full bg-slate-800 border border-slate-700 rounded-lg pl-8 pr-3 py-2 text-xs text-white">
                   <i data-lucide="search" class="w-3.5 h-3.5 text-slate-400 absolute left-2.5 top-2.5"></i>
                 </div>
               </div>
+              <button id="btn-toggle-filters" type="button" aria-expanded="false" aria-controls="explorer-filters" class="md:hidden px-3 py-2 text-xs font-bold bg-slate-800 hover:bg-slate-700 text-sky-300 border border-slate-700 rounded-lg flex items-center gap-1.5">
+                <i data-lucide="sliders-horizontal" class="w-4 h-4"></i> 絞り込み・並び替え <span id="active-filter-count" class="hidden px-1.5 rounded-full bg-sky-600 text-white text-[10px]"></span>
+              </button>
+              <button id="btn-reset-filters" type="button" class="hidden px-3 py-2 text-xs font-bold bg-slate-800 hover:bg-slate-700 text-amber-300 border border-slate-700 rounded-lg flex items-center gap-1.5">
+                <i data-lucide="rotate-ccw" class="w-4 h-4"></i> 条件をリセット
+              </button>
+            </div>
 
+            <!-- Filters Grid (collapsed by default on mobile) -->
+            <div id="explorer-filters" class="hidden md:grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-3">
               <!-- Division -->
               <div>
                 <label class="text-[11px] font-bold text-slate-400 block mb-1">所属ディビジョン (Division)</label>
@@ -674,6 +682,7 @@
                   <option value="TUITION_DESC">学費 高い順</option>
                   <option value="TOTAL_ASC">学費＋寮費・食費 安い順</option>
                   <option value="TOTAL_DESC">学費＋寮費・食費 高い順</option>
+                  <option value="STRENGTH_DESC">強豪度 高い順 (★5 → ★1)</option>
                   <option value="INTL_PCT_DESC">留学生比率 高い順</option>
                   <option value="INTL_PCT_ASC">留学生比率 低い順</option>
                   <option value="JP_PRESENT">日本人選手 いる順 (不明も「いる」扱い)</option>
@@ -1177,7 +1186,7 @@
   </div>
 
   <!-- Scripts -->
-  <script src="data.js?v=20261129a"></script>
-  <script src="app.js?v=20261129a"></script>
+  <script src="data.js?v=20261130a"></script>
+  <script src="app.js?v=20261130b"></script>
 </body>
 </html>

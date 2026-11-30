@@ -68,6 +68,28 @@ function mfInfo(col) {
   return { total, mf, pct: total ? Math.round((mf / total) * 100) : 0 };
 }
 
+// Fiscal year of the tuition / room-and-board figures, read from the "【費用】" section of notes.
+// Returns { label, cls }: "2026-27" etc. when the notes name a year, "年度不明" when a 【費用】 section has no year,
+// "概算" when there is no 【費用】 section (rough estimate, not checked against an official page).
+function costYearInfo(col) {
+  const notes = col.notes || "";
+  const i = notes.indexOf("【費用】");
+  if (i < 0) return { label: "概算", cls: "bg-slate-700/60 text-slate-300 border-slate-600" };
+  const sec = notes.slice(i + 4);
+  const sentence = sec.split("。")[0];
+  let label = null;
+  let startYear = null;
+  let m = /(20\d\d)-(\d\d)/.exec(sentence);
+  if (m) { label = m[1] + "-" + m[2]; startYear = Number(m[1]); }
+  else if ((m = /(20\d\d)年秋入学/.exec(sentence))) { startYear = Number(m[1]); label = startYear + "-" + String(startYear + 1).slice(2); }
+  else if ((m = /(20\d\d)年版/.exec(sentence))) { startYear = Number(m[1]); label = m[1] + "年版"; }
+  if (!label) return { label: "年度不明", cls: "bg-amber-950/60 text-amber-300 border-amber-700/60" };
+  const cls = startYear >= 2027 ? "bg-emerald-950/60 text-emerald-300 border-emerald-700/60"
+    : startYear === 2026 ? "bg-sky-950/60 text-sky-300 border-sky-700/60"
+    : "bg-amber-950/60 text-amber-300 border-amber-700/60";
+  return { label, cls };
+}
+
 // True when japanesePlayers reports at least one Japanese player ("3名 (...)" / "在籍"); "0名 (... 出身地不明1名)" is false
 function hasJapanesePlayers(col) {
   const t = col.japanesePlayers || "";
@@ -615,10 +637,31 @@ function setupEventListeners() {
 
   const searchInput = document.getElementById("search-college");
   if (searchInput) {
+    // Debounce: re-rendering 400+ cards on every keystroke is slow on phones
+    let searchTimer = null;
     searchInput.addEventListener("input", (e) => {
-      state.filters.search = e.target.value.toLowerCase().trim();
-      renderExplorer();
+      const value = e.target.value.toLowerCase().trim();
+      clearTimeout(searchTimer);
+      searchTimer = setTimeout(() => {
+        state.filters.search = value;
+        renderExplorer();
+      }, 200);
     });
+  }
+
+  // Mobile: filters are collapsed by default; this button toggles them
+  const btnToggleFilters = document.getElementById("btn-toggle-filters");
+  const filtersPanel = document.getElementById("explorer-filters");
+  if (btnToggleFilters && filtersPanel) {
+    btnToggleFilters.addEventListener("click", () => {
+      const open = filtersPanel.classList.toggle("hidden") === false;
+      btnToggleFilters.setAttribute("aria-expanded", String(open));
+    });
+  }
+
+  const btnResetFilters = document.getElementById("btn-reset-filters");
+  if (btnResetFilters) {
+    btnResetFilters.addEventListener("click", resetExplorerFilters);
   }
 
   // Backup Import/Export
@@ -656,6 +699,43 @@ function setupEventListeners() {
     if (document.visibilityState === "hidden") flushProfileAutosave();
   });
   window.addEventListener("pagehide", flushProfileAutosave);
+}
+
+// Filter controls keyed by state.filters field (search is handled separately)
+const EXPLORER_FILTER_CONTROLS = {
+  division: "filter-division",
+  region: "filter-region",
+  strength: "filter-strength",
+  finRisk: "filter-finrisk",
+  maxTuition: "filter-maxtuition",
+  minIntl: "filter-minintl",
+  sort: "sort-college"
+};
+
+function resetExplorerFilters() {
+  Object.keys(EXPLORER_FILTER_CONTROLS).forEach(key => {
+    state.filters[key] = key === "sort" ? "DEFAULT" : "ALL";
+    const el = document.getElementById(EXPLORER_FILTER_CONTROLS[key]);
+    if (el) el.value = state.filters[key];
+  });
+  state.filters.search = "";
+  const searchEl = document.getElementById("search-college");
+  if (searchEl) searchEl.value = "";
+  renderExplorer();
+}
+
+// Show the reset button and the active-condition count (on the mobile toggle button) only while a condition is set
+function updateExplorerFilterUi() {
+  const f = state.filters;
+  const active = Object.keys(EXPLORER_FILTER_CONTROLS)
+    .filter(key => f[key] !== (key === "sort" ? "DEFAULT" : "ALL")).length + (f.search ? 1 : 0);
+  const resetBtn = document.getElementById("btn-reset-filters");
+  if (resetBtn) resetBtn.classList.toggle("hidden", active === 0);
+  const badge = document.getElementById("active-filter-count");
+  if (badge) {
+    badge.textContent = String(active);
+    badge.classList.toggle("hidden", active === 0);
+  }
 }
 
 // Profile autosave: save 2s after the user stops typing, and show the save status next to the save button
@@ -1334,6 +1414,7 @@ function renderExplorer() {
 
   renderCompareBar();
   const { division, region, strength, finRisk, maxTuition, minIntl, gender, search, sort } = state.filters;
+  updateExplorerFilterUi();
 
   // Colleges closed in the pipeline (見送り・不合格) live in their own tab, not in the search results
   const closedIds = closedCollegeIds();
@@ -1363,7 +1444,7 @@ function renderExplorer() {
     // Tuition cap / international-share floor: colleges with no value on file are excluded while the filter is active
     if (maxTuition !== "ALL" && !(col.annualTuitionUSD > 0 && col.annualTuitionUSD <= Number(maxTuition))) return false;
     if (minIntl !== "ALL") {
-      const m = /(\d+(?:\.\d+)?)%\s*\((\d+)\/(\d+)/.exec(col.intlRosterPct || "");
+      const m = /(\d+(?:\.\d+)?)%(?:\s*\((\d+)\/(\d+))?/.exec(col.intlRosterPct || "");
       if (!m || Number(m[1]) < Number(minIntl)) return false;
     }
     if (gender !== "ALL" && col.gender !== gender) return false;
@@ -1381,7 +1462,7 @@ function renderExplorer() {
 
   // Value sort (cost / international share): the chosen value ascending/descending; colleges with no value on file always go last
   const intlOf = c => {
-    const m = /(\d+(?:\.\d+)?)%\s*\((\d+)\/(\d+)/.exec(c.intlRosterPct || "");
+    const m = /(\d+(?:\.\d+)?)%(?:\s*\((\d+)\/(\d+))?/.exec(c.intlRosterPct || "");
     return m ? { pct: Number(m[1]), num: Number(m[2]) } : null;
   };
   // Combined score: rank by tuition (cheap = good) + rank by international share (high = good) within the current results; lower sum = better.
@@ -1403,6 +1484,7 @@ function renderExplorer() {
     TUITION_DESC: { val: c => (c.annualTuitionUSD > 0 ? c.annualTuitionUSD : null), dir: -1 },
     TOTAL_ASC: { val: c => (c.annualTuitionUSD > 0 ? c.annualTuitionUSD + (c.roomAndBoardUSD || 0) : null), dir: 1 },
     TOTAL_DESC: { val: c => (c.annualTuitionUSD > 0 ? c.annualTuitionUSD + (c.roomAndBoardUSD || 0) : null), dir: -1 },
+    STRENGTH_DESC: { val: c => (Number.isFinite(c.strengthLevel) ? c.strengthLevel : null), dir: -1 },
     INTL_PCT_DESC: { val: c => (intlOf(c) ? intlOf(c).pct : null), dir: -1 },
     INTL_PCT_ASC: { val: c => (intlOf(c) ? intlOf(c).pct : null), dir: 1 },
     JP_PRESENT: { val: japaneseSortKey, dir: 1 }
@@ -1541,12 +1623,17 @@ function renderExplorer() {
               <span class="font-semibold text-sky-400">${esc(col.intlFriendlyRating || '-')}</span>
             </div>
             <div class="col-span-2">
+              <span class="text-slate-500 block">学費・寮費の年度</span>
+              ${(() => { const y = costYearInfo(col); return `<span class="inline-block px-2 py-0.5 text-[11px] font-bold rounded border ${y.cls}" title="学費・寮費の出典年度。「概算」は公式ページで未確認の目安、黄色は2026-27より古い値。">${esc(y.label)}</span>`; })()}
+            </div>
+            <div class="col-span-2">
               <span class="text-slate-500 block">留学生の割合 (公式ロスター)</span>
               ${(() => {
-                const m = /(\d+(?:\.\d+)?)%\s*\((\d+)\/(\d+)/.exec(col.intlRosterPct || "");
+                const m = /(\d+(?:\.\d+)?)%(?:\s*\((\d+)\/(\d+))?/.exec(col.intlRosterPct || "");
                 if (!m) return `<span class="font-semibold text-slate-400">${esc(col.intlRosterPct || '要確認')}</span>`;
                 const pct = Number(m[1]);
-                return `<span class="font-bold text-sky-300 text-sm">${pct}%</span> <span class="font-semibold text-sky-400">(留学生 ${m[2]}名 / 全${m[3]}名)</span>
+                const counts = m[2] ? ` <span class="font-semibold text-sky-400">(留学生 ${m[2]}名 / 全${m[3]}名)</span>` : "";
+                return `<span class="font-bold text-sky-300 text-sm">${pct}%</span>${counts}
                   <span class="block h-1.5 mt-1 rounded bg-slate-700 overflow-hidden"><span class="block h-full bg-sky-500" style="width:${Math.min(100, pct)}%"></span></span>`;
               })()}
             </div>
@@ -1710,6 +1797,8 @@ function openCompareModal() {
   if (!modal || !content || cols.length < 2) return;
 
   const num = v => (typeof v === "number" && isFinite(v) ? v : null);
+  // International share from intlRosterPct ("37% (10/27)" / "30%"); null when unparsable
+  const intlPct = c => { const m = /(\d+(?:\.\d+)?)%/.exec(c.intlRosterPct || ""); return m ? Number(m[1]) : null; };
   const totalCost = c => (num(c.annualTuitionUSD) !== null ? c.annualTuitionUSD + (num(c.roomAndBoardUSD) || 0) : null);
   const money = v => (v === null ? "要確認" : "$" + v.toLocaleString());
 
@@ -1724,10 +1813,12 @@ function openCompareModal() {
     { label: "年間学費", text: c => money(num(c.annualTuitionUSD)), val: c => num(c.annualTuitionUSD), best: "min" },
     { label: "寮費・食費", text: c => money(num(c.roomAndBoardUSD)), val: c => num(c.roomAndBoardUSD), best: "min" },
     { label: "年間総額 (学費+寮費)", text: c => money(totalCost(c)), val: totalCost, best: "min" },
+    { label: "学費・寮費の年度", text: c => costYearInfo(c).label },
     { label: "奨学金枠", text: c => c.scholarshipMax || "-" },
     { label: "目安GPA", text: c => (c.targetGPA ?? "-"), val: c => num(c.targetGPA), best: "min" },
     { label: "最低TOEFL", text: c => (c.minTOEFL ?? "-"), val: c => num(c.minTOEFL), best: "min" },
     { label: "留学生受入度", text: c => `${c.intlFriendlyRating || "-"} (${c.intlRosterPct || "-"})` },
+    { label: "留学生比率 (ロスター)", text: c => { const p = intlPct(c); return p === null ? "要確認" : p + "%"; }, val: intlPct, best: "max" },
     { label: "日本人選手", text: c => c.japanesePlayers || c.japaneseRosterInfo || "-" },
     { label: "MF選手数 / 比率", text: c => { const mi = mfInfo(c); return mi ? `MF ${mi.mf}名 / 全${mi.total}名 (${mi.pct}%)` : "不明"; } },
     { label: "管理ステータス", text: c => (state.pipeline.find(p => p.collegeId === c.id) || {}).status || "未登録" }
@@ -1744,7 +1835,7 @@ function openCompareModal() {
 
   content.innerHTML = `
     <h3 class="text-lg font-bold text-white mb-1 flex items-center gap-2"><i data-lucide="columns" class="w-5 h-5 text-violet-400"></i> 大学比較</h3>
-    <p class="text-xs text-slate-400 mb-3">緑ハイライトは各項目で最も有利な値（学費・GPA・TOEFLは低い方、強豪度は高い方）。</p>
+    <p class="text-xs text-slate-400 mb-3">緑ハイライトは各項目で最も有利な値（学費・GPA・TOEFLは低い方、強豪度・留学生比率は高い方）。</p>
     <div class="overflow-x-auto custom-scrollbar">
       <table class="w-full text-xs border-collapse">
         <thead>
@@ -2083,7 +2174,7 @@ function saveNewCollege() {
     gender: document.getElementById("newcol-gender").value,
     headCoach: document.getElementById("newcol-coach").value.trim() || "Head Coach",
     coachEmail: document.getElementById("newcol-email").value.trim(),
-    annualTuitionUSD: Number(document.getElementById("newcol-tuition").value) || 25000,
+    annualTuitionUSD: document.getElementById("newcol-tuition").value.trim() === "" ? 25000 : Number(document.getElementById("newcol-tuition").value),
     roomAndBoardUSD: 12000,
     targetGPA: 3.0,
     minTOEFL: 70,
@@ -2594,7 +2685,8 @@ function copyEmailToClipboard() {
 }
 
 function openMailClient() {
-  const coachEmail = document.getElementById("email-coach-address").value.trim();
+  // Encode the To address so a "?" or "&" in it cannot break the mailto query (keeps "@" readable)
+  const coachEmail = encodeURIComponent(document.getElementById("email-coach-address").value.trim()).replace(/%40/g, "@");
   const coachCc = document.getElementById("email-coach-cc") ? document.getElementById("email-coach-cc").value.trim() : "";
   const subject = encodeURIComponent(document.getElementById("email-preview-subject").value);
   const body = encodeURIComponent(document.getElementById("email-preview-body").value);
@@ -2969,7 +3061,11 @@ function importDataJSON(event) {
         state.profile = { ...cloneData(DEFAULT_ATHLETE_PROFILE), ...data.profile };
       }
       if (Array.isArray(data.colleges)) {
+        // Like loadState: back-fill standard colleges missing from an older backup (never overwrite existing entries)
         state.colleges = data.colleges;
+        INITIAL_COLLEGES.forEach(initCol => {
+          if (!state.colleges.some(c => c.id === initCol.id)) state.colleges.push(cloneData(initCol));
+        });
         migrateCollegeData(state.colleges);
       }
       if (Array.isArray(data.pipeline)) {

@@ -13671,7 +13671,7 @@ const INITIAL_COLLEGES = [
     "scholarshipMax": "Max 12.0 scholarships (NAIA)",
     "intlFriendlyRating": "Extremely High",
     "intlRosterPct": "77% (27/35名)",
-    "notes": "NAIA 2025全米大会(男子サッカー)出場校 (California Pacific Conference / Tournament Champion)。学費・寮費は未確認 (公式サイトで要確認)。ロスターは公式サイトの現行(2026シーズン)ロスターから集計。 【費用】公式F-1留学生(学士)の年間授業料。寮費は公式に住居・食費の内訳がなく(Housing, Living Expenses, Transportation 合計$20,616のみ)、算入せず0のまま。留学生手数料・保険は記載なし(別途かかる可能性)。出典 westcliff.edu/admissions/international-students/",
+    "notes": "NAIA 2025全米大会(男子サッカー)出場校 (California Pacific Conference / Tournament Champion)。学費・寮費は未確認 (公式サイトで要確認)。ロスターは公式サイトの現行(2026シーズン)ロスターから集計。 【費用】公式2026-27年度(F-1留学生・学士課程・年間24単位)。学費=$797/単位×24単位=$19,128(公式の2026-2027 Tuition and Fees International Students)。別途 テクノロジー費$150/学期、アスリート費$300/学期、I-20手続き費$200など。寮費食費は2026-27年度の公式見積りが確認できず0のまま(参考: 2025-26年度Cost of Attendanceは住居$13,528+食費$6,696、国際学生ページは住居・生活費・交通費の合計$20,616)。出典 westcliff.edu/financial-aid/tuition-fees/、westcliff.edu/admissions/international-students/",
     "tags": [
       "NAIA",
       "California Pacific",
@@ -13731,12 +13731,12 @@ const INITIAL_COLLEGES = [
     "mascot": "Statesmen",
     "headCoach": "Joe Minton",
     "coachEmail": "josephminton@wmpenn.edu",
-    "annualTuitionUSD": 32000,
-    "roomAndBoardUSD": 8990,
+    "annualTuitionUSD": 33500,
+    "roomAndBoardUSD": 9190,
     "scholarshipMax": "Max 12.0 scholarships (NAIA)",
     "intlFriendlyRating": "Extremely High",
     "intlRosterPct": "94% (34/36名)",
-    "notes": "NAIA 2025全米大会(男子サッカー)出場校 (Heart of America Athletic Conference / At-Large)。ロスターは公式サイトの現行(2026シーズン)ロスターから集計。ヘッドコーチ情報は公式サイトから取得できず未確認。 【費用】公式2025-26年度(2026-27年度の列は公式ページに未掲載)。学費=フルタイム$32,000(公式の2027-28年度は$33,500、パートタイムは$420/単位)。寮費食費=寮費(平均)$4,090+食事(無制限)$4,900=$8,990(公式の2025-26年度の合計見積り$40,990)。2027-28年度の寮費は未掲載、食事は$5,100。2026-27年度の金額は公式サイトで要確認。出典 wmpenn.edu/admissions-aid/tuition-fees/",
+    "notes": "NAIA 2025全米大会(男子サッカー)出場校 (Heart of America Athletic Conference / At-Large)。ロスターは公式サイトの現行(2026シーズン)ロスターから集計。ヘッドコーチ情報は公式サイトから取得できず未確認。 【費用】公式2027-28年度(最新公開分、2026-27年度の列は公式ページに未掲載)。学費=フルタイム$33,500(2025-26年度は$32,000、パートタイムは$420/単位)。寮費食費=食事(無制限)$5,100(2027-28年度)+寮費(平均)$4,090(2027-28年度の寮費は未掲載のため2025-26年度の値)=$9,190。2026-27年度の金額は公式サイトで要確認。出典 wmpenn.edu/admissions-aid/tuition-fees/",
     "tags": [
       "NAIA",
       "Heart of America",
@@ -13834,7 +13834,7 @@ const INITIAL_COLLEGES = [
     "coachEmail": "krobson@luc.edu",
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
     "intlRosterPct": "18% (5/28名)",
-    "notes": "NCAA D1 / Atlantic 10。私立(カトリック)。 【費用】IPEDS 2023-24年度の公式値(私立)。学費=授業料+諸費、寮費=住居+食費。最新年度の金額・留学生追加費用・保険は公式サイトで要確認。",
+    "notes": "NCAA D1 / Atlantic 10。私立(カトリック)。 【費用】公式2026-27年度(学部・フルタイム12〜21単位×2学期。私立のため留学生も同額)。学費=授業料$28,465×2=$56,930+Student Development Fee$495×2+Technology Fee$135×2+CTA U-Pass$160×2=$1,580を加えて$58,510。寮費食費=住居(新入生棟の標準ダブル$11,270)+7-Day All-Accessミールプラン$3,355×2=$6,710=$17,980(住居は部屋タイプで$9,700〜$13,230)。健康保険(年$3,869・免除可)・新入生費$385は含まず。出典 luc.edu/bursar/tuitionfees/2026-2027/undergraduate/、luc.edu/reslife/futureresidents/roomboardrates/2026-2027rates/、luc.edu/campuscard/mealplans/non-residentmealplans/2026-2027mealplans/",
     "tags": [
       "Atlantic 10",
       "Midwest",
@@ -13849,8 +13849,8 @@ const INITIAL_COLLEGES = [
     "coachVerified": true,
     "strengthLevel": 2,
     "strengthNote": "平均127位 (2026年 106位 / 2025年 151位 / 2024年 124位)",
-    "annualTuitionUSD": 51716,
-    "roomAndBoardUSD": 16894,
+    "annualTuitionUSD": 58510,
+    "roomAndBoardUSD": 17980,
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
   },
@@ -13868,7 +13868,7 @@ const INITIAL_COLLEGES = [
     "coachEmail": "msoccer@northwestern.edu",
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
     "intlRosterPct": "13% (4/31名)",
-    "notes": "NCAA D1 / Big Ten。私立(アカデミックの難度が高い)。 【費用】IPEDS 2023-24年度の公式値(私立)。学費=授業料+諸費、寮費=住居+食費。最新年度の金額・留学生追加費用・保険は公式サイトで要確認。",
+    "notes": "NCAA D1 / Big Ten。私立(アカデミックの難度が高い)。 【費用】公式2026-27年度(学部・フルタイム。州内外・留学生とも同額)。学費=授業料$23,934×3学期=$71,802+諸費$1,260=$73,062。寮費食費=公式Cost of Attendanceの『On-Campus Housing and Meals』$22,941(標準ダブルルーム+ミールプランの見積り)。健康保険・教科書等は含まず。出典 northwestern.edu/sfs/tuition/undergraduate/、undergradaid.northwestern.edu/how-aid-works/cost-of-attendance/",
     "tags": [
       "Big Ten",
       "Midwest",
@@ -13883,8 +13883,8 @@ const INITIAL_COLLEGES = [
     "coachVerified": true,
     "strengthLevel": 4,
     "strengthNote": "平均54位 (2026年 50位 / 2025年 66位 / 2024年 47位)",
-    "annualTuitionUSD": 65997,
-    "roomAndBoardUSD": 20334,
+    "annualTuitionUSD": 73062,
+    "roomAndBoardUSD": 22941,
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
   },
@@ -13902,7 +13902,7 @@ const INITIAL_COLLEGES = [
     "coachEmail": "martonea@merrimack.edu",
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
     "intlRosterPct": "52% (15/29名)",
-    "notes": "NCAA D1 / Metro。私立(カトリック)。2024-25にNCAA D1(旧MAAC、現Metro)へ昇格。 【費用】IPEDS 2023-24年度の公式値(私立)。学費=授業料+諸費、寮費=住居+食費。最新年度の金額・留学生追加費用・保険は公式サイトで要確認。",
+    "notes": "NCAA D1 / Metro。私立(カトリック)。2024-25にNCAA D1(旧MAAC、現Metro)へ昇格。 【費用】公式2026-27年度(学部・フルタイム。私立のため留学生も同額)。学費=学部により異なる階層料金で、表示は『All Other Programs』の授業料$53,124+総合諸費$4,963=$58,087(学部によっては$17,000〜$33,500の授業料+諸費$4,963で安い。保証奨学金・メリット奨学金は含まず)。寮費食費=公式の平均Housing & Food $24,634(部屋タイプで変わる)。健康保険(年$4,373・免除可)は含まず。出典 merrimack.edu/student-accounts/tuition-expenses/",
     "tags": [
       "Metro",
       "Northeast",
@@ -13917,8 +13917,8 @@ const INITIAL_COLLEGES = [
     "coachVerified": true,
     "strengthLevel": 1,
     "strengthNote": "平均183位 (2026年 146位 / 2025年 201位 / 2024年 203位)",
-    "annualTuitionUSD": 51786,
-    "roomAndBoardUSD": 19995,
+    "annualTuitionUSD": 58087,
+    "roomAndBoardUSD": 24634,
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
   },
@@ -13936,7 +13936,7 @@ const INITIAL_COLLEGES = [
     "coachEmail": "kboom@iu.edu",
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
     "intlRosterPct": "12% (3/26名)",
-    "notes": "NCAA D1 / Horizon League。州立。旧IUPUIの運動部を2024年7月に引き継いだ。 【費用】IPEDS 2023-24年度の公式値(州立・州外学生)。学費=授業料+諸費、寮費=住居+食費。最新年度の金額・留学生追加費用・保険は公式サイトで要確認。",
+    "notes": "NCAA D1 / Horizon League。州立。旧IUPUIの運動部を2024年7月に引き継いだ。 【費用】公式2026-27年度(国際学生の学部・フルタイム。I-20用の9か月見積り)。学費=授業料+諸費$36,110(公式『International student cost of attendance』の Tuition and fees)。寮費食費=Housing and food $14,006(キャンパス寮の平均+フルミールプラン)。別途 健康保険$2,044、教科書$1,290。出典 indianapolis.iu.edu/cost-aid/cost-of-attendance/international-cost-attendance.html",
     "tags": [
       "Horizon League",
       "Midwest",
@@ -13951,8 +13951,8 @@ const INITIAL_COLLEGES = [
     "coachVerified": true,
     "strengthLevel": 1,
     "strengthNote": "平均170位 (2026年 184位 / 2025年 168位 / 2024年 158位)",
-    "annualTuitionUSD": 33717,
-    "roomAndBoardUSD": 13010
+    "annualTuitionUSD": 36110,
+    "roomAndBoardUSD": 14006
   },
   {
     "id": "utahtechuniversity-mens",
@@ -14001,7 +14001,7 @@ const INITIAL_COLLEGES = [
     "coachEmail": "msoccer@lmu.edu",
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
     "intlRosterPct": "33% (10/30名)",
-    "notes": "NCAA D1 / WCC。私立(カトリック)。 【費用】IPEDS 2023-24年度の公式値(私立)。学費=授業料+諸費、寮費=住居+食費。最新年度の金額・留学生追加費用・保険は公式サイトで要確認。",
+    "notes": "NCAA D1 / WCC。私立(カトリック)。 【費用】公式2026-27年度(学部・フルタイム。私立のため留学生も同額)。学費=公式Cost of Attendanceの Tuition & Fees $68,939。寮費食費=Average Housing & Food(On-Campus)$23,602(寮の加重平均+ミールプラン)。教科書$1,305・交通費等は含まず。出典 financialaid.lmu.edu/generalinformation/costofattendance/undergraduatecostofattendance/",
     "tags": [
       "WCC",
       "West",
@@ -14016,8 +14016,8 @@ const INITIAL_COLLEGES = [
     "coachVerified": true,
     "strengthLevel": 2,
     "strengthNote": "平均125位 (2026年 153位 / 2025年 105位 / 2024年 118位)",
-    "annualTuitionUSD": 58489,
-    "roomAndBoardUSD": 20713,
+    "annualTuitionUSD": 68939,
+    "roomAndBoardUSD": 23602,
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
   },
@@ -14038,7 +14038,7 @@ const INITIAL_COLLEGES = [
     "scholarshipMax": "Max 18.0 scholarships",
     "intlFriendlyRating": "Extremely High",
     "intlRosterPct": "75% (30/40名)",
-    "notes": "NJCAA D1。カンファレンスは未確認 (公式サイトで要確認)。2年制のため「2年生以上」を卒業見込みとして集計。 【費用】公式2025-26年度(アイオワ州外・留学生共通。2026-27年度は未掲載)。学費=$255/単位×30単位=$7,650+諸費用(Web・ICN)$300=$7,950(アイオワ州民は$228/単位)。寮費食費=ダブルルーム$880/学期×3学期=$2,640+留学生のミールプラン(Maroon Plan)$3,750=$6,390。別途 留学生は健康保険が必須で$1,867、教科書・教材$800(公式の直接費合計は留学生$17,007)。出典 indianhills.edu/payingforcollege/tuition_fees.php",
+    "notes": "NJCAA D1。カンファレンスは未確認 (公式サイトで要確認)。2年制のため「2年生以上」を卒業見込みとして集計。 【費用】公式2026-27年度の授業料(Rates Effective Fall 2026: 州外・留学生$255/単位、アイオワ州民$228/単位。2025-26年度から据え置き)。学費=$255/単位×30単位=$7,650+諸費用(Web・ICN)$300=$7,950(諸費用は学費ページ記載の金額)。寮費食費=ダブルルーム$880/学期×3学期=$2,640+留学生のミールプラン(Maroon Plan)$3,750=$6,390(学費ページの記載。2026-27年度の寮・食事料金の改定は公式で確認できず)。なお公式の2026-27年度Cost of Attendance(2026年3月更新)は寮生の見積りで学費・諸費$9,600、食費・住居$10,400だが、州外の追加授業料を含まない予算額のため採用していない。別途 留学生は健康保険が必須で$1,867、教科書・教材$800。出典 indianhills.edu/payingforcollege/tuition_fees.php、indianhills.edu/payingforcollege/docs/costsheet.pdf、indianhills.edu/payingforcollege/docs/CostOfAttendance.pdf",
     "tags": [
       "IA"
     ],
@@ -14140,7 +14140,7 @@ const INITIAL_COLLEGES = [
     "scholarshipMax": "Max 18.0 scholarships",
     "intlFriendlyRating": "Extremely High",
     "intlRosterPct": "53% (17/32名)",
-    "notes": "NJCAA D1。カンファレンスは未確認 (公式サイトで要確認)。2年制のため「2年生以上」を卒業見込みとして集計。 【費用】公式の費用見積もり(学費ページ・コロラド州外の寮生・15単位×2学期。年度表記はなし)。学費・諸費用=$9,766、寮費食費=Wunsch Hallのダブル+週19食=$9,562(州民は学費$6,087)。参考: 留学生ページ(2025-26)は学費$8,737+全学生費$707+留学生費$290、寮+食事$8,989、健康保険$1,825、教科書$800、合計$21,348(I-20の資金証明は$22,500)。出典 otero.edu/pay-for-college/tuition-fees/、otero.edu/international/",
+    "notes": "NJCAA D1。カンファレンスは未確認 (公式サイトで要確認)。2年制のため「2年生以上」を卒業見込みとして集計。 【費用】公式2026-27年度(コロラド州外の寮生・15単位×2学期)。学費・諸費用=$9,766(公式Cost of Attendanceのコロラド州外の学費・諸費用。2026-27年度料金表で確認。州民は$6,087)。寮費食費=Wunsch Hallのダブル+週19食=$9,562(公式Cost of Attendanceの見積り)。参考: 留学生ページ(2025-26)は学費$8,737+全学生費$707+留学生費$290、寮+食費$8,989、健康保険$1,825、教科書$800、合計$21,348(I-20の資金証明は$22,500)。出典 otero.edu/pay-for-college/tuition-fees/、otero.edu/wp-content/uploads/2026/07/Otero-Tuition-Schedule-2026-27-revised-6-30v2.pdf、otero.edu/international/",
     "tags": [
       "CO"
     ],
@@ -27622,16 +27622,16 @@ const COLLEGE_DATA_FIXES = {
       true
     ],
     "annualTuitionUSD": [
-      0,
-      32000
+      32000,
+      33500
     ],
     "roomAndBoardUSD": [
-      0,
-      8990
+      8990,
+      9190
     ],
     "notes": [
-      "NAIA 2025全米大会(男子サッカー)出場校 (Heart of America Athletic Conference / At-Large)。学費・寮費は未確認 (公式サイトで要確認)。ロスターは公式サイトの現行(2026シーズン)ロスターから集計。ヘッドコーチ情報は公式サイトから取得できず未確認。",
-      "NAIA 2025全米大会(男子サッカー)出場校 (Heart of America Athletic Conference / At-Large)。ロスターは公式サイトの現行(2026シーズン)ロスターから集計。ヘッドコーチ情報は公式サイトから取得できず未確認。 【費用】公式2025-26年度(2026-27年度の列は公式ページに未掲載)。学費=フルタイム$32,000(公式の2027-28年度は$33,500、パートタイムは$420/単位)。寮費食費=寮費(平均)$4,090+食事(無制限)$4,900=$8,990(公式の2025-26年度の合計見積り$40,990)。2027-28年度の寮費は未掲載、食事は$5,100。2026-27年度の金額は公式サイトで要確認。出典 wmpenn.edu/admissions-aid/tuition-fees/"
+      "NAIA 2025全米大会(男子サッカー)出場校 (Heart of America Athletic Conference / At-Large)。ロスターは公式サイトの現行(2026シーズン)ロスターから集計。ヘッドコーチ情報は公式サイトから取得できず未確認。 【費用】公式2025-26年度(2026-27年度の列は公式ページに未掲載)。学費=フルタイム$32,000(公式の2027-28年度は$33,500、パートタイムは$420/単位)。寮費食費=寮費(平均)$4,090+食事(無制限)$4,900=$8,990(公式の2025-26年度の合計見積り$40,990)。2027-28年度の寮費は未掲載、食事は$5,100。2026-27年度の金額は公式サイトで要確認。出典 wmpenn.edu/admissions-aid/tuition-fees/",
+      "NAIA 2025全米大会(男子サッカー)出場校 (Heart of America Athletic Conference / At-Large)。ロスターは公式サイトの現行(2026シーズン)ロスターから集計。ヘッドコーチ情報は公式サイトから取得できず未確認。 【費用】公式2027-28年度(最新公開分、2026-27年度の列は公式ページに未掲載)。学費=フルタイム$33,500(2025-26年度は$32,000、パートタイムは$420/単位)。寮費食費=食事(無制限)$5,100(2027-28年度)+寮費(平均)$4,090(2027-28年度の寮費は未掲載のため2025-26年度の値)=$9,190。2026-27年度の金額は公式サイトで要確認。出典 wmpenn.edu/admissions-aid/tuition-fees/"
     ]
   },
   "xavierla-mens": {
@@ -27752,8 +27752,8 @@ const COLLEGE_DATA_FIXES = {
       19128
     ],
     "notes": [
-      "NAIA 2025全米大会(男子サッカー)出場校 (California Pacific Conference / Tournament Champion)。学費・寮費は未確認 (公式サイトで要確認)。ロスターは公式サイトの現行(2026シーズン)ロスターから集計。",
-      "NAIA 2025全米大会(男子サッカー)出場校 (California Pacific Conference / Tournament Champion)。学費・寮費は未確認 (公式サイトで要確認)。ロスターは公式サイトの現行(2026シーズン)ロスターから集計。 【費用】公式F-1留学生(学士)の年間授業料。寮費は公式に住居・食費の内訳がなく(Housing, Living Expenses, Transportation 合計$20,616のみ)、算入せず0のまま。留学生手数料・保険は記載なし(別途かかる可能性)。出典 westcliff.edu/admissions/international-students/"
+      "NAIA 2025全米大会(男子サッカー)出場校 (California Pacific Conference / Tournament Champion)。学費・寮費は未確認 (公式サイトで要確認)。ロスターは公式サイトの現行(2026シーズン)ロスターから集計。 【費用】公式F-1留学生(学士)の年間授業料。寮費は公式に住居・食費の内訳がなく(Housing, Living Expenses, Transportation 合計$20,616のみ)、算入せず0のまま。留学生手数料・保険は記載なし(別途かかる可能性)。出典 westcliff.edu/admissions/international-students/",
+      "NAIA 2025全米大会(男子サッカー)出場校 (California Pacific Conference / Tournament Champion)。学費・寮費は未確認 (公式サイトで要確認)。ロスターは公式サイトの現行(2026シーズン)ロスターから集計。 【費用】公式2026-27年度(F-1留学生・学士課程・年間24単位)。学費=$797/単位×24単位=$19,128(公式の2026-2027 Tuition and Fees International Students)。別途 テクノロジー費$150/学期、アスリート費$300/学期、I-20手続き費$200など。寮費食費は2026-27年度の公式見積りが確認できず0のまま(参考: 2025-26年度Cost of Attendanceは住居$13,528+食費$6,696、国際学生ページは住居・生活費・交通費の合計$20,616)。出典 westcliff.edu/financial-aid/tuition-fees/、westcliff.edu/admissions/international-students/"
     ]
   },
   "loyolauniversitychic-mens": {
@@ -27770,8 +27770,8 @@ const COLLEGE_DATA_FIXES = {
       "0名 (公式ロスター確認)"
     ],
     "notes": [
-      "NCAA D1 / Atlantic 10。私立(カトリック)。 【費用】IPEDS 2023-24年度の公式値(私立)。学費=授業料+諸費、寮費=住居+食費。最新年度の金額・留学生追加費用・保険は公式サイトで要確認。留学生比率・ロースター(日本人在籍)も未確認のため要確認。",
-      "NCAA D1 / Atlantic 10。私立(カトリック)。 【費用】IPEDS 2023-24年度の公式値(私立)。学費=授業料+諸費、寮費=住居+食費。最新年度の金額・留学生追加費用・保険は公式サイトで要確認。"
+      "NCAA D1 / Atlantic 10。私立(カトリック)。 【費用】IPEDS 2023-24年度の公式値(私立)。学費=授業料+諸費、寮費=住居+食費。最新年度の金額・留学生追加費用・保険は公式サイトで要確認。",
+      "NCAA D1 / Atlantic 10。私立(カトリック)。 【費用】公式2026-27年度(学部・フルタイム12〜21単位×2学期。私立のため留学生も同額)。学費=授業料$28,465×2=$56,930+Student Development Fee$495×2+Technology Fee$135×2+CTA U-Pass$160×2=$1,580を加えて$58,510。寮費食費=住居(新入生棟の標準ダブル$11,270)+7-Day All-Accessミールプラン$3,355×2=$6,710=$17,980(住居は部屋タイプで$9,700〜$13,230)。健康保険(年$3,869・免除可)・新入生費$385は含まず。出典 luc.edu/bursar/tuitionfees/2026-2027/undergraduate/、luc.edu/reslife/futureresidents/roomboardrates/2026-2027rates/、luc.edu/campuscard/mealplans/non-residentmealplans/2026-2027mealplans/"
     ],
     "financialRisk": [
       null,
@@ -27780,6 +27780,14 @@ const COLLEGE_DATA_FIXES = {
     "financialNote": [
       null,
       "指標上は問題なし / IPEDS 2020-21～2022-23"
+    ],
+    "annualTuitionUSD": [
+      51716,
+      58510
+    ],
+    "roomAndBoardUSD": [
+      16894,
+      17980
     ]
   },
   "northwesternuniversi-mens": {
@@ -27796,8 +27804,8 @@ const COLLEGE_DATA_FIXES = {
       "0名 (公式ロスター確認)"
     ],
     "notes": [
-      "NCAA D1 / Big Ten。私立(アカデミックの難度が高い)。 【費用】IPEDS 2023-24年度の公式値(私立)。学費=授業料+諸費、寮費=住居+食費。最新年度の金額・留学生追加費用・保険は公式サイトで要確認。留学生比率・ロースター(日本人在籍)も未確認のため要確認。",
-      "NCAA D1 / Big Ten。私立(アカデミックの難度が高い)。 【費用】IPEDS 2023-24年度の公式値(私立)。学費=授業料+諸費、寮費=住居+食費。最新年度の金額・留学生追加費用・保険は公式サイトで要確認。"
+      "NCAA D1 / Big Ten。私立(アカデミックの難度が高い)。 【費用】IPEDS 2023-24年度の公式値(私立)。学費=授業料+諸費、寮費=住居+食費。最新年度の金額・留学生追加費用・保険は公式サイトで要確認。",
+      "NCAA D1 / Big Ten。私立(アカデミックの難度が高い)。 【費用】公式2026-27年度(学部・フルタイム。州内外・留学生とも同額)。学費=授業料$23,934×3学期=$71,802+諸費$1,260=$73,062。寮費食費=公式Cost of Attendanceの『On-Campus Housing and Meals』$22,941(標準ダブルルーム+ミールプランの見積り)。健康保険・教科書等は含まず。出典 northwestern.edu/sfs/tuition/undergraduate/、undergradaid.northwestern.edu/how-aid-works/cost-of-attendance/"
     ],
     "financialRisk": [
       null,
@@ -27806,6 +27814,14 @@ const COLLEGE_DATA_FIXES = {
     "financialNote": [
       null,
       "指標上は問題なし / IPEDS 2020-21～2022-23"
+    ],
+    "annualTuitionUSD": [
+      65997,
+      73062
+    ],
+    "roomAndBoardUSD": [
+      20334,
+      22941
     ]
   },
   "merrimackcollege-mens": {
@@ -27822,8 +27838,8 @@ const COLLEGE_DATA_FIXES = {
       "0名 (公式ロスター確認)"
     ],
     "notes": [
-      "NCAA D1 / Metro。私立(カトリック)。2024-25にNCAA D1(旧MAAC、現Metro)へ昇格。 【費用】IPEDS 2023-24年度の公式値(私立)。学費=授業料+諸費、寮費=住居+食費。最新年度の金額・留学生追加費用・保険は公式サイトで要確認。留学生比率・ロースター(日本人在籍)も未確認のため要確認。",
-      "NCAA D1 / Metro。私立(カトリック)。2024-25にNCAA D1(旧MAAC、現Metro)へ昇格。 【費用】IPEDS 2023-24年度の公式値(私立)。学費=授業料+諸費、寮費=住居+食費。最新年度の金額・留学生追加費用・保険は公式サイトで要確認。"
+      "NCAA D1 / Metro。私立(カトリック)。2024-25にNCAA D1(旧MAAC、現Metro)へ昇格。 【費用】IPEDS 2023-24年度の公式値(私立)。学費=授業料+諸費、寮費=住居+食費。最新年度の金額・留学生追加費用・保険は公式サイトで要確認。",
+      "NCAA D1 / Metro。私立(カトリック)。2024-25にNCAA D1(旧MAAC、現Metro)へ昇格。 【費用】公式2026-27年度(学部・フルタイム。私立のため留学生も同額)。学費=学部により異なる階層料金で、表示は『All Other Programs』の授業料$53,124+総合諸費$4,963=$58,087(学部によっては$17,000〜$33,500の授業料+諸費$4,963で安い。保証奨学金・メリット奨学金は含まず)。寮費食費=公式の平均Housing & Food $24,634(部屋タイプで変わる)。健康保険(年$4,373・免除可)は含まず。出典 merrimack.edu/student-accounts/tuition-expenses/"
     ],
     "financialRisk": [
       null,
@@ -27832,6 +27848,14 @@ const COLLEGE_DATA_FIXES = {
     "financialNote": [
       null,
       "指標上は問題なし / IPEDS 2020-21～2022-23"
+    ],
+    "annualTuitionUSD": [
+      51786,
+      58087
+    ],
+    "roomAndBoardUSD": [
+      19995,
+      24634
     ]
   },
   "iuindy-mens": {
@@ -27848,8 +27872,16 @@ const COLLEGE_DATA_FIXES = {
       "0名 (公式ロスター確認)"
     ],
     "notes": [
-      "NCAA D1 / Horizon League。州立。旧IUPUIの運動部を2024年7月に引き継いだ。 【費用】IPEDS 2023-24年度の公式値(州立・州外学生)。学費=授業料+諸費、寮費=住居+食費。最新年度の金額・留学生追加費用・保険は公式サイトで要確認。留学生比率・ロースター(日本人在籍)も未確認のため要確認。",
-      "NCAA D1 / Horizon League。州立。旧IUPUIの運動部を2024年7月に引き継いだ。 【費用】IPEDS 2023-24年度の公式値(州立・州外学生)。学費=授業料+諸費、寮費=住居+食費。最新年度の金額・留学生追加費用・保険は公式サイトで要確認。"
+      "NCAA D1 / Horizon League。州立。旧IUPUIの運動部を2024年7月に引き継いだ。 【費用】IPEDS 2023-24年度の公式値(州立・州外学生)。学費=授業料+諸費、寮費=住居+食費。最新年度の金額・留学生追加費用・保険は公式サイトで要確認。",
+      "NCAA D1 / Horizon League。州立。旧IUPUIの運動部を2024年7月に引き継いだ。 【費用】公式2026-27年度(国際学生の学部・フルタイム。I-20用の9か月見積り)。学費=授業料+諸費$36,110(公式『International student cost of attendance』の Tuition and fees)。寮費食費=Housing and food $14,006(キャンパス寮の平均+フルミールプラン)。別途 健康保険$2,044、教科書$1,290。出典 indianapolis.iu.edu/cost-aid/cost-of-attendance/international-cost-attendance.html"
+    ],
+    "annualTuitionUSD": [
+      33717,
+      36110
+    ],
+    "roomAndBoardUSD": [
+      13010,
+      14006
     ]
   },
   "loyolamarymountunive-mens": {
@@ -27866,8 +27898,8 @@ const COLLEGE_DATA_FIXES = {
       "0名 (公式ロスター確認)"
     ],
     "notes": [
-      "NCAA D1 / WCC。私立(カトリック)。 【費用】IPEDS 2023-24年度の公式値(私立)。学費=授業料+諸費、寮費=住居+食費。最新年度の金額・留学生追加費用・保険は公式サイトで要確認。留学生比率・ロースター(日本人在籍)も未確認のため要確認。",
-      "NCAA D1 / WCC。私立(カトリック)。 【費用】IPEDS 2023-24年度の公式値(私立)。学費=授業料+諸費、寮費=住居+食費。最新年度の金額・留学生追加費用・保険は公式サイトで要確認。"
+      "NCAA D1 / WCC。私立(カトリック)。 【費用】IPEDS 2023-24年度の公式値(私立)。学費=授業料+諸費、寮費=住居+食費。最新年度の金額・留学生追加費用・保険は公式サイトで要確認。",
+      "NCAA D1 / WCC。私立(カトリック)。 【費用】公式2026-27年度(学部・フルタイム。私立のため留学生も同額)。学費=公式Cost of Attendanceの Tuition & Fees $68,939。寮費食費=Average Housing & Food(On-Campus)$23,602(寮の加重平均+ミールプラン)。教科書$1,305・交通費等は含まず。出典 financialaid.lmu.edu/generalinformation/costofattendance/undergraduatecostofattendance/"
     ],
     "financialRisk": [
       null,
@@ -27876,6 +27908,14 @@ const COLLEGE_DATA_FIXES = {
     "financialNote": [
       null,
       "指標上は問題なし / IPEDS 2020-21～2022-23"
+    ],
+    "annualTuitionUSD": [
+      58489,
+      68939
+    ],
+    "roomAndBoardUSD": [
+      20713,
+      23602
     ]
   },
   "lsualexandria-mens": {
@@ -27890,6 +27930,18 @@ const COLLEGE_DATA_FIXES = {
     "notes": [
       "NAIA 2025全米大会(男子サッカー)出場校 (Red River Athletic Conference / At-Large)。学費・寮費は未確認 (公式サイトで要確認)。ロスターは公式サイトの現行(2026シーズン)ロスターから集計。",
       "NAIA 2025全米大会(男子サッカー)出場校 (Red River Athletic Conference / At-Large)。ロスターは公式サイトの現行(2026シーズン)ロスターから集計。 【費用】公式2026-27年度(非居住者・12単位×2学期)。学費=$7,097.83/学期×2=$14,196(ルイジアナ州民は$3,465.95/学期)。公式は2026年秋学期の料金が変更される可能性があると注記。寮費食費=学生寮The Oaks Apartmentsの2ベッドルーム$3,655/学期×2=$7,310(寮費のみ。寮生は食事プランが必須だが、食事プランの金額は公式ページで確認できず含めていない。要確認)。1年生は原則入寮必須。別途 寮の申請料$75・予約料$100・活動費$25/学期。出典 lsua.edu/administration/operations/accounting/tuition-and-fees、lsua.edu/student-engagement/the-oaks/rates"
+    ]
+  },
+  "indianhills-mens": {
+    "notes": [
+      "NJCAA D1。カンファレンスは未確認 (公式サイトで要確認)。2年制のため「2年生以上」を卒業見込みとして集計。 【費用】公式2025-26年度(アイオワ州外・留学生共通。2026-27年度は未掲載)。学費=$255/単位×30単位=$7,650+諸費用(Web・ICN)$300=$7,950(アイオワ州民は$228/単位)。寮費食費=ダブルルーム$880/学期×3学期=$2,640+留学生のミールプラン(Maroon Plan)$3,750=$6,390。別途 留学生は健康保険が必須で$1,867、教科書・教材$800(公式の直接費合計は留学生$17,007)。出典 indianhills.edu/payingforcollege/tuition_fees.php",
+      "NJCAA D1。カンファレンスは未確認 (公式サイトで要確認)。2年制のため「2年生以上」を卒業見込みとして集計。 【費用】公式2026-27年度の授業料(Rates Effective Fall 2026: 州外・留学生$255/単位、アイオワ州民$228/単位。2025-26年度から据え置き)。学費=$255/単位×30単位=$7,650+諸費用(Web・ICN)$300=$7,950(諸費用は学費ページ記載の金額)。寮費食費=ダブルルーム$880/学期×3学期=$2,640+留学生のミールプラン(Maroon Plan)$3,750=$6,390(学費ページの記載。2026-27年度の寮・食事料金の改定は公式で確認できず)。なお公式の2026-27年度Cost of Attendance(2026年3月更新)は寮生の見積りで学費・諸費$9,600、食費・住居$10,400だが、州外の追加授業料を含まない予算額のため採用していない。別途 留学生は健康保険が必須で$1,867、教科書・教材$800。出典 indianhills.edu/payingforcollege/tuition_fees.php、indianhills.edu/payingforcollege/docs/costsheet.pdf、indianhills.edu/payingforcollege/docs/CostOfAttendance.pdf"
+    ]
+  },
+  "otero-mens": {
+    "notes": [
+      "NJCAA D1。カンファレンスは未確認 (公式サイトで要確認)。2年制のため「2年生以上」を卒業見込みとして集計。 【費用】公式の費用見積もり(学費ページ・コロラド州外の寮生・15単位×2学期。年度表記はなし)。学費・諸費用=$9,766、寮費食費=Wunsch Hallのダブル+週19食=$9,562(州民は学費$6,087)。参考: 留学生ページ(2025-26)は学費$8,737+全学生費$707+留学生費$290、寮+食事$8,989、健康保険$1,825、教科書$800、合計$21,348(I-20の資金証明は$22,500)。出典 otero.edu/pay-for-college/tuition-fees/、otero.edu/international/",
+      "NJCAA D1。カンファレンスは未確認 (公式サイトで要確認)。2年制のため「2年生以上」を卒業見込みとして集計。 【費用】公式2026-27年度(コロラド州外の寮生・15単位×2学期)。学費・諸費用=$9,766(公式Cost of Attendanceのコロラド州外の学費・諸費用。2026-27年度料金表で確認。州民は$6,087)。寮費食費=Wunsch Hallのダブル+週19食=$9,562(公式Cost of Attendanceの見積り)。参考: 留学生ページ(2025-26)は学費$8,737+全学生費$707+留学生費$290、寮+食費$8,989、健康保険$1,825、教科書$800、合計$21,348(I-20の資金証明は$22,500)。出典 otero.edu/pay-for-college/tuition-fees/、otero.edu/wp-content/uploads/2026/07/Otero-Tuition-Schedule-2026-27-revised-6-30v2.pdf、otero.edu/international/"
     ]
   }
 };
