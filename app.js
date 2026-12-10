@@ -1865,7 +1865,7 @@ function renderExplorer() {
 
         <!-- Actions Footer -->
         <div class="pt-3 mt-3 border-t border-slate-700/80 flex flex-wrap items-center justify-between gap-2">
-          <div class="flex items-center gap-1.5">
+          <div class="flex flex-wrap items-center gap-1.5 [&_a]:whitespace-nowrap [&_button]:whitespace-nowrap">
             <button onclick="openCollegeDetailModal(${jsArg(col.id)})" class="px-2.5 py-1.5 text-xs font-medium text-slate-300 hover:text-white bg-slate-700/80 hover:bg-slate-700 rounded-lg transition flex items-center gap-1">
               <i data-lucide="info" class="w-3.5 h-3.5"></i> 詳細
             </button>
@@ -2469,9 +2469,11 @@ function renderPipeline() {
                 <div class="mt-2 flex items-center justify-between gap-2 text-[11px]">
                   ${p.questionnaireSubmittedAt ? `
                     <span class="px-1.5 py-0.5 rounded bg-emerald-950 text-emerald-300 border border-emerald-700 font-semibold">📝 質問票 提出済 ${esc(p.questionnaireSubmittedAt)}</span>
+                  ` : (college.questionnaireUrl ? `
+                    <a href="${esc(college.questionnaireUrl)}" target="_blank" rel="noopener noreferrer" class="px-1.5 py-0.5 rounded bg-amber-950/60 text-amber-300 hover:text-white hover:bg-amber-800 border border-amber-600/50 underline decoration-dotted" title="クリックすると公式の質問票を開きます">📝 質問票 未提出 ↗</a>
                   ` : `
-                    <span class="px-1.5 py-0.5 rounded bg-slate-900 text-slate-400 border border-slate-700">📝 質問票 未提出</span>
-                  `}
+                    <span class="px-1.5 py-0.5 rounded bg-slate-900 text-slate-400 border border-slate-700" title="この大学の質問票リンクは未登録です">📝 質問票 未提出</span>
+                  `)}
                   <button onclick="toggleQuestionnaireSubmitted(${jsArg(p.id)})" class="px-1.5 py-0.5 rounded bg-slate-700/80 hover:bg-slate-600 text-slate-100">
                     ${p.questionnaireSubmittedAt ? "取消" : "提出済にする"}
                   </button>
