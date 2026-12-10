@@ -34,6 +34,7 @@ let state = {
     minIntl: "ALL",
     minJapanese: "ALL",
     pipeline: "ALL",
+    chance: "ALL",
     gender: "ALL",
     search: "",
     sort: "DEFAULT"
@@ -69,6 +70,27 @@ function mfInfo(col) {
   const total = Number(m[1]), mf = Number(m[2]);
   return { total, mf, pct: total ? Math.round((mf / total) * 100) : 0 };
 }
+
+// Recruiting chance: MF seniors / graduate students (Sr・Gr) leave after the season, so a team with many of them will have
+// MF spots to fill. Read from rosterStats ("... MF 10名 (Sr・Gr 5名)"). Thresholds follow the spread of the D2 data
+// (73 verified teams: median 3, top 25% 4+, top 10% 6+); a team's MF share is also shown so the figure is not misread.
+// level: 3 = 大チャンス (Sr・Gr MF 6+), 2 = チャンス (4-5), 1 = やや可能性 (3), 0 = 少ない. null = roster not verified.
+const CHANCE_HIGH = 6;
+const CHANCE_MID = 4;
+const CHANCE_LOW = 3;
+function mfChance(col) {
+  const m = /MF\s*(\d+)\s*名\s*\(Sr・Gr\s*(\d+)\s*名\)/.exec(col.rosterStats || "");
+  if (!m) return null;
+  const mf = Number(m[1]), sr = Number(m[2]);
+  const level = sr >= CHANCE_HIGH ? 3 : sr >= CHANCE_MID ? 2 : sr >= CHANCE_LOW ? 1 : 0;
+  return { mf, sr, level, pct: mf > 0 ? Math.round((sr / mf) * 100) : 0 };
+}
+const CHANCE_LABEL = {
+  3: { text: "🔥 大チャンス", cls: "bg-red-950/70 text-red-200 border-red-600" },
+  2: { text: "⭐ チャンス", cls: "bg-amber-950/70 text-amber-200 border-amber-600" },
+  1: { text: "やや可能性", cls: "bg-slate-800 text-slate-300 border-slate-600" },
+  0: { text: "枠は少なめ", cls: "bg-slate-900 text-slate-500 border-slate-700" }
+};
 
 // Fiscal year of the tuition / room-and-board figures, read from the "【費用】" section of notes.
 // Returns { label, cls }: "2026-27" etc. when the notes name a year, "年度不明" when a 【費用】 section has no year,
@@ -425,6 +447,7 @@ function loadState() {
       if (p.collegeId === "grandviewuniversity-mens") p.collegeId = "grandview-mens";
     });
     remapPipelineCollegeIds(savedPipeline);
+    migrateContactedFollowUps(savedPipeline);
     state.pipeline = savedPipeline;
     saveState("pipeline");
   } else {
@@ -672,6 +695,14 @@ function setupEventListeners() {
     });
   }
 
+  const chanceFilter = document.getElementById("filter-chance");
+  if (chanceFilter) {
+    chanceFilter.addEventListener("change", (e) => {
+      state.filters.chance = e.target.value;
+      renderExplorer();
+    });
+  }
+
   const pipelineFilter = document.getElementById("filter-pipeline");
   if (pipelineFilter) {
     pipelineFilter.addEventListener("change", (e) => {
@@ -772,6 +803,7 @@ const EXPLORER_FILTER_CONTROLS = {
   minIntl: "filter-minintl",
   minJapanese: "filter-minjapanese",
   pipeline: "filter-pipeline",
+  chance: "filter-chance",
   sort: "sort-college"
 };
 
@@ -1506,10 +1538,13 @@ function renderExplorer() {
   const closedHidden = state.colleges.filter(c => closedIds.has(c.id)).length;
   // Colleges still being managed (any pipeline stage except Closed): can be hidden / shown alone via the "管理中の大学" filter
   const managedIds = new Set(state.pipeline.filter(p => p.status !== "Closed").map(p => p.collegeId));
+  // "Contacted" or later (Contacted / In Discussion / ID Camp / Offer / Committed); Prospect = not contacted yet
+  const contactedIds = new Set(state.pipeline.filter(p => p.status !== "Closed" && p.status !== "Prospect").map(p => p.collegeId));
 
   const filtered = state.colleges.filter(col => {
     if (closedIds.has(col.id)) return false;
     if (pipelineFilterValue === "HIDE" && managedIds.has(col.id)) return false;
+    if (pipelineFilterValue === "UNCONTACTED" && contactedIds.has(col.id)) return false;
     if (pipelineFilterValue === "ONLY" && !managedIds.has(col.id)) return false;
     if (division !== "ALL" && col.division !== division) return false;
     if (region !== "ALL" && col.region !== region) return false;
@@ -1540,6 +1575,11 @@ function renderExplorer() {
     if (minJapanese !== "ALL") {
       const n = japaneseCount(col);
       if (n === null || n < Number(minJapanese)) return false;
+    }
+    // Recruiting chance (many MF seniors leaving): colleges whose roster is not verified are excluded while the filter is active
+    if (state.filters.chance !== "ALL") {
+      const ch = mfChance(col);
+      if (!ch || ch.level < Number(state.filters.chance)) return false;
     }
     if (gender !== "ALL" && col.gender !== gender) return false;
     if (search) {
@@ -1579,6 +1619,8 @@ function renderExplorer() {
     TOTAL_ASC: { val: c => (c.annualTuitionUSD > 0 ? c.annualTuitionUSD + (c.roomAndBoardUSD || 0) : null), dir: 1 },
     TOTAL_DESC: { val: c => (c.annualTuitionUSD > 0 ? c.annualTuitionUSD + (c.roomAndBoardUSD || 0) : null), dir: -1 },
     STRENGTH_DESC: { val: c => (Number.isFinite(c.strengthLevel) ? c.strengthLevel : null), dir: -1 },
+    // Sr・Gr MF count, most first (ties: more MF seniors as a share of the MF group); unverified rosters go last
+    CHANCE_DESC: { val: c => { const ch = mfChance(c); return ch ? ch.sr * 1000 + ch.pct : null; }, dir: -1 },
     INTL_PCT_DESC: { val: c => (intlOf(c) ? intlOf(c).pct : null), dir: -1 },
     INTL_PCT_ASC: { val: c => (intlOf(c) ? intlOf(c).pct : null), dir: 1 },
     JP_PRESENT: { val: japaneseSortKey, dir: 1 }
@@ -1608,6 +1650,9 @@ function renderExplorer() {
     }`;
     if (closedHidden > 0) {
       countEl.innerHTML += ` <span class="ml-1.5 px-2 py-0.5 rounded bg-red-500/10 text-red-300 border border-red-500/30 font-bold text-[10px]">見送り ${closedHidden} 校は別タブ</span>`;
+    }
+    if (pipelineFilterValue === "UNCONTACTED" && contactedIds.size > 0) {
+      countEl.innerHTML += ` <span class="ml-1.5 px-2 py-0.5 rounded bg-slate-500/20 text-slate-300 border border-slate-500/40 font-bold text-[10px]">連絡済み ${contactedIds.size} 校を非表示</span>`;
     }
     if (pipelineFilterValue === "HIDE" && managedIds.size > 0) {
       countEl.innerHTML += ` <span class="ml-1.5 px-2 py-0.5 rounded bg-slate-500/20 text-slate-300 border border-slate-500/40 font-bold text-[10px]">管理中 ${managedIds.size} 校を非表示</span>`;
@@ -1721,6 +1766,16 @@ function renderExplorer() {
             <div class="col-span-2">
               <span class="text-slate-500 block">MF選手数 / 比率 (公式ロスター)</span>
               <span class="font-semibold text-violet-300">${(() => { const mi = mfInfo(col); return mi ? "MF " + mi.mf + "名 / 全" + mi.total + "名 (" + mi.pct + "%)" : "不明"; })()}</span>
+            </div>
+            <div class="col-span-2">
+              <span class="text-slate-500 block" title="Sr・Gr（4年生以上）のMFは来季にいなくなる可能性が高く、その分の枠が空きます">卒業予定のMF (Sr・Gr) = リクルートチャンス</span>
+              ${(() => {
+                const ch = mfChance(col);
+                if (!ch) return `<span class="font-semibold text-slate-500">不明（ロスター未確認）</span>`;
+                const lb = CHANCE_LABEL[ch.level];
+                return `<span class="font-bold text-emerald-300">Sr・Gr のMF ${ch.sr}名</span> <span class="text-slate-400">/ MF ${ch.mf}名中 ${ch.pct}%</span>
+                  <span class="ml-1 px-2 py-0.5 text-[11px] font-bold rounded border ${lb.cls}">${lb.text}</span>`;
+              })()}
             </div>
             ${col.fwStats ? `
             <div>
@@ -2539,14 +2594,60 @@ function addToPipelinePrompt(collegeId) {
   showToast(`${col.name} をパイプラインに追加しました！`);
 }
 
+// When a college moves from Prospect to Contacted the first email has gone out, so the next step is a follow-up.
+// Sets "follow-up email" due FOLLOW_UP_DAYS days later; a next action the user wrote themselves is never overwritten.
+const FOLLOW_UP_DAYS = 5;
+const FOLLOW_UP_ACTION = "フォローアップメールを送付する";
+const INITIAL_NEXT_ACTION = "初回アプローチメールを準備して送信する";
+
+function localDateStringAfter(days) {
+  const d = new Date();
+  d.setDate(d.getDate() + days);
+  return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+}
+
+// Returns true when a follow-up was scheduled
+// keepDate: the user already chose a due date in the edit form, so only the wording is updated
+function applyFollowUpOnContacted(item, previousStatus, keepDate = false) {
+  if (previousStatus !== "Prospect" || item.status !== "Contacted") return false;
+  const action = (item.nextAction || "").trim();
+  if (action && action !== INITIAL_NEXT_ACTION) return false; // user's own ToDo: leave as is
+  item.nextAction = FOLLOW_UP_ACTION;
+  if (!keepDate) item.nextActionDate = localDateStringAfter(FOLLOW_UP_DAYS);
+  if (!item.lastContactDate) item.lastContactDate = localDateString();
+  return !keepDate;
+}
+
+// One-time fix for colleges that were already set to Contacted before this rule existed:
+// only the untouched default ToDo ("初回アプローチメール…", no due date) is replaced; anything the user wrote is left alone.
+// Due date = last contact date + FOLLOW_UP_DAYS (or today + FOLLOW_UP_DAYS when no contact date is recorded).
+function migrateContactedFollowUps(pipeline) {
+  let changed = false;
+  pipeline.forEach(p => {
+    if (p.status !== "Contacted") return;
+    if ((p.nextAction || "").trim() !== INITIAL_NEXT_ACTION || p.nextActionDate) return;
+    p.nextAction = FOLLOW_UP_ACTION;
+    const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(String(p.lastContactDate || ""));
+    const base = m ? new Date(Number(m[1]), Number(m[2]) - 1, Number(m[3])) : new Date();
+    base.setDate(base.getDate() + FOLLOW_UP_DAYS);
+    p.nextActionDate = `${base.getFullYear()}-${String(base.getMonth() + 1).padStart(2, "0")}-${String(base.getDate()).padStart(2, "0")}`;
+    changed = true;
+  });
+  return changed;
+}
+
 function updatePipelineStatusDirect(pipeId, newStatus) {
   const item = state.pipeline.find(p => p.id === pipeId);
   if (item) {
+    const previous = item.status;
     item.status = newStatus;
+    const scheduled = applyFollowUpOnContacted(item, previous);
     saveState("pipeline");
     renderPipeline();
     renderDashboard();
-    showToast(`ステータスを「${newStatus}」に更新しました`);
+    showToast(scheduled
+      ? `ステータスを「${newStatus}」に更新し、${FOLLOW_UP_DAYS}日後（${item.nextActionDate}）にフォローアップメールを設定しました`
+      : `ステータスを「${newStatus}」に更新しました`);
   }
 }
 
@@ -2641,6 +2742,7 @@ function savePipelineEdit(pipeId) {
   const p = state.pipeline.find(i => i.id === pipeId);
   if (!p) return;
 
+  const previousStatus = p.status;
   p.status = document.getElementById("edit-pipe-status").value;
   p.lastContactDate = document.getElementById("edit-pipe-lastContact").value;
   p.offerType = document.getElementById("edit-pipe-offerType").value.trim();
@@ -2650,11 +2752,16 @@ function savePipelineEdit(pipeId) {
   p.questionnaireSubmittedAt = document.getElementById("edit-pipe-questionnaireDate").value;
   p.notes = document.getElementById("edit-pipe-notes").value.trim();
 
+  // Status was just switched to Contacted in this form: schedule the follow-up unless the user typed their own date
+  const scheduled = applyFollowUpOnContacted(p, previousStatus, Boolean(p.nextActionDate));
+
   saveState("pipeline");
   renderPipeline();
   renderDashboard();
   closePipelineEditModal();
-  showToast("パイプライン情報を更新しました");
+  showToast(scheduled
+    ? `フォローアップメールを${FOLLOW_UP_DAYS}日後（${p.nextActionDate}）に設定しました`
+    : "パイプライン情報を更新しました");
 }
 
 // Local (not UTC) YYYY-MM-DD, so a Japanese morning does not record yesterday's date
@@ -3206,6 +3313,7 @@ function importDataJSON(event) {
       if (Array.isArray(data.pipeline)) {
         state.pipeline = data.pipeline;
         remapPipelineCollegeIds(state.pipeline);
+        migrateContactedFollowUps(state.pipeline);
       }
       if (Array.isArray(data.roadmap)) state.roadmap = data.roadmap;
       if (isPlainObject(data.calculator)) state.calculator = { ...state.calculator, ...data.calculator };

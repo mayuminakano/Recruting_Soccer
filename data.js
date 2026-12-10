@@ -1,6 +1,6 @@
 // ==========================================
 // US College Soccer Database & Knowledge Base
-// (Complete Dataset: 418 Men's Colleges across NCAA D1, D2, D3, NAIA, NJCAA, Discontinued)
+// (Complete Dataset: 426 Men's Colleges across NCAA D1, D2, D3, NAIA, NJCAA, Discontinued)
 // ==========================================
 
 const INITIAL_COLLEGES = [
@@ -7659,9 +7659,7 @@ const INITIAL_COLLEGES = [
     "coachVerified": true,
     "siteUrl": "https://fpuravens.com/sports/mens-soccer",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "strengthLevel": 4,
-    "strengthNote": "United Soccer Coaches D2ポール 22位 (2026-11-10)"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
   },
   {
     "id": "charleston-mens",
@@ -7698,7 +7696,7 @@ const INITIAL_COLLEGES = [
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "strengthLevel": 5,
-    "strengthNote": "United Soccer Coaches D2ポール 2位 (2026-11-10)"
+    "strengthNote": "United Soccer Coaches D2ポール 3位 (2026-12-08)"
   },
   {
     "id": "calpolypomona-mens",
@@ -7767,7 +7765,7 @@ const INITIAL_COLLEGES = [
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "strengthLevel": 4,
-    "strengthNote": "United Soccer Coaches D2ポール 25位 (2026-11-10)"
+    "strengthNote": "United Soccer Coaches D2ポール 22位 (2026-12-08)"
   },
   {
     "id": "tampa-mens",
@@ -8430,7 +8428,7 @@ const INITIAL_COLLEGES = [
     "coachVerified": true,
     "siteUrl": "https://lagoldeneagles.com/sports/mens-soccer",
     "strengthLevel": 5,
-    "strengthNote": "United Soccer Coaches D2ポール 1位 (2026-11-10)"
+    "strengthNote": "United Soccer Coaches D2ポール 5位 (2026-12-08)"
   },
   {
     "id": "barry-mens",
@@ -8500,7 +8498,7 @@ const INITIAL_COLLEGES = [
     "coachVerified": true,
     "siteUrl": "https://msumustangs.com/sports/mens-soccer",
     "strengthLevel": 5,
-    "strengthNote": "United Soccer Coaches D2ポール 3位 (2026-11-10)"
+    "strengthNote": "United Soccer Coaches D2ポール 9位 (2026-12-08)"
   },
   {
     "id": "csupueblo-mens",
@@ -8534,8 +8532,8 @@ const INITIAL_COLLEGES = [
     "campUrl": "https://csupueblosoccercamps.com/",
     "coachVerified": true,
     "siteUrl": "https://gothunderwolves.com/sports/mens-soccer",
-    "strengthLevel": 5,
-    "strengthNote": "United Soccer Coaches D2ポール 5位 (2026-11-10)"
+    "strengthLevel": 4,
+    "strengthNote": "United Soccer Coaches D2ポール 14位 (2026-12-08)"
   },
   {
     "id": "gannon-mens",
@@ -8572,7 +8570,7 @@ const INITIAL_COLLEGES = [
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "strengthLevel": 4,
-    "strengthNote": "United Soccer Coaches D2ポール 20位 (2026-11-10)"
+    "strengthNote": "United Soccer Coaches D2ポール 15位 (2026-12-08)"
   },
   {
     "id": "simonfraser-mens",
@@ -8808,8 +8806,8 @@ const INITIAL_COLLEGES = [
     "campUrl": "https://csusbsoccercamps.com/",
     "coachVerified": true,
     "siteUrl": "https://csusbathletics.com/sports/mens-soccer",
-    "strengthLevel": 4,
-    "strengthNote": "United Soccer Coaches D2ポール 17位 (2026-11-10)"
+    "strengthLevel": 5,
+    "strengthNote": "United Soccer Coaches D2ポール 1位 (2026-12-08)"
   },
   {
     "id": "pba-mens",
@@ -8901,7 +8899,7 @@ const INITIAL_COLLEGES = [
     "intlFriendlyRating": "High",
     "intlRosterPct": "要確認",
     "japanesePlayers": "受入実績あり (太平洋を一望する絶景キャンパス)",
-    "rosterStats": "要確認",
+    "rosterStats": "公式ロスター全30名 / MF 9名 (Sr・Gr 5名) / 出身地不明9名(留学生数は算出せず)",
     "notes": "2023年 NCAA D2 西部地区王者！全米一美しいと言われるサンディエゴの海岸沿いキャンパス。 【費用】公式2026-27年度 Living on Campus。学費=授業料$49,500(12-17単位)+General Fee$1,000。寮費=Housing$8,900+Dorm Fund$90+Meal Plan(標準240食)$6,520。私立のため留学生も同額、公式表に留学生手数料・保険の記載なし(別途かかる可能性)。出典 pointloma.edu/offices/student-financial-services/undergraduate-student-financial-services/costs",
     "tags": [
       "PacWest",
@@ -8949,7 +8947,7 @@ const INITIAL_COLLEGES = [
     "coachVerified": true,
     "siteUrl": "https://svsucardinals.com/sports/mens-soccer",
     "strengthLevel": 4,
-    "strengthNote": "United Soccer Coaches D2ポール 15位 (2026-11-10)"
+    "strengthNote": "United Soccer Coaches D2ポール 18位 (2026-12-08)"
   },
   {
     "id": "uindy-mens",
@@ -9089,7 +9087,7 @@ const INITIAL_COLLEGES = [
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "strengthLevel": 5,
-    "strengthNote": "United Soccer Coaches D2ポール 8位 (2026-11-10)"
+    "strengthNote": "United Soccer Coaches D2ポール 10位 (2026-12-08)"
   },
   {
     "id": "maryville-mens",
@@ -9124,7 +9122,9 @@ const INITIAL_COLLEGES = [
     "coachVerified": true,
     "siteUrl": "https://maryvillesaints.com/sports/mens-soccer",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "strengthLevel": 4,
+    "strengthNote": "United Soccer Coaches D2ポール 21位 (2026-12-08)"
   },
   {
     "id": "tiffin-mens",
@@ -9194,8 +9194,8 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://spufalcons.com/sports/mens-soccer",
     "financialRisk": 2,
     "financialNote": "運営収支が赤字(収入が支出の86%)、純資産が3年で10%減 / IPEDS 2020-21～2022-23",
-    "strengthLevel": 5,
-    "strengthNote": "United Soccer Coaches D2ポール 10位 (2026-11-10)"
+    "strengthLevel": 4,
+    "strengthNote": "United Soccer Coaches D2ポール 16位 (2026-12-08)"
   },
   {
     "id": "southeastern-mens",
@@ -10038,7 +10038,7 @@ const INITIAL_COLLEGES = [
       "Needs Verification"
     ],
     "japanesePlayers": "未確認 (要問合せ)",
-    "rosterStats": "要確認",
+    "rosterStats": "公式ロスター全22名 / MF 9名 (Sr・Gr 1名) / 出身地不明3名(留学生数は算出せず)",
     "questionnaireUrl": "https://www.google.com/search?q=Shawnee+State+University+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=Shawnee+State+University+Soccer+ID+Camp",
     "siteUrl": "https://ssubears.com/sports/mens-soccer",
@@ -10240,9 +10240,7 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://fscmocs.com/sports/mens-soccer",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "coachVerified": true,
-    "strengthLevel": 4,
-    "strengthNote": "United Soccer Coaches D2ポール 16位 (2026-11-10)"
+    "coachVerified": true
   },
   {
     "id": "eckerd-mens",
@@ -10308,7 +10306,7 @@ const INITIAL_COLLEGES = [
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "coachVerified": true,
     "strengthLevel": 5,
-    "strengthNote": "United Soccer Coaches D2ポール 6位 (2026-11-10)"
+    "strengthNote": "United Soccer Coaches D2ポール 4位 (2026-12-08)"
   },
   {
     "id": "westflorida-mens",
@@ -10388,7 +10386,7 @@ const INITIAL_COLLEGES = [
     "roomAndBoardUSD": 10000,
     "scholarshipMax": "Max 9.0 scholarships (D2)",
     "intlFriendlyRating": "High",
-    "intlRosterPct": "要確認",
+    "intlRosterPct": "38% (11/29名)",
     "notes": "NCAA D2 / Gulf South。学費・寮費は概算。ヘッドコーチ・コーチ連絡先・ロースター(日本人在籍)は公式サイトで要確認。",
     "tags": [
       "NCAA D2",
@@ -10397,7 +10395,7 @@ const INITIAL_COLLEGES = [
       "Needs Verification"
     ],
     "japanesePlayers": "未確認 (要問合せ)",
-    "rosterStats": "要確認",
+    "rosterStats": "公式ロスター全29名 / 留学生11名 / MF 11名 (Sr・Gr 1名) / 出身地不明2名",
     "questionnaireUrl": "https://www.google.com/search?q=Union+University+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=Union+University+Soccer+ID+Camp",
     "siteUrl": "https://uuathletics.com/sports/mens-soccer",
@@ -10495,7 +10493,9 @@ const INITIAL_COLLEGES = [
     "coachVerified": true,
     "assistantCoach": "Joel Mcilroy",
     "assistantCoachEmail": "alexander.mcilroy@ung.edu",
-    "siteUrl": "https://ungathletics.com/sports/mens-soccer"
+    "siteUrl": "https://ungathletics.com/sports/mens-soccer",
+    "strengthLevel": 4,
+    "strengthNote": "United Soccer Coaches D2ポール 24位 (2026-12-08)"
   },
   {
     "id": "uscaiken-mens",
@@ -10560,7 +10560,7 @@ const INITIAL_COLLEGES = [
     "assistantCoachEmail": "nicolas.rodriguez@fmarion.edu",
     "siteUrl": "https://fmupatriots.com/sports/mens-soccer",
     "strengthLevel": 4,
-    "strengthNote": "United Soccer Coaches D2ポール 24位 (2026-11-10)"
+    "strengthNote": "United Soccer Coaches D2ポール 13位 (2026-12-08)"
   },
   {
     "id": "uncpembroke-mens",
@@ -10607,7 +10607,7 @@ const INITIAL_COLLEGES = [
     "roomAndBoardUSD": 12000,
     "scholarshipMax": "Max 9.0 scholarships (D2)",
     "intlFriendlyRating": "High",
-    "intlRosterPct": "要確認",
+    "intlRosterPct": "20% (8/40名)",
     "notes": "NCAA D2 / Conference Carolinas。学費・寮費は概算。ヘッドコーチ・コーチ連絡先・ロースター(日本人在籍)は公式サイトで要確認。",
     "tags": [
       "NCAA D2",
@@ -10616,7 +10616,7 @@ const INITIAL_COLLEGES = [
       "Needs Verification"
     ],
     "japanesePlayers": "未確認 (要問合せ)",
-    "rosterStats": "要確認",
+    "rosterStats": "公式ロスター全40名 / 留学生8名 / MF 18名 (Sr・Gr 7名) / 出身地不明1名",
     "questionnaireUrl": "https://www.google.com/search?q=Belmont+Abbey+College+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=Belmont+Abbey+College+Soccer+ID+Camp",
     "siteUrl": "https://abbeyathletics.com/sports/mens-soccer",
@@ -10673,7 +10673,7 @@ const INITIAL_COLLEGES = [
     "roomAndBoardUSD": 12000,
     "scholarshipMax": "Max 9.0 scholarships (D2)",
     "intlFriendlyRating": "High",
-    "intlRosterPct": "要確認",
+    "intlRosterPct": "84% (26/31名)",
     "notes": "NCAA D2 / South Atlantic。学費・寮費は概算。ヘッドコーチ・コーチ連絡先・ロースター(日本人在籍)は公式サイトで要確認。",
     "tags": [
       "NCAA D2",
@@ -10682,15 +10682,15 @@ const INITIAL_COLLEGES = [
       "Needs Verification"
     ],
     "japanesePlayers": "未確認 (要問合せ)",
-    "rosterStats": "要確認",
+    "rosterStats": "公式ロスター全31名 / 留学生26名 / MF 10名 (Sr・Gr 3名)",
     "questionnaireUrl": "https://www.google.com/search?q=Catawba+College+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=Catawba+College+Soccer+ID+Camp",
     "siteUrl": "https://catawbaathletics.com/sports/mens-soccer",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "coachVerified": true,
-    "strengthLevel": 5,
-    "strengthNote": "United Soccer Coaches D2ポール 9位 (2026-11-10)"
+    "strengthLevel": 4,
+    "strengthNote": "United Soccer Coaches D2ポール 11位 (2026-12-08)"
   },
   {
     "id": "carsonnewman-mens",
@@ -10969,7 +10969,7 @@ const INITIAL_COLLEGES = [
     "roomAndBoardUSD": 11000,
     "scholarshipMax": "Max 9.0 scholarships (D2)",
     "intlFriendlyRating": "High",
-    "intlRosterPct": "要確認",
+    "intlRosterPct": "19% (9/47名)",
     "notes": "NCAA D2 / GLVC。学費・寮費は概算。ヘッドコーチ・コーチ連絡先・ロースター(日本人在籍)は公式サイトで要確認。",
     "tags": [
       "NCAA D2",
@@ -10978,7 +10978,7 @@ const INITIAL_COLLEGES = [
       "Needs Verification"
     ],
     "japanesePlayers": "未確認 (要問合せ)",
-    "rosterStats": "要確認",
+    "rosterStats": "公式ロスター全47名 / 留学生9名 / MF 33名 (Sr・Gr 6名) / MFは兼任(DF/MF等)を含む",
     "questionnaireUrl": "https://www.google.com/search?q=Quincy+University+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=Quincy+University+Soccer+ID+Camp",
     "siteUrl": "https://quhawks.com/sports/mens-soccer",
@@ -11154,7 +11154,7 @@ const INITIAL_COLLEGES = [
     "roomAndBoardUSD": 11000,
     "scholarshipMax": "Max 9.0 scholarships (D2)",
     "intlFriendlyRating": "High",
-    "intlRosterPct": "要確認",
+    "intlRosterPct": "64% (27/42名)",
     "notes": "NCAA D2 / G-MAC。学費・寮費は概算。ヘッドコーチ・コーチ連絡先・ロースター(日本人在籍)は公式サイトで要確認。",
     "tags": [
       "NCAA D2",
@@ -11163,7 +11163,7 @@ const INITIAL_COLLEGES = [
       "Needs Verification"
     ],
     "japanesePlayers": "未確認 (要問合せ)",
-    "rosterStats": "要確認",
+    "rosterStats": "公式ロスター全42名 / 留学生27名 / MF 15名 (Sr・Gr 5名) / 出身地不明3名",
     "questionnaireUrl": "https://www.google.com/search?q=Walsh+University+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=Walsh+University+Soccer+ID+Camp",
     "siteUrl": "https://athletics.walsh.edu/sports/mens-soccer",
@@ -11202,7 +11202,9 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://findlayoilers.com/sports/mens-soccer",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "coachVerified": true
+    "coachVerified": true,
+    "strengthLevel": 4,
+    "strengthNote": "United Soccer Coaches D2ポール 20位 (2026-12-08)"
   },
   {
     "id": "malone-mens",
@@ -11770,7 +11772,7 @@ const INITIAL_COLLEGES = [
       "Needs Verification"
     ],
     "japanesePlayers": "未確認 (要問合せ)",
-    "rosterStats": "要確認",
+    "rosterStats": "公式ロスター全49名 / MF 14名 (Sr・Gr 2名) / 出身地不明5名(留学生数は算出せず)",
     "questionnaireUrl": "https://www.google.com/search?q=Seton+Hill+University+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=Seton+Hill+University+Soccer+ID+Camp",
     "siteUrl": "https://athletics.setonhill.edu/sports/mens-soccer",
@@ -11857,7 +11859,7 @@ const INITIAL_COLLEGES = [
     "roomAndBoardUSD": 9000,
     "scholarshipMax": "Max 9.0 scholarships (D2)",
     "intlFriendlyRating": "High",
-    "intlRosterPct": "要確認",
+    "intlRosterPct": "42% (34/81名)",
     "notes": "NCAA D2 / Mountain East。学費・寮費は概算。ヘッドコーチ・コーチ連絡先・ロースター(日本人在籍)は公式サイトで要確認。",
     "tags": [
       "NCAA D2",
@@ -11866,7 +11868,7 @@ const INITIAL_COLLEGES = [
       "Needs Verification"
     ],
     "japanesePlayers": "未確認 (要問合せ)",
-    "rosterStats": "要確認",
+    "rosterStats": "公式ロスター全81名 / 留学生34名 / MF 28名 (Sr・Gr 4名) / 出身地不明4名",
     "questionnaireUrl": "https://www.google.com/search?q=Concord+University+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=Concord+University+Soccer+ID+Camp",
     "siteUrl": "https://cumountainlions.com/sports/mens-soccer",
@@ -12029,7 +12031,7 @@ const INITIAL_COLLEGES = [
       "Needs Verification"
     ],
     "japanesePlayers": "未確認 (要問合せ)",
-    "rosterStats": "要確認",
+    "rosterStats": "公式ロスター全32名 / MF 14名 (Sr・Gr 3名) / 出身地不明28名(留学生数は算出せず)",
     "questionnaireUrl": "https://www.google.com/search?q=Cal+State+Dominguez+Hills+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=Cal+State+Dominguez+Hills+Soccer+ID+Camp",
     "coachVerified": true,
@@ -12262,7 +12264,7 @@ const INITIAL_COLLEGES = [
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "strengthLevel": 4,
-    "strengthNote": "United Soccer Coaches D2ポール 13位 (2026-11-10)"
+    "strengthNote": "United Soccer Coaches D2ポール 12位 (2026-12-08)"
   },
   {
     "id": "metrostatedenver-mens",
@@ -14597,7 +14599,7 @@ const INITIAL_COLLEGES = [
       "Japanese Roster"
     ],
     "japanesePlayers": "2名 (公式ロスター確認: Shoma Fujikawa Fr. 福岡、Ken Naito Jr. 神奈川 / Otero College 出身)",
-    "rosterStats": "公式ロスター全36名 / 留学生12名 (イングランド6、日本2、オランダ・コロンビア・ブラジル・アルゼンチン各1) / 2年生以上 24名 (So 13・Jr 5・Sr 5・Gr 1)",
+    "rosterStats": "公式ロスター全36名 / 留学生12名 (イングランド6、日本2、オランダ・コロンビア・ブラジル・アルゼンチン各1) / 2年生以上 24名 (So 13・Jr 5・Sr 5・Gr 1) / MF 14名 (Sr・Gr 5名)",
     "questionnaireUrl": "https://www.google.com/search?q=Chowan+University+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://gocuhawks.com/sports/2016/5/17/summer-camps.aspx",
     "assistantCoach": "Josh Baker (Associate Head Coach)",
@@ -14669,7 +14671,7 @@ const INITIAL_COLLEGES = [
       "Japanese Roster"
     ],
     "japanesePlayers": "1名 (公式ロスター確認: Ryunosuke Noda Jr. 滋賀)",
-    "rosterStats": "公式ロスター全33名 / 留学生14名 (フランス2、スペイン2、ブラジル2、日本・オーストラリア・ポルトガル・ドイツ・モンテネグロ・ベネズエラ・セルビア・ドミニカ共和国各1) / 2年生以上 23名 (So 8・Jr 8・Sr 4・R-Sr 1・Gr 2)",
+    "rosterStats": "公式ロスター全33名 / 留学生14名 (フランス2、スペイン2、ブラジル2、日本・オーストラリア・ポルトガル・ドイツ・モンテネグロ・ベネズエラ・セルビア・ドミニカ共和国各1) / 2年生以上 23名 (So 8・Jr 8・Sr 4・R-Sr 1・Gr 2) / MF 10名 (Sr・Gr 4名)",
     "questionnaireUrl": "https://snu.elluciancrmrecruit.com/Apply/Account/Create?f=e9c8e48a-1634-44c0-8043-b0d4b931c9ce&o=c49f0e2d-fad5-4b7c-92bc-8af0325ea06f&IsInquiry=True",
     "campUrl": "https://www.google.com/search?q=Southern+Nazarene+University+Soccer+ID+Camp",
     "assistantCoach": "Alex Da Silva / Bruno Da Silva (GKコーチ)",
@@ -14782,6 +14784,277 @@ const INITIAL_COLLEGES = [
     "questionnaireUrl": "https://www.google.com/search?q=Marian+University+Indianapolis+Men%27s+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=Marian+University+Indianapolis+Soccer+ID+Camp",
     "siteUrl": "https://marianknights.com/sports/mens-soccer"
+  },
+  {
+    "id": "forthaysstate-mens",
+    "name": "Fort Hays State University",
+    "location": "Hays, Kansas",
+    "state": "KS",
+    "region": "Midwest",
+    "division": "NCAA D2",
+    "conference": "MIAA (Mid-America Intercollegiate Athletics Association)",
+    "gender": "Men",
+    "mascot": "Tigers",
+    "headCoach": "Alex Nichols",
+    "coachEmail": "ajnichols@fhsu.edu",
+    "annualTuitionUSD": 19536.9,
+    "roomAndBoardUSD": 9725,
+    "scholarshipMax": "Max 9.0 scholarships (D2)",
+    "intlFriendlyRating": "Extremely High",
+    "intlRosterPct": "71% (22/31名)",
+    "notes": "United Soccer Coaches D2ポール2位 (2026-12-08)。 【費用】公式2026-27年度 Non-Resident (out-of-state/international) tuition and fees, on-campus, 30 credit hours/yr; room and board estimate $9,725. Books $700 and mandatory health insurance ~$3,000 for international students not included. 学費(授業料+諸費)$19,536.9 / 寮費+食費$9,725。 Questionnaire page is the general FHSU prospective athlete questionnaire (not soccer-specific). Coach titles/emails exactly as listed; no emails listed for Abate and Walsh. The athletics domain is fhsuathletics.com (fhsutigers.com does not exist). 出典 https://fhsuathletics.com/sports/mens-soccer/coaches ; https://www.fhsu.edu/admissions/tuition/costofattendance ; https://www.fhsu.edu/international/admissions/financial/tuition/index",
+    "tags": [
+      "D2",
+      "MIAA (Mid-America Intercollegiate Athletics Association)",
+      "KS"
+    ],
+    "japanesePlayers": "1名 (公式ロスター確認) Shuto Sano",
+    "rosterStats": "公式ロスター全31名 / 留学生22名 / MF 10名 (Sr・Gr 2名)",
+    "questionnaireUrl": "https://fhsuathletics.com/sports/2024/4/4/fhsu-prospective-athlete-questionnaires.aspx",
+    "campUrl": "https://fhsutigercamps.com/",
+    "assistantCoach": "Felix Tellez Ramirez (Assistant Men's Soccer Coach); Alessandro Abate (Assistant Men's Soccer Coach); Tadhg Walsh (Assistant Men's Soccer Coach)",
+    "assistantCoachEmail": "f_tellez@mail.fhsu.edu",
+    "coachVerified": true,
+    "siteUrl": "https://fhsuathletics.com/sports/mens-soccer",
+    "strengthLevel": 5,
+    "strengthNote": "United Soccer Coaches D2ポール 2位 (2026-12-08)"
+  },
+  {
+    "id": "lincolnuniversitymo-mens",
+    "name": "Lincoln University (Missouri)",
+    "location": "Jefferson City, Missouri",
+    "state": "MO",
+    "region": "Midwest",
+    "division": "NCAA D2",
+    "conference": "GLVC (Great Lakes Valley Conference)",
+    "gender": "Men",
+    "mascot": "Blue Tigers",
+    "headCoach": "Sammy Samuels",
+    "coachEmail": "SamuelsO@lincolnu.edu",
+    "annualTuitionUSD": 18738,
+    "roomAndBoardUSD": 10928,
+    "scholarshipMax": "Max 9.0 scholarships (D2)",
+    "intlFriendlyRating": "Extremely High",
+    "intlRosterPct": "85% (40/47名)",
+    "notes": "United Soccer Coaches D2ポール6位 (2026-12-08)。 【費用】公式2026-27年度 Non-Resident undergraduate flat-rate tuition $8,579/semester x2 = $17,158 plus mandatory fees $790/semester x2 = $1,580. Room = Double w/ shared bath $3,098/semester x2 = $6,196; meal plan Option A (unlimited) $2,366/semester x2 = $4,732 (residents must take unlimited). Per-semester interpretation is inferred (page does not label the period explicitly, but 12-18 credit flat rate matches $572 x 15 hr; housing tables labeled 'Fall and Spring'). Dawson/single/private rooms cost more. Int'l health insurance TBD, not included. 学費(授業料+諸費)$18,738 / 寮費+食費$10,928。 所属カンファレンス(GLVC)は公式ページに明記がなく要確認。 No recruit questionnaire or soccer camp link found on the site. Assistant coach emails are student-style (my.lincolnu.edu) addresses as shown on the page. Conference GLVC taken from the 2026 schedule page (conference games marked GLVC). 出典 https://lubluetigers.com/sports/mens-soccer/coaches ; https://www.lincolnu.edu/student-accounts/basic-fees.html ; https://www.lincolnu.edu/student-life/residential-life/campus-dining.html",
+    "tags": [
+      "D2",
+      "GLVC (Great Lakes Valley Conference)",
+      "MO"
+    ],
+    "japanesePlayers": "1名 (公式ロスター確認) Haru Ito",
+    "rosterStats": "公式ロスター全47名 / 留学生40名 / MF 21名 (Sr・Gr 2名) / 出身地不明2名",
+    "questionnaireUrl": "",
+    "campUrl": "",
+    "assistantCoach": "Andre Ireland (Assistant Coach); Aaron Amoako-Baah (Assistant Coach); John Amoah (Goalkeepers Coach)",
+    "assistantCoachEmail": "andre.ireland547@my.lincolnu.edu,aaron.amoako-baah767@my.lincolnu.edu",
+    "coachVerified": true,
+    "siteUrl": "https://lubluetigers.com/sports/mens-soccer",
+    "strengthLevel": 5,
+    "strengthNote": "United Soccer Coaches D2ポール 6位 (2026-12-08)"
+  },
+  {
+    "id": "daviselkinscollege-mens",
+    "name": "Davis & Elkins College",
+    "location": "Elkins, West Virginia",
+    "state": "WV",
+    "region": "South",
+    "division": "NCAA D2",
+    "conference": "Mountain East Conference (MEC)",
+    "gender": "Men",
+    "mascot": "Senators",
+    "headCoach": "Meir Lewin",
+    "coachEmail": "lewinm@dewv.edu",
+    "annualTuitionUSD": 33750,
+    "roomAndBoardUSD": 11650,
+    "scholarshipMax": "Max 9.0 scholarships (D2)",
+    "intlFriendlyRating": "Very High",
+    "intlRosterPct": "38% (20/53名)",
+    "notes": "United Soccer Coaches D2ポール7位 (2026-12-08)。 【費用】公式2027-28年度 Full-time, single rate for all students. Tuition $32,560 + fees $1,190; room & board $11,650 (double occupancy, $5,825/semester). Costs page only showed 2027-28 (no 2026-27/2025-26 available). Conference taken from known MEC membership (opponent Univ. of Charleston is MEC), not stated on fetched page. No camp page found. 学費(授業料+諸費)$33,750 / 寮費+食費$11,650。 所属カンファレンス(MEC)は公式ページに明記がなく要確認。 Coach emails from coaches page HTML (retrieved 2026-12-04). No volunteer/GK coaches listed. campUrl null: not found. 出典 https://senatornation.com/sports/mens-soccer/coaches; https://www.dewv.edu/tuition-aid/costs/",
+    "tags": [
+      "D2",
+      "Mountain East Conference (MEC)",
+      "WV"
+    ],
+    "japanesePlayers": "0名 (公式ロスター確認)",
+    "rosterStats": "公式ロスター全53名 / 留学生20名 / MF 12名 (Sr・Gr 1名) / 出身地不明2名",
+    "questionnaireUrl": "https://senatornation.com/sports/2016/7/26/recruiting-questionnaire-mens-soccer.aspx",
+    "campUrl": "",
+    "assistantCoach": "Gadi Vogel (Assistant Men's Soccer Coach); Shawn Reinoehl (Assistant Men's Soccer Coach)",
+    "assistantCoachEmail": "vogelg@dewv.edu,reinoehls@dewv.edu",
+    "coachVerified": true,
+    "siteUrl": "https://senatornation.com/sports/mens-soccer",
+    "strengthLevel": 5,
+    "strengthNote": "United Soccer Coaches D2ポール 7位 (2026-12-08)"
+  },
+  {
+    "id": "emoryhenry-mens",
+    "name": "Emory & Henry University",
+    "location": "Emory, Virginia",
+    "state": "VA",
+    "region": "South",
+    "division": "NCAA D2",
+    "conference": "South Atlantic Conference (SAC)",
+    "gender": "Men",
+    "mascot": "Wasps",
+    "headCoach": "Ali Al-Gashamy",
+    "coachEmail": "aalgashamy@emoryhenry.edu",
+    "annualTuitionUSD": 21990,
+    "roomAndBoardUSD": 13070,
+    "scholarshipMax": "Max 9.0 scholarships (D2)",
+    "intlFriendlyRating": "Extremely High",
+    "intlRosterPct": "74% (45/61名)",
+    "notes": "United Soccer Coaches D2ポール8位 (2026-12-08)。 【費用】公式2026-27年度 Single tuition rate for all undergrads: $19,990 tuition + $2,000 fees (2026-27); room $5,870 (estimate) + 19-meal plan $7,200 (default), on-campus. 学費(授業料+諸費)$21,990 / 寮費+食費$13,070。 所属カンファレンス(SAC)は公式ページに明記がなく要確認。 Villarroya's listed email is mcalavia@emoryhenry.edu (as shown on page). SAC conference inferred from site (SAC Live/SAC links), not explicit text. 出典 https://www.gowasps.com/sports/msoc/coaches; https://www.ehc.edu/tuition",
+    "tags": [
+      "D2",
+      "South Atlantic Conference (SAC)",
+      "VA"
+    ],
+    "japanesePlayers": "1名 (公式ロスター確認) Shunsuke Nakamoto",
+    "rosterStats": "公式ロスター全61名 / 留学生45名 / MF 14名 (Sr・Gr 1名) / 出身地不明1名",
+    "questionnaireUrl": "https://my.armssoftware.com/arms/public/questionnaire/3ecbff038e98",
+    "campUrl": "https://emoryandhenrymenssoccercamps.totalcamps.com",
+    "assistantCoach": "Andrew McClain (Assistant Men's Soccer Coach); Stefan Roeb (Assistant Men's Soccer Coach); Miquel Villarroya (Assistant Men's Soccer Coach)",
+    "assistantCoachEmail": "amcclain@emoryhenry.edu,sroeb@emoryhenry.edu,mcalavia@emoryhenry.edu",
+    "coachVerified": true,
+    "siteUrl": "https://www.gowasps.com/sports/msoc/index",
+    "strengthLevel": 5,
+    "strengthNote": "United Soccer Coaches D2ポール 8位 (2026-12-08)"
+  },
+  {
+    "id": "treveccanazarene-mens",
+    "name": "Trevecca Nazarene University",
+    "location": "Nashville, Tennessee",
+    "state": "TN",
+    "region": "South",
+    "division": "NCAA D2",
+    "conference": "Gulf South Conference",
+    "gender": "Men",
+    "mascot": "Trojans",
+    "headCoach": "Danny Leavy",
+    "coachEmail": "dleavy@trevecca.edu",
+    "annualTuitionUSD": 35650,
+    "roomAndBoardUSD": 11400,
+    "scholarshipMax": "Max 9.0 scholarships (D2)",
+    "intlFriendlyRating": "Extremely High",
+    "intlRosterPct": "52% (13/25名)",
+    "notes": "United Soccer Coaches D2ポール17位 (2026-12-08)。 【費用】公式2026-27年度 Blocked tuition (12-18 credits) $34,100 + Student Resource Fee $1,550 = $35,650. Housing $5,200 + Board $6,200 = $11,400. Single rate for all students (no in-state/out-of-state distinction). Jake Sieber (Strength & Conditioning) excluded. 学費(授業料+諸費)$35,650 / 寮費+食費$11,400。 Conference taken from Gulf South link on athletics site. Questionnaire is the 'M Soccer' link on the Recruiting Forms page. No soccer camp page found on the athletics site. Josh Farrell has no email listed. Staff page spells 'Adan Gonzales' while the email is amgonzalez. 出典 https://tnutrojans.com/sports/mens-soccer/coaches ; https://www.trevecca.edu/admissions/financial-aid/tuition-costs ; https://tnutrojans.com/sports/2023/5/12/recruiting.aspx",
+    "tags": [
+      "D2",
+      "Gulf South Conference",
+      "TN"
+    ],
+    "japanesePlayers": "0名 (公式ロスター確認)",
+    "rosterStats": "公式ロスター全25名 / 留学生13名 / MF 11名 (Sr・Gr 5名)",
+    "questionnaireUrl": "https://my.armssoftware.com/arms/public/questionnaire/d07735c451f0",
+    "campUrl": "",
+    "assistantCoach": "Shane Cronin (Associate Head Coach); Adan Gonzales (Goalkeeper Coach); Josh Farrell (Assistant Coach)",
+    "assistantCoachEmail": "SCronin@trevecca.edu,amgonzalez@trevecca.edu",
+    "coachVerified": true,
+    "siteUrl": "https://tnutrojans.com/sports/mens-soccer",
+    "strengthLevel": 4,
+    "strengthNote": "United Soccer Coaches D2ポール 17位 (2026-12-08)"
+  },
+  {
+    "id": "uccs-mens",
+    "name": "UCCS (University of Colorado Colorado Springs)",
+    "location": "Colorado Springs, Colorado",
+    "state": "CO",
+    "region": "West",
+    "division": "NCAA D2",
+    "conference": "Rocky Mountain Athletic Conference (RMAC)",
+    "gender": "Men",
+    "mascot": "Mountain Lions",
+    "headCoach": "Lewis Wilcox",
+    "coachEmail": "lwilcox2@uccs.edu",
+    "annualTuitionUSD": 33183,
+    "roomAndBoardUSD": 14810,
+    "scholarshipMax": "Max 9.0 scholarships (D2)",
+    "intlFriendlyRating": "Very High",
+    "intlRosterPct": "26% (8/31名)",
+    "notes": "United Soccer Coaches D2ポール19位 (2026-12-08)。 【費用】公式2026-27年度 Non-resident, new undergraduate (LAS), Fall 2026 rate sheet: $15,105 tuition/semester at 15 credits x2 = $30,210, plus mandatory general fees about $1,487/semester at 15 credits (about $2,973/yr; excludes one-time fees) = about $33,183 (computed). Room & board: Summit Village shared bedroom in suite $7,405/semester incl. mandatory 300-block meal plan x2 = $14,810 (housing page does not state the academic year; assumed current). Cheaper options exist. 学費(授業料+諸費)$33,183 / 寮費+食費$14,810。 所属カンファレンス(RMAC)は公式ページに明記がなく要確認。 Conference not stated explicitly on the coaches page; RMAC shown in site nav and well known. Men's Soccer Elite ID Camp listed Dec 19, 2026 on the camps page. Questionnaire link is the Men's Soccer entry on the Prospects page (form=8). Only Wilcox and Mellars have emails on the staff page. 出典 https://gomountainlions.com/sports/mens-soccer/coaches ; https://bursar.uccs.edu/tuition-and-fees/fall-2026 ; https://residence.uccs.edu/village-info/about-summit-village",
+    "tags": [
+      "D2",
+      "Rocky Mountain Athletic Conference (RMAC)",
+      "CO"
+    ],
+    "japanesePlayers": "0名 (公式ロスター確認)",
+    "rosterStats": "公式ロスター全31名 / 留学生8名 / MF 7名 (Sr・Gr 1名)",
+    "questionnaireUrl": "https://gomountainlions.com/sb_output.aspx?form=8",
+    "campUrl": "https://gomountainlions.com/camps",
+    "assistantCoach": "Joe Mellars (Assistant Men's Soccer Coach); Nik Penn (Volunteer Assistant Coach); Mario Ruiz (Volunteer Assistant Coach); Bjarne Huth (Graduate Assistant); Sybren Russell (Graduate Assistant)",
+    "assistantCoachEmail": "jmellars@uccs.edu",
+    "coachVerified": true,
+    "siteUrl": "https://gomountainlions.com/sports/mens-soccer",
+    "strengthLevel": 4,
+    "strengthNote": "United Soccer Coaches D2ポール 19位 (2026-12-08)"
+  },
+  {
+    "id": "leesmcrae-mens",
+    "name": "Lees-McRae College",
+    "location": "Banner Elk, North Carolina",
+    "state": "NC",
+    "region": "South",
+    "division": "NCAA D2",
+    "conference": "Conference Carolinas",
+    "gender": "Men",
+    "mascot": "Bobcats",
+    "headCoach": "Taylor Morton",
+    "coachEmail": "mortont@lmc.edu",
+    "annualTuitionUSD": 36760,
+    "roomAndBoardUSD": 16580,
+    "scholarshipMax": "Max 9.0 scholarships (D2)",
+    "intlFriendlyRating": "Very High",
+    "intlRosterPct": "28% (13/46名)",
+    "notes": "United Soccer Coaches D2ポール23位 (2026-12-08)。 【費用】公式2026-27年度 Full-time residential undergrad (no resident/non-resident distinction). Tuition $33,000 + Comprehensive Fee $3,760; housing standard room $7,580 + All Access meal plan $9,000. Parking $520 excluded. 学費(授業料+諸費)$36,760 / 寮費+食費$16,580。 Camps index page lists general camps; no men's-soccer-specific camp page found. Support staff (trainers etc.) excluded. 出典 https://lmcbobcats.com/sports/mens-soccer/coaches ; https://www.lmc.edu/admissions/financial-aid/undergraduate/index.htm",
+    "tags": [
+      "D2",
+      "Conference Carolinas",
+      "NC"
+    ],
+    "japanesePlayers": "0名 (公式ロスター確認)",
+    "rosterStats": "公式ロスター全46名 / 留学生13名 / MF 21名 (Sr・Gr 5名)",
+    "questionnaireUrl": "https://questionnaires.armssoftware.com/598bd968dcac",
+    "campUrl": "https://lmcbobcats.com/sports/2020/6/22/camps-index.aspx",
+    "assistantCoach": "Kevin Treminio (Assistant Men's Soccer Coach); Matt Cureton (Assistant Men's Soccer Coach); Hayato Morimoto (Men's Soccer Graduate Assistant)",
+    "assistantCoachEmail": "treminiok@lmc.edu,curetonm@lmc.edu",
+    "coachVerified": true,
+    "siteUrl": "https://lmcbobcats.com/sports/mens-soccer",
+    "strengthLevel": 4,
+    "strengthNote": "United Soccer Coaches D2ポール 23位 (2026-12-08)"
+  },
+  {
+    "id": "westernoregon-mens",
+    "name": "Western Oregon University",
+    "location": "Monmouth, Oregon",
+    "state": "OR",
+    "region": "West",
+    "division": "NCAA D2",
+    "conference": "GNAC (Great Northwest Athletic Conference)",
+    "gender": "Men",
+    "mascot": "Wolves",
+    "headCoach": "Andrew May (Interim Head Coach) (暫定)",
+    "coachEmail": "mayan@wou.edu",
+    "annualTuitionUSD": 32883,
+    "roomAndBoardUSD": 12984,
+    "scholarshipMax": "Max 9.0 scholarships (D2)",
+    "intlFriendlyRating": "High",
+    "intlRosterPct": "0% (0/38名)",
+    "notes": "United Soccer Coaches D2ポール25位 (2026-12-08)。 【費用】公式2026-27年度 Non-resident undergrad, on-campus budget. Tuition $30,600 + mandatory fees $2,283; housing $7,597 + food $5,387. (WUE rate would be $15,525 tuition.) 学費(授業料+諸費)$32,883 / 寮費+食費$12,984。 Head coach is listed as Interim; Hesslemeyer has no email on page. Camp page content not verified for current dates. 出典 https://wouwolves.com/sports/mens-soccer/coaches ; https://wou.edu/financialaid/cost-of-attendance/",
+    "tags": [
+      "D2",
+      "GNAC (Great Northwest Athletic Conference)",
+      "OR"
+    ],
+    "japanesePlayers": "0名 (公式ロスター確認)",
+    "rosterStats": "公式ロスター全38名 / 留学生0名 / MF 11名 (Sr・Gr 2名)",
+    "questionnaireUrl": "https://wouwolves.com/sb_output.aspx?form=75",
+    "campUrl": "https://wouwolves.com/sports/2023/4/3/western-oregon-mens-soccer-camps.aspx",
+    "assistantCoach": "Donovan Hesslemeyer (Assistant Coach)",
+    "coachVerified": true,
+    "siteUrl": "https://wouwolves.com/sports/mens-soccer",
+    "strengthLevel": 4,
+    "strengthNote": "United Soccer Coaches D2ポール 25位 (2026-12-08)"
   }
 ];
 
@@ -22664,6 +22937,14 @@ const COLLEGE_DATA_FIXES = {
     "financialNote": [
       null,
       "指標上は問題なし / IPEDS 2020-21～2022-23"
+    ],
+    "strengthLevel": [
+      4,
+      null
+    ],
+    "strengthNote": [
+      "United Soccer Coaches D2ポール 22位 (2026-11-10)",
+      null
     ]
   },
   "charleston-mens": {
@@ -22706,6 +22987,10 @@ const COLLEGE_DATA_FIXES = {
     "financialNote": [
       null,
       "指標上は問題なし / IPEDS 2020-21～2022-23"
+    ],
+    "strengthNote": [
+      "United Soccer Coaches D2ポール 2位 (2026-11-10)",
+      "United Soccer Coaches D2ポール 3位 (2026-12-08)"
     ]
   },
   "lynn-mens": {
@@ -22732,6 +23017,10 @@ const COLLEGE_DATA_FIXES = {
     "financialNote": [
       null,
       "指標上は問題なし / IPEDS 2020-21～2022-23"
+    ],
+    "strengthNote": [
+      "United Soccer Coaches D2ポール 25位 (2026-11-10)",
+      "United Soccer Coaches D2ポール 22位 (2026-12-08)"
     ]
   },
   "tufts-mens": {
@@ -24433,6 +24722,10 @@ const COLLEGE_DATA_FIXES = {
     "coachEmail": [
       "",
       "srodrigues@shawnee.edu"
+    ],
+    "rosterStats": [
+      "要確認",
+      "公式ロスター全22名 / MF 9名 (Sr・Gr 1名) / 出身地不明3名(留学生数は算出せず)"
     ]
   },
   "westmont-mens": {
@@ -24709,6 +25002,14 @@ const COLLEGE_DATA_FIXES = {
     "coachVerified": [
       null,
       true
+    ],
+    "strengthLevel": [
+      4,
+      null
+    ],
+    "strengthNote": [
+      "United Soccer Coaches D2ポール 16位 (2026-11-10)",
+      null
     ]
   },
   "eckerd-mens": {
@@ -24787,6 +25088,10 @@ const COLLEGE_DATA_FIXES = {
     "notes": [
       "NCAA D2 / Sunshine State。学費・寮費は概算。ヘッドコーチ・コーチ連絡先・ロースター(日本人在籍)は公式サイトで要確認。",
       "NCAA D2 / Peach Belt。学費・寮費は概算。ヘッドコーチ・コーチ連絡先・ロースター(日本人在籍)は公式サイトで要確認。 【所属変更】現在はPeach Belt。2027-28からSunshine State Conferenceへ移る予定。"
+    ],
+    "strengthNote": [
+      "United Soccer Coaches D2ポール 6位 (2026-11-10)",
+      "United Soccer Coaches D2ポール 4位 (2026-12-08)"
     ]
   },
   "westflorida-mens": {
@@ -24883,6 +25188,14 @@ const COLLEGE_DATA_FIXES = {
     "coachEmail": [
       "",
       "scox@uu.edu"
+    ],
+    "rosterStats": [
+      "要確認",
+      "公式ロスター全29名 / 留学生11名 / MF 11名 (Sr・Gr 1名) / 出身地不明2名"
+    ],
+    "intlRosterPct": [
+      "要確認",
+      "38% (11/29名)"
     ]
   },
   "valdostastate-mens": {
@@ -24929,6 +25242,14 @@ const COLLEGE_DATA_FIXES = {
     "assistantCoachEmail": [
       null,
       "alexander.mcilroy@ung.edu"
+    ],
+    "strengthLevel": [
+      null,
+      4
+    ],
+    "strengthNote": [
+      null,
+      "United Soccer Coaches D2ポール 24位 (2026-12-08)"
     ]
   },
   "uscaiken-mens": {
@@ -25011,6 +25332,10 @@ const COLLEGE_DATA_FIXES = {
     "notes": [
       "NCAA D2 / Peach Belt。学費・寮費は概算。ヘッドコーチ・コーチ連絡先・ロースター(日本人在籍)は公式サイトで要確認。",
       "NCAA D2 / Conference Carolinas。学費・寮費は概算。ヘッドコーチ・コーチ連絡先・ロースター(日本人在籍)は公式サイトで要確認。 【所属変更】Peach BeltからConference Carolinasへ（NCAA D2一覧に基づく。加盟時期は未確認）。"
+    ],
+    "strengthNote": [
+      "United Soccer Coaches D2ポール 24位 (2026-11-10)",
+      "United Soccer Coaches D2ポール 13位 (2026-12-08)"
     ]
   },
   "uncpembroke-mens": {
@@ -25051,6 +25376,14 @@ const COLLEGE_DATA_FIXES = {
     "coachEmail": [
       "",
       "patrickkibler@bac.edu"
+    ],
+    "rosterStats": [
+      "要確認",
+      "公式ロスター全40名 / 留学生8名 / MF 18名 (Sr・Gr 7名) / 出身地不明1名"
+    ],
+    "intlRosterPct": [
+      "要確認",
+      "20% (8/40名)"
     ]
   },
   "mountolive-mens": {
@@ -25111,6 +25444,22 @@ const COLLEGE_DATA_FIXES = {
     "coachEmail": [
       "",
       "amorais@catawba.edu"
+    ],
+    "strengthLevel": [
+      5,
+      4
+    ],
+    "strengthNote": [
+      "United Soccer Coaches D2ポール 9位 (2026-11-10)",
+      "United Soccer Coaches D2ポール 11位 (2026-12-08)"
+    ],
+    "rosterStats": [
+      "要確認",
+      "公式ロスター全31名 / 留学生26名 / MF 10名 (Sr・Gr 3名)"
+    ],
+    "intlRosterPct": [
+      "要確認",
+      "84% (26/31名)"
     ]
   },
   "carsonnewman-mens": {
@@ -25345,6 +25694,14 @@ const COLLEGE_DATA_FIXES = {
     "coachEmail": [
       "",
       "carpemi@quincy.edu"
+    ],
+    "rosterStats": [
+      "要確認",
+      "公式ロスター全47名 / 留学生9名 / MF 33名 (Sr・Gr 6名) / MFは兼任(DF/MF等)を含む"
+    ],
+    "intlRosterPct": [
+      "要確認",
+      "19% (9/47名)"
     ]
   },
   "trumanstate-mens": {
@@ -25529,6 +25886,14 @@ const COLLEGE_DATA_FIXES = {
     "coachEmail": [
       "",
       "ahoggarth@walsh.edu"
+    ],
+    "rosterStats": [
+      "要確認",
+      "公式ロスター全42名 / 留学生27名 / MF 15名 (Sr・Gr 5名) / 出身地不明3名"
+    ],
+    "intlRosterPct": [
+      "要確認",
+      "64% (27/42名)"
     ]
   },
   "findlay-mens": {
@@ -25563,6 +25928,14 @@ const COLLEGE_DATA_FIXES = {
     "coachEmail": [
       "",
       "smyth@findlay.edu"
+    ],
+    "strengthLevel": [
+      null,
+      4
+    ],
+    "strengthNote": [
+      null,
+      "United Soccer Coaches D2ポール 20位 (2026-12-08)"
     ]
   },
   "malone-mens": {
@@ -26071,6 +26444,10 @@ const COLLEGE_DATA_FIXES = {
     "coachEmail": [
       "",
       "dchaggar@setonhill.edu"
+    ],
+    "rosterStats": [
+      "要確認",
+      "公式ロスター全49名 / MF 14名 (Sr・Gr 2名) / 出身地不明5名(留学生数は算出せず)"
     ]
   },
   "wvwesleyan-mens": {
@@ -26117,6 +26494,14 @@ const COLLEGE_DATA_FIXES = {
     "coachEmail": [
       "",
       "aasmith@concord.edu"
+    ],
+    "rosterStats": [
+      "要確認",
+      "公式ロスター全81名 / 留学生34名 / MF 28名 (Sr・Gr 4名) / 出身地不明4名"
+    ],
+    "intlRosterPct": [
+      "要確認",
+      "42% (34/81名)"
     ]
   },
   "hawaiipacific-mens": {
@@ -26313,6 +26698,10 @@ const COLLEGE_DATA_FIXES = {
     "notes": [
       "NCAA D2 / CCAA。学費・寮費は概算。ヘッドコーチ・コーチ連絡先・ロースター(日本人在籍)は公式サイトで要確認。",
       "NCAA D2 / CCAA。学費・寮費は概算。ヘッドコーチ・コーチ連絡先・ロースター(日本人在籍)は公式サイトで要確認。 【費用】公式2026-27年度 Campus Housing。学費=授業料$6,838+キャンパス諸費$1,863+非居住者追加$14,130(CSU共通$471/単位×30単位の概算。公式表には非居住者額の記載なし)。寮費=住居$13,090+食費$6,859。留学生手数料・保険は公式表に記載なし(別途かかる可能性)。出典 csudh.edu 2026-27 COA PDF"
+    ],
+    "rosterStats": [
+      "要確認",
+      "公式ロスター全32名 / MF 14名 (Sr・Gr 3名) / 出身地不明28名(留学生数は算出せず)"
     ]
   },
   "csueastbay-mens": {
@@ -26571,6 +26960,10 @@ const COLLEGE_DATA_FIXES = {
     "financialNote": [
       null,
       "指標上は問題なし / IPEDS 2020-21～2022-23"
+    ],
+    "strengthNote": [
+      "United Soccer Coaches D2ポール 13位 (2026-11-10)",
+      "United Soccer Coaches D2ポール 12位 (2026-12-08)"
     ]
   },
   "metrostatedenver-mens": {
@@ -26859,6 +27252,14 @@ const COLLEGE_DATA_FIXES = {
     "coachVerified": [
       null,
       true
+    ],
+    "strengthLevel": [
+      5,
+      4
+    ],
+    "strengthNote": [
+      "United Soccer Coaches D2ポール 5位 (2026-11-10)",
+      "United Soccer Coaches D2ポール 14位 (2026-12-08)"
     ]
   },
   "csusb-mens": {
@@ -26893,6 +27294,14 @@ const COLLEGE_DATA_FIXES = {
     "notes": [
       "2019年 NCAA D2 全米ベスト4（Final Four）。南カリフォルニアの強豪校。",
       "2019年 NCAA D2 全米ベスト4（Final Four）。南カリフォルニアの強豪校。 【費用】公式2026-27年度 University Housing。学費=授業料$6,838+キャンパス諸費$2,510+非居住者追加$14,130(CSU共通$471/単位×30単位の概算。公式表には非居住者額の記載なし)。寮費=住居$11,426+食費$5,132。留学生手数料・保険は公式表に記載なし(別途かかる可能性)。出典 csusb.edu 26-27 Undergraduate COA PDF"
+    ],
+    "strengthLevel": [
+      4,
+      5
+    ],
+    "strengthNote": [
+      "United Soccer Coaches D2ポール 17位 (2026-11-10)",
+      "United Soccer Coaches D2ポール 1位 (2026-12-08)"
     ]
   },
   "floridatech-mens": {
@@ -26979,6 +27388,10 @@ const COLLEGE_DATA_FIXES = {
     "financialNote": [
       null,
       "指標上は問題なし / IPEDS 2020-21～2022-23"
+    ],
+    "strengthNote": [
+      "United Soccer Coaches D2ポール 20位 (2026-11-10)",
+      "United Soccer Coaches D2ポール 15位 (2026-12-08)"
     ]
   },
   "lander-mens": {
@@ -27073,6 +27486,14 @@ const COLLEGE_DATA_FIXES = {
     "financialNote": [
       null,
       "指標上は問題なし / IPEDS 2020-21～2022-23"
+    ],
+    "strengthLevel": [
+      null,
+      4
+    ],
+    "strengthNote": [
+      null,
+      "United Soccer Coaches D2ポール 21位 (2026-12-08)"
     ]
   },
   "pba-mens": {
@@ -27155,6 +27576,10 @@ const COLLEGE_DATA_FIXES = {
     "coachVerified": [
       null,
       true
+    ],
+    "strengthNote": [
+      "United Soccer Coaches D2ポール 15位 (2026-11-10)",
+      "United Soccer Coaches D2ポール 18位 (2026-12-08)"
     ]
   },
   "simonfraser-mens": {
@@ -27215,6 +27640,10 @@ const COLLEGE_DATA_FIXES = {
     "financialNote": [
       null,
       "指標上は問題なし / IPEDS 2020-21～2022-23"
+    ],
+    "strengthNote": [
+      "United Soccer Coaches D2ポール 8位 (2026-11-10)",
+      "United Soccer Coaches D2ポール 10位 (2026-12-08)"
     ]
   },
   "tiffin-mens": {
@@ -27345,6 +27774,10 @@ const COLLEGE_DATA_FIXES = {
     "coachVerified": [
       null,
       true
+    ],
+    "strengthNote": [
+      "United Soccer Coaches D2ポール 3位 (2026-11-10)",
+      "United Soccer Coaches D2ポール 9位 (2026-12-08)"
     ]
   },
   "seattlepacific-mens": {
@@ -27387,6 +27820,14 @@ const COLLEGE_DATA_FIXES = {
     "notes": [
       "5回全米制覇（1978, 83, 85, 86, 93）の超名門！シアトルの洗練された環境。",
       "5回全米制覇（1978, 83, 85, 86, 93）の超名門！シアトルの洗練された環境。 【費用】公式2026-27年度 On Campus。学費=授業料$45,648+必須諸費$921(技術・学生活動・Wellness)。寮費=Double room $9,603+Quarterly Block 200ミールプラン$7,710。私立のため留学生も同額、公式表に留学生手数料・保険の記載なし。出典 spu.edu/student-financial-services/costs/undergrad-tuition-fees"
+    ],
+    "strengthLevel": [
+      5,
+      4
+    ],
+    "strengthNote": [
+      "United Soccer Coaches D2ポール 10位 (2026-11-10)",
+      "United Soccer Coaches D2ポール 16位 (2026-12-08)"
     ]
   },
   "calstatela-mens": {
@@ -27417,6 +27858,10 @@ const COLLEGE_DATA_FIXES = {
     "notes": [
       "2021年 NCAA D2 全米王者！CCAA連覇。ロサンゼルス中心部に位置しプロスカウト注目度抜群。",
       "2021年 NCAA D2 全米王者！CCAA連覇。ロサンゼルス中心部に位置しプロスカウト注目度抜群。 【費用】公式2026-27年度 On Campus。学費=授業料・必須諸費$7,938+非居住者追加$14,130(公式は$471/単位×30単位の試算)。寮費=住居$13,682+食費$7,972。留学生手数料・保険は公式表に記載なし(別途かかる可能性)。出典 calstatela.edu/financialaid/cost-attendance"
+    ],
+    "strengthNote": [
+      "United Soccer Coaches D2ポール 1位 (2026-11-10)",
+      "United Soccer Coaches D2ポール 5位 (2026-12-08)"
     ]
   },
   "pointloma-mens": {
@@ -27429,8 +27874,8 @@ const COLLEGE_DATA_FIXES = {
       "要確認"
     ],
     "rosterStats": [
-      "部員28名中 留学生7名 (25%)",
-      "要確認"
+      "要確認",
+      "公式ロスター全30名 / MF 9名 (Sr・Gr 5名) / 出身地不明9名(留学生数は算出せず)"
     ],
     "financialRisk": [
       null,
@@ -28850,6 +29295,18 @@ const COLLEGE_DATA_FIXES = {
     "notes": [
       "NJCAA D1。カンファレンスは未確認 (公式サイトで要確認)。2年制のため「2年生以上」を卒業見込みとして集計。 【費用】公式の費用見積もり(学費ページ・コロラド州外の寮生・15単位×2学期。年度表記はなし)。学費・諸費用=$9,766、寮費食費=Wunsch Hallのダブル+週19食=$9,562(州民は学費$6,087)。参考: 留学生ページ(2025-26)は学費$8,737+全学生費$707+留学生費$290、寮+食事$8,989、健康保険$1,825、教科書$800、合計$21,348(I-20の資金証明は$22,500)。出典 otero.edu/pay-for-college/tuition-fees/、otero.edu/international/",
       "NJCAA D1。カンファレンスは未確認 (公式サイトで要確認)。2年制のため「2年生以上」を卒業見込みとして集計。 【費用】公式2026-27年度(コロラド州外の寮生・15単位×2学期)。学費・諸費用=$9,766(公式Cost of Attendanceのコロラド州外の学費・諸費用。2026-27年度料金表で確認。州民は$6,087)。寮費食費=Wunsch Hallのダブル+週19食=$9,562(公式Cost of Attendanceの見積り)。参考: 留学生ページ(2025-26)は学費$8,737+全学生費$707+留学生費$290、寮+食費$8,989、健康保険$1,825、教科書$800、合計$21,348(I-20の資金証明は$22,500)。出典 otero.edu/pay-for-college/tuition-fees/、otero.edu/wp-content/uploads/2026/07/Otero-Tuition-Schedule-2026-27-revised-6-30v2.pdf、otero.edu/international/"
+    ]
+  },
+  "chowan-mens": {
+    "rosterStats": [
+      "公式ロスター全36名 / 留学生12名 (イングランド6、日本2、オランダ・コロンビア・ブラジル・アルゼンチン各1) / 2年生以上 24名 (So 13・Jr 5・Sr 5・Gr 1)",
+      "公式ロスター全36名 / 留学生12名 (イングランド6、日本2、オランダ・コロンビア・ブラジル・アルゼンチン各1) / 2年生以上 24名 (So 13・Jr 5・Sr 5・Gr 1) / MF 14名 (Sr・Gr 5名)"
+    ]
+  },
+  "southernnazarene-mens": {
+    "rosterStats": [
+      "公式ロスター全33名 / 留学生14名 (フランス2、スペイン2、ブラジル2、日本・オーストラリア・ポルトガル・ドイツ・モンテネグロ・ベネズエラ・セルビア・ドミニカ共和国各1) / 2年生以上 23名 (So 8・Jr 8・Sr 4・R-Sr 1・Gr 2)",
+      "公式ロスター全33名 / 留学生14名 (フランス2、スペイン2、ブラジル2、日本・オーストラリア・ポルトガル・ドイツ・モンテネグロ・ベネズエラ・セルビア・ドミニカ共和国各1) / 2年生以上 23名 (So 8・Jr 8・Sr 4・R-Sr 1・Gr 2) / MF 10名 (Sr・Gr 4名)"
     ]
   }
 };

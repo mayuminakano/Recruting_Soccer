@@ -685,11 +685,23 @@
                 </select>
               </div>
 
+              <!-- Recruiting chance: MF seniors (Sr・Gr) leaving -->
+              <div>
+                <label class="text-[11px] font-bold text-slate-400 block mb-1" title="Sr・Gr（4年生以上）のMFは来季にいなくなる可能性が高く、その分の枠が空きます。公式ロスターでMFを確認できた大学のみ。">リクルートチャンス (卒業予定のMF)</label>
+                <select id="filter-chance" class="w-full bg-slate-800 border border-slate-700 rounded-lg p-2 text-xs text-white">
+                  <option value="ALL">指定なし</option>
+                  <option value="3">🔥 大チャンス (Sr・Gr のMF 6名以上)</option>
+                  <option value="2">⭐ チャンス以上 (4名以上)</option>
+                  <option value="1">やや可能性以上 (3名以上)</option>
+                </select>
+              </div>
+
               <!-- Pipeline (管理中) visibility -->
               <div>
                 <label class="text-[11px] font-bold text-slate-400 block mb-1" title="リクルート選考管理に登録済みの大学（見送りを除く）の表示を切り替えます">管理中の大学</label>
                 <select id="filter-pipeline" class="w-full bg-slate-800 border border-slate-700 rounded-lg p-2 text-xs text-white">
                   <option value="ALL">すべて表示</option>
+                  <option value="UNCONTACTED">未連絡のみ (Contacted 以降を隠す)</option>
                   <option value="HIDE">管理中の大学を隠す</option>
                   <option value="ONLY">管理中の大学だけ表示</option>
                 </select>
@@ -706,6 +718,7 @@
                   <option value="TOTAL_ASC">学費＋寮費・食費 安い順</option>
                   <option value="TOTAL_DESC">学費＋寮費・食費 高い順</option>
                   <option value="STRENGTH_DESC">強豪度 高い順 (★5 → ★1)</option>
+                  <option value="CHANCE_DESC">卒業予定MF(Sr・Gr)が多い順 = リクルートチャンス</option>
                   <option value="INTL_PCT_DESC">留学生比率 高い順</option>
                   <option value="INTL_PCT_ASC">留学生比率 低い順</option>
                   <option value="JP_PRESENT">日本人選手 いる順 (不明も「いる」扱い)</option>
@@ -1209,7 +1222,7 @@
   </div>
 
   <!-- Scripts -->
-  <script src="data.js?v=20261210a"></script>
-  <script src="app.js?v=20261210c"></script>
+  <script src="data.js?v=20261210b"></script>
+  <script src="app.js?v=20261210g"></script>
 </body>
 </html>
