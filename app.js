@@ -1595,40 +1595,15 @@ function renderExplorer() {
     });
   }
 
-  // Default sort: Pipeline colleges come first (prioritized by recruiting stage), then alphabetical
-  if (!costSort) filtered.sort((a, b) => {
-    const aPipe = state.pipeline.find(p => p.collegeId === a.id);
-    const bPipe = state.pipeline.find(p => p.collegeId === b.id);
-
-    // 1. Pipeline items always come first
-    if (aPipe && !bPipe) return -1;
-    if (!aPipe && bPipe) return 1;
-
-    // 2. If both are in pipeline, sort by pipeline progress priority
-    if (aPipe && bPipe) {
-      const statusPriority = {
-        "Committed": 1,
-        "Offer Received": 2,
-        "In Discussion": 3,
-        "ID Camp / Visit": 4,
-        "Contacted": 5,
-        "Prospect": 6,
-        "Closed": 7
-      };
-      const diff = (statusPriority[aPipe.status] || 99) - (statusPriority[bPipe.status] || 99);
-      if (diff !== 0) return diff;
-    }
-
-    // 3. Fallback to name alphabetical
-    return a.name.localeCompare(b.name);
-  });
+  // Default sort: alphabetical. Colleges in the pipeline are NOT pinned to the top (use the "管理中の大学" filter to hide / isolate them)
+  if (!costSort) filtered.sort((a, b) => a.name.localeCompare(b.name));
 
   const pipelineCountInFiltered = filtered.filter(c => state.pipeline.some(p => p.collegeId === c.id)).length;
   const countEl = document.getElementById("explorer-match-count");
   if (countEl) {
     countEl.innerHTML = `${filtered.length} 校がヒット ${
       pipelineCountInFiltered > 0
-        ? `<span class="ml-1.5 px-2 py-0.5 rounded bg-sky-500/20 text-sky-300 border border-sky-500/30 font-bold text-[10px]">⭐ パイプライン中 ${pipelineCountInFiltered} 校${costSort ? "" : "を先頭表示"}</span>`
+        ? `<span class="ml-1.5 px-2 py-0.5 rounded bg-sky-500/20 text-sky-300 border border-sky-500/30 font-bold text-[10px]">⭐ パイプライン中 ${pipelineCountInFiltered} 校</span>`
         : ''
     }`;
     if (closedHidden > 0) {
