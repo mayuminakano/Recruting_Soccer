@@ -1,6 +1,6 @@
 // ==========================================
 // US College Soccer Database & Knowledge Base
-// (Complete Dataset: 416 Men's Colleges across NCAA D1, D2, D3, NAIA, NJCAA)
+// (Complete Dataset: 418 Men's Colleges across NCAA D1, D2, D3, NAIA, NJCAA, Discontinued)
 // ==========================================
 
 const INITIAL_COLLEGES = [
@@ -35,7 +35,7 @@ const INITIAL_COLLEGES = [
     "rosterStats": "公式ロスター全29名 / 留学生18名 / MF 10名 (Sr・Gr 1名)",
     "questionnaireUrl": "https://clemsontigers.com/sports/mens-soccer/recruits",
     "campUrl": "https://clemsonsoccercamp.com/",
-    "assistantCoach": "Phil Jones (Associate HC)",
+    "assistantCoach": "Phil Jones (Associate HC); Gaye Diadie (Assistant Coach); Michal Gorszczaryk (Assistant Coach)",
     "assistantCoachEmail": "philj@clemson.edu",
     "strengthLevel": 5,
     "strengthNote": "平均18位 (2026年 4位 / 2025年 38位 / 2024年 12位)",
@@ -72,8 +72,8 @@ const INITIAL_COLLEGES = [
     "rosterStats": "公式ロスター全30名 / 留学生9名 / MF 13名 (Sr・Gr 4名)",
     "questionnaireUrl": "https://godeacs.com/sports/mens-soccer/recruits",
     "campUrl": "https://wakesoccercamp.com/",
-    "assistantCoach": "Dane Brenner",
-    "assistantCoachEmail": "brennerd@wfu.edu",
+    "assistantCoach": "Dane Brenner; Zack Schilawski (Assistant Coach/Director of Player Development); Ade Taiwo (Assistant Coach/Director of Community Soccer Engagement & Player Welfare)",
+    "assistantCoachEmail": "brennerd@wfu.edu,Schilazj@wfu.edu,taiwoa@wfu.edu",
     "coachVerified": true,
     "strengthLevel": 5,
     "strengthNote": "平均29位 (2026年 29位 / 2025年 48位 / 2024年 9位)",
@@ -112,10 +112,11 @@ const INITIAL_COLLEGES = [
     "rosterStats": "公式ロスター全27名 / 留学生7名 / MF 10名 (Sr・Gr 2名)",
     "questionnaireUrl": "https://virginiasports.com/sports/mens-soccer/recruits",
     "campUrl": "https://virginiasoccercamp.com/",
-    "assistantCoach": "Matt Chulis (Associate HC)",
-    "assistantCoachEmail": "mchulis@virginia.edu",
+    "assistantCoach": "Matt Chulis (Associate HC); Johnny Fenwick (Assistant Coach); Jermaine Birriel (Assistant Coach)",
+    "assistantCoachEmail": "mchulis@virginia.edu,mrc5r@virginia.edu,jfenwick@virginia.edu",
     "strengthLevel": 5,
-    "strengthNote": "平均23位 (2026年 51位 / 2025年 5位 / 2024年 14位)"
+    "strengthNote": "平均23位 (2026年 51位 / 2025年 5位 / 2024年 14位)",
+    "siteUrl": "https://virginiasports.com/sports/msoc"
   },
   {
     "id": "stanforduniversity-mens",
@@ -187,8 +188,8 @@ const INITIAL_COLLEGES = [
     "rosterStats": "公式ロスター全27名 / 留学生10名 / MF 13名 (Sr・Gr 3名) / 出身地不明1名",
     "questionnaireUrl": "https://cuse.com/sports/mens-soccer/recruits",
     "campUrl": "https://syracusesoccercamp.com/",
-    "assistantCoach": "Jukka Masalin",
-    "assistantCoachEmail": "jmasalin@syr.edu",
+    "assistantCoach": "Jukka Masalin; Matty Evans (Assistant Coach)",
+    "assistantCoachEmail": "jmasalin@syr.edu,cevans21@syr.edu",
     "coachVerified": true,
     "strengthLevel": 4,
     "strengthNote": "平均44位 (2026年 34位 / 2025年 36位 / 2024年 61位)",
@@ -226,8 +227,8 @@ const INITIAL_COLLEGES = [
     "rosterStats": "公式ロスター全32名 / 留学生6名 / MF 9名 (Sr・Gr 2名)",
     "questionnaireUrl": "https://www.google.com/search?q=Southern+Methodist+Univ+(SMU)+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=Southern+Methodist+Univ+(SMU)+Soccer+ID+Camp",
-    "assistantCoach": "Michael King",
-    "assistantCoachEmail": "mjking@smu.edu",
+    "assistantCoach": "Michael King; Jaime Ibarra-Perez (Associate Head Coach, Goalkeeping); Ross Fitzpatrick (Assistant Coach); Trey Nickel (Graduate Assistant Coach)",
+    "assistantCoachEmail": "mjking@smu.edu,jibarraperez@smu.edu,rossf@smu.edu,tnickel@smu.edu",
     "coachVerified": true,
     "strengthLevel": 5,
     "strengthNote": "平均8位 (2026年 3位 / 2025年 7位 / 2024年 15位)",
@@ -270,7 +271,8 @@ const INITIAL_COLLEGES = [
     "assistantCoachEmail": "mbcallah@unc.edu",
     "coachVerified": true,
     "strengthLevel": 5,
-    "strengthNote": "平均18位 (2026年 7位 / 2025年 25位 / 2024年 22位)"
+    "strengthNote": "平均18位 (2026年 7位 / 2025年 25位 / 2024年 22位)",
+    "siteUrl": "https://goheels.com/sports/mens-soccer"
   },
   {
     "id": "universityofnotredam-mens",
@@ -306,7 +308,8 @@ const INITIAL_COLLEGES = [
     "strengthLevel": 4,
     "strengthNote": "平均41位 (2026年 37位 / 2025年 39位 / 2024年 48位)",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "siteUrl": "https://fightingirish.com/sports/msoc"
   },
   {
     "id": "universityofpittsbur-mens",
@@ -339,8 +342,8 @@ const INITIAL_COLLEGES = [
     "rosterStats": "公式ロスター全25名 / 留学生9名 / MF 11名 (Sr・Gr 5名)",
     "questionnaireUrl": "https://www.google.com/search?q=University+of+Pittsburgh+(Pitt)+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=University+of+Pittsburgh+(Pitt)+Soccer+ID+Camp",
-    "assistantCoach": "Bryce Cregan",
-    "assistantCoachEmail": "bcregan@athletics.pitt.edu",
+    "assistantCoach": "Bryce Cregan; Will Marshall (Assistant Coach); Robby Dambrot (Assistant Coach)",
+    "assistantCoachEmail": "bcregan@athletics.pitt.edu,menssoccer@athletics.pitt.edu,rmdambrot@athletics.pitt.edu",
     "coachVerified": true,
     "strengthLevel": 5,
     "strengthNote": "平均25位 (2026年 9位 / 2025年 63位 / 2024年 4位)",
@@ -377,8 +380,8 @@ const INITIAL_COLLEGES = [
     "rosterStats": "公式ロスター全28名 / 留学生10名 / MF 13名 (Sr・Gr 2名)",
     "questionnaireUrl": "https://www.google.com/search?q=Duke+University+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=Duke+University+Soccer+ID+Camp",
-    "assistantCoach": "Michael Brady",
-    "assistantCoachEmail": "michael.brady@duke.edu",
+    "assistantCoach": "Michael Brady; Kyle Johnston (Assistant Coach); Tristan Wierbonski (Assistant Coach)",
+    "assistantCoachEmail": "michael.brady@duke.edu,kyle.johnston@duke.edu,tristan.wierbonski@duke.edu",
     "coachVerified": true,
     "strengthLevel": 4,
     "strengthNote": "平均30位 (2026年 60位 / 2025年 21位 / 2024年 10位)",
@@ -416,8 +419,8 @@ const INITIAL_COLLEGES = [
     "rosterStats": "公式ロスター全30名 / 留学生5名 / MF 15名 (Sr・Gr 8名)",
     "questionnaireUrl": "https://calbears.com/sports/mens-soccer/recruits",
     "campUrl": "https://calsoccercamps.com/",
-    "assistantCoach": "Henry Foulk / Ricardo Gutierrez",
-    "assistantCoachEmail": "hfoulk@berkeley.edu",
+    "assistantCoach": "Henry Foulk / Ricardo Gutierrez; Ricardo Gutierrez (Assistant Coach); Jacob Wilson (Assistant Coach); Philippe Dupont (Assistant Coach)",
+    "assistantCoachEmail": "hfoulk@berkeley.edu,ricardo.gutierrez@berkeley.edu,jake.wilson@berkeley.edu,philippe.dupont@berkeley.edu",
     "strengthLevel": 4,
     "strengthNote": "平均40位 (2026年 33位 / 2025年 53位 / 2024年 33位)",
     "siteUrl": "https://calbears.com/sports/mens-soccer"
@@ -453,10 +456,11 @@ const INITIAL_COLLEGES = [
     "questionnaireUrl": "https://www.google.com/search?q=University+of+Louisville+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=University+of+Louisville+Soccer+ID+Camp",
     "coachVerified": true,
-    "assistantCoach": "Stephen Lunney",
-    "assistantCoachEmail": "slunney@GoCards.com",
+    "assistantCoach": "Stephen Lunney; Nick Blackwell (Assistant Coach); Thabane Sutu (Volunteer Assistant Coach)",
+    "assistantCoachEmail": "slunney@GoCards.com,nick@GoCards.com",
     "strengthLevel": 4,
-    "strengthNote": "平均55位 (2026年 15位 / 2025年 77位 / 2024年 72位)"
+    "strengthNote": "平均55位 (2026年 15位 / 2025年 77位 / 2024年 72位)",
+    "siteUrl": "https://gocards.com/sports/mens-soccer"
   },
   {
     "id": "ncstateuniversity-mens",
@@ -523,7 +527,8 @@ const INITIAL_COLLEGES = [
     "questionnaireUrl": "https://www.google.com/search?q=Virginia+Tech+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=Virginia+Tech+Soccer+ID+Camp",
     "strengthLevel": 4,
-    "strengthNote": "平均51位 (2026年 53位 / 2025年 56位 / 2024年 44位)"
+    "strengthNote": "平均51位 (2026年 53位 / 2025年 56位 / 2024年 44位)",
+    "siteUrl": "https://hokiesports.com/sports/mens-soccer"
   },
   {
     "id": "bostoncollege-mens",
@@ -560,7 +565,8 @@ const INITIAL_COLLEGES = [
     "strengthNote": "平均67位 (2026年 56位 / 2025年 86位 / 2024年 60位)",
     "siteUrl": "https://bceagles.com/sports/mens-soccer",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "assistantCoach": "Luke Perry (Associate Head Coach); Braima Samati (Assistant Coach); Pedro Zampilli (Director of Operations/Goalkeeping Coach)"
   },
   {
     "id": "indianauniversityblo-mens",
@@ -593,11 +599,12 @@ const INITIAL_COLLEGES = [
     "rosterStats": "公式ロスター全30名 / 留学生5名 / MF 7名 (Sr・Gr 2名)",
     "questionnaireUrl": "https://www.google.com/search?q=Indiana+University+Bloomington+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=Indiana+University+Bloomington+Soccer+ID+Camp",
-    "assistantCoach": "Christian Lomeli",
-    "assistantCoachEmail": "clomeli@iu.edu",
+    "assistantCoach": "Christian Lomeli; Tanner Thompson (Assistant Coach); Jacob Bushue (Assistant Coach)",
+    "assistantCoachEmail": "clomeli@iu.edu,tannthom@iu.edu,jbushue@iu.edu",
     "coachVerified": true,
     "strengthLevel": 5,
-    "strengthNote": "平均15位 (2026年 5位 / 2025年 18位 / 2024年 21位)"
+    "strengthNote": "平均15位 (2026年 5位 / 2025年 18位 / 2024年 21位)",
+    "siteUrl": "https://iuhoosiers.com/sports/mens-soccer"
   },
   {
     "id": "universityofmaryland-mens",
@@ -631,7 +638,8 @@ const INITIAL_COLLEGES = [
     "questionnaireUrl": "https://www.google.com/search?q=University+of+Maryland+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=University+of+Maryland+Soccer+ID+Camp",
     "strengthLevel": 5,
-    "strengthNote": "平均14位 (2026年 6位 / 2025年 8位 / 2024年 27位)"
+    "strengthNote": "平均14位 (2026年 6位 / 2025年 8位 / 2024年 27位)",
+    "siteUrl": "https://umterps.com/sports/mens-soccer"
   },
   {
     "id": "ucla-mens",
@@ -664,8 +672,8 @@ const INITIAL_COLLEGES = [
     "rosterStats": "公式ロスター全30名 / 留学生16名 / MF 11名 (Sr・Gr 4名)",
     "questionnaireUrl": "https://uclabruins.com/sports/mens-soccer/recruiting-questionnaire",
     "campUrl": "https://uclasoccercamps.com/",
-    "assistantCoach": "Paul Snape / Nick Howard",
-    "assistantCoachEmail": "psnape@athletics.ucla.edu",
+    "assistantCoach": "Paul Snape / Nick Howard; Sergi Nus (Assistant Coach); Joey O'Keefe (Assistant Coach); Kary Whitney (Assistant Coach)",
+    "assistantCoachEmail": "psnape@athletics.ucla.edu,msoccer@athletics.ucla.edu",
     "strengthLevel": 4,
     "strengthNote": "平均30位 (2026年 22位 / 2025年 30位 / 2024年 39位)",
     "siteUrl": "https://uclabruins.com/sports/mens-soccer"
@@ -700,8 +708,8 @@ const INITIAL_COLLEGES = [
     "rosterStats": "公式ロスター全30名 / 留学生0名 / MF 10名 (Sr・Gr 4名)",
     "questionnaireUrl": "https://www.google.com/search?q=University+of+Washington+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=University+of+Washington+Soccer+ID+Camp",
-    "assistantCoach": "Mark Collings",
-    "assistantCoachEmail": "markcoll@uw.edu",
+    "assistantCoach": "Mark Collings; Richard Reece (Assistant Coach); Ryan Fahey (Assistant Coach)",
+    "assistantCoachEmail": "markcoll@uw.edu,rjreece@uw.edu,rwfahey@uw.edu",
     "coachVerified": true,
     "strengthLevel": 5,
     "strengthNote": "平均15位 (2026年 16位 / 2025年 1位 / 2024年 28位)",
@@ -742,7 +750,8 @@ const INITIAL_COLLEGES = [
     "assistantCoachEmail": "foldesy.1@osu.edu",
     "coachVerified": true,
     "strengthLevel": 4,
-    "strengthNote": "平均48位 (2026年 45位 / 2025年 98位 / 2024年 1位)"
+    "strengthNote": "平均48位 (2026年 45位 / 2025年 98位 / 2024年 1位)",
+    "siteUrl": "https://ohiostatebuckeyes.com/sports/mens-soccer"
   },
   {
     "id": "pennstateuniversity-mens",
@@ -776,7 +785,10 @@ const INITIAL_COLLEGES = [
     "questionnaireUrl": "https://www.google.com/search?q=Penn+State+University+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=Penn+State+University+Soccer+ID+Camp",
     "strengthLevel": 3,
-    "strengthNote": "平均87位 (2026年 81位 / 2025年 103位 / 2024年 77位)"
+    "strengthNote": "平均87位 (2026年 81位 / 2025年 103位 / 2024年 77位)",
+    "siteUrl": "https://gopsusports.com/sports/mens-soccer",
+    "assistantCoach": "Brad Cole (Associate Head Coach); Owen Jack (Assistant Coach); Oscar Umar (Assistant Coach)",
+    "assistantCoachEmail": "msoc@athletics.psu.edu"
   },
   {
     "id": "universityofmichigan-mens",
@@ -846,11 +858,12 @@ const INITIAL_COLLEGES = [
     "rosterStats": "公式ロスター全26名 / 留学生1名 / MF 9名 (Sr・Gr 3名)",
     "questionnaireUrl": "https://www.google.com/search?q=Michigan+State+University+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=Michigan+State+University+Soccer+ID+Camp",
-    "assistantCoach": "Reid Friedrichs",
-    "assistantCoachEmail": "rfriedrichs@ath.msu.edu",
+    "assistantCoach": "Reid Friedrichs; Dan Ellis (Assistant Coach); Ryan Vasbinder (Assistant Coach)",
+    "assistantCoachEmail": "rfriedrichs@ath.msu.edu,ellisda8@ath.msu.edu,vasbind4@ath.msu.edu",
     "coachVerified": true,
     "strengthLevel": 4,
-    "strengthNote": "平均64位 (2026年 17位 / 2025年 92位 / 2024年 83位)"
+    "strengthNote": "平均64位 (2026年 17位 / 2025年 92位 / 2024年 83位)",
+    "siteUrl": "https://msuspartans.com/sports/mens-soccer"
   },
   {
     "id": "universityofwisconsi-mens",
@@ -884,7 +897,8 @@ const INITIAL_COLLEGES = [
     "campUrl": "https://www.google.com/search?q=University+of+Wisconsin-Madison+Soccer+ID+Camp",
     "coachVerified": true,
     "strengthLevel": 4,
-    "strengthNote": "平均40位 (2026年 18位 / 2025年 57位 / 2024年 46位)"
+    "strengthNote": "平均40位 (2026年 18位 / 2025年 57位 / 2024年 46位)",
+    "siteUrl": "https://uwbadgers.com/sports/mens-soccer"
   },
   {
     "id": "rutgersuniversity-mens",
@@ -917,7 +931,10 @@ const INITIAL_COLLEGES = [
     "questionnaireUrl": "https://www.google.com/search?q=Rutgers+University+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=Rutgers+University+Soccer+ID+Camp",
     "strengthLevel": 4,
-    "strengthNote": "平均46位 (2026年 11位 / 2025年 41位 / 2024年 86位)"
+    "strengthNote": "平均46位 (2026年 11位 / 2025年 41位 / 2024年 86位)",
+    "siteUrl": "https://scarletknights.com/sports/mens-soccer",
+    "assistantCoach": "Gavin Wyse (Associate Head Coach); Tyler Stakiwicz (Associate Head Coach); Joe Mortarulo (Assistant Coach)",
+    "assistantCoachEmail": "gwyse@scarletknights.com,tstakiwicz@scarletknights.com,jmortarulo@scarletknights.com"
   },
   {
     "id": "georgetownuniversity-mens",
@@ -950,8 +967,8 @@ const INITIAL_COLLEGES = [
     "rosterStats": "公式ロスター全28名 / 留学生8名 / MF 18名 (Sr・Gr 5名)",
     "questionnaireUrl": "https://www.google.com/search?q=Georgetown+University+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=Georgetown+University+Soccer+ID+Camp",
-    "assistantCoach": "Mike Montross",
-    "assistantCoachEmail": "mm5289@georgetown.edu",
+    "assistantCoach": "Mike Montross; Adrian Molina-Diaz (Assistant Coach); Brian Bouhl (Assistant Coach/Director of Operations)",
+    "assistantCoachEmail": "mm5289@georgetown.edu,am5320@georgetown.edu,bb1044@georgetown.edu",
     "coachVerified": true,
     "strengthLevel": 5,
     "strengthNote": "平均5位 (2026年 1位 / 2025年 11位 / 2024年 3位)",
@@ -990,7 +1007,7 @@ const INITIAL_COLLEGES = [
     "rosterStats": "公式ロスター全29名 / 留学生9名 / MF 11名 (Sr・Gr 3名)",
     "questionnaireUrl": "https://www.google.com/search?q=University+of+Akron+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=University+of+Akron+Soccer+ID+Camp",
-    "assistantCoach": "Ger Coppinger",
+    "assistantCoach": "Ger Coppinger; Michael Nanchoff (Assistant Coach); Attila Schmidt (Assistant Coach)",
     "assistantCoachEmail": "",
     "coachVerified": true,
     "strengthLevel": 5,
@@ -1028,8 +1045,8 @@ const INITIAL_COLLEGES = [
     "rosterStats": "公式ロスター全29名 / 留学生9名 / MF 13名 (Sr・Gr 3名)",
     "questionnaireUrl": "https://www.google.com/search?q=Creighton+University+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=Creighton+University+Soccer+ID+Camp",
-    "assistantCoach": "Mitch Kavanagh",
-    "assistantCoachEmail": "mitchkavanagh@creighton.edu",
+    "assistantCoach": "Mitch Kavanagh; Michael Gabb (Assistant Coach)",
+    "assistantCoachEmail": "mitchkavanagh@creighton.edu,michaelgabb@creighton.edu",
     "coachVerified": true,
     "strengthLevel": 4,
     "strengthNote": "平均40位 (2026年 14位 / 2025年 50位 / 2024年 55位)",
@@ -1072,7 +1089,9 @@ const INITIAL_COLLEGES = [
     "strengthNote": "平均54位 (2026年 70位 / 2025年 74位 / 2024年 18位)",
     "siteUrl": "https://friars.com/sports/mens-soccer",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "assistantCoach": "John Mark Andrade (Associate Head Coach); Dave DeMello (Assistant Coach); Dominik Machado (Assistant Coach)",
+    "assistantCoachEmail": "jandrad4@providence.edu,ddemello@providence.edu,dmachado@providence.edu"
   },
   {
     "id": "stjohnsuniversity-mens",
@@ -1107,7 +1126,8 @@ const INITIAL_COLLEGES = [
     "strengthLevel": 4,
     "strengthNote": "平均65位 (2026年 77位 / 2025年 45位 / 2024年 73位)",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "siteUrl": "https://redstormsports.com/sports/mens-soccer"
   },
   {
     "id": "uconnuniversityofcon-mens",
@@ -1119,7 +1139,7 @@ const INITIAL_COLLEGES = [
     "conference": "Big East",
     "gender": "Men",
     "mascot": "Huskies",
-    "headCoach": "Chris Gbandi",
+    "headCoach": "Caleb Porter",
     "coachEmail": "uconnsoccer@uconn.edu",
     "stadium": "Joseph J. Morrone Stadium",
     "targetGPA": 3.2,
@@ -1141,7 +1161,10 @@ const INITIAL_COLLEGES = [
     "questionnaireUrl": "https://www.google.com/search?q=UConn+(University+of+Connecticut)+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=UConn+(University+of+Connecticut)+Soccer+ID+Camp",
     "strengthLevel": 4,
-    "strengthNote": "平均49位 (2026年 52位 / 2025年 19位 / 2024年 75位)"
+    "strengthNote": "平均49位 (2026年 52位 / 2025年 19位 / 2024年 75位)",
+    "siteUrl": "https://uconnhuskies.com/sports/mens-soccer",
+    "assistantCoach": "Stefan Defregger (Associate Head Coach)",
+    "assistantCoachEmail": "stefan.defregger@uconn.edu"
   },
   {
     "id": "butleruniversity-mens",
@@ -1323,11 +1346,11 @@ const INITIAL_COLLEGES = [
     "questionnaireUrl": "https://www.google.com/search?q=Villanova+University+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=Villanova+University+Soccer+ID+Camp",
     "coachVerified": true,
-    "assistantCoach": "Alex Balog",
-    "assistantCoachEmail": "abalog@villanova.edu",
+    "assistantCoach": "Alex Balog; Josh West (Assistant Coach); Antoine Hoppenot (Assistant Coach)",
+    "assistantCoachEmail": "abalog@villanova.edu,jwest04@villanova.edu",
     "strengthLevel": 2,
     "strengthNote": "平均126位 (2026年 119位 / 2025年 89位 / 2024年 171位)",
-    "siteUrl": "https://villanovan.com/3020/sports/mens-soccer-adds-transfers-and-freshmen-to-roster",
+    "siteUrl": "https://villanova.com/sports/mens-soccer",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
   },
@@ -1367,7 +1390,8 @@ const INITIAL_COLLEGES = [
     "strengthLevel": 2,
     "strengthNote": "平均126位 (2026年 95位 / 2025年 182位 / 2024年 100位)",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "siteUrl": "https://depaulbluedemons.com/sports/mens-soccer"
   },
   {
     "id": "marshalluniversity-mens",
@@ -1400,8 +1424,8 @@ const INITIAL_COLLEGES = [
     "rosterStats": "公式ロスター全27名 / 留学生22名 / MF 8名 (Sr・Gr 3名)",
     "questionnaireUrl": "https://herdzone.com/sports/mens-soccer/recruits",
     "campUrl": "https://marshallsoccercamps.com/",
-    "assistantCoach": "Josh Faga",
-    "assistantCoachEmail": "faga@marshall.edu",
+    "assistantCoach": "Josh Faga; Gabriel Perrotta (Assistant Coach)",
+    "assistantCoachEmail": "faga@marshall.edu,perrotta@marshall.edu",
     "coachVerified": true,
     "strengthLevel": 5,
     "strengthNote": "平均16位 (2026年 19位 / 2025年 22位 / 2024年 8位)",
@@ -1438,11 +1462,12 @@ const INITIAL_COLLEGES = [
     "rosterStats": "公式ロスター全31名 / 留学生17名 / MF 9名 (Sr・Gr 1名)",
     "questionnaireUrl": "https://www.google.com/search?q=West+Virginia+University+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=West+Virginia+University+Soccer+ID+Camp",
-    "assistantCoach": "Andy Wright",
-    "assistantCoachEmail": "andy.wright@mail.wvu.edu",
+    "assistantCoach": "Andy Wright; Nick Noble (Assistant Coach)",
+    "assistantCoachEmail": "andy.wright@mail.wvu.edu,Nick.Noble@mail.wvu.edu",
     "coachVerified": true,
     "strengthLevel": 5,
-    "strengthNote": "平均17位 (2026年 10位 / 2025年 24位 / 2024年 16位)"
+    "strengthNote": "平均17位 (2026年 10位 / 2025年 24位 / 2024年 16位)",
+    "siteUrl": "https://wvusports.com/sports/mens-soccer"
   },
   {
     "id": "universityofkentucky-mens",
@@ -1476,7 +1501,8 @@ const INITIAL_COLLEGES = [
     "questionnaireUrl": "https://www.google.com/search?q=University+of+Kentucky+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=University+of+Kentucky+Soccer+ID+Camp",
     "strengthLevel": 3,
-    "strengthNote": "平均75位 (2026年 115位 / 2025年 40位 / 2024年 69位)"
+    "strengthNote": "平均75位 (2026年 115位 / 2025年 40位 / 2024年 69位)",
+    "siteUrl": "https://ukathletics.com/sports/msoc"
   },
   {
     "id": "ucfunivofcentralflor-mens",
@@ -1510,7 +1536,10 @@ const INITIAL_COLLEGES = [
     "questionnaireUrl": "https://www.google.com/search?q=UCF+(Univ+of+Central+Florida)+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=UCF+(Univ+of+Central+Florida)+Soccer+ID+Camp",
     "strengthLevel": 4,
-    "strengthNote": "平均45位 (2026年 48位 / 2025年 32位 / 2024年 56位)"
+    "strengthNote": "平均45位 (2026年 48位 / 2025年 32位 / 2024年 56位)",
+    "siteUrl": "https://ucfknights.com/sports/mens-soccer",
+    "assistantCoach": "Paul Souders (Associate Head Coach); Austin Nyquist (Assistant Coach/Recruiting Coordinator); Nick Jaramillo (Assistant Coach/Goalkeepers)",
+    "assistantCoachEmail": "soccer@athletics.ucf.edu,anyquist@athletics.ucf.edu"
   },
   {
     "id": "jamesmadisonuniversi-mens",
@@ -1543,11 +1572,12 @@ const INITIAL_COLLEGES = [
     "rosterStats": "公式ロスター全29名 / 留学生17名 / MF 11名 (Sr・Gr 3名)",
     "questionnaireUrl": "https://www.google.com/search?q=James+Madison+University+(JMU)+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=James+Madison+University+(JMU)+Soccer+ID+Camp",
-    "assistantCoach": "Charlie Hubbard",
-    "assistantCoachEmail": "hubbarcj@jmu.edu",
+    "assistantCoach": "Charlie Hubbard; Saad Mohacht (Assistant Coach); Jose Navarro (Assistant Coach)",
+    "assistantCoachEmail": "hubbarcj@jmu.edu,r52m7g@jmu.edu,wvwq3t@jmu.edu",
     "coachVerified": true,
     "strengthLevel": 3,
-    "strengthNote": "平均89位 (2026年 73位 / 2025年 124位 / 2024年 71位)"
+    "strengthNote": "平均89位 (2026年 73位 / 2025年 124位 / 2024年 71位)",
+    "siteUrl": "https://jmusports.com/sports/mens-soccer"
   },
   {
     "id": "universityofsouthcar-mens",
@@ -1581,7 +1611,9 @@ const INITIAL_COLLEGES = [
     "questionnaireUrl": "https://www.google.com/search?q=University+of+South+Carolina+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=University+of+South+Carolina+Soccer+ID+Camp",
     "strengthLevel": 4,
-    "strengthNote": "平均59位 (2026年 8位 / 2025年 104位 / 2024年 65位)"
+    "strengthNote": "平均59位 (2026年 8位 / 2025年 104位 / 2024年 65位)",
+    "siteUrl": "https://gamecocksonline.com/sports/msoc",
+    "assistantCoach": "Nat Hubert (Associate Head Coach); Josh Bronstorph (Assistant Coach); Jaxsen Wirth (Assistant Coach)"
   },
   {
     "id": "coastalcarolinaunive-mens",
@@ -1616,7 +1648,9 @@ const INITIAL_COLLEGES = [
     "strengthLevel": 2,
     "strengthNote": "平均117位 (2026年 66位 / 2025年 153位 / 2024年 133位)",
     "siteUrl": "https://goccusports.com/sports/mens-soccer",
-    "coachVerified": true
+    "coachVerified": true,
+    "assistantCoach": "Nick Melville (Assistant Men's Soccer Coach); Will Lukowski (Assistant Men's Soccer Coach); Chay Strine (Assistant Men's Soccer Coach)",
+    "assistantCoachEmail": "nmelville@coastal.edu,wlukowski@coastal.edu,cstrine@coastal.edu"
   },
   {
     "id": "olddominionuniversit-mens",
@@ -1720,7 +1754,8 @@ const INITIAL_COLLEGES = [
     "assistantCoach": "James Smith",
     "assistantCoachEmail": "jamessmith@georgiasouthern.edu",
     "strengthLevel": 4,
-    "strengthNote": "平均65位 (2026年 68位 / 2025年 34位 / 2024年 94位)"
+    "strengthNote": "平均65位 (2026年 68位 / 2025年 34位 / 2024年 94位)",
+    "siteUrl": "https://gseagles.com/sports/mens-soccer"
   },
   {
     "id": "fiufloridainternatio-mens",
@@ -1752,8 +1787,8 @@ const INITIAL_COLLEGES = [
     "rosterStats": "公式ロスター全28名 / 留学生20名 / MF 7名 (Sr・Gr 3名) / 出身地不明1名",
     "questionnaireUrl": "https://www.google.com/search?q=FIU+(Florida+International)+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=FIU+(Florida+International)+Soccer+ID+Camp",
-    "assistantCoach": "Dannie Merida",
-    "assistantCoachEmail": "dmerida@fiu.edu",
+    "assistantCoach": "Dannie Merida; Matteo Gasperoni (Assistant Coach); Giuseppe Weller (Volunteer Goalkeeper Coach)",
+    "assistantCoachEmail": "dmerida@fiu.edu,mgaspero@fiu.edu",
     "coachVerified": true,
     "strengthLevel": 4,
     "strengthNote": "平均66位 (2026年 64位 / 2025年 70位 / 2024年 64位)",
@@ -1789,11 +1824,12 @@ const INITIAL_COLLEGES = [
     "rosterStats": "公式ロスター全28名 / 留学生17名 / MF 9名 (Sr・Gr 1名)",
     "questionnaireUrl": "https://www.google.com/search?q=UNC+Charlotte+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=UNC+Charlotte+Soccer+ID+Camp",
-    "assistantCoach": "Shane Carew",
-    "assistantCoachEmail": "scarew1@charlotte.edu",
+    "assistantCoach": "Shane Carew; Charles Rodriguez (Associate Head Coach); Mike Ammann (Goalkeeper Coach)",
+    "assistantCoachEmail": "scarew1@charlotte.edu,rodriguez@charlotte.edu",
     "coachVerified": true,
     "strengthLevel": 4,
-    "strengthNote": "平均32位 (2026年 21位 / 2025年 49位 / 2024年 26位)"
+    "strengthNote": "平均32位 (2026年 21位 / 2025年 49位 / 2024年 26位)",
+    "siteUrl": "https://charlotte49ers.com/sports/mens-soccer"
   },
   {
     "id": "universityoftulsa-mens",
@@ -1862,7 +1898,10 @@ const INITIAL_COLLEGES = [
     "questionnaireUrl": "https://www.google.com/search?q=USF+(Univ+of+South+Florida)+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=USF+(Univ+of+South+Florida)+Soccer+ID+Camp",
     "strengthLevel": 2,
-    "strengthNote": "平均116位 (2026年 194位 / 2025年 55位 / 2024年 98位)"
+    "strengthNote": "平均116位 (2026年 194位 / 2025年 55位 / 2024年 98位)",
+    "siteUrl": "https://gousfbulls.com/sports/mens-soccer",
+    "assistantCoach": "Joshua Oldroyd (Associate Head Coach); Armanté Marshall (Associate Head Coach); AJ Madero (Assistant Coach)",
+    "assistantCoachEmail": "joldroyd@usf.edu,msoccer@usf.edu"
   },
   {
     "id": "universityofmemphis-mens",
@@ -2000,7 +2039,8 @@ const INITIAL_COLLEGES = [
     "questionnaireUrl": "https://www.google.com/search?q=UAB+(Univ+of+Alabama+Birmingham)+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=UAB+(Univ+of+Alabama+Birmingham)+Soccer+ID+Camp",
     "strengthLevel": 2,
-    "strengthNote": "平均121位 (2026年 131位 / 2025年 115位 / 2024年 117位)"
+    "strengthNote": "平均121位 (2026年 131位 / 2025年 115位 / 2024年 117位)",
+    "siteUrl": "https://uabsports.com/sports/mens-soccer"
   },
   {
     "id": "princetonuniversity-mens",
@@ -2037,7 +2077,9 @@ const INITIAL_COLLEGES = [
     "strengthNote": "平均18位 (2026年 36位 / 2025年 2位 / 2024年 17位)",
     "siteUrl": "https://goprincetontigers.com/sports/mens-soccer",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "assistantCoach": "Steve Totten (Associate Head Coach); Sam Maira (Assistant Coach); Tom Moffat (Assistant Coach)",
+    "assistantCoachEmail": "stotten@princeton.edu,smaira@princeton.edu"
   },
   {
     "id": "pennuniversityofpenn-mens",
@@ -2074,7 +2116,8 @@ const INITIAL_COLLEGES = [
     "strengthLevel": 4,
     "strengthNote": "平均42位 (2026年 43位 / 2025年 75位 / 2024年 7位)",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "siteUrl": "https://pennathletics.com/sports/mens-soccer"
   },
   {
     "id": "cornelluniversity-mens",
@@ -2110,7 +2153,10 @@ const INITIAL_COLLEGES = [
     "strengthLevel": 5,
     "strengthNote": "平均22位 (2026年 12位 / 2025年 28位 / 2024年 25位)",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "siteUrl": "https://cornellbigred.com/sports/mens-soccer",
+    "assistantCoach": "Luke Staats (Associate Head Coach); Tyler Keever (Assistant Coach)",
+    "assistantCoachEmail": "msoccer@cornell.edu"
   },
   {
     "id": "harvarduniversity-mens",
@@ -2145,10 +2191,11 @@ const INITIAL_COLLEGES = [
     "campUrl": "https://www.google.com/search?q=Harvard+University+Soccer+ID+Camp",
     "strengthLevel": 3,
     "strengthNote": "平均109位 (2026年 107位 / 2025年 65位 / 2024年 155位)",
-    "siteUrl": "https://news.harvard.edu/gazette/story/2002/09/mens-soccer-dominates-hartford",
+    "siteUrl": "https://gocrimson.com/sports/mens-soccer",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "coachVerified": true
+    "coachVerified": true,
+    "assistantCoach": "Jordie Ciuffetelli (Assistant Coach); Bryan Harkin (Assistant Coach); Morgan Sawyer (Assistant Coach, Goalkeepers)"
   },
   {
     "id": "yaleuniversity-mens",
@@ -2184,7 +2231,9 @@ const INITIAL_COLLEGES = [
     "strengthLevel": 2,
     "strengthNote": "平均136位 (2026年 105位 / 2025年 138位 / 2024年 165位)",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "siteUrl": "https://yalebulldogs.com/sports/mens-soccer",
+    "assistantCoach": "Michael Mordocco (Assistant Coach); Tyler Sheikh (Assistant Coach); Sean Kelly (Assistant Coach)"
   },
   {
     "id": "dartmouthcollege-mens",
@@ -2220,7 +2269,10 @@ const INITIAL_COLLEGES = [
     "strengthLevel": 2,
     "strengthNote": "平均117位 (2026年 85位 / 2025年 130位 / 2024年 136位)",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "siteUrl": "https://dartmouthsports.com/sports/mens-soccer",
+    "assistantCoach": "Ross Macklin (Assistant Coach); Liam Abdalla (Assistant Coach)",
+    "assistantCoachEmail": "Ross.D.Macklin@dartmouth.edu,Liam.C.Abdalla@dartmouth.edu"
   },
   {
     "id": "brownuniversity-mens",
@@ -2256,7 +2308,8 @@ const INITIAL_COLLEGES = [
     "strengthLevel": 3,
     "strengthNote": "平均81位 (2026年 89位 / 2025年 73位 / 2024年 80位)",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "siteUrl": "https://brownbears.com/sports/mens-soccer"
   },
   {
     "id": "columbiauniversity-mens",
@@ -2294,7 +2347,8 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://www.columbiaspectator.com/sports/mens-soccer",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "coachVerified": true
+    "coachVerified": true,
+    "assistantCoach": "Kevin Valdovinos (Assistant Coach); Tobias Esche (Assistant Coach)"
   },
   {
     "id": "ucsantabarbaraucsb-mens",
@@ -2327,7 +2381,7 @@ const INITIAL_COLLEGES = [
     "rosterStats": "公式ロスター全28名 / 留学生10名 / MF 11名 (Sr・Gr 0名)",
     "questionnaireUrl": "https://ucsbgauchos.com/sports/mens-soccer/recruiting",
     "campUrl": "https://ucsbgauchossoccercamps.com/",
-    "assistantCoach": "Greg Wilson",
+    "assistantCoach": "Greg Wilson; Matias Fernandez (Goalkeeping Coach); Carson Vom Steeg (Assistant Coach)",
     "assistantCoachEmail": "",
     "coachVerified": true,
     "strengthLevel": 4,
@@ -2364,8 +2418,8 @@ const INITIAL_COLLEGES = [
     "rosterStats": "公式ロスター全31名 / 留学生2名 / MF 10名 (Sr・Gr 4名)",
     "questionnaireUrl": "https://gopoly.com/sports/mens-soccer/recruits",
     "campUrl": "https://calpolymenssoccercamps.com/",
-    "assistantCoach": "Zach Watson",
-    "assistantCoachEmail": "zwatso01@calpoly.edu",
+    "assistantCoach": "Zach Watson; Brandon Bautista (Assistant Coach)",
+    "assistantCoachEmail": "zwatso01@calpoly.edu,bbauti11@calpoly.edu",
     "coachVerified": true,
     "strengthLevel": 3,
     "strengthNote": "平均109位 (2026年 118位 / 2025年 101位 / 2024年 108位)",
@@ -2438,8 +2492,8 @@ const INITIAL_COLLEGES = [
     "rosterStats": "公式ロスター全34名 / 留学生9名 / MF 13名 (Sr・Gr 2名)",
     "questionnaireUrl": "https://fullertontitans.com/sports/mens-soccer/recruiting-form",
     "campUrl": "https://fullertonsoccercamps.com/",
-    "assistantCoach": "Carlos Aguilar",
-    "assistantCoachEmail": "caguilar@fullerton.edu",
+    "assistantCoach": "Carlos Aguilar; Enrique Cardenas (Assistant Coach); Levi Toth (Assistant Coach); Igor Puglia (Goalkeepers Coach)",
+    "assistantCoachEmail": "caguilar@fullerton.edu,encardenas@fullerton.edu,ltoth@fullerton.edu,ipuglia@fullerton.edu",
     "coachVerified": true,
     "strengthLevel": 2,
     "strengthNote": "平均112位 (2026年 128位 / 2025年 118位 / 2024年 90位)",
@@ -2475,7 +2529,7 @@ const INITIAL_COLLEGES = [
     "rosterStats": "公式ロスター全28名 / 留学生1名 / MF 13名 (Sr・Gr 1名) / 出身地不明1名",
     "questionnaireUrl": "https://ucdavisaggies.com/sports/mens-soccer/recruits",
     "campUrl": "https://ucdavissoccercamps.com/",
-    "assistantCoach": "Chris Leer (Associate HC)",
+    "assistantCoach": "Chris Leer (Associate HC); Jason Hotaling (Associate Head Coach); Cayden Hotaling (Assistant Coach)",
     "assistantCoachEmail": "cleer@ucdavis.edu",
     "coachVerified": true,
     "strengthLevel": 2,
@@ -2512,8 +2566,8 @@ const INITIAL_COLLEGES = [
     "rosterStats": "公式ロスター全31名 / 留学生5名 / MF 10名 (Sr・Gr 3名) / 出身地不明2名",
     "questionnaireUrl": "https://gomatadors.com/sports/mens-soccer/recruiting",
     "campUrl": "https://csunmatadorsoccercamp.com/",
-    "assistantCoach": "Tony Davila (Associate HC)",
-    "assistantCoachEmail": "adavila@csun.edu",
+    "assistantCoach": "Tony Davila (Associate HC); Milan Radovic (Assistant Coach); Rafael Garcia (Assistant Coach); Marlon Del Valle (Assistant Coach)",
+    "assistantCoachEmail": "adavila@csun.edu,Milan.radovic@csun.edu,rafael.garcia@csun.edu",
     "coachVerified": true,
     "strengthLevel": 1,
     "strengthNote": "平均152位 (2026年 122位 / 2025年 165位 / 2024年 169位)",
@@ -2623,8 +2677,8 @@ const INITIAL_COLLEGES = [
     "rosterStats": "公式ロスター全28名 / 留学生2名 / MF 11名 (Sr・Gr 1名)",
     "questionnaireUrl": "https://hornetsports.com/sports/mens-soccer/recruits",
     "campUrl": "https://hornetsoccercamps.com/",
-    "assistantCoach": "Matt McDougall (Associate HC)",
-    "assistantCoachEmail": "mcdougall@csus.edu",
+    "assistantCoach": "Matt McDougall (Associate HC); Hector \"Keko\" Grajeda (Assistant Coach); Danny Centeno (Assistant Coach)",
+    "assistantCoachEmail": "mcdougall@csus.edu,h.grajeda@csus.edu,e.centeno@csus.edu",
     "strengthLevel": 1,
     "strengthNote": "平均169位 (2026年 175位 / 2025年 195位 / 2024年 138位)",
     "siteUrl": "https://hornetsports.com/sports/mens-soccer",
@@ -2660,8 +2714,8 @@ const INITIAL_COLLEGES = [
     "rosterStats": "公式ロスター全28名 / 留学生12名 / MF 8名 (Sr・Gr 4名)",
     "questionnaireUrl": "https://gorunners.com/sports/mens-soccer/recruiting",
     "campUrl": "https://csubrunnerssoccercamp.com/",
-    "assistantCoach": "Christian De Luna",
-    "assistantCoachEmail": "cdeluna@csub.edu",
+    "assistantCoach": "Christian De Luna; Ethan Keogh (Associate Head Coach); Carlos Armendariz (Assistant Coach); Javi Alcarria Moreno (Assistant Recruiting Coordinator); Adrian Sandoval (Graduate Assistant Coach)",
+    "assistantCoachEmail": "cdeluna@csub.edu,ekeogh1@csub.edu,carmendariz-flores@csub.edu",
     "strengthLevel": 2,
     "strengthNote": "平均115位 (2026年 65位 / 2025年 178位 / 2024年 103位)",
     "siteUrl": "https://gorunners.com/sports/mens-soccer",
@@ -2701,7 +2755,10 @@ const INITIAL_COLLEGES = [
     "strengthLevel": 4,
     "strengthNote": "平均39位 (2026年 26位 / 2025年 10位 / 2024年 81位)",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "siteUrl": "https://portlandpilots.com/sports/mens-soccer",
+    "assistantCoach": "Ben Simon (Assistant Coach); Alex Hockborn (Assistant Coach); John Melito (Assistant Coach)",
+    "assistantCoachEmail": "simon@up.edu,hockborn@up.edu"
   },
   {
     "id": "universityofsandiego-mens",
@@ -2733,8 +2790,8 @@ const INITIAL_COLLEGES = [
     "rosterStats": "公式ロスター全30名 / 留学生8名 / MF 13名 (Sr・Gr 5名)",
     "questionnaireUrl": "https://usdtoreros.com/sports/mens-soccer/recruiting",
     "campUrl": "https://sandiegosoccercamps.com/",
-    "assistantCoach": "Mike Ditta (Associate HC)",
-    "assistantCoachEmail": "mditta@sandiego.edu",
+    "assistantCoach": "Mike Ditta (Associate HC); Mike \"Nico\" Nicholson (Senior Associate Head Coach); Frankie Sanfilippo (Associate Head Coach); Mario Miranda (Goalkeepers Coach)",
+    "assistantCoachEmail": "mditta@sandiego.edu,michaelnicholson@sandiego.edu,fsanfilippo@sandiego.edu",
     "coachVerified": true,
     "strengthLevel": 5,
     "strengthNote": "平均20位 (2026年 31位 / 2025年 9位 / 2024年 20位)",
@@ -2773,7 +2830,10 @@ const INITIAL_COLLEGES = [
     "questionnaireUrl": "https://www.google.com/search?q=Oregon+State+University+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=Oregon+State+University+Soccer+ID+Camp",
     "strengthLevel": 5,
-    "strengthNote": "平均30位 (2026年 28位 / 2025年 29位 / 2024年 32位)"
+    "strengthNote": "平均30位 (2026年 28位 / 2025年 29位 / 2024年 32位)",
+    "siteUrl": "https://osubeavers.com/sports/mens-soccer",
+    "assistantCoach": "Matt Bersano (Assistant Coach); Michael Behonick (Assistant Coach)",
+    "assistantCoachEmail": "matt.bersano@oregonstate.edu"
   },
   {
     "id": "santaclarauniversity-mens",
@@ -2805,7 +2865,7 @@ const INITIAL_COLLEGES = [
     "rosterStats": "公式ロスター全28名 / 留学生11名 / MF 10名 (Sr・Gr 2名) / 出身地不明2名",
     "questionnaireUrl": "https://santaclarabroncos.com/sports/mens-soccer/recruits",
     "campUrl": "https://santaclarasoccercamp.com/",
-    "assistantCoach": "Eric Yamamoto (Associate HC)",
+    "assistantCoach": "Eric Yamamoto (Associate HC); Riley Hanley (Assistant Coach); Jack Murphy (Assistant Coach/Director of Operations)",
     "assistantCoachEmail": "eyamamoto@scu.edu",
     "coachVerified": true,
     "strengthLevel": 2,
@@ -2844,8 +2904,8 @@ const INITIAL_COLLEGES = [
     "rosterStats": "公式ロスター全33名 / 留学生12名 / MF 10名 (Sr・Gr 0名) / 出身地不明2名",
     "questionnaireUrl": "https://smcgaels.com/sports/mens-soccer/recruiting",
     "campUrl": "https://smcgaelssoccercamps.com/",
-    "assistantCoach": "Shawn Nicklaw",
-    "assistantCoachEmail": "srn6@stmarys-ca.edu",
+    "assistantCoach": "Shawn Nicklaw; Remi Prieur (Assistant Coach); Irving Ventura (Assistant Coach)",
+    "assistantCoachEmail": "srn6@stmarys-ca.edu,rdp2@stmarys-ca.edu",
     "coachVerified": true,
     "strengthLevel": 1,
     "strengthNote": "平均159位 (2026年 180位 / 2025年 139位 / 2024年 159位)",
@@ -2883,8 +2943,8 @@ const INITIAL_COLLEGES = [
     "rosterStats": "公式ロスター全30名 / 留学生5名 / MF 8名 (Sr・Gr 3名) / 出身地不明2名",
     "questionnaireUrl": "https://usfdons.com/sports/mens-soccer/recruiting",
     "campUrl": "https://usfsoccercamps.com/",
-    "assistantCoach": "Joe Donoho (Associate HC)",
-    "assistantCoachEmail": "jdonoho@usfca.edu",
+    "assistantCoach": "Joe Donoho (Associate HC); Sam Reynolds (Associate Head Coach); Robbie Rix (Assistant Coach)",
+    "assistantCoachEmail": "jdonoho@usfca.edu,sreynolds1@usfca.edu,rrix@usfca.edu",
     "coachVerified": true,
     "strengthLevel": 4,
     "strengthNote": "平均70位 (2026年 98位 / 2025年 42位 / 2024年 70位)",
@@ -2923,8 +2983,8 @@ const INITIAL_COLLEGES = [
     "questionnaireUrl": "https://www.google.com/search?q=Gonzaga+University+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=Gonzaga+University+Soccer+ID+Camp",
     "coachVerified": true,
-    "assistantCoach": "Christo Michaelson",
-    "assistantCoachEmail": "michaelsonc@gonzaga.edu",
+    "assistantCoach": "Christo Michaelson; Bryan Hernandez (Assistant Coach)",
+    "assistantCoachEmail": "michaelsonc@gonzaga.edu,hernandezb@gonzaga.edu",
     "strengthLevel": 2,
     "strengthNote": "平均139位 (2026年 127位 / 2025年 126位 / 2024年 163位)",
     "siteUrl": "https://gozags.com/sports/mens-soccer",
@@ -2961,7 +3021,7 @@ const INITIAL_COLLEGES = [
     "rosterStats": "公式ロスター全32名 / 留学生6名 / MF 11名 (Sr・Gr 3名)",
     "questionnaireUrl": "https://pacifictigers.com/sports/mens-soccer/recruits",
     "campUrl": "https://pacificsoccercamps.com/",
-    "assistantCoach": "Brian Lanoye",
+    "assistantCoach": "Brian Lanoye; Juan Cervantes (Assistant Coach); Edison Gonzalez (Assistant Coach); Hunter Stewart (Assistant Coach)",
     "assistantCoachEmail": "blanoye@pacific.edu",
     "coachVerified": true,
     "strengthLevel": 1,
@@ -3001,7 +3061,7 @@ const INITIAL_COLLEGES = [
     "rosterStats": "公式ロスター全29名 / 留学生7名 / MF 12名 (Sr・Gr 2名)",
     "questionnaireUrl": "https://www.google.com/search?q=Saint+Louis+University+(SLU)+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=Saint+Louis+University+(SLU)+Soccer+ID+Camp",
-    "assistantCoach": "Kevin Stoll",
+    "assistantCoach": "Kevin Stoll; Jack Roberts (Assistant Coach); Carlos Tofern (Assistant Coach (Goalkeepers))",
     "assistantCoachEmail": "kevin.stoll@slu.edu",
     "coachVerified": true,
     "strengthLevel": 4,
@@ -3043,7 +3103,10 @@ const INITIAL_COLLEGES = [
     "strengthLevel": 4,
     "strengthNote": "平均56位 (2026年 79位 / 2025年 82位 / 2024年 6位)",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "siteUrl": "https://daytonflyers.com/sports/mens-soccer",
+    "assistantCoach": "Alex Ranalli (Associate Head Coach); Dillon Nino (Assistant Coach); Freddy Rogers (Graduate Assistant)",
+    "assistantCoachEmail": "aranalli1@udayton.edu,ninod1@udayton.edu,rogersf1@udayton.edu"
   },
   {
     "id": "vcu-mens",
@@ -3075,11 +3138,12 @@ const INITIAL_COLLEGES = [
     "rosterStats": "公式ロスター全26名 / 留学生11名 / MF 10名 (Sr・Gr 4名)",
     "questionnaireUrl": "https://www.google.com/search?q=VCU+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=VCU+Soccer+ID+Camp",
-    "assistantCoach": "Lucas Paulini",
-    "assistantCoachEmail": "paulinil@vcu.edu",
+    "assistantCoach": "Lucas Paulini; Carlos Pedraza (Assistant Coach); Matthew Poma (Volunteer Assistant Coach (Goalkeepers))",
+    "assistantCoachEmail": "paulinil@vcu.edu,pedrazarodc@vcu.edu",
     "coachVerified": true,
     "strengthLevel": 3,
-    "strengthNote": "平均79位 (2026年 125位 / 2025年 44位 / 2024年 67位)"
+    "strengthNote": "平均79位 (2026年 125位 / 2025年 44位 / 2024年 67位)",
+    "siteUrl": "https://vcuathletics.com/sports/mens-soccer"
   },
   {
     "id": "fordhamuniversity-mens",
@@ -3111,13 +3175,14 @@ const INITIAL_COLLEGES = [
     "rosterStats": "公式ロスター全31名 / 留学生8名 / MF 12名 (Sr・Gr 2名) / 出身地不明1名",
     "questionnaireUrl": "https://www.google.com/search?q=Fordham+University+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=Fordham+University+Soccer+ID+Camp",
-    "assistantCoach": "Philip Bannister",
-    "assistantCoachEmail": "pbannister@fordham.edu",
+    "assistantCoach": "Philip Bannister; Milan Davidovic (Assistant Coach); Kavin Siwik (Assistant Coach, Goalkeepers)",
+    "assistantCoachEmail": "pbannister@fordham.edu,mdavidovic@fordham.edu,ksiwik@fordham.edu",
     "coachVerified": true,
     "strengthLevel": 3,
     "strengthNote": "平均72位 (2026年 101位 / 2025年 87位 / 2024年 29位)",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "siteUrl": "https://fordhamsports.com/sports/mens-soccer"
   },
   {
     "id": "umassamherst-mens",
@@ -3151,7 +3216,8 @@ const INITIAL_COLLEGES = [
     "campUrl": "https://www.google.com/search?q=UMass+Amherst+Soccer+ID+Camp",
     "coachVerified": true,
     "strengthLevel": 4,
-    "strengthNote": "平均62位 (2026年 84位 / 2025年 80位 / 2024年 23位)"
+    "strengthNote": "平均62位 (2026年 84位 / 2025年 80位 / 2024年 23位)",
+    "siteUrl": "https://umassathletics.com/sports/mens-soccer"
   },
   {
     "id": "davidsoncollege-mens",
@@ -3224,7 +3290,9 @@ const INITIAL_COLLEGES = [
     "strengthNote": "平均84位 (2026年 76位 / 2025年 122位 / 2024年 53位)",
     "siteUrl": "https://goduquesne.com/sports/mens-soccer",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "assistantCoach": "Alex Suprise (Assistant Coach); Rodrigo Albayeros (Assistant Coach); Eric Cotton (Assistant Coach (Goalkeepers))",
+    "assistantCoachEmail": "suprisea@duq.edu,albayerosj@duq.edu,cottone1@duq.edu"
   },
   {
     "id": "georgemasonuniversit-mens",
@@ -3292,12 +3360,13 @@ const INITIAL_COLLEGES = [
     "questionnaireUrl": "https://www.google.com/search?q=George+Washington+(GW)+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=George+Washington+(GW)+Soccer+ID+Camp",
     "coachVerified": true,
-    "assistantCoach": "Nick Conklu",
-    "assistantCoachEmail": "nicholas.conklu@gwu.edu",
+    "assistantCoach": "Nick Conklu; Richard Ainscough (Assistant Coach)",
+    "assistantCoachEmail": "nicholas.conklu@gwu.edu,r.ainscough@email.gwu.edu",
     "strengthLevel": 1,
     "strengthNote": "平均185位 (2026年 166位 / 2025年 205位 / 2024年 183位)",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "siteUrl": "https://gwsports.com/sports/mens-soccer"
   },
   {
     "id": "lasalleuniversity-mens",
@@ -3330,8 +3399,8 @@ const INITIAL_COLLEGES = [
     "questionnaireUrl": "https://www.google.com/search?q=La+Salle+University+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=La+Salle+University+Soccer+ID+Camp",
     "coachVerified": true,
-    "assistantCoach": "Ahmed Elgayar",
-    "assistantCoachEmail": "elgayar@lasalle.edu",
+    "assistantCoach": "Ahmed Elgayar; Shawn McCourt (Assistant Coach); Louis Beddouri (Assistant Coach)",
+    "assistantCoachEmail": "elgayar@lasalle.edu,beddouril1@lasalle.edu",
     "strengthLevel": 2,
     "strengthNote": "平均134位 (2026年 100位 / 2025年 164位 / 2024年 139位)",
     "siteUrl": "https://goexplorers.com/sports/mens-soccer",
@@ -3369,7 +3438,8 @@ const INITIAL_COLLEGES = [
     "questionnaireUrl": "https://www.google.com/search?q=Rhode+Island+(URI)+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=Rhode+Island+(URI)+Soccer+ID+Camp",
     "strengthLevel": 2,
-    "strengthNote": "平均124位 (2026年 111位 / 2025年 135位 / 2024年 127位)"
+    "strengthNote": "平均124位 (2026年 111位 / 2025年 135位 / 2024年 127位)",
+    "siteUrl": "https://gorhody.com/sports/mens-soccer"
   },
   {
     "id": "saintjosephsuniversi-mens",
@@ -3406,7 +3476,8 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://sjuhawks.com/sports/mens-soccer",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "coachVerified": true
+    "coachVerified": true,
+    "assistantCoach": "Tim Lazorko (Assistant Coach); Mike D'Angelo (Assistant Coach)"
   },
   {
     "id": "stbonaventureunivers-mens",
@@ -3443,7 +3514,9 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://gobonnies.com/sports/mens-soccer",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "coachVerified": true
+    "coachVerified": true,
+    "assistantCoach": "Dominic Galietta (Assistant Coach); Maddux Francis (Assistant Coach)",
+    "assistantCoachEmail": "dgalietta@sbu.edu,mfrancis@sbu.edu"
   },
   {
     "id": "hofstrauniversity-mens",
@@ -3480,7 +3553,9 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://gohofstra.com/sports/mens-soccer",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "coachVerified": true
+    "coachVerified": true,
+    "assistantCoach": "Shaun Foster (Associate Head Coach); Tom Bowen (Assistant Coach); Dennis Mejia (Volunteer Assistant Coach Trainee)",
+    "assistantCoachEmail": "shaun.d.foster@hofstra.edu,thomas.bowen@hofstra.edu,dennis.e.mejia@hofstra.edu"
   },
   {
     "id": "uncwilmingtonuncw-mens",
@@ -3550,7 +3625,9 @@ const INITIAL_COLLEGES = [
     "strengthNote": "平均58位 (2026年 61位 / 2025年 64位 / 2024年 50位)",
     "siteUrl": "https://elonphoenix.com/sports/mens-soccer",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "assistantCoach": "Jay O'Donnell (Associate Head Coach); Calum Erlenborn (Assistant Men's Soccer Coach); Roman Stanula (Assistant Goalkeepers Coach)",
+    "assistantCoachEmail": "jodonnell14@elon.edu,cerlenborn@elon.edu"
   },
   {
     "id": "drexeluniversity-mens",
@@ -3583,12 +3660,13 @@ const INITIAL_COLLEGES = [
     "questionnaireUrl": "https://www.google.com/search?q=Drexel+University+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=Drexel+University+Soccer+ID+Camp",
     "coachVerified": true,
-    "assistantCoach": "Ptah Myers",
-    "assistantCoachEmail": "pm958@drexel.edu",
+    "assistantCoach": "Ptah Myers; Lukas Fernandes (Assistant Men's Soccer Coach); Matthew Dabrowski (Assistant Men's Soccer Coach)",
+    "assistantCoachEmail": "pm958@drexel.edu,lgf27@drexel.edu,md3732@drexel.edu",
     "strengthLevel": 3,
     "strengthNote": "平均102位 (2026年 104位 / 2025年 119位 / 2024年 84位)",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "siteUrl": "https://drexeldragons.com/sports/mens-soccer"
   },
   {
     "id": "campbelluniversity-mens",
@@ -3660,7 +3738,8 @@ const INITIAL_COLLEGES = [
     "strengthLevel": 3,
     "strengthNote": "平均79位 (2026年 90位 / 2025年 43位 / 2024年 105位)",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "siteUrl": "https://bluehens.com/sports/mens-soccer"
   },
   {
     "id": "william&mary-mens",
@@ -3693,7 +3772,10 @@ const INITIAL_COLLEGES = [
     "questionnaireUrl": "https://www.google.com/search?q=William+&+Mary+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=William+&+Mary+Soccer+ID+Camp",
     "strengthLevel": 2,
-    "strengthNote": "平均121位 (2026年 99位 / 2025年 171位 / 2024年 93位)"
+    "strengthNote": "平均121位 (2026年 99位 / 2025年 171位 / 2024年 93位)",
+    "siteUrl": "https://tribeathletics.com/sports/mens-soccer",
+    "assistantCoach": "Kyle Symczak (Assistant Coach); Tyler Doll (Assistant Coach); Jeff Dominguez (Assistant Coach)",
+    "assistantCoachEmail": "ksymczak@wm.edu,tjdoll@wm.edu"
   },
   {
     "id": "collegeofcharleston-mens",
@@ -3763,7 +3845,8 @@ const INITIAL_COLLEGES = [
     "strengthNote": "平均111位 (2026年 164位 / 2025年 125位 / 2024年 43位)",
     "siteUrl": "https://monmouthhawks.com/sports/mens-soccer",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "assistantCoach": "Hugh MacDonald (Associate Head Coach); Otto Moosbrugger (Student Assistant Goalkeeper Coach)"
   },
   {
     "id": "stonybrookuniversity-mens",
@@ -3796,7 +3879,10 @@ const INITIAL_COLLEGES = [
     "questionnaireUrl": "https://www.google.com/search?q=Stony+Brook+University+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=Stony+Brook+University+Soccer+ID+Camp",
     "strengthLevel": 3,
-    "strengthNote": "平均95位 (2026年 57位 / 2025年 61位 / 2024年 166位)"
+    "strengthNote": "平均95位 (2026年 57位 / 2025年 61位 / 2024年 166位)",
+    "siteUrl": "https://stonybrookathletics.com/sports/mens-soccer",
+    "assistantCoach": "Carlos Delcid (Assistant Coach); Gabriel Fernandes (Assistant Coach); Jon Zapata (Goalie Consultant)",
+    "assistantCoachEmail": "carlos.delcid@stonybrook.edu,gabriel.fernandes@stonybrook.edu"
   },
   {
     "id": "northeasternuniversi-mens",
@@ -3866,7 +3952,10 @@ const INITIAL_COLLEGES = [
     "questionnaireUrl": "https://www.google.com/search?q=New+Hampshire+(UNH)+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=New+Hampshire+(UNH)+Soccer+ID+Camp",
     "strengthLevel": 3,
-    "strengthNote": "平均78位 (2026年 80位 / 2025年 112位 / 2024年 42位)"
+    "strengthNote": "平均78位 (2026年 80位 / 2025年 112位 / 2024年 42位)",
+    "siteUrl": "https://unhwildcats.com/sports/mens-soccer",
+    "assistantCoach": "Ian de Oliveira (Assistant Coach); Alan Kehoe (Assistant Coach); David Williams (Goalkeeper Coach)",
+    "assistantCoachEmail": "ian.deoliveira@unh.edu,Alan.Kehoe@unh.edu"
   },
   {
     "id": "vermontuvm-mens",
@@ -3899,7 +3988,10 @@ const INITIAL_COLLEGES = [
     "questionnaireUrl": "https://www.google.com/search?q=Vermont+(UVM)+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=Vermont+(UVM)+Soccer+ID+Camp",
     "strengthLevel": 5,
-    "strengthNote": "平均16位 (2026年 25位 / 2025年 4位 / 2024年 19位)"
+    "strengthNote": "平均16位 (2026年 25位 / 2025年 4位 / 2024年 19位)",
+    "siteUrl": "https://uvmathletics.com/sports/mens-soccer",
+    "assistantCoach": "Travis Brent (Associate Head Coach); Rory Twomey (Assistant Coach); Edgar Vargas (Assistant Coach); Randy Coble (Assistant Coach)",
+    "assistantCoachEmail": "mens.soccer@uvm.edu,Edgar.Vargas@uvm.edu"
   },
   {
     "id": "umbc-mens",
@@ -3932,7 +4024,10 @@ const INITIAL_COLLEGES = [
     "questionnaireUrl": "https://www.google.com/search?q=UMBC+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=UMBC+Soccer+ID+Camp",
     "strengthLevel": 2,
-    "strengthNote": "平均137位 (2026年 172位 / 2025年 156位 / 2024年 82位)"
+    "strengthNote": "平均137位 (2026年 172位 / 2025年 156位 / 2024年 82位)",
+    "siteUrl": "https://umbcretrievers.com/sports/mens-soccer",
+    "assistantCoach": "Pete Caringi III (Assistant Coach); Bill Kerr (Assistant Coach); Quantrell Jones (Assistant Coach)",
+    "assistantCoachEmail": "Msoccer@umbc.edu"
   },
   {
     "id": "bryantuniversity-mens",
@@ -3967,7 +4062,10 @@ const INITIAL_COLLEGES = [
     "strengthLevel": 4,
     "strengthNote": "平均32位 (2026年 23位 / 2025年 6位 / 2024年 68位)",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "siteUrl": "https://bryantbulldogs.com/sports/mens-soccer",
+    "assistantCoach": "Brendan Pacheco (Associate Head Coach); Josep Silvestre (Assistant Coach); Justin DeSousa (Assistant Coach)",
+    "assistantCoachEmail": "bpacheco5@bryant.edu,jpitarch@bryant.edu,jdesousa2@bryant.edu"
   },
   {
     "id": "njit-mens",
@@ -4000,7 +4098,10 @@ const INITIAL_COLLEGES = [
     "questionnaireUrl": "https://www.google.com/search?q=NJIT+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=NJIT+Soccer+ID+Camp",
     "strengthLevel": 2,
-    "strengthNote": "平均120位 (2026年 59位 / 2025年 176位 / 2024年 126位)"
+    "strengthNote": "平均120位 (2026年 59位 / 2025年 176位 / 2024年 126位)",
+    "siteUrl": "https://njithighlanders.com/sports/mens-soccer",
+    "assistantCoach": "John Velasco (Assistant Coach); Sean Furtek (Assistant Coach)",
+    "assistantCoachEmail": "john.velasco@njit.edu,smf48@njit.edu"
   },
   {
     "id": "binghamtonuniversity-mens",
@@ -4033,8 +4134,8 @@ const INITIAL_COLLEGES = [
     "questionnaireUrl": "https://www.google.com/search?q=Binghamton+University+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=Binghamton+University+Soccer+ID+Camp",
     "coachVerified": true,
-    "assistantCoach": "Habi Darling",
-    "assistantCoachEmail": "hdarling@binghamton.edu",
+    "assistantCoach": "Habi Darling; Jacob Cotton (Assistant Men's Soccer Coach); Harrison Williams (Assistant Men's Soccer Coach)",
+    "assistantCoachEmail": "hdarling@binghamton.edu,Jcotton5@binghamton.edu",
     "strengthLevel": 2,
     "strengthNote": "平均148位 (2026年 177位 / 2025年 180位 / 2024年 88位)",
     "siteUrl": "https://binghamtonbearcats.com/sports/mens-soccer"
@@ -4070,10 +4171,11 @@ const INITIAL_COLLEGES = [
     "questionnaireUrl": "https://www.google.com/search?q=UAlbany+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=UAlbany+Soccer+ID+Camp",
     "coachVerified": true,
-    "assistantCoach": "Elias Ehlin",
+    "assistantCoach": "Elias Ehlin; Lucas Watt (Assistant Coach)",
     "assistantCoachEmail": "eehlin@albany.edu",
     "strengthLevel": 3,
-    "strengthNote": "平均94位 (2026年 41位 / 2025年 100位 / 2024年 142位)"
+    "strengthNote": "平均94位 (2026年 41位 / 2025年 100位 / 2024年 142位)",
+    "siteUrl": "https://ualbanysports.com/sports/mens-soccer"
   },
   {
     "id": "umasslowell-mens",
@@ -4146,7 +4248,8 @@ const INITIAL_COLLEGES = [
     "assistantCoachEmail": "shane.e.lyons@wmich.edu",
     "coachVerified": true,
     "strengthLevel": 3,
-    "strengthNote": "平均80位 (2026年 141位 / 2025年 68位 / 2024年 30位)"
+    "strengthNote": "平均80位 (2026年 141位 / 2025年 68位 / 2024年 30位)",
+    "siteUrl": "https://wmubroncos.com/sports/mens-soccer"
   },
   {
     "id": "missouristate-mens",
@@ -4178,8 +4281,8 @@ const INITIAL_COLLEGES = [
     "rosterStats": "公式ロスター全26名 / 留学生25名 / MF 13名 (Sr・Gr 7名)",
     "questionnaireUrl": "https://www.google.com/search?q=Missouri+State+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=Missouri+State+Soccer+ID+Camp",
-    "assistantCoach": "Andrea Cattaneo",
-    "assistantCoachEmail": "ac8954s@missouristate.edu",
+    "assistantCoach": "Andrea Cattaneo; Tyler Hoffman (Assistant Coach); Harry Townsend (Assistant Coach)",
+    "assistantCoachEmail": "ac8954s@missouristate.edu,tdh34e@MissouriState.edu,hrt794s@missouristate.edu",
     "coachVerified": true,
     "strengthLevel": 4,
     "strengthNote": "平均41位 (2026年 27位 / 2025年 83位 / 2024年 13位)",
@@ -4219,7 +4322,8 @@ const INITIAL_COLLEGES = [
     "assistantCoach": "Aleksey Korol",
     "assistantCoachEmail": "korol@uic.edu",
     "strengthLevel": 2,
-    "strengthNote": "平均115位 (2026年 157位 / 2025年 88位 / 2024年 99位)"
+    "strengthNote": "平均115位 (2026年 157位 / 2025年 88位 / 2024年 99位)",
+    "siteUrl": "https://uicflames.com/sports/mens-soccer"
   },
   {
     "id": "bowlinggreenbgsu-mens",
@@ -4252,7 +4356,8 @@ const INITIAL_COLLEGES = [
     "questionnaireUrl": "https://www.google.com/search?q=Bowling+Green+(BGSU)+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=Bowling+Green+(BGSU)+Soccer+ID+Camp",
     "strengthLevel": 3,
-    "strengthNote": "平均102位 (2026年 112位 / 2025年 137位 / 2024年 58位)"
+    "strengthNote": "平均102位 (2026年 112位 / 2025年 137位 / 2024年 58位)",
+    "siteUrl": "https://bgsufalcons.com/sports/mens-soccer"
   },
   {
     "id": "drakeuniversity-mens",
@@ -4365,7 +4470,8 @@ const INITIAL_COLLEGES = [
     "strengthLevel": 2,
     "strengthNote": "平均141位 (2026年 163位 / 2025年 93位 / 2024年 167位)",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "siteUrl": "https://belmontbruins.com/sports/mens-soccer"
   },
   {
     "id": "bradleyuniversity-mens",
@@ -4435,7 +4541,8 @@ const INITIAL_COLLEGES = [
     "questionnaireUrl": "https://www.google.com/search?q=Northern+Illinois+(NIU)+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=Northern+Illinois+(NIU)+Soccer+ID+Camp",
     "strengthLevel": 2,
-    "strengthNote": "平均130位 (2026年 126位 / 2025年 85位 / 2024年 179位)"
+    "strengthNote": "平均130位 (2026年 126位 / 2025年 85位 / 2024年 179位)",
+    "siteUrl": "https://niuhuskies.com/sports/mens-soccer"
   },
   {
     "id": "seattleuniversity-mens",
@@ -4471,7 +4578,9 @@ const INITIAL_COLLEGES = [
     "strengthNote": "平均99位 (2026年 144位 / 2025年 102位 / 2024年 52位)",
     "siteUrl": "https://goseattleu.com/sports/mens-soccer",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "assistantCoach": "Jason Farrell (Assistant Coach); Brooks Hopp (Assistant Coach); Jason McGlothern (Assistant Coach)",
+    "assistantCoachEmail": "jfarrell2@seattleu.edu,bhopp@seattleu.edu"
   },
   {
     "id": "grandcanyongcu-mens",
@@ -4505,7 +4614,8 @@ const INITIAL_COLLEGES = [
     "questionnaireUrl": "https://www.google.com/search?q=Grand+Canyon+(GCU)+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=Grand+Canyon+(GCU)+Soccer+ID+Camp",
     "strengthLevel": 3,
-    "strengthNote": "平均89位 (2026年 82位 / 2025年 33位 / 2024年 151位)"
+    "strengthNote": "平均89位 (2026年 82位 / 2025年 33位 / 2024年 151位)",
+    "siteUrl": "https://gculopes.com/sports/mens-soccer"
   },
   {
     "id": "californiabaptistcbu-mens",
@@ -4537,8 +4647,8 @@ const INITIAL_COLLEGES = [
     "rosterStats": "公式ロスター全29名 / 留学生17名 / MF 9名 (Sr・Gr 2名) / 出身地不明1名",
     "questionnaireUrl": "https://cbulancers.com/sports/mens-soccer/recruits",
     "campUrl": "https://cbulancersoccercamps.com/",
-    "assistantCoach": "Josh Greaves",
-    "assistantCoachEmail": "jgreaves@calbaptist.edu",
+    "assistantCoach": "Josh Greaves; Stephen Marshall (Associate Head Men's Soccer Coach); Aidan Apodaca (Assistant Men's Soccer Coach); John Samano (Goalkeeper Coach)",
+    "assistantCoachEmail": "jgreaves@calbaptist.edu,stmarshall@calbaptist.edu,aapodaca@calbaptist.edu",
     "coachVerified": true,
     "strengthLevel": 3,
     "strengthNote": "平均76位 (2026年 46位 / 2025年 54位 / 2024年 129位)",
@@ -4614,7 +4724,10 @@ const INITIAL_COLLEGES = [
     "questionnaireUrl": "https://www.google.com/search?q=UNLV+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=UNLV+Soccer+ID+Camp",
     "strengthLevel": 2,
-    "strengthNote": "平均116位 (2026年 97位 / 2025年 132位 / 2024年 120位)"
+    "strengthNote": "平均116位 (2026年 97位 / 2025年 132位 / 2024年 120位)",
+    "siteUrl": "https://unlvrebels.com/sports/mens-soccer",
+    "assistantCoach": "David Casper (Associate Head Coach); Jesse Ortiz (Assistant Coach); Marc Ybarra (Assistant Coach)",
+    "assistantCoachEmail": "david.casper@unlv.edu,jesus.ortiz@unlv.edu,marc.ybarra@unlv.edu"
   },
   {
     "id": "airforceacademy-mens",
@@ -4647,7 +4760,8 @@ const INITIAL_COLLEGES = [
     "questionnaireUrl": "https://www.google.com/search?q=Air+Force+Academy+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=Air+Force+Academy+Soccer+ID+Camp",
     "strengthLevel": 1,
-    "strengthNote": "平均202位 (2026年 195位 / 2025年 206位 / 2024年 205位)"
+    "strengthNote": "平均202位 (2026年 195位 / 2025年 206位 / 2024年 205位)",
+    "siteUrl": "https://goairforcefalcons.com/sports/mens-soccer"
   },
   {
     "id": "utahvalleyuvu-mens",
@@ -4683,7 +4797,8 @@ const INITIAL_COLLEGES = [
     "assistantCoach": "Brett Jacobs",
     "assistantCoachEmail": "brett.jacobs@uvu.edu",
     "strengthLevel": 3,
-    "strengthNote": "平均78位 (2026年 38位 / 2025年 84位 / 2024年 113位)"
+    "strengthNote": "平均78位 (2026年 38位 / 2025年 84位 / 2024年 113位)",
+    "siteUrl": "https://gouvu.com/sports/mens-soccer"
   },
   {
     "id": "utrgv-mens",
@@ -4755,7 +4870,8 @@ const INITIAL_COLLEGES = [
     "strengthLevel": 1,
     "strengthNote": "平均172位 (2026年 174位 / 2025年 173位 / 2024年 168位)",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "siteUrl": "https://uiwcardinals.com/sports/mens-soccer"
   },
   {
     "id": "houstonchristian-mens",
@@ -4790,7 +4906,8 @@ const INITIAL_COLLEGES = [
     "strengthLevel": 2,
     "strengthNote": "平均143位 (2026年 169位 / 2025年 109位 / 2024年 150位)",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "siteUrl": "https://hcuhuskies.com/sports/mens-soccer"
   },
   {
     "id": "universityofdenver-mens",
@@ -4826,7 +4943,10 @@ const INITIAL_COLLEGES = [
     "strengthLevel": 4,
     "strengthNote": "平均36位 (2026年 86位 / 2025年 20位 / 2024年 2位)",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "siteUrl": "https://denverpioneers.com/sports/mens-soccer",
+    "assistantCoach": "Brad Franks (Associate Head Coach); Jose Arenas (Assistant Coach); Jacob Lissek (Goalkeeper Coach)",
+    "assistantCoachEmail": "brad.franks@du.edu,jose.arenas@du.edu,Jacob.Lissek@du.edu"
   },
   {
     "id": "oralrobertsoru-mens",
@@ -4861,7 +4981,8 @@ const INITIAL_COLLEGES = [
     "strengthLevel": 2,
     "strengthNote": "平均117位 (2026年 158位 / 2025年 133位 / 2024年 59位)",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "siteUrl": "https://oruathletics.com/sports/mens-soccer"
   },
   {
     "id": "omahanebraskaomaha-mens",
@@ -4894,7 +5015,8 @@ const INITIAL_COLLEGES = [
     "questionnaireUrl": "https://www.google.com/search?q=Omaha+(Nebraska+Omaha)+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=Omaha+(Nebraska+Omaha)+Soccer+ID+Camp",
     "strengthLevel": 3,
-    "strengthNote": "平均94位 (2026年 63位 / 2025年 140位 / 2024年 79位)"
+    "strengthNote": "平均94位 (2026年 63位 / 2025年 140位 / 2024年 79位)",
+    "siteUrl": "https://omahamavs.com/sports/mens-soccer"
   },
   {
     "id": "kansascityumkc-mens",
@@ -4927,7 +5049,8 @@ const INITIAL_COLLEGES = [
     "questionnaireUrl": "https://www.google.com/search?q=Kansas+City+(UMKC)+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=Kansas+City+(UMKC)+Soccer+ID+Camp",
     "strengthLevel": 5,
-    "strengthNote": "平均20位 (2026年 13位 / 2025年 23位 / 2024年 24位)"
+    "strengthNote": "平均20位 (2026年 13位 / 2025年 23位 / 2024年 24位)",
+    "siteUrl": "https://kcroos.com/sports/mens-soccer"
   },
   {
     "id": "stthomasminnesota-mens",
@@ -4962,7 +5085,8 @@ const INITIAL_COLLEGES = [
     "strengthLevel": 2,
     "strengthNote": "平均144位 (2026年 167位 / 2025年 121位 / 2024年 144位)",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "siteUrl": "https://tommiesports.com/sports/msoc"
   },
   {
     "id": "westernillinoiswiu-mens",
@@ -4997,7 +5121,8 @@ const INITIAL_COLLEGES = [
     "strengthLevel": 1,
     "strengthNote": "平均199位 (2026年 207位 / 2025年 189位 / 2024年 200位)",
     "coachVerified": true,
-    "assistantCoach": "Josh Reddy (Graduate Assistant)"
+    "assistantCoach": "Josh Reddy (Graduate Assistant)",
+    "siteUrl": "https://goleathernecks.com/sports/mens-soccer"
   },
   {
     "id": "bostonuniversitybu-mens",
@@ -5032,7 +5157,8 @@ const INITIAL_COLLEGES = [
     "strengthLevel": 2,
     "strengthNote": "平均114位 (2026年 102位 / 2025年 67位 / 2024年 172位)",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "siteUrl": "https://goterriers.com/sports/mens-soccer"
   },
   {
     "id": "loyolauniversitymary-mens",
@@ -5068,7 +5194,9 @@ const INITIAL_COLLEGES = [
     "strengthNote": "平均165位 (2026年 183位 / 2025年 157位 / 2024年 154位)",
     "siteUrl": "https://loyolagreyhounds.com/sports/mens-soccer",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "assistantCoach": "Jamie Darvill (Assistant Coach); Jesse Haislip (Assistant Coach)",
+    "assistantCoachEmail": "jndarvill@loyola.edu,jhaislip@loyola.edu"
   },
   {
     "id": "colgateuniversity-mens",
@@ -5106,7 +5234,8 @@ const INITIAL_COLLEGES = [
     "strengthLevel": 2,
     "strengthNote": "平均138位 (2026年 161位 / 2025年 134位 / 2024年 119位)",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "siteUrl": "https://colgateathletics.com/sports/mens-soccer"
   },
   {
     "id": "americanuniversity-mens",
@@ -5139,12 +5268,13 @@ const INITIAL_COLLEGES = [
     "questionnaireUrl": "https://www.google.com/search?q=American+University+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=American+University+Soccer+ID+Camp",
     "coachVerified": true,
-    "assistantCoach": "Patrick Mehlert",
-    "assistantCoachEmail": "mehlertp@american.edu",
+    "assistantCoach": "Patrick Mehlert; Zach Weidman (Assistant Coach); Jerry Zouantcha (Assistant Coach)",
+    "assistantCoachEmail": "mehlertp@american.edu,weidman@american.edu,jerryz@american.edu",
     "strengthLevel": 3,
     "strengthNote": "平均103位 (2026年 120位 / 2025年 69位 / 2024年 121位)",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "siteUrl": "https://aueagles.com/sports/mens-soccer"
   },
   {
     "id": "lafayettecollege-mens",
@@ -5180,7 +5310,9 @@ const INITIAL_COLLEGES = [
     "strengthNote": "平均151位 (2026年 192位 / 2025年 107位 / 2024年 153位)",
     "siteUrl": "https://goleopards.com/sports/mens-soccer",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "assistantCoach": "Gabriel Robinson (Associate Head Coach); Josh Bordwick (Assistant Coach); Ismar Tandir (Assistant Coach)",
+    "assistantCoachEmail": "robingab@lafayette.edu,bordwicj@lafayette.edu,tandiri@lafayette.edu"
   },
   {
     "id": "lehighuniversity-mens",
@@ -5213,8 +5345,8 @@ const INITIAL_COLLEGES = [
     "questionnaireUrl": "https://www.google.com/search?q=Lehigh+University+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=Lehigh+University+Soccer+ID+Camp",
     "coachVerified": true,
-    "assistantCoach": "Ryan Hess",
-    "assistantCoachEmail": "reh311@lehigh.edu",
+    "assistantCoach": "Ryan Hess; Brendan McIntyre (Assistant Coach); Chase Tackett (Assistant Coach)",
+    "assistantCoachEmail": "reh311@lehigh.edu,cht526@lehigh.edu",
     "strengthLevel": 2,
     "strengthNote": "平均125位 (2026年 136位 / 2025年 62位 / 2024年 176位)",
     "siteUrl": "https://lehighsports.com/sports/mens-soccer",
@@ -5291,7 +5423,9 @@ const INITIAL_COLLEGES = [
     "strengthNote": "平均93位 (2026年 108位 / 2025年 60位 / 2024年 112位)",
     "siteUrl": "https://bucknellbison.com/sports/mens-soccer",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "assistantCoach": "Mark Tun (Assistant Coach); Justin Carey (Assistant Coach)",
+    "assistantCoachEmail": "mt041@bucknell.edu,jc112@bucknell.edu"
   },
   {
     "id": "armywestpoint-mens",
@@ -5324,7 +5458,8 @@ const INITIAL_COLLEGES = [
     "questionnaireUrl": "https://www.google.com/search?q=Army+West+Point+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=Army+West+Point+Soccer+ID+Camp",
     "strengthLevel": 1,
-    "strengthNote": "平均168位 (2026年 197位 / 2025年 110位 / 2024年 196位)"
+    "strengthNote": "平均168位 (2026年 197位 / 2025年 110位 / 2024年 196位)",
+    "siteUrl": "https://goarmywestpoint.com/sports/mens-soccer"
   },
   {
     "id": "navyusnavalacademy-mens",
@@ -5336,8 +5471,8 @@ const INITIAL_COLLEGES = [
     "conference": "Patriot League",
     "gender": "Men",
     "mascot": "Midshipmen",
-    "headCoach": "Tim O'Donohue",
-    "coachEmail": "navysoccer@usna.edu",
+    "headCoach": "John Hackworth",
+    "coachEmail": "jhackwor@usna.edu",
     "targetGPA": 3.2,
     "minTOEFL": 75,
     "annualTuitionUSD": 0,
@@ -5357,7 +5492,10 @@ const INITIAL_COLLEGES = [
     "questionnaireUrl": "https://www.google.com/search?q=Navy+(US+Naval+Academy)+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=Navy+(US+Naval+Academy)+Soccer+ID+Camp",
     "strengthLevel": 1,
-    "strengthNote": "平均203位 (2026年 204位 / 2025年 207位 / 2024年 197位)"
+    "strengthNote": "平均203位 (2026年 204位 / 2025年 207位 / 2024年 197位)",
+    "siteUrl": "https://navysports.com/sports/mens-soccer",
+    "assistantCoach": "William Chiles (Assistant Coach); Brooks Wilson (Assistant Coach)",
+    "assistantCoachEmail": "chiles@usna.edu,bcwilson@usna.edu"
   },
   {
     "id": "oaklanduniversity-mens",
@@ -5535,7 +5673,8 @@ const INITIAL_COLLEGES = [
     "questionnaireUrl": "https://www.google.com/search?q=UW-Green+Bay+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=UW-Green+Bay+Soccer+ID+Camp",
     "strengthLevel": 2,
-    "strengthNote": "平均141位 (2026年 173位 / 2025年 136位 / 2024年 114位)"
+    "strengthNote": "平均141位 (2026年 173位 / 2025年 136位 / 2024年 114位)",
+    "siteUrl": "https://greenbayphoenix.com/sports/mens-soccer"
   },
   {
     "id": "uw-milwaukee-mens",
@@ -5568,7 +5707,8 @@ const INITIAL_COLLEGES = [
     "questionnaireUrl": "https://www.google.com/search?q=UW-Milwaukee+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=UW-Milwaukee+Soccer+ID+Camp",
     "strengthLevel": 1,
-    "strengthNote": "平均152位 (2026年 155位 / 2025年 186位 / 2024年 115位)"
+    "strengthNote": "平均152位 (2026年 155位 / 2025年 186位 / 2024年 115位)",
+    "siteUrl": "https://mkepanthers.com/sports/mens-soccer"
   },
   {
     "id": "northernkentuckynku-mens",
@@ -5601,7 +5741,8 @@ const INITIAL_COLLEGES = [
     "questionnaireUrl": "https://www.google.com/search?q=Northern+Kentucky+(NKU)+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=Northern+Kentucky+(NKU)+Soccer+ID+Camp",
     "strengthLevel": 1,
-    "strengthNote": "平均188位 (2026年 203位 / 2025年 187位 / 2024年 173位)"
+    "strengthNote": "平均188位 (2026年 203位 / 2025年 187位 / 2024年 173位)",
+    "siteUrl": "https://nkunorse.com/sports/mens-soccer"
   },
   {
     "id": "purduefortwaynepfw-mens",
@@ -5671,7 +5812,9 @@ const INITIAL_COLLEGES = [
     "strengthNote": "平均132位 (2026年 147位 / 2025年 154位 / 2024年 96位)",
     "siteUrl": "https://rmucolonials.com/sports/mens-soccer",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "assistantCoach": "Abraham Lopez-Mendoza (Associate Head Coach); Michael Francus (Goalkeeper Coach)",
+    "assistantCoachEmail": "lopezmendoza@rmu.edu,francus@rmu.edu"
   },
   {
     "id": "uncgreensborouncg-mens",
@@ -5704,7 +5847,10 @@ const INITIAL_COLLEGES = [
     "questionnaireUrl": "https://www.google.com/search?q=UNC+Greensboro+(UNCG)+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=UNC+Greensboro+(UNCG)+Soccer+ID+Camp",
     "strengthLevel": 4,
-    "strengthNote": "平均50位 (2026年 87位 / 2025年 27位 / 2024年 35位)"
+    "strengthNote": "平均50位 (2026年 87位 / 2025年 27位 / 2024年 35位)",
+    "siteUrl": "https://uncgspartans.com/sports/mens-soccer",
+    "assistantCoach": "Jason O'Keefe (Associate Head Coach); Peter Merritt (Assistant Coach); Manbi Nyepon (Assistant Coach/Goalkeeper Coach)",
+    "assistantCoachEmail": "msoccer@uncg.edu"
   },
   {
     "id": "furmanuniversity-mens",
@@ -5741,7 +5887,8 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://furmanpaladins.com/sports/mens-soccer",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "coachVerified": true
+    "coachVerified": true,
+    "assistantCoach": "Bret Boulware (Associate Head Coach/Goalkeepers); Camilo Rodriguez (Associate Head Coach); Charlie Arndt (Volunteer Assistant Coach); Dawson Martin (Volunteer Assistant Coach/Director of Operations)"
   },
   {
     "id": "merceruniversity-mens",
@@ -5776,7 +5923,8 @@ const INITIAL_COLLEGES = [
     "strengthLevel": 1,
     "strengthNote": "平均159位 (2026年 200位 / 2025年 169位 / 2024年 109位)",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "siteUrl": "https://mercerbears.com/sports/mens-soccer"
   },
   {
     "id": "easttennesseestateet-mens",
@@ -5844,8 +5992,8 @@ const INITIAL_COLLEGES = [
     "questionnaireUrl": "https://www.google.com/search?q=Wofford+College+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=Wofford+College+Soccer+ID+Camp",
     "coachVerified": true,
-    "assistantCoach": "Mac Thomalla",
-    "assistantCoachEmail": "thomallacf@wofford.edu",
+    "assistantCoach": "Mac Thomalla; Joey Backhaus (Assistant Men's Soccer Coach); Ty Usiak (Assistant Men's Soccer Coach)",
+    "assistantCoachEmail": "thomallacf@wofford.edu,backhausjm@wofford.edu,usiaktd@wofford.edu",
     "strengthLevel": 2,
     "strengthNote": "平均120位 (2026年 92位 / 2025年 161位 / 2024年 107位)",
     "siteUrl": "https://woffordterriers.com/sports/mens-soccer",
@@ -5886,7 +6034,8 @@ const INITIAL_COLLEGES = [
     "assistantCoach": "Jacob Wyrick",
     "assistantCoachEmail": "wyrickjd@vmi.edu",
     "strengthLevel": 1,
-    "strengthNote": "平均211位 (2026年 211位 / 2025年 211位 / 2024年 212位)"
+    "strengthNote": "平均211位 (2026年 211位 / 2025年 211位 / 2024年 212位)",
+    "siteUrl": "https://vmikeydets.com/sports/mens-soccer"
   },
   {
     "id": "lipscombuniversity-mens",
@@ -5958,8 +6107,8 @@ const INITIAL_COLLEGES = [
     "questionnaireUrl": "https://www.google.com/search?q=Stetson+University+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=Stetson+University+Soccer+ID+Camp",
     "coachVerified": true,
-    "assistantCoach": "Eduardo Jimenez",
-    "assistantCoachEmail": "efjimenez@stetson.edu",
+    "assistantCoach": "Eduardo Jimenez; Andres Rodriguez (Assistant Coach); Nic Fischer (Assistant Coach (Goalkeepers))",
+    "assistantCoachEmail": "efjimenez@stetson.edu,msoccer@stetson.edu",
     "strengthLevel": 2,
     "strengthNote": "平均145位 (2026年 148位 / 2025年 123位 / 2024年 164位)",
     "siteUrl": "https://gohatters.com/sports/mens-soccer",
@@ -6068,7 +6217,8 @@ const INITIAL_COLLEGES = [
     "questionnaireUrl": "https://www.google.com/search?q=Central+Arkansas+(UCA)+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=Central+Arkansas+(UCA)+Soccer+ID+Camp",
     "strengthLevel": 2,
-    "strengthNote": "平均131位 (2026年 113位 / 2025年 147位 / 2024年 132位)"
+    "strengthNote": "平均131位 (2026年 113位 / 2025年 147位 / 2024年 132位)",
+    "siteUrl": "https://ucasports.com/sports/mens-soccer"
   },
   {
     "id": "jacksonvilleuniversi-mens",
@@ -6103,7 +6253,9 @@ const INITIAL_COLLEGES = [
     "strengthLevel": 1,
     "strengthNote": "平均155位 (2026年 159位 / 2025年 127位 / 2024年 178位)",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "siteUrl": "https://judolphins.com/sports/mens-soccer",
+    "assistantCoach": "Josh Moreira (Assistant Coach); Ivan Barriga (Assistant Coach); Natxo Faus (Graduate Assistant)"
   },
   {
     "id": "northfloridaunf-mens",
@@ -6136,7 +6288,8 @@ const INITIAL_COLLEGES = [
     "questionnaireUrl": "https://www.google.com/search?q=North+Florida+(UNF)+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=North+Florida+(UNF)+Soccer+ID+Camp",
     "strengthLevel": 3,
-    "strengthNote": "平均84位 (2026年 54位 / 2025年 46位 / 2024年 152位)"
+    "strengthNote": "平均84位 (2026年 54位 / 2025年 46位 / 2024年 152位)",
+    "siteUrl": "https://unfospreys.com/sports/mens-soccer"
   },
   {
     "id": "queensuniversityofch-mens",
@@ -6207,7 +6360,10 @@ const INITIAL_COLLEGES = [
     "strengthLevel": 2,
     "strengthNote": "平均123位 (2026年 168位 / 2025年 117位 / 2024年 85位)",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "siteUrl": "https://ionagaels.com/sports/mens-soccer",
+    "assistantCoach": "Adam Whitehead (Associate Head Coach); Zade Haobsh (Assistant Coach)",
+    "assistantCoachEmail": "awhitehead@iona.edu,zhaobsh@iona.edu"
   },
   {
     "id": "quinnipiacuniversity-mens",
@@ -6242,7 +6398,10 @@ const INITIAL_COLLEGES = [
     "strengthLevel": 1,
     "strengthNote": "平均153位 (2026年 116位 / 2025年 149位 / 2024年 193位)",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "siteUrl": "https://gobobcats.com/sports/mens-soccer",
+    "assistantCoach": "Matt Jones (Lead Assistant Coach); Sean O'Brien (Assistant Coach); George Kostelis (Assistant Coach)",
+    "assistantCoachEmail": "matthew.jones@qu.edu,Sean.O'Brien2@quinnipiac.edu,george.kostelis@quinnipiac.edu"
   },
   {
     "id": "rideruniversity-mens",
@@ -6275,8 +6434,8 @@ const INITIAL_COLLEGES = [
     "questionnaireUrl": "https://www.google.com/search?q=Rider+University+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=Rider+University+Soccer+ID+Camp",
     "coachVerified": true,
-    "assistantCoach": "Reilly Fuller",
-    "assistantCoachEmail": "rfuller@rider.edu",
+    "assistantCoach": "Reilly Fuller; Justin Ruffino (Assistant Coach); Gus Valeriano (Assistant Coach)",
+    "assistantCoachEmail": "rfuller@rider.edu,ruffinoju@rider.edu",
     "strengthLevel": 2,
     "strengthNote": "平均129位 (2026年 103位 / 2025年 197位 / 2024年 87位)",
     "siteUrl": "https://gobroncs.com/sports/mens-soccer",
@@ -6316,7 +6475,10 @@ const INITIAL_COLLEGES = [
     "strengthLevel": 3,
     "strengthNote": "平均110位 (2026年 91位 / 2025年 76位 / 2024年 162位)",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "siteUrl": "https://goredfoxes.com/sports/mens-soccer",
+    "assistantCoach": "Ricky Cusano (Assistant Coach); Rob Esposito (Assistant Coach); Zack Decker (Assistant Coach)",
+    "assistantCoachEmail": "richard.cusano@marist.edu,Robert.Esposito@marist.edu"
   },
   {
     "id": "sienacollege-mens",
@@ -6351,7 +6513,9 @@ const INITIAL_COLLEGES = [
     "strengthLevel": 2,
     "strengthNote": "平均114位 (2026年 145位 / 2025年 58位 / 2024年 140位)",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "siteUrl": "https://sienasaints.com/sports/mens-soccer",
+    "assistantCoach": "Jim Clementi (Assistant Coach); Matt Cunningham (Assistant Coach); Ryan Brooks-Newton (Goalkeeper Coach)"
   },
   {
     "id": "fairfielduniversity-mens",
@@ -6386,7 +6550,10 @@ const INITIAL_COLLEGES = [
     "strengthLevel": 2,
     "strengthNote": "平均117位 (2026年 75位 / 2025年 81位 / 2024年 194位)",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "siteUrl": "https://fairfieldstags.com/sports/mens-soccer",
+    "assistantCoach": "Johnny Raj (Associate Head Soccer Coach/Recruiting Coordinator); Malcolm Johnston (Assistant Men's Soccer Coach); Jamie Cleland (Assistant Men's Soccer Coach)",
+    "assistantCoachEmail": "jonathan.raj@fairfield.edu,malcolm.johnston@student.fairfield.edu,jcleland@fairfield.edu"
   },
   {
     "id": "manhattanuniversity-mens",
@@ -6423,7 +6590,9 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://gojaspers.com/sports/mens-soccer",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "coachVerified": true
+    "coachVerified": true,
+    "assistantCoach": "Jason Orban (Assistant Coach); Fabio Reato (Assistant Coach); Gary Philpott (Assistant Coach)",
+    "assistantCoachEmail": "jorban02@manhattan.edu,fr8834@manhattan.edu,gary.philpott@manhattan.edu"
   },
   {
     "id": "mountstmarys-mens",
@@ -6458,7 +6627,10 @@ const INITIAL_COLLEGES = [
     "strengthLevel": 1,
     "strengthNote": "平均196位 (2026年 198位 / 2025年 191位 / 2024年 198位)",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "siteUrl": "https://mountathletics.com/sports/mens-soccer",
+    "assistantCoach": "Daniel O'Rourke (Associate Head Coach); Marcos Garcia (Assistant Coach); Jereme Raley (Assistant Coach)",
+    "assistantCoachEmail": "d.j.orourke@msmary.edu,m.a.garcia@msmary.edu"
   },
   {
     "id": "niagarauniversity-mens",
@@ -6491,7 +6663,7 @@ const INITIAL_COLLEGES = [
     "questionnaireUrl": "https://www.google.com/search?q=Niagara+University+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=Niagara+University+Soccer+ID+Camp",
     "coachVerified": true,
-    "assistantCoach": "David Hesch",
+    "assistantCoach": "David Hesch; Juan Cardona (Graduate Student Assistant Coach)",
     "assistantCoachEmail": "dhesch@niagara.edu",
     "strengthLevel": 1,
     "strengthNote": "平均171位 (2026年 156位 / 2025年 150位 / 2024年 208位)",
@@ -6644,7 +6816,10 @@ const INITIAL_COLLEGES = [
     "strengthLevel": 2,
     "strengthNote": "平均125位 (2026年 135位 / 2025年 129位 / 2024年 110位)",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "siteUrl": "https://liuathletics.com/sports/mens-soccer",
+    "assistantCoach": "Kemar Johnson (Lead Assistant Coach/Recruiting Coordinator); Naeem Charles (Assistant Coach/Player Development); Aidan Abolfazli (Assistant Coach/Goalkeepers)",
+    "assistantCoachEmail": "Kemar.Johnson@liu.edu,Naeem.Charles@liu.edu,Aidan.Abolfazli@liu.edu"
   },
   {
     "id": "fairleighdickinsonfd-mens",
@@ -6677,10 +6852,11 @@ const INITIAL_COLLEGES = [
     "questionnaireUrl": "https://www.google.com/search?q=Fairleigh+Dickinson+(FDU)+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=Fairleigh+Dickinson+(FDU)+Soccer+ID+Camp",
     "coachVerified": true,
-    "assistantCoach": "Max Aken-Tyers",
-    "assistantCoachEmail": "m.akentyers@fdu.edu",
+    "assistantCoach": "Max Aken-Tyers; Evan Brandsdorfer (Assistant Coach); Shalom Thomas (Graduate Assistant)",
+    "assistantCoachEmail": "m.akentyers@fdu.edu,e.brandsdorfer@fdu.edu,s.tibythomas@student.fdu.edu",
     "strengthLevel": 3,
-    "strengthNote": "平均91位 (2026年 71位 / 2025年 71位 / 2024年 131位)"
+    "strengthNote": "平均91位 (2026年 71位 / 2025年 71位 / 2024年 131位)",
+    "siteUrl": "https://fduknights.com/sports/mens-soccer"
   },
   {
     "id": "sacredheartuniversit-mens",
@@ -6787,7 +6963,7 @@ const INITIAL_COLLEGES = [
     "questionnaireUrl": "https://www.google.com/search?q=Le+Moyne+College+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=Le+Moyne+College+Soccer+ID+Camp",
     "coachVerified": true,
-    "assistantCoach": "Casey Murphy",
+    "assistantCoach": "Casey Murphy; Anton Mullen (Assistant Men's Soccer Coach); Connor McGoldrick (Volunteer Assistant Men's Soccer Coach)",
     "assistantCoachEmail": "murphca@lemoyne.edu",
     "strengthLevel": 1,
     "strengthNote": "平均177位 (2026年 185位 / 2025年 184位 / 2024年 161位)",
@@ -6862,8 +7038,8 @@ const INITIAL_COLLEGES = [
     "questionnaireUrl": "https://www.google.com/search?q=Howard+University+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=Howard+University+Soccer+ID+Camp",
     "coachVerified": true,
-    "assistantCoach": "Jason Gross",
-    "assistantCoachEmail": "jason.gross@howard.edu",
+    "assistantCoach": "Jason Gross; Alex Ughiovhe (Volunteer Assistant Coach)",
+    "assistantCoachEmail": "jason.gross@howard.edu,Alex.Ughiovhe@howard.edu",
     "strengthLevel": 1,
     "strengthNote": "平均207位 (2026年 210位 / 2025年 208位 / 2024年 202位)",
     "siteUrl": "https://hubison.com/sports/mens-soccer",
@@ -6904,7 +7080,9 @@ const INITIAL_COLLEGES = [
     "strengthNote": "平均167位 (2026年 176位 / 2025年 209位 / 2024年 116位)",
     "siteUrl": "https://hurstathletics.com/sports/mens-soccer",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "assistantCoach": "Andrew Bennett (Assistant Coach); Ross Stewart (Assistant Coach and Player Development Coordinator); Ethan Kinyo (Goalkeeper Coach); Ethan Aler (Graduate Assistant)",
+    "assistantCoachEmail": "abennett@mercyhurst.edu,rstewart@mercyhurst.edu"
   },
   {
     "id": "chicagostateuniversi-mens",
@@ -7007,7 +7185,10 @@ const INITIAL_COLLEGES = [
     "strengthLevel": 2,
     "strengthNote": "平均137位 (2026年 94位 / 2025年 144位 / 2024年 174位)",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "siteUrl": "https://libertyflames.com/sports/mens-soccer",
+    "assistantCoach": "Carl Reynolds (Associate Head Coach); Alex Krakowiak (Assistant Coach); Dylan Lane (Director of Player Development)",
+    "assistantCoachEmail": "lumensoccer@liberty.edu"
   },
   {
     "id": "lindenwooduniversity-mens",
@@ -7113,7 +7294,8 @@ const INITIAL_COLLEGES = [
     "questionnaireUrl": "https://www.google.com/search?q=Southern+Indiana+(USI)+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=Southern+Indiana+(USI)+Soccer+ID+Camp",
     "strengthLevel": 1,
-    "strengthNote": "平均203位 (2026年 209位 / 2025年 190位 / 2024年 211位)"
+    "strengthNote": "平均203位 (2026年 209位 / 2025年 190位 / 2024年 211位)",
+    "siteUrl": "https://usiscreamingeagles.com/sports/mens-soccer"
   },
   {
     "id": "highpointuniversity-mens",
@@ -7149,7 +7331,9 @@ const INITIAL_COLLEGES = [
     "strengthNote": "平均41位 (2026年 69位 / 2025年 15位 / 2024年 40位)",
     "siteUrl": "https://highpointpanthers.com/sports/mens-soccer",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "assistantCoach": "Josh Gillon (Associate Head Coach); Mason Marcey (Associate Head Coach)",
+    "assistantCoachEmail": "jgillon@highpoint.edu,mmarcey1@highpoint.edu"
   },
   {
     "id": "winthropuniversity-mens",
@@ -7256,10 +7440,11 @@ const INITIAL_COLLEGES = [
     "questionnaireUrl": "https://www.google.com/search?q=Longwood+University+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=Longwood+University+Soccer+ID+Camp",
     "coachVerified": true,
-    "assistantCoach": "Yuriy Sadula",
-    "assistantCoachEmail": "sadulay@longwood.edu",
+    "assistantCoach": "Yuriy Sadula; David Martinez (Assistant Men's Soccer Coach)",
+    "assistantCoachEmail": "sadulay@longwood.edu,david.martinez@live.longwood.edu",
     "strengthLevel": 1,
-    "strengthNote": "平均155位 (2026年 96位 / 2025年 188位 / 2024年 180位)"
+    "strengthNote": "平均155位 (2026年 96位 / 2025年 188位 / 2024年 180位)",
+    "siteUrl": "https://longwoodlancers.com/sports/mens-soccer"
   },
   {
     "id": "presbyteriancollege-mens",
@@ -7292,8 +7477,8 @@ const INITIAL_COLLEGES = [
     "questionnaireUrl": "https://www.google.com/search?q=Presbyterian+College+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=Presbyterian+College+Soccer+ID+Camp",
     "coachVerified": true,
-    "assistantCoach": "Paul Jones",
-    "assistantCoachEmail": "pjones@presby.edu",
+    "assistantCoach": "Paul Jones; Siwoo Jung (Assistant Coach); Rich Weber (Volunteer Assistant Coach)",
+    "assistantCoachEmail": "pjones@presby.edu,sjung@presby.edu,richweber@presby.edu",
     "strengthLevel": 1,
     "strengthNote": "平均181位 (2026年 213位 / 2025年 145位 / 2024年 185位)",
     "siteUrl": "https://gobluehose.com/sports/mens-soccer",
@@ -7405,7 +7590,8 @@ const INITIAL_COLLEGES = [
     "questionnaireUrl": "https://www.google.com/search?q=USC+Upstate+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=USC+Upstate+Soccer+ID+Camp",
     "strengthLevel": 1,
-    "strengthNote": "平均162位 (2026年 134位 / 2025年 158位 / 2024年 195位)"
+    "strengthNote": "平均162位 (2026年 134位 / 2025年 158位 / 2024年 195位)",
+    "siteUrl": "https://upstatespartans.com/sports/mens-soccer"
   },
   {
     "id": "sdsu-mens",
@@ -7473,7 +7659,9 @@ const INITIAL_COLLEGES = [
     "coachVerified": true,
     "siteUrl": "https://fpuravens.com/sports/mens-soccer",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "strengthLevel": 4,
+    "strengthNote": "United Soccer Coaches D2ポール 22位 (2026-11-10)"
   },
   {
     "id": "charleston-mens",
@@ -7508,7 +7696,9 @@ const INITIAL_COLLEGES = [
     "coachVerified": true,
     "siteUrl": "https://ucgoldeneagles.com/sports/mens-soccer",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "strengthLevel": 5,
+    "strengthNote": "United Soccer Coaches D2ポール 2位 (2026-11-10)"
   },
   {
     "id": "calpolypomona-mens",
@@ -7575,7 +7765,9 @@ const INITIAL_COLLEGES = [
     "assistantCoachEmail": "adesperito@lynn.edu",
     "coachVerified": true,
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "strengthLevel": 4,
+    "strengthNote": "United Soccer Coaches D2ポール 25位 (2026-11-10)"
   },
   {
     "id": "tampa-mens",
@@ -7805,7 +7997,9 @@ const INITIAL_COLLEGES = [
     "coachVerified": true,
     "siteUrl": "https://gvvikings.com/sports/mens-soccer",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "strengthLevel": 5,
+    "strengthNote": "NAIA全米優勝 (2025)"
   },
   {
     "id": "keiser-mens",
@@ -7841,7 +8035,9 @@ const INITIAL_COLLEGES = [
     "coachVerified": true,
     "siteUrl": "https://kuseahawks.com/sports/mens-soccer",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "strengthLevel": 5,
+    "strengthNote": "NAIA全米優勝 (2021)"
   },
   {
     "id": "lindseywilson-mens",
@@ -7876,7 +8072,9 @@ const INITIAL_COLLEGES = [
     "assistantCoachEmail": "cousinj@lindsey.edu",
     "siteUrl": "https://lindseyathletics.com/sports/mens-soccer",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "strengthLevel": 5,
+    "strengthNote": "NAIA全米優勝9回 (最新2011) / 2025全米大会出場"
   },
   {
     "id": "midamerica-mens",
@@ -7911,7 +8109,9 @@ const INITIAL_COLLEGES = [
     "coachVerified": true,
     "siteUrl": "https://mnusports.com/sports/mens-soccer",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "strengthLevel": 5,
+    "strengthNote": "NAIA全米優勝 (2023)"
   },
   {
     "id": "oklahomawesleyan-mens",
@@ -7929,7 +8129,7 @@ const INITIAL_COLLEGES = [
     "roomAndBoardUSD": 9800,
     "scholarshipMax": "Max 12.0 scholarships",
     "intlFriendlyRating": "Extremely High",
-    "intlRosterPct": "要確認",
+    "intlRosterPct": "43% (15/35名)",
     "notes": "Perennial NAIA Top 5 team with multiple National Final Four appearances.",
     "tags": [
       "NAIA Elite",
@@ -7937,13 +8137,15 @@ const INITIAL_COLLEGES = [
       "High Scholarships",
       "NAIA 2025 全米大会出場"
     ],
-    "japanesePlayers": "未確認 (要問合せ)",
-    "rosterStats": "要確認",
+    "japanesePlayers": "1名 (公式ロスター確認: Eguzki Hashimoto Jr. 兵庫 / 出身地不明10名)",
+    "rosterStats": "公式ロスター全35名 / 留学生15名 / MF 8名 (Sr・Gr 2名) / 出身地不明10名",
     "questionnaireUrl": "https://www.google.com/search?q=Oklahoma+Wesleyan+University+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=Oklahoma+Wesleyan+University+Soccer+ID+Camp",
     "siteUrl": "https://okwueagles.com/sports/mens-soccer",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "strengthLevel": 4,
+    "strengthNote": "NAIA 2025 全米大会出場校"
   },
   {
     "id": "riogrande-mens",
@@ -7961,7 +8163,7 @@ const INITIAL_COLLEGES = [
     "roomAndBoardUSD": 9200,
     "scholarshipMax": "Max 12.0 scholarships",
     "intlFriendlyRating": "Extremely High",
-    "intlRosterPct": "要確認",
+    "intlRosterPct": "96% (26/27名)",
     "notes": "2x NAIA National Champions. Famous soccer powerhouse under Scott Morrissey.",
     "tags": [
       "2x NAIA Champion",
@@ -7969,12 +8171,16 @@ const INITIAL_COLLEGES = [
       "High International",
       "NAIA 2025 全米大会出場"
     ],
-    "japanesePlayers": "未確認 (要問合せ)",
-    "rosterStats": "要確認",
+    "japanesePlayers": "3名 (公式ロスター確認: Ren Nishida So. 神奈川、Doshin Nakayama So. 神奈川、Riku Okimoto Fr. 神奈川)",
+    "rosterStats": "公式ロスター全27名 / 留学生26名 / MF 12名 (Sr・Gr 1名)",
     "questionnaireUrl": "https://www.google.com/search?q=University+of+Rio+Grande+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=University+of+Rio+Grande+Soccer+ID+Camp",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "coachVerified": true,
+    "siteUrl": "https://rioredstorm.com/sports/msoc/2026-27",
+    "strengthLevel": 5,
+    "strengthNote": "NAIA全米優勝2回 (2003, 2015) / 2025全米大会出場"
   },
   {
     "id": "iowawestern-mens",
@@ -8222,7 +8428,9 @@ const INITIAL_COLLEGES = [
     "questionnaireUrl": "https://lagoldeneagles.com/sports/mens-soccer/recruiting",
     "campUrl": "https://calstatelasoccercamp.com/",
     "coachVerified": true,
-    "siteUrl": "https://lagoldeneagles.com/sports/mens-soccer"
+    "siteUrl": "https://lagoldeneagles.com/sports/mens-soccer",
+    "strengthLevel": 5,
+    "strengthNote": "United Soccer Coaches D2ポール 1位 (2026-11-10)"
   },
   {
     "id": "barry-mens",
@@ -8290,7 +8498,9 @@ const INITIAL_COLLEGES = [
     "questionnaireUrl": "https://msumustangs.com/sports/mens-soccer/recruiting",
     "campUrl": "https://midwesternstatesoccercamps.com/",
     "coachVerified": true,
-    "siteUrl": "https://msumustangs.com/sports/mens-soccer"
+    "siteUrl": "https://msumustangs.com/sports/mens-soccer",
+    "strengthLevel": 5,
+    "strengthNote": "United Soccer Coaches D2ポール 3位 (2026-11-10)"
   },
   {
     "id": "csupueblo-mens",
@@ -8323,7 +8533,9 @@ const INITIAL_COLLEGES = [
     "questionnaireUrl": "https://gothunderwolves.com/sports/mens-soccer/recruiting",
     "campUrl": "https://csupueblosoccercamps.com/",
     "coachVerified": true,
-    "siteUrl": "https://gothunderwolves.com/sports/mens-soccer"
+    "siteUrl": "https://gothunderwolves.com/sports/mens-soccer",
+    "strengthLevel": 5,
+    "strengthNote": "United Soccer Coaches D2ポール 5位 (2026-11-10)"
   },
   {
     "id": "gannon-mens",
@@ -8358,7 +8570,9 @@ const INITIAL_COLLEGES = [
     "coachVerified": true,
     "siteUrl": "https://gannonsports.com/sports/mens-soccer",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "strengthLevel": 4,
+    "strengthNote": "United Soccer Coaches D2ポール 20位 (2026-11-10)"
   },
   {
     "id": "simonfraser-mens",
@@ -8593,7 +8807,9 @@ const INITIAL_COLLEGES = [
     "questionnaireUrl": "https://csusbathletics.com/sports/mens-soccer/recruiting",
     "campUrl": "https://csusbsoccercamps.com/",
     "coachVerified": true,
-    "siteUrl": "https://csusbathletics.com/sports/mens-soccer"
+    "siteUrl": "https://csusbathletics.com/sports/mens-soccer",
+    "strengthLevel": 4,
+    "strengthNote": "United Soccer Coaches D2ポール 17位 (2026-11-10)"
   },
   {
     "id": "pba-mens",
@@ -8731,7 +8947,9 @@ const INITIAL_COLLEGES = [
     "questionnaireUrl": "https://svsucardinals.com/sports/mens-soccer/recruiting",
     "campUrl": "https://svsusoccercamps.com/",
     "coachVerified": true,
-    "siteUrl": "https://svsucardinals.com/sports/mens-soccer"
+    "siteUrl": "https://svsucardinals.com/sports/mens-soccer",
+    "strengthLevel": 4,
+    "strengthNote": "United Soccer Coaches D2ポール 15位 (2026-11-10)"
   },
   {
     "id": "uindy-mens",
@@ -8869,7 +9087,9 @@ const INITIAL_COLLEGES = [
     "coachVerified": true,
     "siteUrl": "https://snhupenmen.com/sports/mens-soccer",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "strengthLevel": 5,
+    "strengthNote": "United Soccer Coaches D2ポール 8位 (2026-11-10)"
   },
   {
     "id": "maryville-mens",
@@ -8973,7 +9193,9 @@ const INITIAL_COLLEGES = [
     "coachVerified": true,
     "siteUrl": "https://spufalcons.com/sports/mens-soccer",
     "financialRisk": 2,
-    "financialNote": "運営収支が赤字(収入が支出の86%)、純資産が3年で10%減 / IPEDS 2020-21～2022-23"
+    "financialNote": "運営収支が赤字(収入が支出の86%)、純資産が3年で10%減 / IPEDS 2020-21～2022-23",
+    "strengthLevel": 5,
+    "strengthNote": "United Soccer Coaches D2ポール 10位 (2026-11-10)"
   },
   {
     "id": "southeastern-mens",
@@ -8991,16 +9213,16 @@ const INITIAL_COLLEGES = [
     "roomAndBoardUSD": 9500,
     "scholarshipMax": "Max 12.0 scholarships (NAIA)",
     "intlFriendlyRating": "High",
-    "intlRosterPct": "要確認",
-    "notes": "NAIA / The Sun。学費・寮費は概算。ヘッドコーチ・コーチ連絡先・ロースター(日本人在籍)は公式サイトで要確認。",
+    "intlRosterPct": "79% (22/28名)",
+    "notes": "NAIA / The Sun。学費・寮費は概算。ヘッドコーチ・コーチ連絡先・ロースター(日本人在籍)は公式サイトの2026-27ロスター等で確認済み(2026-12)。",
     "tags": [
       "NAIA",
       "The Sun",
       "Florida",
       "Needs Verification"
     ],
-    "japanesePlayers": "未確認 (要問合せ)",
-    "rosterStats": "要確認",
+    "japanesePlayers": "0名 (公式ロスター確認 / 出身地不明1名)",
+    "rosterStats": "公式ロスター全28名 / 留学生22名 / MF 8名 (Sr・Gr 3名) / 出身地不明1名",
     "questionnaireUrl": "https://www.google.com/search?q=Southeastern+University+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=Southeastern+University+Soccer+ID+Camp",
     "siteUrl": "https://fire.seu.edu/sports/mens-soccer",
@@ -9051,14 +9273,14 @@ const INITIAL_COLLEGES = [
     "conference": "The Sun",
     "gender": "Men",
     "mascot": "Gyrenes",
-    "headCoach": "",
-    "coachEmail": "",
+    "headCoach": "Dariel Collazo",
+    "coachEmail": "Dariel.Collazo@avemaria.edu",
     "annualTuitionUSD": 26000,
     "roomAndBoardUSD": 11000,
     "scholarshipMax": "Max 12.0 scholarships (NAIA)",
     "intlFriendlyRating": "High",
     "intlRosterPct": "24% (8/33名)",
-    "notes": "NAIA / The Sun。学費・寮費は概算。ヘッドコーチ・コーチ連絡先・ロースター(日本人在籍)は公式サイトで要確認。",
+    "notes": "NAIA / The Sun。学費・寮費は概算。ヘッドコーチ・コーチ連絡先・ロースター(日本人在籍)は公式サイトの2026-27ロスター等で確認済み(2026-12)。",
     "tags": [
       "NAIA",
       "The Sun",
@@ -9070,7 +9292,9 @@ const INITIAL_COLLEGES = [
     "questionnaireUrl": "https://www.google.com/search?q=Ave+Maria+University+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=Ave+Maria+University+Soccer+ID+Camp",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "coachVerified": true,
+    "siteUrl": "https://avemariagyrenes.com/sports/mens-soccer"
   },
   {
     "id": "floridamemorial-mens",
@@ -9088,16 +9312,16 @@ const INITIAL_COLLEGES = [
     "roomAndBoardUSD": 10000,
     "scholarshipMax": "Max 12.0 scholarships (NAIA)",
     "intlFriendlyRating": "High",
-    "intlRosterPct": "要確認",
-    "notes": "NAIA / The Sun。学費・寮費は概算。ヘッドコーチ・コーチ連絡先・ロースター(日本人在籍)は公式サイトで要確認。",
+    "intlRosterPct": "67% (20/30名)",
+    "notes": "NAIA / The Sun。学費・寮費は概算。ヘッドコーチ・ロースター(日本人在籍)は公式サイトの2026-27ロスター等で確認済み(2026-12)。コーチ連絡先(メール)は要確認。",
     "tags": [
       "NAIA",
       "The Sun",
       "Florida",
       "Needs Verification"
     ],
-    "japanesePlayers": "未確認 (要問合せ)",
-    "rosterStats": "要確認",
+    "japanesePlayers": "0名 (公式ロスター確認 / 出身地不明3名)",
+    "rosterStats": "公式ロスター全30名 / 留学生20名 / MF 14名 (Sr・Gr 6名) / 出身地不明3名",
     "questionnaireUrl": "https://www.google.com/search?q=Florida+Memorial+University+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=Florida+Memorial+University+Soccer+ID+Camp",
     "siteUrl": "https://athletics.fmu.edu/sports/mens-soccer",
@@ -9121,8 +9345,8 @@ const INITIAL_COLLEGES = [
     "roomAndBoardUSD": 9000,
     "scholarshipMax": "Max 12.0 scholarships (NAIA)",
     "intlFriendlyRating": "High",
-    "intlRosterPct": "要確認",
-    "notes": "NAIA / Continental Athletic。学費・寮費は概算。ヘッドコーチ・コーチ連絡先・ロースター(日本人在籍)は公式サイトで要確認。 【所属変更】The SunからContinental Athletic Conferenceへ（NAIA一覧に基づく。加盟時期は未確認）。",
+    "intlRosterPct": "60% (18/30名)",
+    "notes": "NAIA / Continental Athletic。学費・寮費は概算。ヘッドコーチ・コーチ連絡先・ロースター(日本人在籍)は公式サイトの2026-27ロスター等で確認済み(2026-12)。 【所属変更】The SunからContinental Athletic Conferenceへ（NAIA一覧に基づく。加盟時期は未確認）。",
     "tags": [
       "NAIA",
       "Continental Athletic",
@@ -9130,12 +9354,14 @@ const INITIAL_COLLEGES = [
       "Needs Verification",
       "NAIA 2025 全米大会出場"
     ],
-    "japanesePlayers": "未確認 (要問合せ)",
-    "rosterStats": "要確認",
+    "japanesePlayers": "0名 (公式ロスター確認)",
+    "rosterStats": "公式ロスター全30名 / 留学生18名 / MF 14名 (Sr・Gr 1名)",
     "questionnaireUrl": "https://www.google.com/search?q=Georgia+Gwinnett+College+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=Georgia+Gwinnett+College+Soccer+ID+Camp",
     "siteUrl": "https://ggcathletics.com/sports/mens-soccer",
-    "coachVerified": true
+    "coachVerified": true,
+    "strengthLevel": 4,
+    "strengthNote": "NAIA 2025 全米大会出場校"
   },
   {
     "id": "thomasuniversity-mens",
@@ -9153,16 +9379,16 @@ const INITIAL_COLLEGES = [
     "roomAndBoardUSD": 9000,
     "scholarshipMax": "Max 12.0 scholarships (NAIA)",
     "intlFriendlyRating": "High",
-    "intlRosterPct": "要確認",
-    "notes": "NAIA / SSAC。学費・寮費は概算。ヘッドコーチ・コーチ連絡先・ロースター(日本人在籍)は公式サイトで要確認。 【所属変更】2023-24にThe SunからSSACへ移籍。",
+    "intlRosterPct": "47% (23/49名)",
+    "notes": "NAIA / SSAC。学費・寮費は概算。ヘッドコーチ・コーチ連絡先・ロースター(日本人在籍)は公式サイトの2026-27ロスター等で確認済み(2026-12)。 【所属変更】2023-24にThe SunからSSACへ移籍。",
     "tags": [
       "NAIA",
       "SSAC",
       "Georgia",
       "Needs Verification"
     ],
-    "japanesePlayers": "未確認 (要問合せ)",
-    "rosterStats": "要確認",
+    "japanesePlayers": "0名 (公式ロスター確認)",
+    "rosterStats": "公式ロスター全49名 / 留学生23名 / MF 13名 (Sr・Gr 3名)",
     "questionnaireUrl": "https://www.google.com/search?q=Thomas+University+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=Thomas+University+Soccer+ID+Camp",
     "siteUrl": "https://tunighthawks.com/sports/mens-soccer",
@@ -9217,8 +9443,8 @@ const INITIAL_COLLEGES = [
     "roomAndBoardUSD": 9000,
     "scholarshipMax": "Max 12.0 scholarships (NAIA)",
     "intlFriendlyRating": "High",
-    "intlRosterPct": "要確認",
-    "notes": "NAIA / Mid-South。学費・寮費は概算。ヘッドコーチ・コーチ連絡先・ロースター(日本人在籍)は公式サイトで要確認。",
+    "intlRosterPct": "91% (29/32名)",
+    "notes": "NAIA / Mid-South。学費・寮費は概算。ヘッドコーチ・コーチ連絡先・ロースター(日本人在籍)は公式サイトの2026-27ロスター等で確認済み(2026-12)。",
     "tags": [
       "NAIA",
       "Mid-South",
@@ -9226,14 +9452,16 @@ const INITIAL_COLLEGES = [
       "Needs Verification",
       "NAIA 2025 全米大会出場"
     ],
-    "japanesePlayers": "未確認 (要問合せ)",
-    "rosterStats": "要確認",
+    "japanesePlayers": "2名 (公式ロスター確認: Shiko Kiyomiya Gr. 東京、Yota Ishikawa Jr. 東京 / 出身地不明2名)",
+    "rosterStats": "公式ロスター全32名 / 留学生29名 / MF 11名 (Sr・Gr 3名) / 出身地不明2名",
     "questionnaireUrl": "https://www.google.com/search?q=University+of+the+Cumberlands+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=University+of+the+Cumberlands+Soccer+ID+Camp",
     "siteUrl": "https://cumberlandspatriots.com/sports/mens-soccer",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "coachVerified": true
+    "coachVerified": true,
+    "strengthLevel": 4,
+    "strengthNote": "NAIA 2025 全米大会出場校"
   },
   {
     "id": "cumberlanduniversity-mens",
@@ -9251,8 +9479,8 @@ const INITIAL_COLLEGES = [
     "roomAndBoardUSD": 9500,
     "scholarshipMax": "Max 12.0 scholarships (NAIA)",
     "intlFriendlyRating": "High",
-    "intlRosterPct": "要確認",
-    "notes": "NAIA / Mid-South。学費・寮費は概算。ヘッドコーチ・コーチ連絡先・ロースター(日本人在籍)は公式サイトで要確認。",
+    "intlRosterPct": "77% (20/26名)",
+    "notes": "NAIA / Mid-South。学費・寮費は概算。ヘッドコーチ・コーチ連絡先・ロースター(日本人在籍)は公式サイトの2026-27ロスター等で確認済み(2026-12)。",
     "tags": [
       "NAIA",
       "Mid-South",
@@ -9260,14 +9488,16 @@ const INITIAL_COLLEGES = [
       "Needs Verification",
       "NAIA 2025 全米大会出場"
     ],
-    "japanesePlayers": "未確認 (要問合せ)",
-    "rosterStats": "要確認",
+    "japanesePlayers": "0名 (公式ロスター確認)",
+    "rosterStats": "公式ロスター全26名 / 留学生20名 / MF 9名 (Sr・Gr 3名)",
     "questionnaireUrl": "https://www.google.com/search?q=Cumberland+University+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=Cumberland+University+Soccer+ID+Camp",
     "siteUrl": "https://gocumberlandathletics.com/sports/mens-soccer",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "coachVerified": true
+    "coachVerified": true,
+    "strengthLevel": 4,
+    "strengthNote": "NAIA 2025 全米大会出場校"
   },
   {
     "id": "campbellsville-mens",
@@ -9318,16 +9548,16 @@ const INITIAL_COLLEGES = [
     "roomAndBoardUSD": 10000,
     "scholarshipMax": "Max 12.0 scholarships (NAIA)",
     "intlFriendlyRating": "High",
-    "intlRosterPct": "要確認",
-    "notes": "NAIA / Mid-South。学費・寮費は概算。ヘッドコーチ・コーチ連絡先・ロースター(日本人在籍)は公式サイトで要確認。",
+    "intlRosterPct": "47% (16/34名)",
+    "notes": "NAIA / Mid-South。学費・寮費は概算。ヘッドコーチ・コーチ連絡先・ロースター(日本人在籍)は公式サイトの2026-27ロスター等で確認済み(2026-12)。",
     "tags": [
       "NAIA",
       "Mid-South",
       "Kentucky",
       "Needs Verification"
     ],
-    "japanesePlayers": "未確認 (要問合せ)",
-    "rosterStats": "要確認",
+    "japanesePlayers": "0名 (公式ロスター確認)",
+    "rosterStats": "公式ロスター全34名 / 留学生16名 / MF 22名 (Sr・Gr 3名)",
     "questionnaireUrl": "https://www.google.com/search?q=Georgetown+College+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=Georgetown+College+Soccer+ID+Camp",
     "siteUrl": "https://www.georgetowncollegeathletics.com/sports/msoc/index",
@@ -9369,7 +9599,9 @@ const INITIAL_COLLEGES = [
     "assistantCoachEmail": "fmatos@faulkner.edu",
     "siteUrl": "https://faulknereagles.com/sports/mens-soccer",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "strengthLevel": 4,
+    "strengthNote": "NAIA 2025 全米大会出場校"
   },
   {
     "id": "williamcarey-mens",
@@ -9403,7 +9635,9 @@ const INITIAL_COLLEGES = [
     "coachVerified": true,
     "siteUrl": "https://careyathletics.com/sports/mens-soccer",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "strengthLevel": 4,
+    "strengthNote": "NAIA 2025 全米大会出場校"
   },
   {
     "id": "tennesseewesleyan-mens",
@@ -9421,16 +9655,16 @@ const INITIAL_COLLEGES = [
     "roomAndBoardUSD": 9500,
     "scholarshipMax": "Max 12.0 scholarships (NAIA)",
     "intlFriendlyRating": "High",
-    "intlRosterPct": "要確認",
-    "notes": "NAIA / Appalachian Athletic。学費・寮費は概算。ヘッドコーチ・コーチ連絡先・ロースター(日本人在籍)は公式サイトで要確認。",
+    "intlRosterPct": "41% (20/49名)",
+    "notes": "NAIA / Appalachian Athletic。学費・寮費は概算。ヘッドコーチ・コーチ連絡先・ロースター(日本人在籍)は公式サイトの2026-27ロスター等で確認済み(2026-12)。",
     "tags": [
       "NAIA",
       "Appalachian Athletic",
       "Tennessee",
       "Needs Verification"
     ],
-    "japanesePlayers": "未確認 (要問合せ)",
-    "rosterStats": "要確認",
+    "japanesePlayers": "0名 (公式ロスター確認 / 出身地不明3名)",
+    "rosterStats": "公式ロスター全49名 / 留学生20名 / MF 16名 (Sr・Gr 3名) / 出身地不明3名",
     "questionnaireUrl": "https://www.google.com/search?q=Tennessee+Wesleyan+University+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=Tennessee+Wesleyan+University+Soccer+ID+Camp",
     "siteUrl": "https://www.twbulldogs.com/sports/msoc/index",
@@ -9448,26 +9682,28 @@ const INITIAL_COLLEGES = [
     "conference": "Appalachian Athletic",
     "gender": "Men",
     "mascot": "Eagles",
-    "headCoach": "",
+    "headCoach": "Adam Reakes",
     "coachEmail": "",
     "annualTuitionUSD": 25000,
     "roomAndBoardUSD": 10000,
     "scholarshipMax": "Max 12.0 scholarships (NAIA)",
     "intlFriendlyRating": "High",
-    "intlRosterPct": "要確認",
-    "notes": "NAIA / Appalachian Athletic。学費・寮費は概算。ヘッドコーチ・コーチ連絡先・ロースター(日本人在籍)は公式サイトで要確認。",
+    "intlRosterPct": "48% (13/27名)",
+    "notes": "NAIA / Appalachian Athletic。学費・寮費は概算。ヘッドコーチ・ロースター(日本人在籍)は公式サイトの2026-27ロスター等で確認済み(2026-12)。コーチ連絡先(メール)は要確認。",
     "tags": [
       "NAIA",
       "Appalachian Athletic",
       "Georgia",
       "Needs Verification"
     ],
-    "japanesePlayers": "未確認 (要問合せ)",
-    "rosterStats": "要確認",
+    "japanesePlayers": "0名 (公式ロスター確認 / 出身地不明4名)",
+    "rosterStats": "公式ロスター全27名 / 留学生13名 / MF 8名 (Sr・Gr 2名) / 出身地不明4名",
     "questionnaireUrl": "https://www.google.com/search?q=Reinhardt+University+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=Reinhardt+University+Soccer+ID+Camp",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "coachVerified": true,
+    "siteUrl": "https://reinhardteagles.com/sports/msoc/2026-27"
   },
   {
     "id": "texaswesleyan-mens",
@@ -9485,16 +9721,16 @@ const INITIAL_COLLEGES = [
     "roomAndBoardUSD": 11000,
     "scholarshipMax": "Max 12.0 scholarships (NAIA)",
     "intlFriendlyRating": "High",
-    "intlRosterPct": "要確認",
-    "notes": "NAIA / Sooner Athletic。学費・寮費は概算。ヘッドコーチ・コーチ連絡先・ロースター(日本人在籍)は公式サイトで要確認。 【予定】2028年7月までにNCAA D2(Lone Star Conference)への移行を開始予定。現在はNAIA(Sooner Athletic)。",
+    "intlRosterPct": "29% (11/38名)",
+    "notes": "NAIA / Sooner Athletic。学費・寮費は概算。ヘッドコーチ・コーチ連絡先・ロースター(日本人在籍)は公式サイトの2026-27ロスター等で確認済み(2026-12)。 【予定】2028年7月までにNCAA D2(Lone Star Conference)への移行を開始予定。現在はNAIA(Sooner Athletic)。",
     "tags": [
       "NAIA",
       "Sooner Athletic",
       "Texas",
       "Needs Verification"
     ],
-    "japanesePlayers": "未確認 (要問合せ)",
-    "rosterStats": "要確認",
+    "japanesePlayers": "0名 (公式ロスター確認)",
+    "rosterStats": "公式ロスター全38名 / 留学生11名 / MF 15名 (Sr・Gr 6名)",
     "questionnaireUrl": "https://www.google.com/search?q=Texas+Wesleyan+University+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=Texas+Wesleyan+University+Soccer+ID+Camp",
     "siteUrl": "https://ramsports.net/sports/mens-soccer",
@@ -9536,7 +9772,9 @@ const INITIAL_COLLEGES = [
     "assistantCoachEmail": "gfgrave@okcu.edu",
     "siteUrl": "https://www.ocusports.com/sports/mens-soccer",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "strengthLevel": 4,
+    "strengthNote": "NAIA 2025 全米大会出場校"
   },
   {
     "id": "bellevue-mens",
@@ -9548,26 +9786,28 @@ const INITIAL_COLLEGES = [
     "conference": "Frontier",
     "gender": "Men",
     "mascot": "Bruins",
-    "headCoach": "",
+    "headCoach": "Mark Heath-Preston",
     "coachEmail": "",
     "annualTuitionUSD": 10000,
     "roomAndBoardUSD": 9000,
     "scholarshipMax": "Max 12.0 scholarships (NAIA)",
     "intlFriendlyRating": "High",
-    "intlRosterPct": "要確認",
-    "notes": "NAIA / Frontier。学費・寮費は概算。ヘッドコーチ・コーチ連絡先・ロースター(日本人在籍)は公式サイトで要確認。 【所属変更】2025-26にGreat PlainsからFrontier Conferenceへ移籍。",
+    "intlRosterPct": "32% (10/31名)",
+    "notes": "NAIA / Frontier。学費・寮費は概算。ヘッドコーチ・ロースター(日本人在籍)は公式サイトの2026-27ロスター等で確認済み(2026-12)。コーチ連絡先(メール)は要確認。 【所属変更】2025-26にGreat PlainsからFrontier Conferenceへ移籍。",
     "tags": [
       "NAIA",
       "Frontier",
       "Nebraska",
       "Needs Verification"
     ],
-    "japanesePlayers": "未確認 (要問合せ)",
-    "rosterStats": "要確認",
+    "japanesePlayers": "0名 (公式ロスター確認)",
+    "rosterStats": "公式ロスター全31名 / 留学生10名 / MF 11名 (Sr・Gr 3名)",
     "questionnaireUrl": "https://www.google.com/search?q=Bellevue+University+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=Bellevue+University+Soccer+ID+Camp",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "coachVerified": true,
+    "siteUrl": "https://bubruins.com/sports/msoc/2026-27"
   },
   {
     "id": "benedictine-mens",
@@ -9585,16 +9825,16 @@ const INITIAL_COLLEGES = [
     "roomAndBoardUSD": 10000,
     "scholarshipMax": "Max 12.0 scholarships (NAIA)",
     "intlFriendlyRating": "High",
-    "intlRosterPct": "要確認",
-    "notes": "NAIA / Heart of America。学費・寮費は概算。ヘッドコーチ・コーチ連絡先・ロースター(日本人在籍)は公式サイトで要確認。",
+    "intlRosterPct": "37% (15/41名)",
+    "notes": "NAIA / Heart of America。学費・寮費は概算。ヘッドコーチ・コーチ連絡先・ロースター(日本人在籍)は公式サイトの2026-27ロスター等で確認済み(2026-12)。",
     "tags": [
       "NAIA",
       "Heart of America",
       "Kansas",
       "Needs Verification"
     ],
-    "japanesePlayers": "未確認 (要問合せ)",
-    "rosterStats": "要確認",
+    "japanesePlayers": "0名 (公式ロスター確認 / 出身地不明1名)",
+    "rosterStats": "公式ロスター全41名 / 留学生15名 / MF 13名 (Sr・Gr 4名) / 出身地不明1名",
     "questionnaireUrl": "https://www.google.com/search?q=Benedictine+College+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=Benedictine+College+Soccer+ID+Camp",
     "siteUrl": "https://ravenathletics.com/sports/mens-soccer",
@@ -9618,8 +9858,8 @@ const INITIAL_COLLEGES = [
     "roomAndBoardUSD": 10000,
     "scholarshipMax": "Max 12.0 scholarships (NAIA)",
     "intlFriendlyRating": "High",
-    "intlRosterPct": "要確認",
-    "notes": "NAIA / Heart of America。学費・寮費は概算。ヘッドコーチ・コーチ連絡先・ロースター(日本人在籍)は公式サイトで要確認。",
+    "intlRosterPct": "58% (30/52名)",
+    "notes": "NAIA / Heart of America。学費・寮費は概算。ヘッドコーチ・コーチ連絡先・ロースター(日本人在籍)は公式サイトの2026-27ロスター等で確認済み(2026-12)。",
     "tags": [
       "NAIA",
       "Heart of America",
@@ -9627,14 +9867,16 @@ const INITIAL_COLLEGES = [
       "Needs Verification",
       "NAIA 2025 全米大会出場"
     ],
-    "japanesePlayers": "未確認 (要問合せ)",
-    "rosterStats": "要確認",
+    "japanesePlayers": "3名 (公式ロスター確認: Riku Motomura Jr. 京都、Keitatsu Yoshida Jr. 大阪、Toa Suzuki Jr. 愛知)",
+    "rosterStats": "公式ロスター全52名 / 留学生30名 / MF 16名 (Sr・Gr 6名)",
     "questionnaireUrl": "https://www.google.com/search?q=Baker+University+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=Baker+University+Soccer+ID+Camp",
     "siteUrl": "https://www.bakerwildcats.com/sports/msoc/index",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "coachVerified": true
+    "coachVerified": true,
+    "strengthLevel": 4,
+    "strengthNote": "NAIA 2025 全米大会出場校"
   },
   {
     "id": "avila-mens",
@@ -9646,27 +9888,28 @@ const INITIAL_COLLEGES = [
     "conference": "KCAC",
     "gender": "Men",
     "mascot": "Eagles",
-    "headCoach": "",
-    "coachEmail": "",
+    "headCoach": "Robert Kelly",
+    "coachEmail": "robert.kelly@avila.edu",
     "annualTuitionUSD": 29000,
     "roomAndBoardUSD": 10000,
     "scholarshipMax": "Max 12.0 scholarships (NAIA)",
     "intlFriendlyRating": "High",
-    "intlRosterPct": "要確認",
-    "notes": "NAIA / KCAC。学費・寮費は概算。ヘッドコーチ・コーチ連絡先・ロースター(日本人在籍)は公式サイトで要確認。 【所属変更】Heart of AmericaからKCACへ（NAIA一覧に基づく。加盟時期は未確認）。",
+    "intlRosterPct": "0% (0/28名)",
+    "notes": "NAIA / KCAC。学費・寮費は概算。ヘッドコーチ・コーチ連絡先・ロースター(日本人在籍)は公式サイトの2026-27ロスター等で確認済み(2026-12)。 【所属変更】Heart of AmericaからKCACへ（NAIA一覧に基づく。加盟時期は未確認）。",
     "tags": [
       "NAIA",
       "KCAC",
       "Missouri",
       "Needs Verification"
     ],
-    "japanesePlayers": "未確認 (要問合せ)",
-    "rosterStats": "要確認",
+    "japanesePlayers": "0名 (公式ロスター確認 / 出身地不明1名)",
+    "rosterStats": "公式ロスター全28名 / 留学生0名 / MF 13名 (Sr・Gr 5名) / 出身地不明1名",
     "questionnaireUrl": "https://www.google.com/search?q=Avila+University+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=Avila+University+Soccer+ID+Camp",
-    "siteUrl": "https://www.avila.edu/calendar_event/mens-soccer-avila-at-bethany-ks",
+    "siteUrl": "https://avilaathletics.com/sports/msoc/2026-27",
     "financialRisk": 2,
-    "financialNote": "運営収支がやや赤字(収入が支出の94%)、純資産が支出の0.9年分と薄い、純資産が3年で19%減 / IPEDS 2020-21～2022-23"
+    "financialNote": "運営収支がやや赤字(収入が支出の94%)、純資産が支出の0.9年分と薄い、純資産が3年で19%減 / IPEDS 2020-21～2022-23",
+    "coachVerified": true
   },
   {
     "id": "columbiacollegemo-mens",
@@ -9678,26 +9921,28 @@ const INITIAL_COLLEGES = [
     "conference": "American Midwest",
     "gender": "Men",
     "mascot": "Cougars",
-    "headCoach": "",
-    "coachEmail": "",
+    "headCoach": "Nathan Mason",
+    "coachEmail": "ntmason@ccis.edu",
     "annualTuitionUSD": 15000,
     "roomAndBoardUSD": 9000,
     "scholarshipMax": "Max 12.0 scholarships (NAIA)",
     "intlFriendlyRating": "High",
-    "intlRosterPct": "要確認",
-    "notes": "NAIA / American Midwest。学費・寮費は概算。ヘッドコーチ・コーチ連絡先・ロースター(日本人在籍)は公式サイトで要確認。",
+    "intlRosterPct": "30% (9/30名)",
+    "notes": "NAIA / American Midwest。学費・寮費は概算。ヘッドコーチ・コーチ連絡先・ロースター(日本人在籍)は公式サイトの2026-27ロスター等で確認済み(2026-12)。",
     "tags": [
       "NAIA",
       "American Midwest",
       "Missouri",
       "Needs Verification"
     ],
-    "japanesePlayers": "未確認 (要問合せ)",
-    "rosterStats": "要確認",
+    "japanesePlayers": "0名 (公式ロスター確認)",
+    "rosterStats": "公式ロスター全30名 / 留学生9名 / MF 11名 (Sr・Gr 5名)",
     "questionnaireUrl": "https://www.google.com/search?q=Columbia+College+(Missouri)+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=Columbia+College+(Missouri)+Soccer+ID+Camp",
     "financialRisk": 2,
-    "financialNote": "運営収支が赤字(収入が支出の82%)、純資産が3年で14%減 / IPEDS 2020-21～2022-23"
+    "financialNote": "運営収支が赤字(収入が支出の82%)、純資産が3年で14%減 / IPEDS 2020-21～2022-23",
+    "coachVerified": true,
+    "siteUrl": "https://columbiacougars.com/sports/mens-soccer"
   },
   {
     "id": "indianawesleyan-mens",
@@ -9731,7 +9976,9 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://iwuwildcats.com/sports/mens-soccer",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "coachVerified": true
+    "coachVerified": true,
+    "strengthLevel": 4,
+    "strengthNote": "NAIA 2025 全米大会出場校"
   },
   {
     "id": "pikeville-mens",
@@ -9743,14 +9990,14 @@ const INITIAL_COLLEGES = [
     "conference": "Appalachian Athletic",
     "gender": "Men",
     "mascot": "Bears",
-    "headCoach": "",
+    "headCoach": "Oliver Hewitt-Fisher",
     "coachEmail": "",
     "annualTuitionUSD": 20000,
     "roomAndBoardUSD": 9500,
     "scholarshipMax": "Max 12.0 scholarships (NAIA)",
     "intlFriendlyRating": "High",
     "intlRosterPct": "68% (28/41名)",
-    "notes": "NAIA / Appalachian Athletic。学費・寮費は概算。ヘッドコーチ・コーチ連絡先・ロースター(日本人在籍)は公式サイトで要確認。 【所属変更】River StatesからAppalachian Athleticへ移籍。",
+    "notes": "NAIA / Appalachian Athletic。学費・寮費は概算。ヘッドコーチ・ロースター(日本人在籍)は公式サイトの2026-27ロスター等で確認済み(2026-12)。コーチ連絡先(メール)は要確認。 【所属変更】River StatesからAppalachian Athleticへ移籍。",
     "tags": [
       "NAIA",
       "Appalachian Athletic",
@@ -9762,7 +10009,9 @@ const INITIAL_COLLEGES = [
     "questionnaireUrl": "https://www.google.com/search?q=University+of+Pikeville+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=University+of+Pikeville+Soccer+ID+Camp",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "coachVerified": true,
+    "siteUrl": "https://upikebears.com/sports/mens-soccer"
   },
   {
     "id": "shawneestate-mens",
@@ -9991,7 +10240,9 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://fscmocs.com/sports/mens-soccer",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "coachVerified": true
+    "coachVerified": true,
+    "strengthLevel": 4,
+    "strengthNote": "United Soccer Coaches D2ポール 16位 (2026-11-10)"
   },
   {
     "id": "eckerd-mens",
@@ -10055,7 +10306,9 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://flaglerathletics.com/sports/mens-soccer",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "coachVerified": true
+    "coachVerified": true,
+    "strengthLevel": 5,
+    "strengthNote": "United Soccer Coaches D2ポール 6位 (2026-11-10)"
   },
   {
     "id": "westflorida-mens",
@@ -10305,7 +10558,9 @@ const INITIAL_COLLEGES = [
     "coachVerified": true,
     "assistantCoach": "Nicolas Rodriguez",
     "assistantCoachEmail": "nicolas.rodriguez@fmarion.edu",
-    "siteUrl": "https://fmupatriots.com/sports/mens-soccer"
+    "siteUrl": "https://fmupatriots.com/sports/mens-soccer",
+    "strengthLevel": 4,
+    "strengthNote": "United Soccer Coaches D2ポール 24位 (2026-11-10)"
   },
   {
     "id": "uncpembroke-mens",
@@ -10433,7 +10688,9 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://catawbaathletics.com/sports/mens-soccer",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "coachVerified": true
+    "coachVerified": true,
+    "strengthLevel": 5,
+    "strengthNote": "United Soccer Coaches D2ポール 9位 (2026-11-10)"
   },
   {
     "id": "carsonnewman-mens",
@@ -11200,7 +11457,9 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://newhavenchargers.com/sports/mens-soccer",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "coachVerified": true
+    "coachVerified": true,
+    "assistantCoach": "Vincenzo Diliberti (Assistant Men's Soccer Coach); Ritesh Mistry (Assistant Men's Soccer Coach); Sandro Branquinho (Graduate Assistant Men's Soccer Coach)",
+    "assistantCoachEmail": "vdiliberti@newhaven.edu,rmistry@newhaven.edu"
   },
   {
     "id": "assumption-mens",
@@ -12001,7 +12260,9 @@ const INITIAL_COLLEGES = [
     "assistantCoachEmail": "msoccer@regis.edu",
     "siteUrl": "https://regisrangers.com/sports/mens-soccer",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "strengthLevel": 4,
+    "strengthNote": "United Soccer Coaches D2ポール 13位 (2026-11-10)"
   },
   {
     "id": "metrostatedenver-mens",
@@ -12974,7 +13235,9 @@ const INITIAL_COLLEGES = [
     "coachVerified": true,
     "siteUrl": "https://bupilots.com/sports/mens-soccer",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "strengthLevel": 5,
+    "strengthNote": "NAIA全米優勝 (2022)"
   },
   {
     "id": "bethelten-mens",
@@ -13009,7 +13272,9 @@ const INITIAL_COLLEGES = [
     "coachVerified": true,
     "siteUrl": "https://bethelathletics.com/sports/mens-soccer",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "strengthLevel": 4,
+    "strengthNote": "NAIA 2025 全米大会出場校"
   },
   {
     "id": "carrollmt-mens",
@@ -13044,7 +13309,9 @@ const INITIAL_COLLEGES = [
     "coachVerified": true,
     "siteUrl": "https://carrollathletics.com/sports/mens-soccer",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "strengthLevel": 4,
+    "strengthNote": "NAIA 2025 全米大会出場校"
   },
   {
     "id": "concordianeb-mens",
@@ -13077,7 +13344,9 @@ const INITIAL_COLLEGES = [
     "coachVerified": true,
     "siteUrl": "https://www.cune.edu/athletics/teams/soccer",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "strengthLevel": 4,
+    "strengthNote": "NAIA 2025 全米大会出場校"
   },
   {
     "id": "daltonstate-mens",
@@ -13110,7 +13379,9 @@ const INITIAL_COLLEGES = [
     "assistantCoach": "Rury Alvarez",
     "assistantCoachEmail": "ralvarez2@daltonstate.edu",
     "coachVerified": true,
-    "siteUrl": "https://dsroadrunners.com/sports/mens-soccer"
+    "siteUrl": "https://dsroadrunners.com/sports/mens-soccer",
+    "strengthLevel": 5,
+    "strengthNote": "NAIA全米優勝 (2024)"
   },
   {
     "id": "easternoregon-mens",
@@ -13143,7 +13414,9 @@ const INITIAL_COLLEGES = [
     "assistantCoach": "Oscar Alegria",
     "assistantCoachEmail": "oalegria@eou.edu",
     "coachVerified": true,
-    "siteUrl": "https://eousports.com/sports/mens-soccer"
+    "siteUrl": "https://eousports.com/sports/mens-soccer",
+    "strengthLevel": 4,
+    "strengthNote": "NAIA 2025 全米大会出場校"
   },
   {
     "id": "grace-mens",
@@ -13178,7 +13451,9 @@ const INITIAL_COLLEGES = [
     "coachVerified": true,
     "siteUrl": "https://gclancers.com/sports/mens-soccer",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "strengthLevel": 4,
+    "strengthNote": "NAIA 2025 全米大会出場校"
   },
   {
     "id": "harrisstowe-mens",
@@ -13211,7 +13486,9 @@ const INITIAL_COLLEGES = [
     "assistantCoach": "Bojan Andric",
     "assistantCoachEmail": "",
     "coachVerified": true,
-    "siteUrl": "https://hornetsathletics.com/sports/mens-soccer"
+    "siteUrl": "https://hornetsathletics.com/sports/mens-soccer",
+    "strengthLevel": 4,
+    "strengthNote": "NAIA 2025 全米大会出場校"
   },
   {
     "id": "indianatech-mens",
@@ -13246,7 +13523,9 @@ const INITIAL_COLLEGES = [
     "coachVerified": true,
     "siteUrl": "https://indianatechwarriors.com/sports/mens-soccer",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "strengthLevel": 4,
+    "strengthNote": "NAIA 2025 全米大会出場校"
   },
   {
     "id": "johnbrown-mens",
@@ -13279,7 +13558,9 @@ const INITIAL_COLLEGES = [
     "coachVerified": true,
     "siteUrl": "https://jbuathletics.com/sports/mens-soccer",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "strengthLevel": 4,
+    "strengthNote": "NAIA 2025 全米大会出場校"
   },
   {
     "id": "lasierra-mens",
@@ -13314,7 +13595,9 @@ const INITIAL_COLLEGES = [
     "coachVerified": true,
     "siteUrl": "https://lsugoldeneagles.com/sports/mens-soccer",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "strengthLevel": 4,
+    "strengthNote": "NAIA 2025 全米大会出場校"
   },
   {
     "id": "life-mens",
@@ -13349,7 +13632,9 @@ const INITIAL_COLLEGES = [
     "coachVerified": true,
     "siteUrl": "https://liferunningeagles.com/sports/mens-soccer",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "strengthLevel": 4,
+    "strengthNote": "NAIA 2025 全米大会出場校"
   },
   {
     "id": "lsualexandria-mens",
@@ -13382,7 +13667,9 @@ const INITIAL_COLLEGES = [
     "assistantCoach": "Martin Carter Torres",
     "assistantCoachEmail": "mtorres@lsua.edu",
     "coachVerified": true,
-    "siteUrl": "https://lsuagenerals.com/sports/mens-soccer"
+    "siteUrl": "https://lsuagenerals.com/sports/mens-soccer",
+    "strengthLevel": 4,
+    "strengthNote": "NAIA 2025 全米大会出場校"
   },
   {
     "id": "lsushreveport-mens",
@@ -13413,7 +13700,9 @@ const INITIAL_COLLEGES = [
     "questionnaireUrl": "https://www.google.com/search?q=Louisiana+State+University+Shreveport+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=Louisiana+State+University+Shreveport+Soccer+ID+Camp",
     "siteUrl": "https://lsusathletics.com/sports/msoc/2026-27",
-    "coachVerified": true
+    "coachVerified": true,
+    "strengthLevel": 4,
+    "strengthNote": "NAIA 2025 全米大会出場校"
   },
   {
     "id": "madonna-mens",
@@ -13448,7 +13737,9 @@ const INITIAL_COLLEGES = [
     "coachVerified": true,
     "siteUrl": "https://madonnacrusaders.com/sports/mens-soccer",
     "financialRisk": 2,
-    "financialNote": "運営収支が赤字(収入が支出の90%)、純資産が3年で15%減、授業料収入への依存72% / IPEDS 2020-21～2022-23"
+    "financialNote": "運営収支が赤字(収入が支出の90%)、純資産が3年で15%減、授業料収入への依存72% / IPEDS 2020-21～2022-23",
+    "strengthLevel": 4,
+    "strengthNote": "NAIA 2025 全米大会出場校"
   },
   {
     "id": "milligan-mens",
@@ -13483,7 +13774,9 @@ const INITIAL_COLLEGES = [
     "coachVerified": true,
     "siteUrl": "https://milliganbuffs.com/sports/mens-soccer",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "strengthLevel": 4,
+    "strengthNote": "NAIA 2025 全米大会出場校"
   },
   {
     "id": "olivetnazarene-mens",
@@ -13516,7 +13809,9 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://onutigers.com/sports/msoc/2026-27",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "coachVerified": true
+    "coachVerified": true,
+    "strengthLevel": 4,
+    "strengthNote": "NAIA 2025 全米大会出場校"
   },
   {
     "id": "ottawa-mens",
@@ -13551,7 +13846,9 @@ const INITIAL_COLLEGES = [
     "coachVerified": true,
     "siteUrl": "https://ottawabraves.com/sports/mens-soccer",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "strengthLevel": 4,
+    "strengthNote": "NAIA 2025 全米大会出場校"
   },
   {
     "id": "rockymountain-mens",
@@ -13586,7 +13883,9 @@ const INITIAL_COLLEGES = [
     "coachVerified": true,
     "siteUrl": "https://gobattlinbears.com/sports/mens-soccer",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "strengthLevel": 4,
+    "strengthNote": "NAIA 2025 全米大会出場校"
   },
   {
     "id": "unioncommonwealth-mens",
@@ -13617,7 +13916,9 @@ const INITIAL_COLLEGES = [
     "questionnaireUrl": "https://www.google.com/search?q=Union+Commonwealth+University+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=Union+Commonwealth+University+Soccer+ID+Camp",
     "siteUrl": "https://gounionbulldogs.com/sports/msoc/2026-27",
-    "coachVerified": true
+    "coachVerified": true,
+    "strengthLevel": 4,
+    "strengthNote": "NAIA 2025 全米大会出場校"
   },
   {
     "id": "warnerpacific-mens",
@@ -13652,7 +13953,9 @@ const INITIAL_COLLEGES = [
     "coachVerified": true,
     "siteUrl": "https://wpuknights.com/sports/mens-soccer",
     "financialRisk": 3,
-    "financialNote": "運営収支が赤字(収入が支出の83%)、純資産が支出の0.7年分しかない、純資産が3年で27%減 / IPEDS 2020-21～2022-23"
+    "financialNote": "運営収支が赤字(収入が支出の83%)、純資産が支出の0.7年分しかない、純資産が3年で27%減 / IPEDS 2020-21～2022-23",
+    "strengthLevel": 4,
+    "strengthNote": "NAIA 2025 全米大会出場校"
   },
   {
     "id": "westcliff-mens",
@@ -13685,7 +13988,9 @@ const INITIAL_COLLEGES = [
     "assistantCoach": "Tom Lancaster",
     "assistantCoachEmail": "",
     "coachVerified": true,
-    "siteUrl": "https://westcliffathletics.com/sports/msoc/2026-27"
+    "siteUrl": "https://westcliffathletics.com/sports/msoc/2026-27",
+    "strengthLevel": 4,
+    "strengthNote": "NAIA 2025 全米大会出場校"
   },
   {
     "id": "wiley-mens",
@@ -13711,13 +14016,15 @@ const INITIAL_COLLEGES = [
       "Texas",
       "NAIA 2025 全米大会出場"
     ],
-    "japanesePlayers": "3名 (公式ロスター確認)",
+    "japanesePlayers": "3名 (公式ロスター確認: Rihito Tagami RS Fr. 福岡、Rintaro Sakai Sr. 名古屋、Kazuma Ichioka Sr. 名古屋)",
     "rosterStats": "公式ロスター全42名 / 留学生20名 / MF 14名 (Sr・Gr 3名)",
     "questionnaireUrl": "https://www.google.com/search?q=Wiley+University+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=Wiley+University+Soccer+ID+Camp",
     "siteUrl": "https://wileyathletics.com/sports/msoc/2026-27",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "strengthLevel": 4,
+    "strengthNote": "NAIA 2025 全米大会出場校"
   },
   {
     "id": "williampenn-mens",
@@ -13750,7 +14057,9 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://statesmenathletics.com/sports/msoc/2026-27",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "coachVerified": true
+    "coachVerified": true,
+    "strengthLevel": 4,
+    "strengthNote": "NAIA 2025 全米大会出場校"
   },
   {
     "id": "wvutech-mens",
@@ -13783,7 +14092,9 @@ const INITIAL_COLLEGES = [
     "assistantCoach": "Alejandro Jaramillo",
     "assistantCoachEmail": "diego.jaramillovilla@wvu.edu",
     "coachVerified": true,
-    "siteUrl": "https://goldenbearathletics.com/sports/mens-soccer"
+    "siteUrl": "https://goldenbearathletics.com/sports/mens-soccer",
+    "strengthLevel": 4,
+    "strengthNote": "NAIA 2025 全米大会出場校"
   },
   {
     "id": "xavierla-mens",
@@ -13818,7 +14129,9 @@ const INITIAL_COLLEGES = [
     "coachVerified": true,
     "siteUrl": "https://xulagold.com/sports/mens-soccer",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "strengthLevel": 4,
+    "strengthNote": "NAIA 2025 全米大会出場校"
   },
   {
     "id": "loyolauniversitychic-mens",
@@ -14404,6 +14717,71 @@ const INITIAL_COLLEGES = [
     "japanesePct": "14% (4/28名)",
     "graduatingStats": "2年生以上 21名 / 全28名 (75%)",
     "japaneseGraduating": "日本人4名中 2年生以上 0名 (全員Fr.)"
+  },
+  {
+    "id": "utrgv-discontinued-mens",
+    "name": "UT Rio Grande Valley (UTRGV)",
+    "location": "Edinburg, Texas",
+    "state": "TX",
+    "region": "South",
+    "division": "Discontinued",
+    "conference": "Western Athletic Conference (WAC)",
+    "gender": "Men",
+    "mascot": "Vaqueros",
+    "headCoach": "要確認",
+    "coachEmail": "",
+    "annualTuitionUSD": 8900,
+    "roomAndBoardUSD": 10200,
+    "scholarshipMax": "要確認 (廃止予定につき参考のみ)",
+    "intlFriendlyRating": "要確認",
+    "intlRosterPct": "要確認",
+    "notes": "【廃部予定・参考情報のみ】2027-28年度よりインターカレジエイト（NCAA D1）を廃止し、クラブスポーツへ移行することが発表されている。現時点（2026-27）でのリクルーティングは実質不可能。学費は公立・テキサス州外学生の目安（要公式確認）。出典: UTRGV公式発表。",
+    "tags": [
+      "Discontinued",
+      "Club Migration",
+      "Former NCAA D1",
+      "WAC",
+      "Texas",
+      "Do Not Contact"
+    ],
+    "japanesePlayers": "対象外 (廃部予定)",
+    "rosterStats": "対象外 (廃部予定)",
+    "questionnaireUrl": "",
+    "campUrl": "",
+    "siteUrl": "https://utrgvvaqueros.com/sports/mens-soccer",
+    "strengthLevel": 1,
+    "strengthNote": "廃部予定につき参考外"
+  },
+  {
+    "id": "marianuniversity-indy-mens",
+    "name": "Marian University (Indianapolis)",
+    "location": "Indianapolis, Indiana",
+    "state": "IN",
+    "region": "Midwest",
+    "division": "NAIA",
+    "conference": "Mid-Central College Conference (MC3)",
+    "gender": "Men",
+    "mascot": "Knights",
+    "headCoach": "要確認",
+    "coachEmail": "",
+    "annualTuitionUSD": 36500,
+    "roomAndBoardUSD": 12000,
+    "scholarshipMax": "Max 12.0 scholarships (NAIA)",
+    "intlFriendlyRating": "High",
+    "intlRosterPct": "要確認",
+    "notes": "NAIA / Mid-Central College Conference (MC3)。インディアナポリス市内の私立カトリック系大学。医学部・看護学部が有名。ヘッドコーチ・コーチ連絡先・学費・ロースター（日本人在籍）は公式サイトで要確認。出典: marianknights.com/sports/mens-soccer",
+    "tags": [
+      "NAIA",
+      "MC3",
+      "Indiana",
+      "Midwest",
+      "Needs Verification"
+    ],
+    "japanesePlayers": "未確認 (要問合せ)",
+    "rosterStats": "要確認",
+    "questionnaireUrl": "https://www.google.com/search?q=Marian+University+Indianapolis+Men%27s+Soccer+Recruiting+Questionnaire",
+    "campUrl": "https://www.google.com/search?q=Marian+University+Indianapolis+Soccer+ID+Camp",
+    "siteUrl": "https://marianknights.com/sports/mens-soccer"
   }
 ];
 
@@ -14422,6 +14800,10 @@ const COLLEGE_DATA_FIXES = {
     "japanesePlayers": [
       "0名 (要問合せ)",
       "0名 (公式ロスター確認)"
+    ],
+    "assistantCoach": [
+      "Phil Jones (Associate HC)",
+      "Phil Jones (Associate HC); Gaye Diadie (Assistant Coach); Michal Gorszczaryk (Assistant Coach)"
     ]
   },
   "wakeforestuniversity-mens": {
@@ -14430,8 +14812,8 @@ const COLLEGE_DATA_FIXES = {
       "muussrp@wfu.edu"
     ],
     "assistantCoach": [
-      "Dane Brenner (Associate HC)",
-      "Dane Brenner"
+      "Dane Brenner",
+      "Dane Brenner; Zack Schilawski (Assistant Coach/Director of Player Development); Ade Taiwo (Assistant Coach/Director of Community Soccer Engagement & Player Welfare)"
     ],
     "coachVerified": [
       null,
@@ -14456,6 +14838,10 @@ const COLLEGE_DATA_FIXES = {
     "financialNote": [
       null,
       "指標上は問題なし / IPEDS 2020-21～2022-23"
+    ],
+    "assistantCoachEmail": [
+      "brennerd@wfu.edu",
+      "brennerd@wfu.edu,Schilazj@wfu.edu,taiwoa@wfu.edu"
     ]
   },
   "universityofvirginia-mens": {
@@ -14470,6 +14856,14 @@ const COLLEGE_DATA_FIXES = {
     "japanesePlayers": [
       "0名 (要問合せ)",
       "0名 (公式ロスター確認)"
+    ],
+    "assistantCoach": [
+      "Matt Chulis (Associate HC)",
+      "Matt Chulis (Associate HC); Johnny Fenwick (Assistant Coach); Jermaine Birriel (Assistant Coach)"
+    ],
+    "assistantCoachEmail": [
+      "mchulis@virginia.edu",
+      "mchulis@virginia.edu,mrc5r@virginia.edu,jfenwick@virginia.edu"
     ]
   },
   "syracuseuniversity-mens": {
@@ -14478,8 +14872,8 @@ const COLLEGE_DATA_FIXES = {
       "ismcinty@syr.edu"
     ],
     "assistantCoach": [
-      "Jukka Masalin (Associate HC)",
-      "Jukka Masalin"
+      "Jukka Masalin",
+      "Jukka Masalin; Matty Evans (Assistant Coach)"
     ],
     "coachVerified": [
       null,
@@ -14504,6 +14898,10 @@ const COLLEGE_DATA_FIXES = {
     "financialNote": [
       null,
       "指標上は問題なし / IPEDS 2020-21～2022-23"
+    ],
+    "assistantCoachEmail": [
+      "jmasalin@syr.edu",
+      "jmasalin@syr.edu,cevans21@syr.edu"
     ]
   },
   "southernmethodistuni-mens": {
@@ -14512,12 +14910,12 @@ const COLLEGE_DATA_FIXES = {
       "khudson@smu.edu"
     ],
     "assistantCoach": [
-      "Scotty Murray (Assistant Coach)",
-      "Michael King"
+      "Michael King",
+      "Michael King; Jaime Ibarra-Perez (Associate Head Coach, Goalkeeping); Ross Fitzpatrick (Assistant Coach); Trey Nickel (Graduate Assistant Coach)"
     ],
     "assistantCoachEmail": [
-      "soccer-recruiting@smu.edu",
-      "mjking@smu.edu"
+      "mjking@smu.edu",
+      "mjking@smu.edu,jibarraperez@smu.edu,rossf@smu.edu,tnickel@smu.edu"
     ],
     "coachVerified": [
       null,
@@ -14610,12 +15008,12 @@ const COLLEGE_DATA_FIXES = {
   },
   "universityofpittsbur-mens": {
     "assistantCoach": [
-      "Scotty Murray (Assistant Coach)",
-      "Bryce Cregan"
+      "Bryce Cregan",
+      "Bryce Cregan; Will Marshall (Assistant Coach); Robby Dambrot (Assistant Coach)"
     ],
     "assistantCoachEmail": [
-      "soccer-recruiting@athletics.pitt.edu",
-      "bcregan@athletics.pitt.edu"
+      "bcregan@athletics.pitt.edu",
+      "bcregan@athletics.pitt.edu,menssoccer@athletics.pitt.edu,rmdambrot@athletics.pitt.edu"
     ],
     "coachVerified": [
       null,
@@ -14644,12 +15042,12 @@ const COLLEGE_DATA_FIXES = {
       "jjk21@duke.edu"
     ],
     "assistantCoach": [
-      "Scotty Murray (Assistant Coach)",
-      "Michael Brady"
+      "Michael Brady",
+      "Michael Brady; Kyle Johnston (Assistant Coach); Tristan Wierbonski (Assistant Coach)"
     ],
     "assistantCoachEmail": [
-      "soccer-recruiting@duke.edu",
-      "michael.brady@duke.edu"
+      "michael.brady@duke.edu",
+      "michael.brady@duke.edu,kyle.johnston@duke.edu,tristan.wierbonski@duke.edu"
     ],
     "coachVerified": [
       null,
@@ -14704,16 +15102,24 @@ const COLLEGE_DATA_FIXES = {
     "notes": [
       "全米屈指の州立名門。2024年秋よりACC所属。サンフランシスコ・ベイエリア。",
       "全米屈指の州立名門。2024年秋よりACC所属。サンフランシスコ・ベイエリア。 【費用】公式2026-27年度 新入生・非居住者(Campus Residence Hall)。学費=学費・諸費$18,214+非居住者追加$39,270+学生健康保険$5,066。寮費=住居$16,640+食費$7,000。出典 financialaid.berkeley.edu/cost-of-attendance"
+    ],
+    "assistantCoach": [
+      "Henry Foulk / Ricardo Gutierrez",
+      "Henry Foulk / Ricardo Gutierrez; Ricardo Gutierrez (Assistant Coach); Jacob Wilson (Assistant Coach); Philippe Dupont (Assistant Coach)"
+    ],
+    "assistantCoachEmail": [
+      "hfoulk@berkeley.edu",
+      "hfoulk@berkeley.edu,ricardo.gutierrez@berkeley.edu,jake.wilson@berkeley.edu,philippe.dupont@berkeley.edu"
     ]
   },
   "universityoflouisvil-mens": {
     "assistantCoach": [
-      "Scotty Murray (Assistant Coach)",
-      "Stephen Lunney"
+      "Stephen Lunney",
+      "Stephen Lunney; Nick Blackwell (Assistant Coach); Thabane Sutu (Volunteer Assistant Coach)"
     ],
     "assistantCoachEmail": [
-      "soccer-recruiting@louisville.edu",
-      "slunney@GoCards.com"
+      "slunney@GoCards.com",
+      "slunney@GoCards.com,nick@GoCards.com"
     ],
     "stadium": [
       "Cardinals Stadium / Field",
@@ -14794,8 +15200,8 @@ const COLLEGE_DATA_FIXES = {
   },
   "bostoncollege-mens": {
     "assistantCoach": [
-      "Scotty Murray (Assistant Coach)",
-      null
+      null,
+      "Luke Perry (Associate Head Coach); Braima Samati (Assistant Coach); Pedro Zampilli (Director of Operations/Goalkeeping Coach)"
     ],
     "assistantCoachEmail": [
       "soccer-recruiting@bc.edu",
@@ -14840,12 +15246,12 @@ const COLLEGE_DATA_FIXES = {
   },
   "indianauniversityblo-mens": {
     "assistantCoach": [
-      "Scotty Murray (Assistant Coach)",
-      "Christian Lomeli"
+      "Christian Lomeli",
+      "Christian Lomeli; Tanner Thompson (Assistant Coach); Jacob Bushue (Assistant Coach)"
     ],
     "assistantCoachEmail": [
-      "soccer-recruiting@indiana.edu",
-      "clomeli@iu.edu"
+      "clomeli@iu.edu",
+      "clomeli@iu.edu,tannthom@iu.edu,jbushue@iu.edu"
     ],
     "coachVerified": [
       null,
@@ -14888,12 +15294,12 @@ const COLLEGE_DATA_FIXES = {
   },
   "universityofwashingt-mens": {
     "assistantCoach": [
-      "Scotty Murray (Assistant Coach)",
-      "Mark Collings"
+      "Mark Collings",
+      "Mark Collings; Richard Reece (Assistant Coach); Ryan Fahey (Assistant Coach)"
     ],
     "assistantCoachEmail": [
-      "soccer-recruiting@uw.edu",
-      "markcoll@uw.edu"
+      "markcoll@uw.edu",
+      "markcoll@uw.edu,rjreece@uw.edu,rwfahey@uw.edu"
     ],
     "coachVerified": [
       null,
@@ -14960,12 +15366,12 @@ const COLLEGE_DATA_FIXES = {
   },
   "pennstateuniversity-mens": {
     "assistantCoach": [
-      "Scotty Murray (Assistant Coach)",
-      null
+      null,
+      "Brad Cole (Associate Head Coach); Owen Jack (Assistant Coach); Oscar Umar (Assistant Coach)"
     ],
     "assistantCoachEmail": [
-      "soccer-recruiting@psu.edu",
-      null
+      null,
+      "msoc@athletics.psu.edu"
     ],
     "intlRosterPct": [
       "35%",
@@ -15012,12 +15418,12 @@ const COLLEGE_DATA_FIXES = {
       "rensingd@ath.msu.edu"
     ],
     "assistantCoach": [
-      "Scotty Murray (Assistant Coach)",
-      "Reid Friedrichs"
+      "Reid Friedrichs",
+      "Reid Friedrichs; Dan Ellis (Assistant Coach); Ryan Vasbinder (Assistant Coach)"
     ],
     "assistantCoachEmail": [
-      "soccer-recruiting@msu.edu",
-      "rfriedrichs@ath.msu.edu"
+      "rfriedrichs@ath.msu.edu",
+      "rfriedrichs@ath.msu.edu,ellisda8@ath.msu.edu,vasbind4@ath.msu.edu"
     ],
     "coachVerified": [
       null,
@@ -15076,12 +15482,12 @@ const COLLEGE_DATA_FIXES = {
   },
   "rutgersuniversity-mens": {
     "assistantCoach": [
-      "Scotty Murray (Assistant Coach)",
-      null
+      null,
+      "Gavin Wyse (Associate Head Coach); Tyler Stakiwicz (Associate Head Coach); Joe Mortarulo (Assistant Coach)"
     ],
     "assistantCoachEmail": [
-      "soccer-recruiting@rutgers.edu",
-      null
+      null,
+      "gwyse@scarletknights.com,tstakiwicz@scarletknights.com,jmortarulo@scarletknights.com"
     ],
     "stadium": [
       "Scarlet Knights Stadium / Field",
@@ -15102,12 +15508,12 @@ const COLLEGE_DATA_FIXES = {
   },
   "georgetownuniversity-mens": {
     "assistantCoach": [
-      "Scotty Murray (Assistant Coach)",
-      "Mike Montross"
+      "Mike Montross",
+      "Mike Montross; Adrian Molina-Diaz (Assistant Coach); Brian Bouhl (Assistant Coach/Director of Operations)"
     ],
     "assistantCoachEmail": [
-      "soccer-recruiting@georgetown.edu",
-      "mm5289@georgetown.edu"
+      "mm5289@georgetown.edu",
+      "mm5289@georgetown.edu,am5320@georgetown.edu,bb1044@georgetown.edu"
     ],
     "coachVerified": [
       null,
@@ -15140,8 +15546,8 @@ const COLLEGE_DATA_FIXES = {
   },
   "universityofakron-mens": {
     "assistantCoach": [
-      "Scotty Murray (Assistant Coach)",
-      "Ger Coppinger"
+      "Ger Coppinger",
+      "Ger Coppinger; Michael Nanchoff (Assistant Coach); Attila Schmidt (Assistant Coach)"
     ],
     "assistantCoachEmail": [
       "soccer-recruiting@uakron.edu",
@@ -15170,12 +15576,12 @@ const COLLEGE_DATA_FIXES = {
   },
   "creightonuniversity-mens": {
     "assistantCoach": [
-      "Scotty Murray (Assistant Coach)",
-      "Mitch Kavanagh"
+      "Mitch Kavanagh",
+      "Mitch Kavanagh; Michael Gabb (Assistant Coach)"
     ],
     "assistantCoachEmail": [
-      "soccer-recruiting@creighton.edu",
-      "mitchkavanagh@creighton.edu"
+      "mitchkavanagh@creighton.edu",
+      "mitchkavanagh@creighton.edu,michaelgabb@creighton.edu"
     ],
     "coachVerified": [
       null,
@@ -15208,12 +15614,12 @@ const COLLEGE_DATA_FIXES = {
   },
   "providencecollege-mens": {
     "assistantCoach": [
-      "Scotty Murray (Assistant Coach)",
-      null
+      null,
+      "John Mark Andrade (Associate Head Coach); Dave DeMello (Assistant Coach); Dominik Machado (Assistant Coach)"
     ],
     "assistantCoachEmail": [
-      "soccer-recruiting@providence.edu",
-      null
+      null,
+      "jandrad4@providence.edu,ddemello@providence.edu,dmachado@providence.edu"
     ],
     "intlRosterPct": [
       "35%",
@@ -15272,12 +15678,12 @@ const COLLEGE_DATA_FIXES = {
   },
   "uconnuniversityofcon-mens": {
     "assistantCoach": [
-      "Scotty Murray (Assistant Coach)",
-      null
+      null,
+      "Stefan Defregger (Associate Head Coach)"
     ],
     "assistantCoachEmail": [
-      "soccer-recruiting@uconn.edu",
-      null
+      null,
+      "stefan.defregger@uconn.edu"
     ],
     "intlRosterPct": [
       "35%",
@@ -15290,6 +15696,10 @@ const COLLEGE_DATA_FIXES = {
     "japanesePlayers": [
       "0名 (要問合せ)",
       "1名 (公式ロスター確認) Yotaro Furutani"
+    ],
+    "headCoach": [
+      "Chris Gbandi",
+      "Caleb Porter"
     ]
   },
   "butleruniversity-mens": {
@@ -15454,12 +15864,12 @@ const COLLEGE_DATA_FIXES = {
   },
   "villanovauniversity-mens": {
     "assistantCoach": [
-      "Scotty Murray (Assistant Coach)",
-      "Alex Balog"
+      "Alex Balog",
+      "Alex Balog; Josh West (Assistant Coach); Antoine Hoppenot (Assistant Coach)"
     ],
     "assistantCoachEmail": [
-      "soccer-recruiting@villanova.edu",
-      "abalog@villanova.edu"
+      "abalog@villanova.edu",
+      "abalog@villanova.edu,jwest04@villanova.edu"
     ],
     "stadium": [
       "Wildcats Stadium / Field",
@@ -15534,12 +15944,12 @@ const COLLEGE_DATA_FIXES = {
   },
   "marshalluniversity-mens": {
     "assistantCoach": [
-      "Petsa Radivojevic",
-      "Josh Faga"
+      "Josh Faga",
+      "Josh Faga; Gabriel Perrotta (Assistant Coach)"
     ],
     "assistantCoachEmail": [
-      "radivojevic@marshall.edu",
-      "faga@marshall.edu"
+      "faga@marshall.edu",
+      "faga@marshall.edu,perrotta@marshall.edu"
     ],
     "coachVerified": [
       null,
@@ -15564,12 +15974,12 @@ const COLLEGE_DATA_FIXES = {
   },
   "westvirginiauniversi-mens": {
     "assistantCoach": [
-      "Scotty Murray (Assistant Coach)",
-      "Andy Wright"
+      "Andy Wright",
+      "Andy Wright; Nick Noble (Assistant Coach)"
     ],
     "assistantCoachEmail": [
-      "soccer-recruiting@mail.wvu.edu",
-      "andy.wright@mail.wvu.edu"
+      "andy.wright@mail.wvu.edu",
+      "andy.wright@mail.wvu.edu,Nick.Noble@mail.wvu.edu"
     ],
     "coachVerified": [
       null,
@@ -15612,12 +16022,12 @@ const COLLEGE_DATA_FIXES = {
   },
   "ucfunivofcentralflor-mens": {
     "assistantCoach": [
-      "Scotty Murray (Assistant Coach)",
-      null
+      null,
+      "Paul Souders (Associate Head Coach); Austin Nyquist (Assistant Coach/Recruiting Coordinator); Nick Jaramillo (Assistant Coach/Goalkeepers)"
     ],
     "assistantCoachEmail": [
-      "soccer-recruiting@athletics.ucf.edu",
-      null
+      null,
+      "soccer@athletics.ucf.edu,anyquist@athletics.ucf.edu"
     ],
     "intlRosterPct": [
       "35%",
@@ -15638,12 +16048,12 @@ const COLLEGE_DATA_FIXES = {
       "zazenspm@jmu.edu"
     ],
     "assistantCoach": [
-      "Scotty Murray (Assistant Coach)",
-      "Charlie Hubbard"
+      "Charlie Hubbard",
+      "Charlie Hubbard; Saad Mohacht (Assistant Coach); Jose Navarro (Assistant Coach)"
     ],
     "assistantCoachEmail": [
-      "soccer-recruiting@jmu.edu",
-      "hubbarcj@jmu.edu"
+      "hubbarcj@jmu.edu",
+      "hubbarcj@jmu.edu,r52m7g@jmu.edu,wvwq3t@jmu.edu"
     ],
     "coachVerified": [
       null,
@@ -15664,8 +16074,8 @@ const COLLEGE_DATA_FIXES = {
   },
   "universityofsouthcar-mens": {
     "assistantCoach": [
-      "Scotty Murray (Assistant Coach)",
-      null
+      null,
+      "Nat Hubert (Associate Head Coach); Josh Bronstorph (Assistant Coach); Jaxsen Wirth (Assistant Coach)"
     ],
     "assistantCoachEmail": [
       "soccer-recruiting@sc.edu",
@@ -15686,12 +16096,12 @@ const COLLEGE_DATA_FIXES = {
   },
   "coastalcarolinaunive-mens": {
     "assistantCoach": [
-      "Scotty Murray (Assistant Coach)",
-      null
+      null,
+      "Nick Melville (Assistant Men's Soccer Coach); Will Lukowski (Assistant Men's Soccer Coach); Chay Strine (Assistant Men's Soccer Coach)"
     ],
     "assistantCoachEmail": [
-      "soccer-recruiting@coastal.edu",
-      null
+      null,
+      "nmelville@coastal.edu,wlukowski@coastal.edu,cstrine@coastal.edu"
     ],
     "stadium": [
       "Chanticleers Stadium / Field",
@@ -15814,12 +16224,12 @@ const COLLEGE_DATA_FIXES = {
       "krussell@fiu.edu"
     ],
     "assistantCoach": [
-      "Scotty Murray (Assistant Coach)",
-      "Dannie Merida"
+      "Dannie Merida",
+      "Dannie Merida; Matteo Gasperoni (Assistant Coach); Giuseppe Weller (Volunteer Goalkeeper Coach)"
     ],
     "assistantCoachEmail": [
-      "soccer-recruiting@fiu.edu",
-      "dmerida@fiu.edu"
+      "dmerida@fiu.edu",
+      "dmerida@fiu.edu,mgaspero@fiu.edu"
     ],
     "coachVerified": [
       null,
@@ -15848,12 +16258,12 @@ const COLLEGE_DATA_FIXES = {
       "klangan1@charlotte.edu"
     ],
     "assistantCoach": [
-      "Scotty Murray (Assistant Coach)",
-      "Shane Carew"
+      "Shane Carew",
+      "Shane Carew; Charles Rodriguez (Associate Head Coach); Mike Ammann (Goalkeeper Coach)"
     ],
     "assistantCoachEmail": [
-      "soccer-recruiting@charlotte.edu",
-      "scarew1@charlotte.edu"
+      "scarew1@charlotte.edu",
+      "scarew1@charlotte.edu,rodriguez@charlotte.edu"
     ],
     "coachVerified": [
       null,
@@ -15920,12 +16330,12 @@ const COLLEGE_DATA_FIXES = {
   },
   "usfunivofsouthflorid-mens": {
     "assistantCoach": [
-      "Scotty Murray (Assistant Coach)",
-      null
+      null,
+      "Joshua Oldroyd (Associate Head Coach); Armanté Marshall (Associate Head Coach); AJ Madero (Assistant Coach)"
     ],
     "assistantCoachEmail": [
-      "soccer-recruiting@usf.edu",
-      null
+      null,
+      "joldroyd@usf.edu,msoccer@usf.edu"
     ],
     "stadium": [
       "Bulls Stadium / Field",
@@ -16082,12 +16492,12 @@ const COLLEGE_DATA_FIXES = {
   },
   "princetonuniversity-mens": {
     "assistantCoach": [
-      "Scotty Murray (Assistant Coach)",
-      null
+      null,
+      "Steve Totten (Associate Head Coach); Sam Maira (Assistant Coach); Tom Moffat (Assistant Coach)"
     ],
     "assistantCoachEmail": [
-      "soccer-recruiting@princeton.edu",
-      null
+      null,
+      "stotten@princeton.edu,smaira@princeton.edu"
     ],
     "intlRosterPct": [
       "35%",
@@ -16150,12 +16560,12 @@ const COLLEGE_DATA_FIXES = {
   },
   "cornelluniversity-mens": {
     "assistantCoach": [
-      "Scotty Murray (Assistant Coach)",
-      null
+      null,
+      "Luke Staats (Associate Head Coach); Tyler Keever (Assistant Coach)"
     ],
     "assistantCoachEmail": [
-      "soccer-recruiting@cornell.edu",
-      null
+      null,
+      "msoccer@cornell.edu"
     ],
     "intlRosterPct": [
       "35%",
@@ -16180,8 +16590,8 @@ const COLLEGE_DATA_FIXES = {
   },
   "harvarduniversity-mens": {
     "assistantCoach": [
-      "Scotty Murray (Assistant Coach)",
-      null
+      null,
+      "Jordie Ciuffetelli (Assistant Coach); Bryan Harkin (Assistant Coach); Morgan Sawyer (Assistant Coach, Goalkeepers)"
     ],
     "assistantCoachEmail": [
       "soccer-recruiting@fas.harvard.edu",
@@ -16218,8 +16628,8 @@ const COLLEGE_DATA_FIXES = {
   },
   "yaleuniversity-mens": {
     "assistantCoach": [
-      "Scotty Murray (Assistant Coach)",
-      null
+      null,
+      "Michael Mordocco (Assistant Coach); Tyler Sheikh (Assistant Coach); Sean Kelly (Assistant Coach)"
     ],
     "assistantCoachEmail": [
       "soccer-recruiting@yale.edu",
@@ -16248,12 +16658,12 @@ const COLLEGE_DATA_FIXES = {
   },
   "dartmouthcollege-mens": {
     "assistantCoach": [
-      "Scotty Murray (Assistant Coach)",
-      null
+      null,
+      "Ross Macklin (Assistant Coach); Liam Abdalla (Assistant Coach)"
     ],
     "assistantCoachEmail": [
-      "soccer-recruiting@dartmouth.edu",
-      null
+      null,
+      "Ross.D.Macklin@dartmouth.edu,Liam.C.Abdalla@dartmouth.edu"
     ],
     "intlRosterPct": [
       "35%",
@@ -16308,8 +16718,8 @@ const COLLEGE_DATA_FIXES = {
   },
   "columbiauniversity-mens": {
     "assistantCoach": [
-      "Scotty Murray (Assistant Coach)",
-      null
+      null,
+      "Kevin Valdovinos (Assistant Coach); Tobias Esche (Assistant Coach)"
     ],
     "assistantCoachEmail": [
       "soccer-recruiting@columbia.edu",
@@ -16346,8 +16756,8 @@ const COLLEGE_DATA_FIXES = {
   },
   "ucsantabarbaraucsb-mens": {
     "assistantCoach": [
-      "Greg Wilson (Associate HC)",
-      "Greg Wilson"
+      "Greg Wilson",
+      "Greg Wilson; Matias Fernandez (Goalkeeping Coach); Carson Vom Steeg (Assistant Coach)"
     ],
     "assistantCoachEmail": [
       "gregwilson@ucsb.edu",
@@ -16388,12 +16798,12 @@ const COLLEGE_DATA_FIXES = {
   },
   "calpolysanluisobispo-mens": {
     "assistantCoach": [
-      "Milan Radovic",
-      "Zach Watson"
+      "Zach Watson",
+      "Zach Watson; Brandon Bautista (Assistant Coach)"
     ],
     "assistantCoachEmail": [
-      "mradovic@calpoly.edu",
-      "zwatso01@calpoly.edu"
+      "zwatso01@calpoly.edu",
+      "zwatso01@calpoly.edu,bbauti11@calpoly.edu"
     ],
     "coachVerified": [
       null,
@@ -16512,6 +16922,14 @@ const COLLEGE_DATA_FIXES = {
     "coachVerified": [
       null,
       true
+    ],
+    "assistantCoach": [
+      "Carlos Aguilar",
+      "Carlos Aguilar; Enrique Cardenas (Assistant Coach); Levi Toth (Assistant Coach); Igor Puglia (Goalkeepers Coach)"
+    ],
+    "assistantCoachEmail": [
+      "caguilar@fullerton.edu",
+      "caguilar@fullerton.edu,encardenas@fullerton.edu,ltoth@fullerton.edu,ipuglia@fullerton.edu"
     ]
   },
   "ucdavis-mens": {
@@ -16556,6 +16974,10 @@ const COLLEGE_DATA_FIXES = {
         "Aggies",
         "D1 Men's Soccer"
       ]
+    ],
+    "assistantCoach": [
+      "Chris Leer (Associate HC)",
+      "Chris Leer (Associate HC); Jason Hotaling (Associate Head Coach); Cayden Hotaling (Assistant Coach)"
     ]
   },
   "calstatenorthridgecs-mens": {
@@ -16594,6 +17016,14 @@ const COLLEGE_DATA_FIXES = {
     "notes": [
       "Matador Soccer Field in Los Angeles. Technical Latin style.",
       "Matador Soccer Field in Los Angeles. Technical Latin style. 【費用】公式2026-27年度 Living On Campus。学費=授業料・諸費$8,328+非居住者追加$14,130(公式記載『$471/単位を追加』×30単位の概算)。寮費=住居$9,152+食費$6,168。留学生手数料・保険は公式表に記載なし(別途かかる可能性)。出典 csun.edu/financialaid/.../2026-2027-fall-and-spring-cost-attendance"
+    ],
+    "assistantCoach": [
+      "Tony Davila (Associate HC)",
+      "Tony Davila (Associate HC); Milan Radovic (Assistant Coach); Rafael Garcia (Assistant Coach); Marlon Del Valle (Assistant Coach)"
+    ],
+    "assistantCoachEmail": [
+      "adavila@csun.edu",
+      "adavila@csun.edu,Milan.radovic@csun.edu,rafael.garcia@csun.edu"
     ]
   },
   "ucriverside-mens": {
@@ -16748,6 +17178,14 @@ const COLLEGE_DATA_FIXES = {
     "notes": [
       "州都サクラメント。地元カリフォルニアと一部留学生で構成。",
       "州都サクラメント。地元カリフォルニアと一部留学生で構成。 【費用】公式2026-27年度。学費=授業料$3,419×2学期+キャンパス諸費$1,409×2学期=$9,656+非居住者$471/単位×30単位=$14,130(年30単位は概算)。寮費=公式COA On-Campusの Living Expenses $20,212(住居・食費込み)。留学生手数料・保険は公式表に記載なし(別途かかる可能性)。出典 csus.edu/administration-business-affairs/bursar/tuition-living-costs.html"
+    ],
+    "assistantCoach": [
+      "Matt McDougall (Associate HC)",
+      "Matt McDougall (Associate HC); Hector \"Keko\" Grajeda (Assistant Coach); Danny Centeno (Assistant Coach)"
+    ],
+    "assistantCoachEmail": [
+      "mcdougall@csus.edu",
+      "mcdougall@csus.edu,h.grajeda@csus.edu,e.centeno@csus.edu"
     ]
   },
   "calstatebakersfield-mens": {
@@ -16786,16 +17224,24 @@ const COLLEGE_DATA_FIXES = {
     "notes": [
       "セントラルバレーの州立校。留学生比率が4割超と非常に高い。",
       "セントラルバレーの州立校。留学生比率が4割超と非常に高い。 【費用】公式2026-27年度 非居住者(On-Campus)。学費=非居住者授業料$11,304+システム授業料$6,838+キャンパス諸費$2,105。寮費=住居$11,212+食費$6,220。留学生手数料・保険は公式表に記載なし(別途かかる可能性)。出典 csub.edu/financial-aid/costs/budgets.shtml"
+    ],
+    "assistantCoach": [
+      "Christian De Luna",
+      "Christian De Luna; Ethan Keogh (Associate Head Coach); Carlos Armendariz (Assistant Coach); Javi Alcarria Moreno (Assistant Recruiting Coordinator); Adrian Sandoval (Graduate Assistant Coach)"
+    ],
+    "assistantCoachEmail": [
+      "cdeluna@csub.edu",
+      "cdeluna@csub.edu,ekeogh1@csub.edu,carmendariz-flores@csub.edu"
     ]
   },
   "universityofportland-mens": {
     "assistantCoach": [
-      "Scotty Murray (Assistant Coach)",
-      null
+      null,
+      "Ben Simon (Assistant Coach); Alex Hockborn (Assistant Coach); John Melito (Assistant Coach)"
     ],
     "assistantCoachEmail": [
-      "soccer-recruiting@up.edu",
-      null
+      null,
+      "simon@up.edu,hockborn@up.edu"
     ],
     "intlRosterPct": [
       "35%",
@@ -16874,16 +17320,24 @@ const COLLEGE_DATA_FIXES = {
     "notes": [
       "サンディエゴの美しい私立名門。WCC連覇実績。ブラジルや欧州からの留学生多数。",
       "サンディエゴの美しい私立名門。WCC連覇実績。ブラジルや欧州からの留学生多数。 【費用】公式2026-27年度 フルタイム。学費=授業料$64,100+諸費$1,099+健康保険$4,158(2026/8-2027/7の保険料。USD公式の『Educational Cost』表に含まれる)。寮費=住居(Maher Hall・ダブル)$13,450+ミールプラン$5,750。私立のため留学生も同額。出典 sandiego.edu/torero-hub/tuition-and-fees/undergraduate.php"
+    ],
+    "assistantCoach": [
+      "Mike Ditta (Associate HC)",
+      "Mike Ditta (Associate HC); Mike \"Nico\" Nicholson (Senior Associate Head Coach); Frankie Sanfilippo (Associate Head Coach); Mario Miranda (Goalkeepers Coach)"
+    ],
+    "assistantCoachEmail": [
+      "mditta@sandiego.edu",
+      "mditta@sandiego.edu,michaelnicholson@sandiego.edu,fsanfilippo@sandiego.edu"
     ]
   },
   "oregonstateuniversit-mens": {
     "assistantCoach": [
-      "Scotty Murray (Assistant Coach)",
-      null
+      null,
+      "Matt Bersano (Assistant Coach); Michael Behonick (Assistant Coach)"
     ],
     "assistantCoachEmail": [
-      "soccer-recruiting@oregonstate.edu",
-      null
+      null,
+      "matt.bersano@oregonstate.edu"
     ],
     "stadium": [
       "Beavers Stadium / Field",
@@ -16976,6 +17430,10 @@ const COLLEGE_DATA_FIXES = {
     "notes": [
       "1989年全米共同王者。シリコンバレー中心部。日本人選手(Yu Yokokawa)がディフェンスで活躍中。",
       "1989年全米共同王者。シリコンバレー中心部。日本人選手(Yu Yokokawa)がディフェンスで活躍中。 【費用】公式2026-27年度 Undergraduate On-Campus の Direct Costs。学費=授業料$64,956+Student Engagement & Well-Being Fee$780。寮費=Housing and Food $20,094。私立のため留学生も同額、公式表に留学生手数料・保険の記載なし(別途かかる可能性)。出典 scu.edu/financialaid/cost-of-attendance/"
+    ],
+    "assistantCoach": [
+      "Eric Yamamoto (Associate HC)",
+      "Eric Yamamoto (Associate HC); Riley Hanley (Assistant Coach); Jack Murphy (Assistant Coach/Director of Operations)"
     ]
   },
   "saintmaryscollegeca-mens": {
@@ -16984,12 +17442,12 @@ const COLLEGE_DATA_FIXES = {
       "acooper@stmarys-ca.edu"
     ],
     "assistantCoach": [
-      "Charlie Campbell (Associate HC)",
-      "Shawn Nicklaw"
+      "Shawn Nicklaw",
+      "Shawn Nicklaw; Remi Prieur (Assistant Coach); Irving Ventura (Assistant Coach)"
     ],
     "assistantCoachEmail": [
-      "ccampbell@stmarys-ca.edu",
-      "srn6@stmarys-ca.edu"
+      "srn6@stmarys-ca.edu",
+      "srn6@stmarys-ca.edu,rdp2@stmarys-ca.edu"
     ],
     "coachVerified": [
       null,
@@ -17076,16 +17534,24 @@ const COLLEGE_DATA_FIXES = {
     "notes": [
       "4x National Champions. Negoesco Stadium in heart of San Francisco.",
       "4x National Champions. Negoesco Stadium in heart of San Francisco. 【費用】公式2026-27年度 Living on campus。学費=Hilltopキャンパスのフルタイム授業料$63,880+諸費$612。寮費=住居$12,930+食費$6,220。私立のため留学生も同額、公式表に留学生手数料・保険の記載なし。出典 usfca.edu/financial-aid/undergraduate-student-costs"
+    ],
+    "assistantCoach": [
+      "Joe Donoho (Associate HC)",
+      "Joe Donoho (Associate HC); Sam Reynolds (Associate Head Coach); Robbie Rix (Assistant Coach)"
+    ],
+    "assistantCoachEmail": [
+      "jdonoho@usfca.edu",
+      "jdonoho@usfca.edu,sreynolds1@usfca.edu,rrix@usfca.edu"
     ]
   },
   "gonzagauniversity-mens": {
     "assistantCoach": [
-      "Scotty Murray (Assistant Coach)",
-      "Christo Michaelson"
+      "Christo Michaelson",
+      "Christo Michaelson; Bryan Hernandez (Assistant Coach)"
     ],
     "assistantCoachEmail": [
-      "soccer-recruiting@gonzaga.edu",
-      "michaelsonc@gonzaga.edu"
+      "michaelsonc@gonzaga.edu",
+      "michaelsonc@gonzaga.edu,hernandezb@gonzaga.edu"
     ],
     "stadium": [
       "Bulldogs Stadium / Field",
@@ -17190,6 +17656,10 @@ const COLLEGE_DATA_FIXES = {
     "notes": [
       "ストックトンの私立校。近年WCC上位へ急成長中。",
       "ストックトンの私立校。近年WCC上位へ急成長中。 【費用】公式2026-27年度 フルタイム・On-Campus。学費=授業料$59,560+諸費$1,200。寮費=住居$9,876+食費$7,900。私立のため留学生も同額、公式表に留学生手数料・保険の記載なし。出典 pacific.edu/financial-aid/cost-of-attendance/undergraduate-students"
+    ],
+    "assistantCoach": [
+      "Brian Lanoye",
+      "Brian Lanoye; Juan Cervantes (Assistant Coach); Edison Gonzalez (Assistant Coach); Hunter Stewart (Assistant Coach)"
     ]
   },
   "saintlouisuniversity-mens": {
@@ -17198,8 +17668,8 @@ const COLLEGE_DATA_FIXES = {
       "kkalish2@slu.edu"
     ],
     "assistantCoach": [
-      "Scotty Murray (Assistant Coach)",
-      "Kevin Stoll"
+      "Kevin Stoll",
+      "Kevin Stoll; Jack Roberts (Assistant Coach); Carlos Tofern (Assistant Coach (Goalkeepers))"
     ],
     "assistantCoachEmail": [
       "soccer-recruiting@slu.edu",
@@ -17232,12 +17702,12 @@ const COLLEGE_DATA_FIXES = {
   },
   "universityofdayton-mens": {
     "assistantCoach": [
-      "Scotty Murray (Assistant Coach)",
-      null
+      null,
+      "Alex Ranalli (Associate Head Coach); Dillon Nino (Assistant Coach); Freddy Rogers (Graduate Assistant)"
     ],
     "assistantCoachEmail": [
-      "soccer-recruiting@udayton.edu",
-      null
+      null,
+      "aranalli1@udayton.edu,ninod1@udayton.edu,rogersf1@udayton.edu"
     ],
     "stadium": [
       "Flyers Stadium / Field",
@@ -17270,12 +17740,12 @@ const COLLEGE_DATA_FIXES = {
       "drgiffard@vcu.edu"
     ],
     "assistantCoach": [
-      "Scotty Murray (Assistant Coach)",
-      "Lucas Paulini"
+      "Lucas Paulini",
+      "Lucas Paulini; Carlos Pedraza (Assistant Coach); Matthew Poma (Volunteer Assistant Coach (Goalkeepers))"
     ],
     "assistantCoachEmail": [
-      "soccer-recruiting@vcu.edu",
-      "paulinil@vcu.edu"
+      "paulinil@vcu.edu",
+      "paulinil@vcu.edu,pedrazarodc@vcu.edu"
     ],
     "coachVerified": [
       null,
@@ -17304,12 +17774,12 @@ const COLLEGE_DATA_FIXES = {
       "cacquista@fordham.edu"
     ],
     "assistantCoach": [
-      "Scotty Murray (Assistant Coach)",
-      "Philip Bannister"
+      "Philip Bannister",
+      "Philip Bannister; Milan Davidovic (Assistant Coach); Kavin Siwik (Assistant Coach, Goalkeepers)"
     ],
     "assistantCoachEmail": [
-      "soccer-recruiting@fordham.edu",
-      "pbannister@fordham.edu"
+      "pbannister@fordham.edu",
+      "pbannister@fordham.edu,mdavidovic@fordham.edu,ksiwik@fordham.edu"
     ],
     "coachVerified": [
       null,
@@ -17432,12 +17902,12 @@ const COLLEGE_DATA_FIXES = {
   },
   "duquesneuniversity-mens": {
     "assistantCoach": [
-      "Scotty Murray (Assistant Coach)",
-      null
+      null,
+      "Alex Suprise (Assistant Coach); Rodrigo Albayeros (Assistant Coach); Eric Cotton (Assistant Coach (Goalkeepers))"
     ],
     "assistantCoachEmail": [
-      "soccer-recruiting@duq.edu",
-      null
+      null,
+      "suprisea@duq.edu,albayerosj@duq.edu,cottone1@duq.edu"
     ],
     "stadium": [
       "Dukes Stadium / Field",
@@ -17500,12 +17970,12 @@ const COLLEGE_DATA_FIXES = {
   },
   "georgewashingtongw-mens": {
     "assistantCoach": [
-      "Scotty Murray (Assistant Coach)",
-      "Nick Conklu"
+      "Nick Conklu",
+      "Nick Conklu; Richard Ainscough (Assistant Coach)"
     ],
     "assistantCoachEmail": [
-      "soccer-recruiting@gwu.edu",
-      "nicholas.conklu@gwu.edu"
+      "nicholas.conklu@gwu.edu",
+      "nicholas.conklu@gwu.edu,r.ainscough@email.gwu.edu"
     ],
     "stadium": [
       "Revolutionaries Stadium / Field",
@@ -17546,12 +18016,12 @@ const COLLEGE_DATA_FIXES = {
   },
   "lasalleuniversity-mens": {
     "assistantCoach": [
-      "Scotty Murray (Assistant Coach)",
-      "Ahmed Elgayar"
+      "Ahmed Elgayar",
+      "Ahmed Elgayar; Shawn McCourt (Assistant Coach); Louis Beddouri (Assistant Coach)"
     ],
     "assistantCoachEmail": [
-      "soccer-recruiting@lasalle.edu",
-      "elgayar@lasalle.edu"
+      "elgayar@lasalle.edu",
+      "elgayar@lasalle.edu,beddouril1@lasalle.edu"
     ],
     "stadium": [
       "Explorers Stadium / Field",
@@ -17614,8 +18084,8 @@ const COLLEGE_DATA_FIXES = {
   },
   "saintjosephsuniversi-mens": {
     "assistantCoach": [
-      "Scotty Murray (Assistant Coach)",
-      null
+      null,
+      "Tim Lazorko (Assistant Coach); Mike D'Angelo (Assistant Coach)"
     ],
     "assistantCoachEmail": [
       "soccer-recruiting@sju.edu",
@@ -17660,12 +18130,12 @@ const COLLEGE_DATA_FIXES = {
   },
   "stbonaventureunivers-mens": {
     "assistantCoach": [
-      "Scotty Murray (Assistant Coach)",
-      null
+      null,
+      "Dominic Galietta (Assistant Coach); Maddux Francis (Assistant Coach)"
     ],
     "assistantCoachEmail": [
-      "soccer-recruiting@sbu.edu",
-      null
+      null,
+      "dgalietta@sbu.edu,mfrancis@sbu.edu"
     ],
     "stadium": [
       "Bonnies Stadium / Field",
@@ -17702,12 +18172,12 @@ const COLLEGE_DATA_FIXES = {
   },
   "hofstrauniversity-mens": {
     "assistantCoach": [
-      "Scotty Murray (Assistant Coach)",
-      null
+      null,
+      "Shaun Foster (Associate Head Coach); Tom Bowen (Assistant Coach); Dennis Mejia (Volunteer Assistant Coach Trainee)"
     ],
     "assistantCoachEmail": [
-      "soccer-recruiting@hofstra.edu",
-      null
+      null,
+      "shaun.d.foster@hofstra.edu,thomas.bowen@hofstra.edu,dennis.e.mejia@hofstra.edu"
     ],
     "stadium": [
       "Pride Stadium / Field",
@@ -17774,12 +18244,12 @@ const COLLEGE_DATA_FIXES = {
   },
   "elonuniversity-mens": {
     "assistantCoach": [
-      "Scotty Murray (Assistant Coach)",
-      null
+      null,
+      "Jay O'Donnell (Associate Head Coach); Calum Erlenborn (Assistant Men's Soccer Coach); Roman Stanula (Assistant Goalkeepers Coach)"
     ],
     "assistantCoachEmail": [
-      "soccer-recruiting@elon.edu",
-      null
+      null,
+      "jodonnell14@elon.edu,cerlenborn@elon.edu"
     ],
     "stadium": [
       "Phoenix Stadium / Field",
@@ -17808,12 +18278,12 @@ const COLLEGE_DATA_FIXES = {
   },
   "drexeluniversity-mens": {
     "assistantCoach": [
-      "Scotty Murray (Assistant Coach)",
-      "Ptah Myers"
+      "Ptah Myers",
+      "Ptah Myers; Lukas Fernandes (Assistant Men's Soccer Coach); Matthew Dabrowski (Assistant Men's Soccer Coach)"
     ],
     "assistantCoachEmail": [
-      "soccer-recruiting@drexel.edu",
-      "pm958@drexel.edu"
+      "pm958@drexel.edu",
+      "pm958@drexel.edu,lgf27@drexel.edu,md3732@drexel.edu"
     ],
     "stadium": [
       "Dragons Stadium / Field",
@@ -17948,12 +18418,12 @@ const COLLEGE_DATA_FIXES = {
   },
   "william&mary-mens": {
     "assistantCoach": [
-      "Scotty Murray (Assistant Coach)",
-      null
+      null,
+      "Kyle Symczak (Assistant Coach); Tyler Doll (Assistant Coach); Jeff Dominguez (Assistant Coach)"
     ],
     "assistantCoachEmail": [
-      "soccer-recruiting@wm.edu",
-      null
+      null,
+      "ksymczak@wm.edu,tjdoll@wm.edu"
     ],
     "stadium": [
       "Tribe Stadium / Field",
@@ -18000,8 +18470,8 @@ const COLLEGE_DATA_FIXES = {
   },
   "monmouthuniversity-mens": {
     "assistantCoach": [
-      "Scotty Murray (Assistant Coach)",
-      null
+      null,
+      "Hugh MacDonald (Associate Head Coach); Otto Moosbrugger (Student Assistant Goalkeeper Coach)"
     ],
     "assistantCoachEmail": [
       "soccer-recruiting@monmouth.edu",
@@ -18034,12 +18504,12 @@ const COLLEGE_DATA_FIXES = {
   },
   "stonybrookuniversity-mens": {
     "assistantCoach": [
-      "Scotty Murray (Assistant Coach)",
-      null
+      null,
+      "Carlos Delcid (Assistant Coach); Gabriel Fernandes (Assistant Coach); Jon Zapata (Goalie Consultant)"
     ],
     "assistantCoachEmail": [
-      "soccer-recruiting@stonybrook.edu",
-      null
+      null,
+      "carlos.delcid@stonybrook.edu,gabriel.fernandes@stonybrook.edu"
     ],
     "stadium": [
       "Seawolves Stadium / Field",
@@ -18106,12 +18576,12 @@ const COLLEGE_DATA_FIXES = {
   },
   "newhampshireunh-mens": {
     "assistantCoach": [
-      "Scotty Murray (Assistant Coach)",
-      null
+      null,
+      "Ian de Oliveira (Assistant Coach); Alan Kehoe (Assistant Coach); David Williams (Goalkeeper Coach)"
     ],
     "assistantCoachEmail": [
-      "soccer-recruiting@unh.edu",
-      null
+      null,
+      "ian.deoliveira@unh.edu,Alan.Kehoe@unh.edu"
     ],
     "stadium": [
       "Wildcats Stadium / Field",
@@ -18132,12 +18602,12 @@ const COLLEGE_DATA_FIXES = {
   },
   "vermontuvm-mens": {
     "assistantCoach": [
-      "Scotty Murray (Assistant Coach)",
-      null
+      null,
+      "Travis Brent (Associate Head Coach); Rory Twomey (Assistant Coach); Edgar Vargas (Assistant Coach); Randy Coble (Assistant Coach)"
     ],
     "assistantCoachEmail": [
-      "soccer-recruiting@uvm.edu",
-      null
+      null,
+      "mens.soccer@uvm.edu,Edgar.Vargas@uvm.edu"
     ],
     "stadium": [
       "Catamounts Stadium / Field",
@@ -18158,12 +18628,12 @@ const COLLEGE_DATA_FIXES = {
   },
   "umbc-mens": {
     "assistantCoach": [
-      "Scotty Murray (Assistant Coach)",
-      null
+      null,
+      "Pete Caringi III (Assistant Coach); Bill Kerr (Assistant Coach); Quantrell Jones (Assistant Coach)"
     ],
     "assistantCoachEmail": [
-      "soccer-recruiting@umbc.edu",
-      null
+      null,
+      "Msoccer@umbc.edu"
     ],
     "stadium": [
       "Retrievers Stadium / Field",
@@ -18184,12 +18654,12 @@ const COLLEGE_DATA_FIXES = {
   },
   "bryantuniversity-mens": {
     "assistantCoach": [
-      "Scotty Murray (Assistant Coach)",
-      null
+      null,
+      "Brendan Pacheco (Associate Head Coach); Josep Silvestre (Assistant Coach); Justin DeSousa (Assistant Coach)"
     ],
     "assistantCoachEmail": [
-      "soccer-recruiting@bryant.edu",
-      null
+      null,
+      "bpacheco5@bryant.edu,jpitarch@bryant.edu,jdesousa2@bryant.edu"
     ],
     "stadium": [
       "Bulldogs Stadium / Field",
@@ -18218,12 +18688,12 @@ const COLLEGE_DATA_FIXES = {
   },
   "njit-mens": {
     "assistantCoach": [
-      "Scotty Murray (Assistant Coach)",
-      null
+      null,
+      "John Velasco (Assistant Coach); Sean Furtek (Assistant Coach)"
     ],
     "assistantCoachEmail": [
-      "soccer-recruiting@njit.edu",
-      null
+      null,
+      "john.velasco@njit.edu,smf48@njit.edu"
     ],
     "stadium": [
       "Highlanders Stadium / Field",
@@ -18244,12 +18714,12 @@ const COLLEGE_DATA_FIXES = {
   },
   "binghamtonuniversity-mens": {
     "assistantCoach": [
-      "Scotty Murray (Assistant Coach)",
-      "Habi Darling"
+      "Habi Darling",
+      "Habi Darling; Jacob Cotton (Assistant Men's Soccer Coach); Harrison Williams (Assistant Men's Soccer Coach)"
     ],
     "assistantCoachEmail": [
-      "soccer-recruiting@binghamton.edu",
-      "hdarling@binghamton.edu"
+      "hdarling@binghamton.edu",
+      "hdarling@binghamton.edu,Jcotton5@binghamton.edu"
     ],
     "stadium": [
       "Bearcats Stadium / Field",
@@ -18282,8 +18752,8 @@ const COLLEGE_DATA_FIXES = {
   },
   "ualbany-mens": {
     "assistantCoach": [
-      "Scotty Murray (Assistant Coach)",
-      "Elias Ehlin"
+      "Elias Ehlin",
+      "Elias Ehlin; Lucas Watt (Assistant Coach)"
     ],
     "assistantCoachEmail": [
       "soccer-recruiting@albany.edu",
@@ -18388,12 +18858,12 @@ const COLLEGE_DATA_FIXES = {
       "mseabolt@missouristate.edu"
     ],
     "assistantCoach": [
-      "Scotty Murray (Assistant Coach)",
-      "Andrea Cattaneo"
+      "Andrea Cattaneo",
+      "Andrea Cattaneo; Tyler Hoffman (Assistant Coach); Harry Townsend (Assistant Coach)"
     ],
     "assistantCoachEmail": [
-      "soccer-recruiting@missouristate.edu",
-      "ac8954s@missouristate.edu"
+      "ac8954s@missouristate.edu",
+      "ac8954s@missouristate.edu,tdh34e@MissouriState.edu,hrt794s@missouristate.edu"
     ],
     "coachVerified": [
       null,
@@ -18704,12 +19174,12 @@ const COLLEGE_DATA_FIXES = {
   },
   "seattleuniversity-mens": {
     "assistantCoach": [
-      "Scotty Murray (Assistant Coach)",
-      null
+      null,
+      "Jason Farrell (Assistant Coach); Brooks Hopp (Assistant Coach); Jason McGlothern (Assistant Coach)"
     ],
     "assistantCoachEmail": [
-      "soccer-recruiting@seattleu.edu",
-      null
+      null,
+      "jfarrell2@seattleu.edu,bhopp@seattleu.edu"
     ],
     "stadium": [
       "Redhawks Stadium / Field",
@@ -18868,6 +19338,14 @@ const COLLEGE_DATA_FIXES = {
         "Lancers",
         "D1 Men's Soccer"
       ]
+    ],
+    "assistantCoach": [
+      "Josh Greaves",
+      "Josh Greaves; Stephen Marshall (Associate Head Men's Soccer Coach); Aidan Apodaca (Assistant Men's Soccer Coach); John Samano (Goalkeeper Coach)"
+    ],
+    "assistantCoachEmail": [
+      "jgreaves@calbaptist.edu",
+      "jgreaves@calbaptist.edu,stmarshall@calbaptist.edu,aapodaca@calbaptist.edu"
     ]
   },
   "sanjosestatesjsu-mens": {
@@ -18924,12 +19402,12 @@ const COLLEGE_DATA_FIXES = {
   },
   "unlv-mens": {
     "assistantCoach": [
-      "Scotty Murray (Assistant Coach)",
-      null
+      null,
+      "David Casper (Associate Head Coach); Jesse Ortiz (Assistant Coach); Marc Ybarra (Assistant Coach)"
     ],
     "assistantCoachEmail": [
-      "soccer-recruiting@unlv.edu",
-      null
+      null,
+      "david.casper@unlv.edu,jesus.ortiz@unlv.edu,marc.ybarra@unlv.edu"
     ],
     "stadium": [
       "Rebels Stadium / Field",
@@ -19224,12 +19702,12 @@ const COLLEGE_DATA_FIXES = {
   },
   "universityofdenver-mens": {
     "assistantCoach": [
-      "Scotty Murray (Assistant Coach)",
-      null
+      null,
+      "Brad Franks (Associate Head Coach); Jose Arenas (Assistant Coach); Jacob Lissek (Goalkeeper Coach)"
     ],
     "assistantCoachEmail": [
-      "soccer-recruiting@du.edu",
-      null
+      null,
+      "brad.franks@du.edu,jose.arenas@du.edu,Jacob.Lissek@du.edu"
     ],
     "intlRosterPct": [
       "35%",
@@ -19482,12 +19960,12 @@ const COLLEGE_DATA_FIXES = {
   },
   "loyolauniversitymary-mens": {
     "assistantCoach": [
-      "Scotty Murray (Assistant Coach)",
-      null
+      null,
+      "Jamie Darvill (Assistant Coach); Jesse Haislip (Assistant Coach)"
     ],
     "assistantCoachEmail": [
-      "soccer-recruiting@loyola.edu",
-      null
+      null,
+      "jndarvill@loyola.edu,jhaislip@loyola.edu"
     ],
     "stadium": [
       "Greyhounds Stadium / Field",
@@ -19558,12 +20036,12 @@ const COLLEGE_DATA_FIXES = {
   },
   "americanuniversity-mens": {
     "assistantCoach": [
-      "Scotty Murray (Assistant Coach)",
-      "Patrick Mehlert"
+      "Patrick Mehlert",
+      "Patrick Mehlert; Zach Weidman (Assistant Coach); Jerry Zouantcha (Assistant Coach)"
     ],
     "assistantCoachEmail": [
-      "soccer-recruiting@american.edu",
-      "mehlertp@american.edu"
+      "mehlertp@american.edu",
+      "mehlertp@american.edu,weidman@american.edu,jerryz@american.edu"
     ],
     "stadium": [
       "Eagles Stadium / Field",
@@ -19600,12 +20078,12 @@ const COLLEGE_DATA_FIXES = {
   },
   "lafayettecollege-mens": {
     "assistantCoach": [
-      "Scotty Murray (Assistant Coach)",
-      null
+      null,
+      "Gabriel Robinson (Associate Head Coach); Josh Bordwick (Assistant Coach); Ismar Tandir (Assistant Coach)"
     ],
     "assistantCoachEmail": [
-      "soccer-recruiting@lafayette.edu",
-      null
+      null,
+      "robingab@lafayette.edu,bordwicj@lafayette.edu,tandiri@lafayette.edu"
     ],
     "stadium": [
       "Leopards Stadium / Field",
@@ -19634,12 +20112,12 @@ const COLLEGE_DATA_FIXES = {
   },
   "lehighuniversity-mens": {
     "assistantCoach": [
-      "Scotty Murray (Assistant Coach)",
-      "Ryan Hess"
+      "Ryan Hess",
+      "Ryan Hess; Brendan McIntyre (Assistant Coach); Chase Tackett (Assistant Coach)"
     ],
     "assistantCoachEmail": [
-      "soccer-recruiting@lehigh.edu",
-      "reh311@lehigh.edu"
+      "reh311@lehigh.edu",
+      "reh311@lehigh.edu,cht526@lehigh.edu"
     ],
     "stadium": [
       "Mountain Hawks Stadium / Field",
@@ -19710,12 +20188,12 @@ const COLLEGE_DATA_FIXES = {
   },
   "bucknelluniversity-mens": {
     "assistantCoach": [
-      "Scotty Murray (Assistant Coach)",
-      null
+      null,
+      "Mark Tun (Assistant Coach); Justin Carey (Assistant Coach)"
     ],
     "assistantCoachEmail": [
-      "soccer-recruiting@bucknell.edu",
-      null
+      null,
+      "mt041@bucknell.edu,jc112@bucknell.edu"
     ],
     "stadium": [
       "Bison Stadium / Field",
@@ -19770,12 +20248,12 @@ const COLLEGE_DATA_FIXES = {
   },
   "navyusnavalacademy-mens": {
     "assistantCoach": [
-      "Scotty Murray (Assistant Coach)",
-      null
+      null,
+      "William Chiles (Assistant Coach); Brooks Wilson (Assistant Coach)"
     ],
     "assistantCoachEmail": [
-      "soccer-recruiting@usna.edu",
-      null
+      null,
+      "chiles@usna.edu,bcwilson@usna.edu"
     ],
     "stadium": [
       "Midshipmen Stadium / Field",
@@ -19792,6 +20270,14 @@ const COLLEGE_DATA_FIXES = {
     "japanesePlayers": [
       "0名 (要問合せ)",
       "0名 (公式ロスター確認)"
+    ],
+    "headCoach": [
+      "Tim O'Donohue",
+      "John Hackworth"
+    ],
+    "coachEmail": [
+      "navysoccer@usna.edu",
+      "jhackwor@usna.edu"
     ]
   },
   "oaklanduniversity-mens": {
@@ -20044,12 +20530,12 @@ const COLLEGE_DATA_FIXES = {
   },
   "robertmorrisuniversi-mens": {
     "assistantCoach": [
-      "Scotty Murray (Assistant Coach)",
-      null
+      null,
+      "Abraham Lopez-Mendoza (Associate Head Coach); Michael Francus (Goalkeeper Coach)"
     ],
     "assistantCoachEmail": [
-      "soccer-recruiting@rmu.edu",
-      null
+      null,
+      "lopezmendoza@rmu.edu,francus@rmu.edu"
     ],
     "stadium": [
       "Colonials Stadium / Field",
@@ -20078,12 +20564,12 @@ const COLLEGE_DATA_FIXES = {
   },
   "uncgreensborouncg-mens": {
     "assistantCoach": [
-      "Scotty Murray (Assistant Coach)",
-      null
+      null,
+      "Jason O'Keefe (Associate Head Coach); Peter Merritt (Assistant Coach); Manbi Nyepon (Assistant Coach/Goalkeeper Coach)"
     ],
     "assistantCoachEmail": [
-      "soccer-recruiting@uncg.edu",
-      null
+      null,
+      "msoccer@uncg.edu"
     ],
     "stadium": [
       "Spartans Stadium / Field",
@@ -20104,8 +20590,8 @@ const COLLEGE_DATA_FIXES = {
   },
   "furmanuniversity-mens": {
     "assistantCoach": [
-      "Scotty Murray (Assistant Coach)",
-      null
+      null,
+      "Bret Boulware (Associate Head Coach/Goalkeepers); Camilo Rodriguez (Associate Head Coach); Charlie Arndt (Volunteer Assistant Coach); Dawson Martin (Volunteer Assistant Coach/Director of Operations)"
     ],
     "assistantCoachEmail": [
       "soccer-recruiting@furman.edu",
@@ -20222,12 +20708,12 @@ const COLLEGE_DATA_FIXES = {
   },
   "woffordcollege-mens": {
     "assistantCoach": [
-      "Scotty Murray (Assistant Coach)",
-      "Mac Thomalla"
+      "Mac Thomalla",
+      "Mac Thomalla; Joey Backhaus (Assistant Men's Soccer Coach); Ty Usiak (Assistant Men's Soccer Coach)"
     ],
     "assistantCoachEmail": [
-      "soccer-recruiting@wofford.edu",
-      "thomallacf@wofford.edu"
+      "thomallacf@wofford.edu",
+      "thomallacf@wofford.edu,backhausjm@wofford.edu,usiaktd@wofford.edu"
     ],
     "stadium": [
       "Terriers Stadium / Field",
@@ -20344,12 +20830,12 @@ const COLLEGE_DATA_FIXES = {
   },
   "stetsonuniversity-mens": {
     "assistantCoach": [
-      "Scotty Murray (Assistant Coach)",
-      "Eduardo Jimenez"
+      "Eduardo Jimenez",
+      "Eduardo Jimenez; Andres Rodriguez (Assistant Coach); Nic Fischer (Assistant Coach (Goalkeepers))"
     ],
     "assistantCoachEmail": [
-      "soccer-recruiting@stetson.edu",
-      "efjimenez@stetson.edu"
+      "efjimenez@stetson.edu",
+      "efjimenez@stetson.edu,msoccer@stetson.edu"
     ],
     "stadium": [
       "Hatters Stadium / Field",
@@ -20484,8 +20970,8 @@ const COLLEGE_DATA_FIXES = {
   },
   "jacksonvilleuniversi-mens": {
     "assistantCoach": [
-      "Scotty Murray (Assistant Coach)",
-      null
+      null,
+      "Josh Moreira (Assistant Coach); Ivan Barriga (Assistant Coach); Natxo Faus (Graduate Assistant)"
     ],
     "assistantCoachEmail": [
       "soccer-recruiting@ju.edu",
@@ -20578,12 +21064,12 @@ const COLLEGE_DATA_FIXES = {
   },
   "ionauniversity-mens": {
     "assistantCoach": [
-      "Scotty Murray (Assistant Coach)",
-      null
+      null,
+      "Adam Whitehead (Associate Head Coach); Zade Haobsh (Assistant Coach)"
     ],
     "assistantCoachEmail": [
-      "soccer-recruiting@iona.edu",
-      null
+      null,
+      "awhitehead@iona.edu,zhaobsh@iona.edu"
     ],
     "stadium": [
       "Gaels Stadium / Field",
@@ -20630,12 +21116,12 @@ const COLLEGE_DATA_FIXES = {
   },
   "quinnipiacuniversity-mens": {
     "assistantCoach": [
-      "Scotty Murray (Assistant Coach)",
-      null
+      null,
+      "Matt Jones (Lead Assistant Coach); Sean O'Brien (Assistant Coach); George Kostelis (Assistant Coach)"
     ],
     "assistantCoachEmail": [
-      "soccer-recruiting@qu.edu",
-      null
+      null,
+      "matthew.jones@qu.edu,Sean.O'Brien2@quinnipiac.edu,george.kostelis@quinnipiac.edu"
     ],
     "stadium": [
       "Bobcats Stadium / Field",
@@ -20682,12 +21168,12 @@ const COLLEGE_DATA_FIXES = {
   },
   "rideruniversity-mens": {
     "assistantCoach": [
-      "Scotty Murray (Assistant Coach)",
-      "Reilly Fuller"
+      "Reilly Fuller",
+      "Reilly Fuller; Justin Ruffino (Assistant Coach); Gus Valeriano (Assistant Coach)"
     ],
     "assistantCoachEmail": [
-      "soccer-recruiting@rider.edu",
-      "rfuller@rider.edu"
+      "rfuller@rider.edu",
+      "rfuller@rider.edu,ruffinoju@rider.edu"
     ],
     "stadium": [
       "Broncs Stadium / Field",
@@ -20746,12 +21232,12 @@ const COLLEGE_DATA_FIXES = {
   },
   "maristcollege-mens": {
     "assistantCoach": [
-      "Scotty Murray (Assistant Coach)",
-      null
+      null,
+      "Ricky Cusano (Assistant Coach); Rob Esposito (Assistant Coach); Zack Decker (Assistant Coach)"
     ],
     "assistantCoachEmail": [
-      "soccer-recruiting@marist.edu",
-      null
+      null,
+      "richard.cusano@marist.edu,Robert.Esposito@marist.edu"
     ],
     "stadium": [
       "Red Foxes Stadium / Field",
@@ -20798,8 +21284,8 @@ const COLLEGE_DATA_FIXES = {
   },
   "sienacollege-mens": {
     "assistantCoach": [
-      "Scotty Murray (Assistant Coach)",
-      null
+      null,
+      "Jim Clementi (Assistant Coach); Matt Cunningham (Assistant Coach); Ryan Brooks-Newton (Goalkeeper Coach)"
     ],
     "assistantCoachEmail": [
       "soccer-recruiting@siena.edu",
@@ -20850,12 +21336,12 @@ const COLLEGE_DATA_FIXES = {
   },
   "fairfielduniversity-mens": {
     "assistantCoach": [
-      "Scotty Murray (Assistant Coach)",
-      null
+      null,
+      "Johnny Raj (Associate Head Soccer Coach/Recruiting Coordinator); Malcolm Johnston (Assistant Men's Soccer Coach); Jamie Cleland (Assistant Men's Soccer Coach)"
     ],
     "assistantCoachEmail": [
-      "soccer-recruiting@fairfield.edu",
-      null
+      null,
+      "jonathan.raj@fairfield.edu,malcolm.johnston@student.fairfield.edu,jcleland@fairfield.edu"
     ],
     "stadium": [
       "Stags Stadium / Field",
@@ -20902,12 +21388,12 @@ const COLLEGE_DATA_FIXES = {
   },
   "manhattanuniversity-mens": {
     "assistantCoach": [
-      "Scotty Murray (Assistant Coach)",
-      null
+      null,
+      "Jason Orban (Assistant Coach); Fabio Reato (Assistant Coach); Gary Philpott (Assistant Coach)"
     ],
     "assistantCoachEmail": [
-      "soccer-recruiting@manhattan.edu",
-      null
+      null,
+      "jorban02@manhattan.edu,fr8834@manhattan.edu,gary.philpott@manhattan.edu"
     ],
     "stadium": [
       "Jaspers Stadium / Field",
@@ -20966,12 +21452,12 @@ const COLLEGE_DATA_FIXES = {
   },
   "mountstmarys-mens": {
     "assistantCoach": [
-      "Scotty Murray (Assistant Coach)",
-      null
+      null,
+      "Daniel O'Rourke (Associate Head Coach); Marcos Garcia (Assistant Coach); Jereme Raley (Assistant Coach)"
     ],
     "assistantCoachEmail": [
-      "soccer-recruiting@msmary.edu",
-      null
+      null,
+      "d.j.orourke@msmary.edu,m.a.garcia@msmary.edu"
     ],
     "stadium": [
       "Mountaineers Stadium / Field",
@@ -21018,8 +21504,8 @@ const COLLEGE_DATA_FIXES = {
   },
   "niagarauniversity-mens": {
     "assistantCoach": [
-      "Scotty Murray (Assistant Coach)",
-      "David Hesch"
+      "David Hesch",
+      "David Hesch; Juan Cardona (Graduate Student Assistant Coach)"
     ],
     "assistantCoachEmail": [
       "soccer-recruiting@niagara.edu",
@@ -21278,12 +21764,12 @@ const COLLEGE_DATA_FIXES = {
   },
   "liulongislandunivers-mens": {
     "assistantCoach": [
-      "Scotty Murray (Assistant Coach)",
-      null
+      null,
+      "Kemar Johnson (Lead Assistant Coach/Recruiting Coordinator); Naeem Charles (Assistant Coach/Player Development); Aidan Abolfazli (Assistant Coach/Goalkeepers)"
     ],
     "assistantCoachEmail": [
-      "soccer-recruiting@liu.edu",
-      null
+      null,
+      "Kemar.Johnson@liu.edu,Naeem.Charles@liu.edu,Aidan.Abolfazli@liu.edu"
     ],
     "stadium": [
       "Sharks Stadium / Field",
@@ -21312,12 +21798,12 @@ const COLLEGE_DATA_FIXES = {
   },
   "fairleighdickinsonfd-mens": {
     "assistantCoach": [
-      "Scotty Murray (Assistant Coach)",
-      "Max Aken-Tyers"
+      "Max Aken-Tyers",
+      "Max Aken-Tyers; Evan Brandsdorfer (Assistant Coach); Shalom Thomas (Graduate Assistant)"
     ],
     "assistantCoachEmail": [
-      "soccer-recruiting@fdu.edu",
-      "m.akentyers@fdu.edu"
+      "m.akentyers@fdu.edu",
+      "m.akentyers@fdu.edu,e.brandsdorfer@fdu.edu,s.tibythomas@student.fdu.edu"
     ],
     "stadium": [
       "Knights Stadium / Field",
@@ -21444,8 +21930,8 @@ const COLLEGE_DATA_FIXES = {
   },
   "lemoynecollege-mens": {
     "assistantCoach": [
-      "Scotty Murray (Assistant Coach)",
-      "Casey Murphy"
+      "Casey Murphy",
+      "Casey Murphy; Anton Mullen (Assistant Men's Soccer Coach); Connor McGoldrick (Volunteer Assistant Men's Soccer Coach)"
     ],
     "assistantCoachEmail": [
       "soccer-recruiting@lemoyne.edu",
@@ -21520,12 +22006,12 @@ const COLLEGE_DATA_FIXES = {
   },
   "howarduniversity-mens": {
     "assistantCoach": [
-      "Scotty Murray (Assistant Coach)",
-      "Jason Gross"
+      "Jason Gross",
+      "Jason Gross; Alex Ughiovhe (Volunteer Assistant Coach)"
     ],
     "assistantCoachEmail": [
-      "soccer-recruiting@howard.edu",
-      "jason.gross@howard.edu"
+      "jason.gross@howard.edu",
+      "jason.gross@howard.edu,Alex.Ughiovhe@howard.edu"
     ],
     "stadium": [
       "Bison Stadium / Field",
@@ -21562,12 +22048,12 @@ const COLLEGE_DATA_FIXES = {
   },
   "mercyhurstuniversity-mens": {
     "assistantCoach": [
-      "Scotty Murray (Assistant Coach)",
-      null
+      null,
+      "Andrew Bennett (Assistant Coach); Ross Stewart (Assistant Coach and Player Development Coordinator); Ethan Kinyo (Goalkeeper Coach); Ethan Aler (Graduate Assistant)"
     ],
     "assistantCoachEmail": [
-      "soccer-recruiting@mercyhurst.edu",
-      null
+      null,
+      "abennett@mercyhurst.edu,rstewart@mercyhurst.edu"
     ],
     "stadium": [
       "Lakers Stadium / Field",
@@ -21652,12 +22138,12 @@ const COLLEGE_DATA_FIXES = {
   },
   "libertyuniversity-mens": {
     "assistantCoach": [
-      "Scotty Murray (Assistant Coach)",
-      null
+      null,
+      "Carl Reynolds (Associate Head Coach); Alex Krakowiak (Assistant Coach); Dylan Lane (Director of Player Development)"
     ],
     "assistantCoachEmail": [
-      "soccer-recruiting@liberty.edu",
-      null
+      null,
+      "lumensoccer@liberty.edu"
     ],
     "stadium": [
       "Flames Stadium / Field",
@@ -21802,12 +22288,12 @@ const COLLEGE_DATA_FIXES = {
   },
   "highpointuniversity-mens": {
     "assistantCoach": [
-      "Scotty Murray (Assistant Coach)",
-      null
+      null,
+      "Josh Gillon (Associate Head Coach); Mason Marcey (Associate Head Coach)"
     ],
     "assistantCoachEmail": [
-      "soccer-recruiting@highpoint.edu",
-      null
+      null,
+      "jgillon@highpoint.edu,mmarcey1@highpoint.edu"
     ],
     "stadium": [
       "Panthers Stadium / Field",
@@ -21920,12 +22406,12 @@ const COLLEGE_DATA_FIXES = {
   },
   "longwooduniversity-mens": {
     "assistantCoach": [
-      "Scotty Murray (Assistant Coach)",
-      "Yuriy Sadula"
+      "Yuriy Sadula",
+      "Yuriy Sadula; David Martinez (Assistant Men's Soccer Coach)"
     ],
     "assistantCoachEmail": [
-      "soccer-recruiting@longwood.edu",
-      "sadulay@longwood.edu"
+      "sadulay@longwood.edu",
+      "sadulay@longwood.edu,david.martinez@live.longwood.edu"
     ],
     "stadium": [
       "Lancers Stadium / Field",
@@ -21954,12 +22440,12 @@ const COLLEGE_DATA_FIXES = {
   },
   "presbyteriancollege-mens": {
     "assistantCoach": [
-      "Scotty Murray (Assistant Coach)",
-      "Paul Jones"
+      "Paul Jones",
+      "Paul Jones; Siwoo Jung (Assistant Coach); Rich Weber (Volunteer Assistant Coach)"
     ],
     "assistantCoachEmail": [
-      "soccer-recruiting@presby.edu",
-      "pjones@presby.edu"
+      "pjones@presby.edu",
+      "pjones@presby.edu,sjung@presby.edu,richweber@presby.edu"
     ],
     "stadium": [
       "Blue Hose Stadium / Field",
@@ -22534,16 +23020,16 @@ const COLLEGE_DATA_FIXES = {
       null
     ],
     "japanesePlayers": [
-      "0名 (要問合せ)",
-      "未確認 (要問合せ)"
+      "未確認 (要問合せ)",
+      "1名 (公式ロスター確認: Eguzki Hashimoto Jr. 兵庫 / 出身地不明10名)"
     ],
     "intlRosterPct": [
-      "80%",
-      "要確認"
+      "要確認",
+      "43% (15/35名)"
     ],
     "rosterStats": [
-      "留学生比率 約80%",
-      "要確認"
+      "要確認",
+      "公式ロスター全35名 / 留学生15名 / MF 8名 (Sr・Gr 2名) / 出身地不明10名"
     ],
     "financialRisk": [
       null,
@@ -22564,16 +23050,16 @@ const COLLEGE_DATA_FIXES = {
       null
     ],
     "japanesePlayers": [
-      "0名 (要問合せ)",
-      "未確認 (要問合せ)"
+      "未確認 (要問合せ)",
+      "3名 (公式ロスター確認: Ren Nishida So. 神奈川、Doshin Nakayama So. 神奈川、Riku Okimoto Fr. 神奈川)"
     ],
     "intlRosterPct": [
-      "85%",
-      "要確認"
+      "要確認",
+      "96% (26/27名)"
     ],
     "rosterStats": [
-      "留学生比率 約85%",
-      "要確認"
+      "要確認",
+      "公式ロスター全27名 / 留学生26名 / MF 12名 (Sr・Gr 1名)"
     ],
     "financialRisk": [
       null,
@@ -22582,6 +23068,14 @@ const COLLEGE_DATA_FIXES = {
     "financialNote": [
       null,
       "指標上は問題なし / IPEDS 2020-21～2022-23"
+    ],
+    "coachVerified": [
+      null,
+      true
+    ],
+    "siteUrl": [
+      null,
+      "https://rioredstorm.com/sports/msoc/2026-27"
     ]
   },
   "iowawestern-mens": {
@@ -22901,8 +23395,8 @@ const COLLEGE_DATA_FIXES = {
   },
   "southeastern-mens": {
     "japanesePlayers": [
-      "0名 (要問合せ)",
-      "未確認 (要問合せ)"
+      "未確認 (要問合せ)",
+      "0名 (公式ロスター確認 / 出身地不明1名)"
     ],
     "financialRisk": [
       null,
@@ -22923,6 +23417,18 @@ const COLLEGE_DATA_FIXES = {
     "coachEmail": [
       "",
       "gpsitibaldi@seu.edu"
+    ],
+    "intlRosterPct": [
+      "要確認",
+      "79% (22/28名)"
+    ],
+    "rosterStats": [
+      "要確認",
+      "公式ロスター全28名 / 留学生22名 / MF 8名 (Sr・Gr 3名) / 出身地不明1名"
+    ],
+    "notes": [
+      "NAIA / The Sun。学費・寮費は概算。ヘッドコーチ・コーチ連絡先・ロースター(日本人在籍)は公式サイトで要確認。",
+      "NAIA / The Sun。学費・寮費は概算。ヘッドコーチ・コーチ連絡先・ロースター(日本人在籍)は公式サイトの2026-27ロスター等で確認済み(2026-12)。"
     ]
   },
   "warner-mens": {
@@ -22979,12 +23485,32 @@ const COLLEGE_DATA_FIXES = {
     "financialNote": [
       null,
       "指標上は問題なし / IPEDS 2020-21～2022-23"
+    ],
+    "headCoach": [
+      "",
+      "Dariel Collazo"
+    ],
+    "coachEmail": [
+      "",
+      "Dariel.Collazo@avemaria.edu"
+    ],
+    "coachVerified": [
+      null,
+      true
+    ],
+    "siteUrl": [
+      null,
+      "https://avemariagyrenes.com/sports/mens-soccer"
+    ],
+    "notes": [
+      "NAIA / The Sun。学費・寮費は概算。ヘッドコーチ・コーチ連絡先・ロースター(日本人在籍)は公式サイトで要確認。",
+      "NAIA / The Sun。学費・寮費は概算。ヘッドコーチ・コーチ連絡先・ロースター(日本人在籍)は公式サイトの2026-27ロスター等で確認済み(2026-12)。"
     ]
   },
   "floridamemorial-mens": {
     "japanesePlayers": [
-      "0名 (要問合せ)",
-      "未確認 (要問合せ)"
+      "未確認 (要問合せ)",
+      "0名 (公式ロスター確認 / 出身地不明3名)"
     ],
     "financialRisk": [
       null,
@@ -23001,12 +23527,24 @@ const COLLEGE_DATA_FIXES = {
     "coachVerified": [
       null,
       true
+    ],
+    "intlRosterPct": [
+      "要確認",
+      "67% (20/30名)"
+    ],
+    "rosterStats": [
+      "要確認",
+      "公式ロスター全30名 / 留学生20名 / MF 14名 (Sr・Gr 6名) / 出身地不明3名"
+    ],
+    "notes": [
+      "NAIA / The Sun。学費・寮費は概算。ヘッドコーチ・コーチ連絡先・ロースター(日本人在籍)は公式サイトで要確認。",
+      "NAIA / The Sun。学費・寮費は概算。ヘッドコーチ・ロースター(日本人在籍)は公式サイトの2026-27ロスター等で確認済み(2026-12)。コーチ連絡先(メール)は要確認。"
     ]
   },
   "georgiagwinnett-mens": {
     "japanesePlayers": [
-      "0名 (要問合せ)",
-      "未確認 (要問合せ)"
+      "未確認 (要問合せ)",
+      "0名 (公式ロスター確認)"
     ],
     "headCoach": [
       "",
@@ -23041,14 +23579,22 @@ const COLLEGE_DATA_FIXES = {
       ]
     ],
     "notes": [
-      "NAIA / The Sun。学費・寮費は概算。ヘッドコーチ・コーチ連絡先・ロースター(日本人在籍)は公式サイトで要確認。",
-      "NAIA / Continental Athletic。学費・寮費は概算。ヘッドコーチ・コーチ連絡先・ロースター(日本人在籍)は公式サイトで要確認。 【所属変更】The SunからContinental Athletic Conferenceへ（NAIA一覧に基づく。加盟時期は未確認）。"
+      "NAIA / Continental Athletic。学費・寮費は概算。ヘッドコーチ・コーチ連絡先・ロースター(日本人在籍)は公式サイトで要確認。 【所属変更】The SunからContinental Athletic Conferenceへ（NAIA一覧に基づく。加盟時期は未確認）。",
+      "NAIA / Continental Athletic。学費・寮費は概算。ヘッドコーチ・コーチ連絡先・ロースター(日本人在籍)は公式サイトの2026-27ロスター等で確認済み(2026-12)。 【所属変更】The SunからContinental Athletic Conferenceへ（NAIA一覧に基づく。加盟時期は未確認）。"
+    ],
+    "intlRosterPct": [
+      "要確認",
+      "60% (18/30名)"
+    ],
+    "rosterStats": [
+      "要確認",
+      "公式ロスター全30名 / 留学生18名 / MF 14名 (Sr・Gr 1名)"
     ]
   },
   "thomasuniversity-mens": {
     "japanesePlayers": [
-      "0名 (要問合せ)",
-      "未確認 (要問合せ)"
+      "未確認 (要問合せ)",
+      "0名 (公式ロスター確認)"
     ],
     "financialRisk": [
       null,
@@ -23089,8 +23635,16 @@ const COLLEGE_DATA_FIXES = {
       ]
     ],
     "notes": [
-      "NAIA / The Sun。学費・寮費は概算。ヘッドコーチ・コーチ連絡先・ロースター(日本人在籍)は公式サイトで要確認。",
-      "NAIA / SSAC。学費・寮費は概算。ヘッドコーチ・コーチ連絡先・ロースター(日本人在籍)は公式サイトで要確認。 【所属変更】2023-24にThe SunからSSACへ移籍。"
+      "NAIA / SSAC。学費・寮費は概算。ヘッドコーチ・コーチ連絡先・ロースター(日本人在籍)は公式サイトで要確認。 【所属変更】2023-24にThe SunからSSACへ移籍。",
+      "NAIA / SSAC。学費・寮費は概算。ヘッドコーチ・コーチ連絡先・ロースター(日本人在籍)は公式サイトの2026-27ロスター等で確認済み(2026-12)。 【所属変更】2023-24にThe SunからSSACへ移籍。"
+    ],
+    "intlRosterPct": [
+      "要確認",
+      "47% (23/49名)"
+    ],
+    "rosterStats": [
+      "要確認",
+      "公式ロスター全49名 / 留学生23名 / MF 13名 (Sr・Gr 3名)"
     ]
   },
   "pointuniversity-mens": {
@@ -23131,8 +23685,8 @@ const COLLEGE_DATA_FIXES = {
   },
   "cumberlands-mens": {
     "japanesePlayers": [
-      "0名 (要問合せ)",
-      "未確認 (要問合せ)"
+      "未確認 (要問合せ)",
+      "2名 (公式ロスター確認: Shiko Kiyomiya Gr. 東京、Yota Ishikawa Jr. 東京 / 出身地不明2名)"
     ],
     "financialRisk": [
       null,
@@ -23153,12 +23707,24 @@ const COLLEGE_DATA_FIXES = {
     "coachEmail": [
       "",
       "paulo.neto@ucumberlands.edu"
+    ],
+    "intlRosterPct": [
+      "要確認",
+      "91% (29/32名)"
+    ],
+    "rosterStats": [
+      "要確認",
+      "公式ロスター全32名 / 留学生29名 / MF 11名 (Sr・Gr 3名) / 出身地不明2名"
+    ],
+    "notes": [
+      "NAIA / Mid-South。学費・寮費は概算。ヘッドコーチ・コーチ連絡先・ロースター(日本人在籍)は公式サイトで要確認。",
+      "NAIA / Mid-South。学費・寮費は概算。ヘッドコーチ・コーチ連絡先・ロースター(日本人在籍)は公式サイトの2026-27ロスター等で確認済み(2026-12)。"
     ]
   },
   "cumberlanduniversity-mens": {
     "japanesePlayers": [
-      "0名 (要問合せ)",
-      "未確認 (要問合せ)"
+      "未確認 (要問合せ)",
+      "0名 (公式ロスター確認)"
     ],
     "financialRisk": [
       null,
@@ -23179,6 +23745,18 @@ const COLLEGE_DATA_FIXES = {
     "coachEmail": [
       "",
       "bdavies@cumberland.edu"
+    ],
+    "intlRosterPct": [
+      "要確認",
+      "77% (20/26名)"
+    ],
+    "rosterStats": [
+      "要確認",
+      "公式ロスター全26名 / 留学生20名 / MF 9名 (Sr・Gr 3名)"
+    ],
+    "notes": [
+      "NAIA / Mid-South。学費・寮費は概算。ヘッドコーチ・コーチ連絡先・ロースター(日本人在籍)は公式サイトで要確認。",
+      "NAIA / Mid-South。学費・寮費は概算。ヘッドコーチ・コーチ連絡先・ロースター(日本人在籍)は公式サイトの2026-27ロスター等で確認済み(2026-12)。"
     ]
   },
   "campbellsville-mens": {
@@ -23217,8 +23795,8 @@ const COLLEGE_DATA_FIXES = {
   },
   "georgetowncollege-mens": {
     "japanesePlayers": [
-      "0名 (要問合せ)",
-      "未確認 (要問合せ)"
+      "未確認 (要問合せ)",
+      "0名 (公式ロスター確認)"
     ],
     "financialRisk": [
       null,
@@ -23239,6 +23817,18 @@ const COLLEGE_DATA_FIXES = {
     "coachVerified": [
       null,
       true
+    ],
+    "intlRosterPct": [
+      "要確認",
+      "47% (16/34名)"
+    ],
+    "rosterStats": [
+      "要確認",
+      "公式ロスター全34名 / 留学生16名 / MF 22名 (Sr・Gr 3名)"
+    ],
+    "notes": [
+      "NAIA / Mid-South。学費・寮費は概算。ヘッドコーチ・コーチ連絡先・ロースター(日本人在籍)は公式サイトで要確認。",
+      "NAIA / Mid-South。学費・寮費は概算。ヘッドコーチ・コーチ連絡先・ロースター(日本人在籍)は公式サイトの2026-27ロスター等で確認済み(2026-12)。"
     ]
   },
   "faulkner-mens": {
@@ -23319,8 +23909,8 @@ const COLLEGE_DATA_FIXES = {
   },
   "tennesseewesleyan-mens": {
     "japanesePlayers": [
-      "0名 (要問合せ)",
-      "未確認 (要問合せ)"
+      "未確認 (要問合せ)",
+      "0名 (公式ロスター確認 / 出身地不明3名)"
     ],
     "financialRisk": [
       null,
@@ -23341,12 +23931,24 @@ const COLLEGE_DATA_FIXES = {
     "coachVerified": [
       null,
       true
+    ],
+    "intlRosterPct": [
+      "要確認",
+      "41% (20/49名)"
+    ],
+    "rosterStats": [
+      "要確認",
+      "公式ロスター全49名 / 留学生20名 / MF 16名 (Sr・Gr 3名) / 出身地不明3名"
+    ],
+    "notes": [
+      "NAIA / Appalachian Athletic。学費・寮費は概算。ヘッドコーチ・コーチ連絡先・ロースター(日本人在籍)は公式サイトで要確認。",
+      "NAIA / Appalachian Athletic。学費・寮費は概算。ヘッドコーチ・コーチ連絡先・ロースター(日本人在籍)は公式サイトの2026-27ロスター等で確認済み(2026-12)。"
     ]
   },
   "reinhardt-mens": {
     "japanesePlayers": [
-      "0名 (要問合せ)",
-      "未確認 (要問合せ)"
+      "未確認 (要問合せ)",
+      "0名 (公式ロスター確認 / 出身地不明4名)"
     ],
     "financialRisk": [
       null,
@@ -23355,12 +23957,36 @@ const COLLEGE_DATA_FIXES = {
     "financialNote": [
       null,
       "指標上は問題なし / IPEDS 2020-21～2022-23"
+    ],
+    "intlRosterPct": [
+      "要確認",
+      "48% (13/27名)"
+    ],
+    "rosterStats": [
+      "要確認",
+      "公式ロスター全27名 / 留学生13名 / MF 8名 (Sr・Gr 2名) / 出身地不明4名"
+    ],
+    "headCoach": [
+      "",
+      "Adam Reakes"
+    ],
+    "coachVerified": [
+      null,
+      true
+    ],
+    "siteUrl": [
+      null,
+      "https://reinhardteagles.com/sports/msoc/2026-27"
+    ],
+    "notes": [
+      "NAIA / Appalachian Athletic。学費・寮費は概算。ヘッドコーチ・コーチ連絡先・ロースター(日本人在籍)は公式サイトで要確認。",
+      "NAIA / Appalachian Athletic。学費・寮費は概算。ヘッドコーチ・ロースター(日本人在籍)は公式サイトの2026-27ロスター等で確認済み(2026-12)。コーチ連絡先(メール)は要確認。"
     ]
   },
   "texaswesleyan-mens": {
     "japanesePlayers": [
-      "0名 (要問合せ)",
-      "未確認 (要問合せ)"
+      "未確認 (要問合せ)",
+      "0名 (公式ロスター確認)"
     ],
     "financialRisk": [
       null,
@@ -23383,8 +24009,16 @@ const COLLEGE_DATA_FIXES = {
       "pitcock@txwes.edu"
     ],
     "notes": [
-      "NAIA / Sooner Athletic。学費・寮費は概算。ヘッドコーチ・コーチ連絡先・ロースター(日本人在籍)は公式サイトで要確認。",
-      "NAIA / Sooner Athletic。学費・寮費は概算。ヘッドコーチ・コーチ連絡先・ロースター(日本人在籍)は公式サイトで要確認。 【予定】2028年7月までにNCAA D2(Lone Star Conference)への移行を開始予定。現在はNAIA(Sooner Athletic)。"
+      "NAIA / Sooner Athletic。学費・寮費は概算。ヘッドコーチ・コーチ連絡先・ロースター(日本人在籍)は公式サイトで要確認。 【予定】2028年7月までにNCAA D2(Lone Star Conference)への移行を開始予定。現在はNAIA(Sooner Athletic)。",
+      "NAIA / Sooner Athletic。学費・寮費は概算。ヘッドコーチ・コーチ連絡先・ロースター(日本人在籍)は公式サイトの2026-27ロスター等で確認済み(2026-12)。 【予定】2028年7月までにNCAA D2(Lone Star Conference)への移行を開始予定。現在はNAIA(Sooner Athletic)。"
+    ],
+    "intlRosterPct": [
+      "要確認",
+      "29% (11/38名)"
+    ],
+    "rosterStats": [
+      "要確認",
+      "公式ロスター全38名 / 留学生11名 / MF 15名 (Sr・Gr 6名)"
     ]
   },
   "oklahomacity-mens": {
@@ -23431,8 +24065,8 @@ const COLLEGE_DATA_FIXES = {
   },
   "bellevue-mens": {
     "japanesePlayers": [
-      "0名 (要問合せ)",
-      "未確認 (要問合せ)"
+      "未確認 (要問合せ)",
+      "0名 (公式ロスター確認)"
     ],
     "financialRisk": [
       null,
@@ -23461,14 +24095,34 @@ const COLLEGE_DATA_FIXES = {
       ]
     ],
     "notes": [
-      "NAIA / Great Plains Athletic。学費・寮費は概算。ヘッドコーチ・コーチ連絡先・ロースター(日本人在籍)は公式サイトで要確認。",
-      "NAIA / Frontier。学費・寮費は概算。ヘッドコーチ・コーチ連絡先・ロースター(日本人在籍)は公式サイトで要確認。 【所属変更】2025-26にGreat PlainsからFrontier Conferenceへ移籍。"
+      "NAIA / Frontier。学費・寮費は概算。ヘッドコーチ・コーチ連絡先・ロースター(日本人在籍)は公式サイトで要確認。 【所属変更】2025-26にGreat PlainsからFrontier Conferenceへ移籍。",
+      "NAIA / Frontier。学費・寮費は概算。ヘッドコーチ・ロースター(日本人在籍)は公式サイトの2026-27ロスター等で確認済み(2026-12)。コーチ連絡先(メール)は要確認。 【所属変更】2025-26にGreat PlainsからFrontier Conferenceへ移籍。"
+    ],
+    "intlRosterPct": [
+      "要確認",
+      "32% (10/31名)"
+    ],
+    "rosterStats": [
+      "要確認",
+      "公式ロスター全31名 / 留学生10名 / MF 11名 (Sr・Gr 3名)"
+    ],
+    "headCoach": [
+      "",
+      "Mark Heath-Preston"
+    ],
+    "coachVerified": [
+      null,
+      true
+    ],
+    "siteUrl": [
+      null,
+      "https://bubruins.com/sports/msoc/2026-27"
     ]
   },
   "benedictine-mens": {
     "japanesePlayers": [
-      "0名 (要問合せ)",
-      "未確認 (要問合せ)"
+      "未確認 (要問合せ)",
+      "0名 (公式ロスター確認 / 出身地不明1名)"
     ],
     "financialRisk": [
       null,
@@ -23489,12 +24143,24 @@ const COLLEGE_DATA_FIXES = {
     "coachEmail": [
       "",
       "rherringer@benedictine.edu"
+    ],
+    "intlRosterPct": [
+      "要確認",
+      "37% (15/41名)"
+    ],
+    "rosterStats": [
+      "要確認",
+      "公式ロスター全41名 / 留学生15名 / MF 13名 (Sr・Gr 4名) / 出身地不明1名"
+    ],
+    "notes": [
+      "NAIA / Heart of America。学費・寮費は概算。ヘッドコーチ・コーチ連絡先・ロースター(日本人在籍)は公式サイトで要確認。",
+      "NAIA / Heart of America。学費・寮費は概算。ヘッドコーチ・コーチ連絡先・ロースター(日本人在籍)は公式サイトの2026-27ロスター等で確認済み(2026-12)。"
     ]
   },
   "baker-mens": {
     "japanesePlayers": [
-      "0名 (要問合せ)",
-      "未確認 (要問合せ)"
+      "未確認 (要問合せ)",
+      "3名 (公式ロスター確認: Riku Motomura Jr. 京都、Keitatsu Yoshida Jr. 大阪、Toa Suzuki Jr. 愛知)"
     ],
     "financialRisk": [
       null,
@@ -23515,12 +24181,24 @@ const COLLEGE_DATA_FIXES = {
     "coachVerified": [
       null,
       true
+    ],
+    "intlRosterPct": [
+      "要確認",
+      "58% (30/52名)"
+    ],
+    "rosterStats": [
+      "要確認",
+      "公式ロスター全52名 / 留学生30名 / MF 16名 (Sr・Gr 6名)"
+    ],
+    "notes": [
+      "NAIA / Heart of America。学費・寮費は概算。ヘッドコーチ・コーチ連絡先・ロースター(日本人在籍)は公式サイトで要確認。",
+      "NAIA / Heart of America。学費・寮費は概算。ヘッドコーチ・コーチ連絡先・ロースター(日本人在籍)は公式サイトの2026-27ロスター等で確認済み(2026-12)。"
     ]
   },
   "avila-mens": {
     "japanesePlayers": [
-      "0名 (要問合せ)",
-      "未確認 (要問合せ)"
+      "未確認 (要問合せ)",
+      "0名 (公式ロスター確認 / 出身地不明1名)"
     ],
     "financialRisk": [
       null,
@@ -23549,14 +24227,38 @@ const COLLEGE_DATA_FIXES = {
       ]
     ],
     "notes": [
-      "NAIA / Heart of America。学費・寮費は概算。ヘッドコーチ・コーチ連絡先・ロースター(日本人在籍)は公式サイトで要確認。",
-      "NAIA / KCAC。学費・寮費は概算。ヘッドコーチ・コーチ連絡先・ロースター(日本人在籍)は公式サイトで要確認。 【所属変更】Heart of AmericaからKCACへ（NAIA一覧に基づく。加盟時期は未確認）。"
+      "NAIA / KCAC。学費・寮費は概算。ヘッドコーチ・コーチ連絡先・ロースター(日本人在籍)は公式サイトで要確認。 【所属変更】Heart of AmericaからKCACへ（NAIA一覧に基づく。加盟時期は未確認）。",
+      "NAIA / KCAC。学費・寮費は概算。ヘッドコーチ・コーチ連絡先・ロースター(日本人在籍)は公式サイトの2026-27ロスター等で確認済み(2026-12)。 【所属変更】Heart of AmericaからKCACへ（NAIA一覧に基づく。加盟時期は未確認）。"
+    ],
+    "intlRosterPct": [
+      "要確認",
+      "0% (0/28名)"
+    ],
+    "rosterStats": [
+      "要確認",
+      "公式ロスター全28名 / 留学生0名 / MF 13名 (Sr・Gr 5名) / 出身地不明1名"
+    ],
+    "headCoach": [
+      "",
+      "Robert Kelly"
+    ],
+    "coachEmail": [
+      "",
+      "robert.kelly@avila.edu"
+    ],
+    "coachVerified": [
+      null,
+      true
+    ],
+    "siteUrl": [
+      "https://www.avila.edu/calendar_event/mens-soccer-avila-at-bethany-ks",
+      "https://avilaathletics.com/sports/msoc/2026-27"
     ]
   },
   "columbiacollegemo-mens": {
     "japanesePlayers": [
-      "0名 (要問合せ)",
-      "未確認 (要問合せ)"
+      "未確認 (要問合せ)",
+      "0名 (公式ロスター確認)"
     ],
     "financialRisk": [
       null,
@@ -23565,6 +24267,34 @@ const COLLEGE_DATA_FIXES = {
     "financialNote": [
       null,
       "運営収支が赤字(収入が支出の82%)、純資産が3年で14%減 / IPEDS 2020-21～2022-23"
+    ],
+    "intlRosterPct": [
+      "要確認",
+      "30% (9/30名)"
+    ],
+    "rosterStats": [
+      "要確認",
+      "公式ロスター全30名 / 留学生9名 / MF 11名 (Sr・Gr 5名)"
+    ],
+    "headCoach": [
+      "",
+      "Nathan Mason"
+    ],
+    "coachEmail": [
+      "",
+      "ntmason@ccis.edu"
+    ],
+    "coachVerified": [
+      null,
+      true
+    ],
+    "siteUrl": [
+      null,
+      "https://columbiacougars.com/sports/mens-soccer"
+    ],
+    "notes": [
+      "NAIA / American Midwest。学費・寮費は概算。ヘッドコーチ・コーチ連絡先・ロースター(日本人在籍)は公式サイトで要確認。",
+      "NAIA / American Midwest。学費・寮費は概算。ヘッドコーチ・コーチ連絡先・ロースター(日本人在籍)は公式サイトの2026-27ロスター等で確認済み(2026-12)。"
     ]
   },
   "indianawesleyan-mens": {
@@ -23641,8 +24371,20 @@ const COLLEGE_DATA_FIXES = {
       ]
     ],
     "notes": [
-      "NAIA / River States。学費・寮費は概算。ヘッドコーチ・コーチ連絡先・ロースター(日本人在籍)は公式サイトで要確認。",
-      "NAIA / Appalachian Athletic。学費・寮費は概算。ヘッドコーチ・コーチ連絡先・ロースター(日本人在籍)は公式サイトで要確認。 【所属変更】River StatesからAppalachian Athleticへ移籍。"
+      "NAIA / Appalachian Athletic。学費・寮費は概算。ヘッドコーチ・コーチ連絡先・ロースター(日本人在籍)は公式サイトで要確認。 【所属変更】River StatesからAppalachian Athleticへ移籍。",
+      "NAIA / Appalachian Athletic。学費・寮費は概算。ヘッドコーチ・ロースター(日本人在籍)は公式サイトの2026-27ロスター等で確認済み(2026-12)。コーチ連絡先(メール)は要確認。 【所属変更】River StatesからAppalachian Athleticへ移籍。"
+    ],
+    "headCoach": [
+      "",
+      "Oliver Hewitt-Fisher"
+    ],
+    "coachVerified": [
+      null,
+      true
+    ],
+    "siteUrl": [
+      null,
+      "https://upikebears.com/sports/mens-soccer"
     ]
   },
   "shawneestate-mens": {
@@ -25073,6 +25815,14 @@ const COLLEGE_DATA_FIXES = {
     "notes": [
       "NCAA D2 / NE-10。学費・寮費は概算。ヘッドコーチ・コーチ連絡先・ロースター(日本人在籍)は公式サイトで要確認。",
       "NCAA D1 / NEC。学費・寮費は概算。ヘッドコーチ・コーチ連絡先・ロースター(日本人在籍)は公式サイトで要確認。 【所属変更】2025-26にNCAA D2(NE-10)を離れNCAA D1(NEC)へ移行中（正式なD1会員は2028-29の見込み）。移行期間中はNCAA選手権に出場できない可能性があり、奨学金枠・編入規定は要確認。"
+    ],
+    "assistantCoach": [
+      null,
+      "Vincenzo Diliberti (Assistant Men's Soccer Coach); Ritesh Mistry (Assistant Men's Soccer Coach); Sandro Branquinho (Graduate Assistant Men's Soccer Coach)"
+    ],
+    "assistantCoachEmail": [
+      null,
+      "vdiliberti@newhaven.edu,rmistry@newhaven.edu"
     ]
   },
   "assumption-mens": {
@@ -26727,6 +27477,14 @@ const COLLEGE_DATA_FIXES = {
     "notes": [
       "全米王者4回。2024年秋よりBig Ten所属。ロサンゼルス・ウェストウッドの最高峰環境。",
       "全米王者4回。2024年秋よりBig Ten所属。ロサンゼルス・ウェストウッドの最高峰環境。 【費用】公式2026-27年度 新入生・非居住者(On-Campus)。学費=学費$15,588+キャンパス諸費$842+非居住者追加$39,270+健康保険$3,885。寮費=住居$12,299+食費$7,568。出典 financialaid.ucla.edu/how-aid-works/cost-of-attendance"
+    ],
+    "assistantCoach": [
+      "Paul Snape / Nick Howard",
+      "Paul Snape / Nick Howard; Sergi Nus (Assistant Coach); Joey O'Keefe (Assistant Coach); Kary Whitney (Assistant Coach)"
+    ],
+    "assistantCoachEmail": [
+      "psnape@athletics.ucla.edu",
+      "psnape@athletics.ucla.edu,msoccer@athletics.ucla.edu"
     ]
   },
   "stanforduniversity-mens": {
@@ -27744,6 +28502,10 @@ const COLLEGE_DATA_FIXES = {
     "notes": [
       "NAIA 2025全米大会(男子サッカー)出場校 (HBCU Athletic Conference / Tournament Champion)。学費・寮費は未確認 (公式サイトで要確認)。ロスターは公式サイトの現行(2026シーズン)ロスターから集計。ヘッドコーチ情報は公式サイトから取得できず未確認。",
       "NAIA 2025全米大会(男子サッカー)出場校 (HBCU Athletic Conference / Tournament Champion)。ロスターは公式サイトの現行(2026シーズン)ロスターから集計。ヘッドコーチ情報は公式サイトから取得できず未確認。 【費用】公式の最新料金表(2026年版)。学費=12〜18単位の固定額$6,250/学期×2=$12,500(これを超える単位は$521/単位)。寮費食費は公式の「Housing & Technology Fees」PDFが画像のため金額を読み取れず未登録(0)で、要確認。留学生は入学の手続きで1学期分の学費・寮費・諸費の預託金が必要(奨学金受給者を除く)。出典 wileyc.edu/admissions-aid/cost、wileyc.edu/international-students"
+    ],
+    "japanesePlayers": [
+      "3名 (公式ロスター確認)",
+      "3名 (公式ロスター確認: Rihito Tagami RS Fr. 福岡、Rintaro Sakai Sr. 名古屋、Kazuma Ichioka Sr. 名古屋)"
     ]
   },
   "williampenn-mens": {

@@ -32,6 +32,8 @@ let state = {
     finRisk: "ALL",
     maxTuition: "ALL",
     minIntl: "ALL",
+    minJapanese: "ALL",
+    pipeline: "ALL",
     gender: "ALL",
     search: "",
     sort: "DEFAULT"
@@ -88,6 +90,44 @@ function costYearInfo(col) {
     : startYear === 2026 ? "bg-sky-950/60 text-sky-300 border-sky-700/60"
     : "bg-amber-950/60 text-amber-300 border-amber-700/60";
   return { label, cls };
+}
+
+// Data freshness. A college may carry `lastChecked` ("YYYY-MM-DD", set from the edit form); colleges without it are
+// treated as last checked on DATA_BASELINE, when the bundled dataset was built. Update DATA_BASELINE after a full data refresh.
+const DATA_BASELINE = "2026-11-30";
+function todayISO() {
+  const d = new Date();
+  return d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0");
+}
+// Returns { label, dateText, own, cls, stale }: label = "今日" / "◯日前" / "◯ヶ月前" / "◯年◯ヶ月前"; own = true when the user recorded the date.
+function freshnessInfo(col) {
+  const own = /^\d{4}-\d{2}-\d{2}$/.test(col.lastChecked || "");
+  const dateText = own ? col.lastChecked : DATA_BASELINE;
+  const d = new Date(dateText + "T00:00:00");
+  const days = Number.isNaN(d.getTime()) ? 0 : Math.max(0, Math.floor((Date.now() - d.getTime()) / 86400000));
+  const months = days / 30.4;
+  let label;
+  if (days === 0) label = "今日";
+  else if (months < 1) label = days + "日前";
+  else if (months < 12) label = Math.floor(months) + "ヶ月前";
+  else { const y = Math.floor(months / 12), m = Math.floor(months % 12); label = y + "年" + (m ? m + "ヶ月" : "") + "前"; }
+  const cls = months < 3 ? "bg-emerald-950/60 text-emerald-300 border-emerald-700/60"
+    : months < 6 ? "bg-sky-950/60 text-sky-300 border-sky-700/60"
+    : months < 12 ? "bg-amber-950/60 text-amber-300 border-amber-700/60"
+    : "bg-red-950/60 text-red-300 border-red-700/60";
+  return { label, dateText, own, cls, stale: months >= 6 };
+}
+function freshnessBadge(col) {
+  const f = freshnessInfo(col);
+  const tip = (f.own ? "最終確認日: " : "データ作成時点（個別の確認日は未記録）: ") + f.dateText +
+    "。コーチ交代・学費改定などで変わるため、出願・連絡前に公式サイトで再確認してください。";
+  return `<span class="inline-block px-2 py-0.5 text-[11px] font-bold rounded border ${f.cls}" title="${esc(tip)}">${f.own ? "確認" : "データ"} ${esc(f.label)}</span>`;
+}
+
+// Number of confirmed Japanese players parsed from japanesePlayers ("3名 (...)"); null when unknown ("未確認" etc.)
+function japaneseCount(col) {
+  const m = /^\s*(\d+)名/.exec(col.japanesePlayers || "");
+  return m ? Number(m[1]) : null;
 }
 
 // True when japanesePlayers reports at least one Japanese player ("3名 (...)" / "在籍"); "0名 (... 出身地不明1名)" is false
@@ -422,6 +462,11 @@ function migrateCollegeData(colleges) {
     }
   });
 
+  // 2026-12: the discontinued UTRGV entry used to share the id "utrgv-mens" with the NCAA D1 entry; it now has its own id
+  for (let i = colleges.length - 1; i >= 0; i--) {
+    if (colleges[i].id === "utrgv-mens" && colleges[i].division === "Discontinued") colleges.splice(i, 1);
+  }
+
   colleges.forEach(col => {
     const fixes = COLLEGE_DATA_FIXES[col.id];
     if (!fixes) return;
@@ -619,6 +664,22 @@ function setupEventListeners() {
     });
   }
 
+  const minJapaneseFilter = document.getElementById("filter-minjapanese");
+  if (minJapaneseFilter) {
+    minJapaneseFilter.addEventListener("change", (e) => {
+      state.filters.minJapanese = e.target.value;
+      renderExplorer();
+    });
+  }
+
+  const pipelineFilter = document.getElementById("filter-pipeline");
+  if (pipelineFilter) {
+    pipelineFilter.addEventListener("change", (e) => {
+      state.filters.pipeline = e.target.value;
+      renderExplorer();
+    });
+  }
+
   const genderFilter = document.getElementById("filter-gender");
   if (genderFilter) {
     genderFilter.addEventListener("change", (e) => {
@@ -709,6 +770,8 @@ const EXPLORER_FILTER_CONTROLS = {
   finRisk: "filter-finrisk",
   maxTuition: "filter-maxtuition",
   minIntl: "filter-minintl",
+  minJapanese: "filter-minjapanese",
+  pipeline: "filter-pipeline",
   sort: "sort-college"
 };
 
@@ -1072,7 +1135,16 @@ function renderDashboardFunnel() {
         </div>
         <span class="w-6 text-right font-bold text-sky-300">${n}</span>
       </div>`;
-  }).join("");
+  }).join("") + (() => {
+    // Questionnaire progress among colleges still in play (Closed / Committed are not counted)
+    const live = state.pipeline.filter(isActivePipeline);
+    const done = live.filter(p => p.questionnaireSubmittedAt).length;
+    return `
+      <div class="pt-2 mt-1 border-t border-slate-800 text-xs text-slate-300 flex items-center justify-between">
+        <span>📝 質問票 提出済 / 管理中の大学</span>
+        <span class="font-bold text-emerald-300">${done} / ${live.length}</span>
+      </div>`;
+  })();
 }
 
 // ==========================================
@@ -1395,6 +1467,19 @@ function financialRiskBadge(col) {
   return `<span class="px-2 py-0.5 text-xs font-bold rounded border ${cls}" title="${esc(col.financialNote || "")}">${FIN_RISK_LABEL[lv]}</span>`;
 }
 
+function discontinuedBadge(col) {
+  if (col.division !== "Discontinued") return "";
+  return `<span class="px-2 py-0.5 text-xs font-bold rounded border bg-slate-800 text-slate-300 border-slate-500">🚫 廃部・クラブ移行</span>`;
+}
+
+function discontinuedBanner(col) {
+  if (col.division !== "Discontinued") return "";
+  return `<div class="my-2.5 px-3 py-2 bg-slate-900 border border-slate-600 rounded-xl text-[11px] leading-relaxed text-slate-300">
+    <span class="font-bold text-slate-100">🚫 廃部・クラブ移行予定</span>
+    <span class="block opacity-80 mt-0.5">この大学はインターカレジエイト（NCAA等）の競技サッカーを廃止・クラブスポーツへ移行する予定です。リクルーティングの対象外としてください。</span>
+  </div>`;
+}
+
 function financialRiskDetail(col) {
   const lv = col.financialRisk;
   if (lv !== 2 && lv !== 3) return "";
@@ -1413,15 +1498,19 @@ function renderExplorer() {
   if (!container) return;
 
   renderCompareBar();
-  const { division, region, strength, finRisk, maxTuition, minIntl, gender, search, sort } = state.filters;
+  const { division, region, strength, finRisk, maxTuition, minIntl, minJapanese, pipeline: pipelineFilterValue, gender, search, sort } = state.filters;
   updateExplorerFilterUi();
 
   // Colleges closed in the pipeline (見送り・不合格) live in their own tab, not in the search results
   const closedIds = closedCollegeIds();
   const closedHidden = state.colleges.filter(c => closedIds.has(c.id)).length;
+  // Colleges still being managed (any pipeline stage except Closed): can be hidden / shown alone via the "管理中の大学" filter
+  const managedIds = new Set(state.pipeline.filter(p => p.status !== "Closed").map(p => p.collegeId));
 
   const filtered = state.colleges.filter(col => {
     if (closedIds.has(col.id)) return false;
+    if (pipelineFilterValue === "HIDE" && managedIds.has(col.id)) return false;
+    if (pipelineFilterValue === "ONLY" && !managedIds.has(col.id)) return false;
     if (division !== "ALL" && col.division !== division) return false;
     if (region !== "ALL" && col.region !== region) return false;
     if (strength === "NONE") {
@@ -1446,6 +1535,11 @@ function renderExplorer() {
     if (minIntl !== "ALL") {
       const m = /(\d+(?:\.\d+)?)%(?:\s*\((\d+)\/(\d+))?/.exec(col.intlRosterPct || "");
       if (!m || Number(m[1]) < Number(minIntl)) return false;
+    }
+    // Japanese players: colleges whose count is unknown are excluded while the filter is active
+    if (minJapanese !== "ALL") {
+      const n = japaneseCount(col);
+      if (n === null || n < Number(minJapanese)) return false;
     }
     if (gender !== "ALL" && col.gender !== gender) return false;
     if (search) {
@@ -1540,6 +1634,9 @@ function renderExplorer() {
     if (closedHidden > 0) {
       countEl.innerHTML += ` <span class="ml-1.5 px-2 py-0.5 rounded bg-red-500/10 text-red-300 border border-red-500/30 font-bold text-[10px]">見送り ${closedHidden} 校は別タブ</span>`;
     }
+    if (pipelineFilterValue === "HIDE" && managedIds.size > 0) {
+      countEl.innerHTML += ` <span class="ml-1.5 px-2 py-0.5 rounded bg-slate-500/20 text-slate-300 border border-slate-500/40 font-bold text-[10px]">管理中 ${managedIds.size} 校を非表示</span>`;
+    }
   }
 
   if (filtered.length === 0) {
@@ -1556,7 +1653,8 @@ function renderExplorer() {
 
   container.innerHTML = filtered.map(col => {
     const inPipeline = state.pipeline.find(p => p.collegeId === col.id);
-    const divColor = col.division.includes("D1") ? "bg-amber-950 text-amber-300 border-amber-700" :
+    const divColor = col.division === "Discontinued" ? "bg-slate-800 text-slate-400 border-slate-600" :
+                     col.division.includes("D1") ? "bg-amber-950 text-amber-300 border-amber-700" :
                      col.division.includes("D2") ? "bg-emerald-950 text-emerald-300 border-emerald-700" :
                      col.division.includes("D3") ? "bg-indigo-950 text-indigo-300 border-indigo-700" :
                      col.division.includes("NAIA") ? "bg-purple-950 text-purple-300 border-purple-700" :
@@ -1584,6 +1682,7 @@ function renderExplorer() {
               ${pipeStatusBadge}
             </div>
             <div class="flex items-center gap-1.5">
+              ${discontinuedBadge(col)}
               ${financialRiskBadge(col)}
               <span class="text-xs text-slate-400 bg-slate-900 px-2 py-0.5 rounded border border-slate-700">${esc(col.gender)}</span>
               <span class="text-xs text-slate-400 bg-slate-900 px-2 py-0.5 rounded border border-slate-700">${esc(col.region)} (${esc(col.state)})</span>
@@ -1623,8 +1722,9 @@ function renderExplorer() {
               <span class="font-semibold text-sky-400">${esc(col.intlFriendlyRating || '-')}</span>
             </div>
             <div class="col-span-2">
-              <span class="text-slate-500 block">学費・寮費の年度</span>
+              <span class="text-slate-500 block">学費・寮費の年度 / 情報の鮮度</span>
               ${(() => { const y = costYearInfo(col); return `<span class="inline-block px-2 py-0.5 text-[11px] font-bold rounded border ${y.cls}" title="学費・寮費の出典年度。「概算」は公式ページで未確認の目安、黄色は2026-27より古い値。">${esc(y.label)}</span>`; })()}
+              ${freshnessBadge(col)}
             </div>
             <div class="col-span-2">
               <span class="text-slate-500 block">留学生の割合 (公式ロスター)</span>
@@ -1667,6 +1767,7 @@ function renderExplorer() {
             </div>` : ""}
           </div>
 
+          ${discontinuedBanner(col)}
           ${financialRiskDetail(col)}
           <!-- Japanese Players & Alumni Strip -->
           <div class="my-2.5 px-3 py-1.5 ${hasJapanesePlayers(col) ? 'bg-red-950/40 border-red-500/50' : 'bg-amber-950/30 border-amber-600/30'} border rounded-xl flex items-center justify-between text-xs">
@@ -1814,6 +1915,7 @@ function openCompareModal() {
     { label: "寮費・食費", text: c => money(num(c.roomAndBoardUSD)), val: c => num(c.roomAndBoardUSD), best: "min" },
     { label: "年間総額 (学費+寮費)", text: c => money(totalCost(c)), val: totalCost, best: "min" },
     { label: "学費・寮費の年度", text: c => costYearInfo(c).label },
+    { label: "情報の確認日", text: c => { const f = freshnessInfo(c); return `${f.dateText}（${f.label}${f.own ? "" : "・データ作成時点"}）`; } },
     { label: "奨学金枠", text: c => c.scholarshipMax || "-" },
     { label: "目安GPA", text: c => (c.targetGPA ?? "-"), val: c => num(c.targetGPA), best: "min" },
     { label: "最低TOEFL", text: c => (c.minTOEFL ?? "-"), val: c => num(c.minTOEFL), best: "min" },
@@ -1897,9 +1999,13 @@ function openCollegeDetailModal(collegeId) {
             <p class="text-xs text-sky-400 break-all"><i data-lucide="mail" class="w-3 h-3 inline mr-1"></i>${esc(col.coachEmail || 'Not Listed')}</p>
           </div>
           <div class="pt-1 border-t border-slate-700/60">
-            <span class="text-[10px] text-indigo-300 block font-semibold">Assistant Coach (CC):</span>
-            <p class="font-medium text-slate-200 text-xs">${esc(col.assistantCoach || 'Recruiting Coordinator')}</p>
-            <p class="text-xs text-indigo-300 break-all"><i data-lucide="mail" class="w-3 h-3 inline mr-1"></i>${esc(col.assistantCoachEmail || 'Not Listed')}</p>
+            <span class="text-[10px] text-indigo-300 block font-semibold">Assistant Coaches (CC):</span>
+            ${(() => {
+              const names = (col.assistantCoach || "").split(";").map(s => s.trim()).filter(Boolean);
+              if (names.length === 0) return `<p class="font-medium text-slate-200 text-xs">Recruiting Coordinator</p>`;
+              return names.map(n => `<p class="font-medium text-slate-200 text-xs">${esc(n)}</p>`).join("");
+            })()}
+            <p class="text-xs text-indigo-300 break-all"><i data-lucide="mail" class="w-3 h-3 inline mr-1"></i>${esc((col.assistantCoachEmail || "").split(",").map(s => s.trim()).filter(Boolean).join(", ") || 'Not Listed')}</p>
           </div>
         </div>
         <div class="p-3 bg-slate-800 rounded-xl border border-slate-700 space-y-1">
@@ -1945,6 +2051,11 @@ function openCollegeDetailModal(collegeId) {
       <div class="p-3 bg-slate-900 rounded-xl border border-slate-700 text-xs text-slate-300 leading-relaxed">
         <span class="font-bold text-white block mb-1">プログラム特徴 & メモ:</span>
         <p class="text-slate-200 whitespace-pre-line">${esc(col.notes || 'No specific notes recorded.')}</p>
+        <p class="mt-2 pt-2 border-t border-slate-700/70 text-[11px] text-slate-400 flex flex-wrap items-center gap-2">
+          ${freshnessBadge(col)}
+          <span>${freshnessInfo(col).own ? "最終確認日" : "データ作成時点"}: ${esc(freshnessInfo(col).dateText)}</span>
+          ${freshnessInfo(col).stale ? '<span class="text-amber-300 font-bold">⚠ 古い可能性があります。公式サイトで再確認を。</span>' : ''}
+        </p>
       </div>
 
       <div class="flex flex-wrap items-center justify-between gap-2 pt-2 border-t border-slate-700">
@@ -2053,6 +2164,15 @@ function openCollegeDetailModal(collegeId) {
       </div>
 
       <div class="text-xs">
+        <label class="font-bold text-slate-300 block mb-1">情報の最終確認日（公式サイトで確認した日）</label>
+        <div class="flex items-center gap-2">
+          <input type="date" id="editcol-lastChecked" value="${esc(/^\d{4}-\d{2}-\d{2}$/.test(col.lastChecked || '') ? col.lastChecked : '')}" class="bg-slate-800 border border-slate-700 rounded-lg p-2 text-white">
+          <button type="button" onclick="document.getElementById('editcol-lastChecked').value = todayISO()" class="px-3 py-2 bg-slate-700 hover:bg-slate-600 text-emerald-300 font-semibold rounded-lg border border-slate-600">今日確認した</button>
+          <span class="text-slate-500">空欄 = データ作成時点（${esc(DATA_BASELINE)}）</span>
+        </div>
+      </div>
+
+      <div class="text-xs">
         <label class="font-bold text-slate-300 block mb-1">プログラム特徴・メモ</label>
         <textarea id="editcol-notes" rows="3" class="w-full bg-slate-800 border border-slate-700 rounded-lg p-2 text-white">${esc(col.notes || '')}</textarea>
       </div>
@@ -2117,6 +2237,7 @@ function saveCollegeEdit(collegeId) {
   const scholarshipMax = getVal("editcol-scholarshipMax") || state.colleges[colIndex].scholarshipMax;
   const japaneseRosterInfo = getVal("editcol-japaneseRosterInfo") || state.colleges[colIndex].japaneseRosterInfo;
   const notes = getVal("editcol-notes");
+  const lastChecked = /^\d{4}-\d{2}-\d{2}$/.test(getVal("editcol-lastChecked")) ? getVal("editcol-lastChecked") : "";
 
   // Update object
   state.colleges[colIndex] = {
@@ -2136,7 +2257,8 @@ function saveCollegeEdit(collegeId) {
     intlRosterPct,
     scholarshipMax,
     japaneseRosterInfo,
-    notes
+    notes,
+    lastChecked
   };
 
   saveState("colleges");
@@ -2264,6 +2386,18 @@ function renderPipeline() {
                     ${p.nextActionDate ? `<span class="text-[10px] text-slate-400 block mt-0.5">期日: ${esc(p.nextActionDate)}</span>` : ''}
                   </div>
                 ` : ''}
+
+                <!-- Questionnaire tracking -->
+                <div class="mt-2 flex items-center justify-between gap-2 text-[11px]">
+                  ${p.questionnaireSubmittedAt ? `
+                    <span class="px-1.5 py-0.5 rounded bg-emerald-950 text-emerald-300 border border-emerald-700 font-semibold">📝 質問票 提出済 ${esc(p.questionnaireSubmittedAt)}</span>
+                  ` : `
+                    <span class="px-1.5 py-0.5 rounded bg-slate-900 text-slate-400 border border-slate-700">📝 質問票 未提出</span>
+                  `}
+                  <button onclick="toggleQuestionnaireSubmitted(${jsArg(p.id)})" class="px-1.5 py-0.5 rounded bg-slate-700/80 hover:bg-slate-600 text-slate-100">
+                    ${p.questionnaireSubmittedAt ? "取消" : "提出済にする"}
+                  </button>
+                </div>
 
                 <!-- Status Mover Dropdown -->
                 <div class="mt-3 pt-2 border-t border-slate-700/60 flex items-center justify-between text-[11px]">
@@ -2494,6 +2628,11 @@ function openPipelineEditModal(pipeId) {
       </div>
 
       <div>
+        <label class="text-xs font-bold text-slate-300 block mb-1">質問票 提出日（空欄 = 未提出）</label>
+        <input type="date" id="edit-pipe-questionnaireDate" value="${esc(p.questionnaireSubmittedAt || '')}" class="w-full bg-slate-900 border border-slate-700 rounded-lg p-2 text-sm text-white">
+      </div>
+
+      <div>
         <label class="text-xs font-bold text-slate-300 block mb-1">選考メモ / コーチからのフィードバック</label>
         <textarea id="edit-pipe-notes" rows="3" class="w-full bg-slate-900 border border-slate-700 rounded-lg p-2.5 text-xs text-white leading-relaxed" placeholder="コーチのコメント、ポジションの空き状況、スカウト評価など">${esc(p.notes || '')}</textarea>
       </div>
@@ -2533,6 +2672,7 @@ function savePipelineEdit(pipeId) {
   p.offerAmountUSD = Number(document.getElementById("edit-pipe-offerAmount").value) || 0;
   p.nextAction = document.getElementById("edit-pipe-nextAction").value.trim();
   p.nextActionDate = document.getElementById("edit-pipe-nextActionDate").value;
+  p.questionnaireSubmittedAt = document.getElementById("edit-pipe-questionnaireDate").value;
   p.notes = document.getElementById("edit-pipe-notes").value.trim();
 
   saveState("pipeline");
@@ -2540,6 +2680,23 @@ function savePipelineEdit(pipeId) {
   renderDashboard();
   closePipelineEditModal();
   showToast("パイプライン情報を更新しました");
+}
+
+// Local (not UTC) YYYY-MM-DD, so a Japanese morning does not record yesterday's date
+function localDateString() {
+  const d = new Date();
+  return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+}
+
+// Questionnaire tracking: one click on the kanban card sets today's date as the submission date; click again to undo
+function toggleQuestionnaireSubmitted(pipeId) {
+  const p = state.pipeline.find(i => i.id === pipeId);
+  if (!p) return;
+  p.questionnaireSubmittedAt = p.questionnaireSubmittedAt ? "" : localDateString();
+  saveState("pipeline");
+  renderPipeline();
+  renderDashboard();
+  showToast(p.questionnaireSubmittedAt ? "質問票を「提出済」にしました" : "質問票の提出を取り消しました");
 }
 
 function deletePipelineItem(pipeId) {
@@ -2693,7 +2850,10 @@ function openMailClient() {
 
   let mailtoUrl = `mailto:${coachEmail}?subject=${subject}&body=${body}`;
   if (coachCc) {
-    mailtoUrl = `mailto:${coachEmail}?cc=${encodeURIComponent(coachCc)}&subject=${subject}&body=${body}`;
+    // CC may hold several addresses (all assistant coaches): encode each one, keep "," as the separator
+    const ccList = coachCc.split(/[,;]/).map(a => a.trim()).filter(Boolean)
+      .map(a => encodeURIComponent(a).replace(/%40/g, "@")).join(",");
+    mailtoUrl = `mailto:${coachEmail}?cc=${ccList}&subject=${subject}&body=${body}`;
   }
   window.location.href = mailtoUrl;
 }
