@@ -35,6 +35,7 @@ let state = {
     minJapanese: "ALL",
     pipeline: "ALL",
     chance: "ALL",
+    setting: "ALL",
     gender: "ALL",
     search: "",
     sort: "DEFAULT"
@@ -75,6 +76,24 @@ function mfInfo(col) {
 // MF spots to fill. Read from rosterStats ("... MF 10名 (Sr・Gr 5名)"). Thresholds follow the spread of the D2 data
 // (73 verified teams: median 3, top 25% 4+, top 10% 6+); a team's MF share is also shown so the figure is not misread.
 // level: 3 = 大チャンス (Sr・Gr MF 6+), 2 = チャンス (4-5), 1 = やや可能性 (3), 0 = 少ない. null = roster not verified.
+// Campus setting: NCES/IPEDS "locale" code stored as col.localeCode (11-13 city, 21-23 suburb, 31-33 town, 41-43 rural).
+// Shown as 都心 / 郊外 / 田舎 / ド田舎. null = not classified.
+const SETTING_INFO = {
+  1: { text: "🏙 都心", cls: "bg-fuchsia-500/15 text-fuchsia-300 border-fuchsia-500/40", desc: "都市部（City）: 人口の多い市の中、またはすぐ近く" },
+  2: { text: "🏘 郊外", cls: "bg-sky-500/15 text-sky-300 border-sky-500/40", desc: "郊外（Suburb）: 大都市圏のベッドタウン" },
+  3: { text: "🌳 田舎", cls: "bg-lime-500/15 text-lime-300 border-lime-500/40", desc: "田舎（Town）: 都市部から離れた小さな町" },
+  4: { text: "🌾 ド田舎", cls: "bg-amber-500/15 text-amber-300 border-amber-500/40", desc: "ド田舎（Rural）: 都市からかなり離れた農村地帯" },
+};
+function settingInfo(col) {
+  const code = Number(col.localeCode);
+  if (!Number.isFinite(code) || code < 11 || code > 43) return null;
+  const group = Math.floor(code / 10);
+  const size = { 1: "大", 2: "中", 3: "小" }[code % 10];
+  const base = SETTING_INFO[group];
+  if (!base) return null;
+  const sizeText = group === 4 ? ["", "（都市部に近い）", "（やや離れている）", "（かなり離れている）"][code % 10] : size ? `（規模: ${size}）` : "";
+  return { group, text: base.text, cls: base.cls, desc: `${base.desc} ${sizeText} NCES コード ${code}` };
+}
 const CHANCE_HIGH = 6;
 const CHANCE_MID = 4;
 const CHANCE_LOW = 3;
@@ -703,6 +722,14 @@ function setupEventListeners() {
     });
   }
 
+  const settingFilter = document.getElementById("filter-setting");
+  if (settingFilter) {
+    settingFilter.addEventListener("change", (e) => {
+      state.filters.setting = e.target.value;
+      renderExplorer();
+    });
+  }
+
   const pipelineFilter = document.getElementById("filter-pipeline");
   if (pipelineFilter) {
     pipelineFilter.addEventListener("change", (e) => {
@@ -804,6 +831,7 @@ const EXPLORER_FILTER_CONTROLS = {
   minJapanese: "filter-minjapanese",
   pipeline: "filter-pipeline",
   chance: "filter-chance",
+  setting: "filter-setting",
   sort: "sort-college"
 };
 
@@ -1581,6 +1609,11 @@ function renderExplorer() {
       const ch = mfChance(col);
       if (!ch || ch.level < Number(state.filters.chance)) return false;
     }
+    // Campus setting: "1,2" style list of groups (1 都心 / 2 郊外 / 3 田舎 / 4 ド田舎); unclassified colleges are excluded while active
+    if (state.filters.setting !== "ALL") {
+      const si = settingInfo(col);
+      if (!si || !state.filters.setting.split(",").includes(String(si.group))) return false;
+    }
     if (gender !== "ALL" && col.gender !== gender) return false;
     if (search) {
       const q = search.toLowerCase();
@@ -1758,6 +1791,14 @@ function renderExplorer() {
               })()}
             </div>
             <div class="col-span-2">
+              <span class="text-slate-500 block" title="NCES (米教育省) の立地分類をもとにしています">学校の立地</span>
+              ${(() => {
+                const si = settingInfo(col);
+                if (!si) return `<span class="font-semibold text-slate-500">不明</span>`;
+                return `<span class="px-2 py-0.5 text-[11px] font-bold rounded border ${si.cls}" title="${esc(si.desc)}">${si.text}</span> <span class="text-slate-500 text-[11px]">${esc(si.desc)}</span>`;
+              })()}
+            </div>
+            <div class="col-span-2">
               <span class="text-slate-500 block">強度 (強豪度)</span>
               <span class="font-semibold text-amber-300" ${col.strengthNote ? `title="${esc(col.strengthNote)}"` : ""}>${Number.isFinite(col.strengthLevel)
                 ? `${"★".repeat(col.strengthLevel)}${"☆".repeat(Math.max(0, 5 - col.strengthLevel))} <span class="text-slate-400 font-normal">${esc(col.strengthNote || "")}</span>`
@@ -1831,11 +1872,18 @@ function renderExplorer() {
             <button onclick="toggleCompare(${jsArg(col.id)})" aria-pressed="${state.compareIds.includes(col.id)}" class="px-2 py-1.5 text-[11px] font-semibold rounded-lg border transition flex items-center gap-1 ${state.compareIds.includes(col.id) ? 'bg-violet-600 text-white border-violet-400' : 'text-violet-300 hover:text-white bg-violet-950/60 hover:bg-violet-800 border-violet-700/60'}" title="比較リストに追加/解除（最大${COMPARE_MAX}校）">
               <i data-lucide="columns" class="w-3 h-3"></i> ${state.compareIds.includes(col.id) ? '比較中' : '比較'}
             </button>
-            ${col.questionnaireUrl ? `
-              <a href="${esc(col.questionnaireUrl)}" target="_blank" rel="noopener noreferrer" class="px-2 py-1.5 text-[11px] font-semibold text-amber-300 hover:text-white bg-amber-950/60 hover:bg-amber-800 border border-amber-600/50 rounded-lg transition flex items-center gap-1" title="オンライン質問票を開く">
-                <i data-lucide="file-text" class="w-3 h-3"></i> 質問票
-              </a>
-            ` : ''}
+            ${(() => {
+              const qp = state.pipeline.find(p => p.collegeId === col.id);
+              const sent = qp && qp.questionnaireSubmittedAt;
+              const link = col.questionnaireUrl ? `
+              <a href="${esc(col.questionnaireUrl)}" target="_blank" rel="noopener noreferrer" class="px-2 py-1.5 text-[11px] font-semibold ${sent ? 'text-emerald-300 bg-emerald-950/60 border-emerald-600/60' : 'text-amber-300 hover:text-white bg-amber-950/60 hover:bg-amber-800 border-amber-600/50'} border rounded-lg transition flex items-center gap-1" title="${sent ? "提出済 " + esc(qp.questionnaireSubmittedAt) + " (もう一度開く)" : "オンライン質問票を開く"}">
+                <i data-lucide="file-text" class="w-3 h-3"></i> ${sent ? "✅ 質問票 提出済" : "質問票"}
+              </a>` : (sent ? `<span class="px-2 py-1.5 text-[11px] font-semibold text-emerald-300 bg-emerald-950/60 border border-emerald-600/60 rounded-lg">✅ 質問票 提出済</span>` : "");
+              // The submitted flag lives on the pipeline entry, so the toggle is offered only for colleges already managed there
+              const toggle = qp ? `
+              <button onclick="toggleQuestionnaireSubmitted(${jsArg(qp.id)})" class="px-1.5 py-1.5 text-[11px] rounded-lg bg-slate-700/80 hover:bg-slate-600 text-slate-100" title="${sent ? "提出済を取り消す (" + esc(qp.questionnaireSubmittedAt) + ")" : "質問票を提出したら押す"}">${sent ? "取消" : "提出済にする"}</button>` : "";
+              return link + toggle;
+            })()}
             ${col.campUrl ? `
               <a href="${esc(col.campUrl)}" target="_blank" rel="noopener noreferrer" class="px-2 py-1.5 text-[11px] font-semibold text-emerald-300 hover:text-white bg-emerald-950/60 hover:bg-emerald-800 border border-emerald-600/50 rounded-lg transition flex items-center gap-1" title="公式IDキャンプHPを開く">
                 <i data-lucide="compass" class="w-3 h-3"></i> キャンプ
@@ -2070,7 +2118,7 @@ function openCollegeDetailModal(collegeId) {
       <div class="grid grid-cols-2 gap-2.5 text-xs">
         <a href="${esc(col.questionnaireUrl || '#')}" target="_blank" rel="noopener noreferrer" class="p-2.5 bg-amber-950/40 hover:bg-amber-900/60 border border-amber-500/50 rounded-xl text-center text-amber-200 font-bold transition flex items-center justify-center gap-2">
           <i data-lucide="file-text" class="w-4 h-4 text-amber-400"></i>
-          <span>📝 公式リクルート質問票</span>
+          <span>📝 公式リクルート質問票${(() => { const qp = state.pipeline.find(p => p.collegeId === col.id); return qp && qp.questionnaireSubmittedAt ? ` <span class="text-emerald-300">✅ 提出済 ${esc(qp.questionnaireSubmittedAt)}</span>` : ""; })()}</span>
         </a>
         <a href="${esc(col.campUrl || '#')}" target="_blank" rel="noopener noreferrer" class="p-2.5 bg-emerald-950/40 hover:bg-emerald-900/60 border border-emerald-500/50 rounded-xl text-center text-emerald-200 font-bold transition flex items-center justify-center gap-2">
           <i data-lucide="compass" class="w-4 h-4 text-emerald-400"></i>
@@ -2778,6 +2826,7 @@ function toggleQuestionnaireSubmitted(pipeId) {
   saveState("pipeline");
   renderPipeline();
   renderDashboard();
+  renderExplorer();
   showToast(p.questionnaireSubmittedAt ? "質問票を「提出済」にしました" : "質問票の提出を取り消しました");
 }
 

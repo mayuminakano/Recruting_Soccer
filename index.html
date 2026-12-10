@@ -696,6 +696,20 @@
                 </select>
               </div>
 
+              <!-- Campus setting (NCES locale) -->
+              <div>
+                <label class="text-[11px] font-bold text-slate-400 block mb-1" title="NCES (米教育省) の立地分類をもとにしています">学校の立地</label>
+                <select id="filter-setting" class="w-full bg-slate-800 border border-slate-700 rounded-lg p-2 text-xs text-white">
+                  <option value="ALL">指定なし</option>
+                  <option value="1">🏙 都心</option>
+                  <option value="2">🏘 郊外</option>
+                  <option value="3">🌳 田舎</option>
+                  <option value="4">🌾 ド田舎</option>
+                  <option value="1,2">都心 + 郊外 (都会寄り)</option>
+                  <option value="3,4">田舎 + ド田舎 (自然・静か)</option>
+                </select>
+              </div>
+
               <!-- Pipeline (管理中) visibility -->
               <div>
                 <label class="text-[11px] font-bold text-slate-400 block mb-1" title="リクルート選考管理に登録済みの大学（見送りを除く）の表示を切り替えます">管理中の大学</label>
@@ -1222,7 +1236,7 @@
   </div>
 
   <!-- Scripts -->
-  <script src="data.js?v=20261210b"></script>
-  <script src="app.js?v=20261210g"></script>
+  <script src="data.js?v=20261210c"></script>
+  <script src="app.js?v=20261210i"></script>
 </body>
 </html>

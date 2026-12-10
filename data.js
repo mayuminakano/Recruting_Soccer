@@ -39,7 +39,8 @@ const INITIAL_COLLEGES = [
     "assistantCoachEmail": "philj@clemson.edu",
     "strengthLevel": 5,
     "strengthNote": "平均18位 (2026年 4位 / 2025年 38位 / 2024年 12位)",
-    "siteUrl": "https://clemsontigers.com/sports/mens-soccer"
+    "siteUrl": "https://clemsontigers.com/sports/mens-soccer",
+    "localeCode": 22
   },
   {
     "id": "wakeforestuniversity-mens",
@@ -79,7 +80,8 @@ const INITIAL_COLLEGES = [
     "strengthNote": "平均29位 (2026年 29位 / 2025年 48位 / 2024年 9位)",
     "siteUrl": "https://godeacs.com/sports/mens-soccer",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "localeCode": 11
   },
   {
     "id": "universityofvirginia-mens",
@@ -116,7 +118,8 @@ const INITIAL_COLLEGES = [
     "assistantCoachEmail": "mchulis@virginia.edu,mrc5r@virginia.edu,jfenwick@virginia.edu",
     "strengthLevel": 5,
     "strengthNote": "平均23位 (2026年 51位 / 2025年 5位 / 2024年 14位)",
-    "siteUrl": "https://virginiasports.com/sports/msoc"
+    "siteUrl": "https://virginiasports.com/sports/msoc",
+    "localeCode": 22
   },
   {
     "id": "stanforduniversity-mens",
@@ -155,7 +158,8 @@ const INITIAL_COLLEGES = [
     "strengthNote": "平均16位 (2026年 20位 / 2025年 17位 / 2024年 11位)",
     "siteUrl": "https://gostanford.com/sports/mens-soccer",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "localeCode": 21
   },
   {
     "id": "syracuseuniversity-mens",
@@ -195,7 +199,8 @@ const INITIAL_COLLEGES = [
     "strengthNote": "平均44位 (2026年 34位 / 2025年 36位 / 2024年 61位)",
     "siteUrl": "https://cuse.com/sports/mens-soccer",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "localeCode": 12
   },
   {
     "id": "southernmethodistuni-mens",
@@ -234,7 +239,8 @@ const INITIAL_COLLEGES = [
     "strengthNote": "平均8位 (2026年 3位 / 2025年 7位 / 2024年 15位)",
     "siteUrl": "https://smumustangs.com/sports/mens-soccer",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "localeCode": 21
   },
   {
     "id": "uncchapelhill-mens",
@@ -272,7 +278,8 @@ const INITIAL_COLLEGES = [
     "coachVerified": true,
     "strengthLevel": 5,
     "strengthNote": "平均18位 (2026年 7位 / 2025年 25位 / 2024年 22位)",
-    "siteUrl": "https://goheels.com/sports/mens-soccer"
+    "siteUrl": "https://goheels.com/sports/mens-soccer",
+    "localeCode": 13
   },
   {
     "id": "universityofnotredam-mens",
@@ -309,7 +316,8 @@ const INITIAL_COLLEGES = [
     "strengthNote": "平均41位 (2026年 37位 / 2025年 39位 / 2024年 48位)",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "siteUrl": "https://fightingirish.com/sports/msoc"
+    "siteUrl": "https://fightingirish.com/sports/msoc",
+    "localeCode": 21
   },
   {
     "id": "universityofpittsbur-mens",
@@ -347,7 +355,8 @@ const INITIAL_COLLEGES = [
     "coachVerified": true,
     "strengthLevel": 5,
     "strengthNote": "平均25位 (2026年 9位 / 2025年 63位 / 2024年 4位)",
-    "siteUrl": "https://pittsburghpanthers.com/sports/mens-soccer"
+    "siteUrl": "https://pittsburghpanthers.com/sports/mens-soccer",
+    "localeCode": 11
   },
   {
     "id": "dukeuniversity-mens",
@@ -387,7 +396,8 @@ const INITIAL_COLLEGES = [
     "strengthNote": "平均30位 (2026年 60位 / 2025年 21位 / 2024年 10位)",
     "siteUrl": "https://goduke.com/sports/mens-soccer",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "localeCode": 11
   },
   {
     "id": "ucberkeleycal-mens",
@@ -423,7 +433,8 @@ const INITIAL_COLLEGES = [
     "assistantCoachEmail": "hfoulk@berkeley.edu,ricardo.gutierrez@berkeley.edu,jake.wilson@berkeley.edu,philippe.dupont@berkeley.edu",
     "strengthLevel": 4,
     "strengthNote": "平均40位 (2026年 33位 / 2025年 53位 / 2024年 33位)",
-    "siteUrl": "https://calbears.com/sports/mens-soccer"
+    "siteUrl": "https://calbears.com/sports/mens-soccer",
+    "localeCode": 12
   },
   {
     "id": "universityoflouisvil-mens",
@@ -460,7 +471,8 @@ const INITIAL_COLLEGES = [
     "assistantCoachEmail": "slunney@GoCards.com,nick@GoCards.com",
     "strengthLevel": 4,
     "strengthNote": "平均55位 (2026年 15位 / 2025年 77位 / 2024年 72位)",
-    "siteUrl": "https://gocards.com/sports/mens-soccer"
+    "siteUrl": "https://gocards.com/sports/mens-soccer",
+    "localeCode": 11
   },
   {
     "id": "ncstateuniversity-mens",
@@ -494,7 +506,8 @@ const INITIAL_COLLEGES = [
     "campUrl": "https://www.google.com/search?q=NC+State+University+Soccer+ID+Camp",
     "strengthLevel": 5,
     "strengthNote": "平均23位 (2026年 30位 / 2025年 3位 / 2024年 36位)",
-    "siteUrl": "https://gopack.com/sports/mens-soccer"
+    "siteUrl": "https://gopack.com/sports/mens-soccer",
+    "localeCode": 11
   },
   {
     "id": "virginiatech-mens",
@@ -528,7 +541,8 @@ const INITIAL_COLLEGES = [
     "campUrl": "https://www.google.com/search?q=Virginia+Tech+Soccer+ID+Camp",
     "strengthLevel": 4,
     "strengthNote": "平均51位 (2026年 53位 / 2025年 56位 / 2024年 44位)",
-    "siteUrl": "https://hokiesports.com/sports/mens-soccer"
+    "siteUrl": "https://hokiesports.com/sports/mens-soccer",
+    "localeCode": 13
   },
   {
     "id": "bostoncollege-mens",
@@ -566,7 +580,8 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://bceagles.com/sports/mens-soccer",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "assistantCoach": "Luke Perry (Associate Head Coach); Braima Samati (Assistant Coach); Pedro Zampilli (Director of Operations/Goalkeeping Coach)"
+    "assistantCoach": "Luke Perry (Associate Head Coach); Braima Samati (Assistant Coach); Pedro Zampilli (Director of Operations/Goalkeeping Coach)",
+    "localeCode": 13
   },
   {
     "id": "indianauniversityblo-mens",
@@ -604,7 +619,8 @@ const INITIAL_COLLEGES = [
     "coachVerified": true,
     "strengthLevel": 5,
     "strengthNote": "平均15位 (2026年 5位 / 2025年 18位 / 2024年 21位)",
-    "siteUrl": "https://iuhoosiers.com/sports/mens-soccer"
+    "siteUrl": "https://iuhoosiers.com/sports/mens-soccer",
+    "localeCode": 13
   },
   {
     "id": "universityofmaryland-mens",
@@ -639,7 +655,8 @@ const INITIAL_COLLEGES = [
     "campUrl": "https://www.google.com/search?q=University+of+Maryland+Soccer+ID+Camp",
     "strengthLevel": 5,
     "strengthNote": "平均14位 (2026年 6位 / 2025年 8位 / 2024年 27位)",
-    "siteUrl": "https://umterps.com/sports/mens-soccer"
+    "siteUrl": "https://umterps.com/sports/mens-soccer",
+    "localeCode": 21
   },
   {
     "id": "ucla-mens",
@@ -676,7 +693,8 @@ const INITIAL_COLLEGES = [
     "assistantCoachEmail": "psnape@athletics.ucla.edu,msoccer@athletics.ucla.edu",
     "strengthLevel": 4,
     "strengthNote": "平均30位 (2026年 22位 / 2025年 30位 / 2024年 39位)",
-    "siteUrl": "https://uclabruins.com/sports/mens-soccer"
+    "siteUrl": "https://uclabruins.com/sports/mens-soccer",
+    "localeCode": 11
   },
   {
     "id": "universityofwashingt-mens",
@@ -713,7 +731,8 @@ const INITIAL_COLLEGES = [
     "coachVerified": true,
     "strengthLevel": 5,
     "strengthNote": "平均15位 (2026年 16位 / 2025年 1位 / 2024年 28位)",
-    "siteUrl": "https://gohuskies.com/sports/mens-soccer"
+    "siteUrl": "https://gohuskies.com/sports/mens-soccer",
+    "localeCode": 11
   },
   {
     "id": "ohiostateuniversity-mens",
@@ -751,7 +770,8 @@ const INITIAL_COLLEGES = [
     "coachVerified": true,
     "strengthLevel": 4,
     "strengthNote": "平均48位 (2026年 45位 / 2025年 98位 / 2024年 1位)",
-    "siteUrl": "https://ohiostatebuckeyes.com/sports/mens-soccer"
+    "siteUrl": "https://ohiostatebuckeyes.com/sports/mens-soccer",
+    "localeCode": 11
   },
   {
     "id": "pennstateuniversity-mens",
@@ -788,7 +808,8 @@ const INITIAL_COLLEGES = [
     "strengthNote": "平均87位 (2026年 81位 / 2025年 103位 / 2024年 77位)",
     "siteUrl": "https://gopsusports.com/sports/mens-soccer",
     "assistantCoach": "Brad Cole (Associate Head Coach); Owen Jack (Assistant Coach); Oscar Umar (Assistant Coach)",
-    "assistantCoachEmail": "msoc@athletics.psu.edu"
+    "assistantCoachEmail": "msoc@athletics.psu.edu",
+    "localeCode": 13
   },
   {
     "id": "universityofmichigan-mens",
@@ -826,7 +847,8 @@ const INITIAL_COLLEGES = [
     "coachVerified": true,
     "strengthLevel": 4,
     "strengthNote": "平均50位 (2026年 88位 / 2025年 31位 / 2024年 31位)",
-    "siteUrl": "https://maizepages.umich.edu/sports/mens-soccer"
+    "siteUrl": "https://maizepages.umich.edu/sports/mens-soccer",
+    "localeCode": 12
   },
   {
     "id": "michiganstateunivers-mens",
@@ -863,7 +885,8 @@ const INITIAL_COLLEGES = [
     "coachVerified": true,
     "strengthLevel": 4,
     "strengthNote": "平均64位 (2026年 17位 / 2025年 92位 / 2024年 83位)",
-    "siteUrl": "https://msuspartans.com/sports/mens-soccer"
+    "siteUrl": "https://msuspartans.com/sports/mens-soccer",
+    "localeCode": 13
   },
   {
     "id": "universityofwisconsi-mens",
@@ -898,7 +921,8 @@ const INITIAL_COLLEGES = [
     "coachVerified": true,
     "strengthLevel": 4,
     "strengthNote": "平均40位 (2026年 18位 / 2025年 57位 / 2024年 46位)",
-    "siteUrl": "https://uwbadgers.com/sports/mens-soccer"
+    "siteUrl": "https://uwbadgers.com/sports/mens-soccer",
+    "localeCode": 11
   },
   {
     "id": "rutgersuniversity-mens",
@@ -934,7 +958,8 @@ const INITIAL_COLLEGES = [
     "strengthNote": "平均46位 (2026年 11位 / 2025年 41位 / 2024年 86位)",
     "siteUrl": "https://scarletknights.com/sports/mens-soccer",
     "assistantCoach": "Gavin Wyse (Associate Head Coach); Tyler Stakiwicz (Associate Head Coach); Joe Mortarulo (Assistant Coach)",
-    "assistantCoachEmail": "gwyse@scarletknights.com,tstakiwicz@scarletknights.com,jmortarulo@scarletknights.com"
+    "assistantCoachEmail": "gwyse@scarletknights.com,tstakiwicz@scarletknights.com,jmortarulo@scarletknights.com",
+    "localeCode": 21
   },
   {
     "id": "georgetownuniversity-mens",
@@ -974,7 +999,8 @@ const INITIAL_COLLEGES = [
     "strengthNote": "平均5位 (2026年 1位 / 2025年 11位 / 2024年 3位)",
     "siteUrl": "https://thehoya.com/sports/mens-soccer",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "localeCode": 11
   },
   {
     "id": "universityofakron-mens",
@@ -1012,7 +1038,8 @@ const INITIAL_COLLEGES = [
     "coachVerified": true,
     "strengthLevel": 5,
     "strengthNote": "平均17位 (2026年 2位 / 2025年 16位 / 2024年 34位)",
-    "siteUrl": "https://gozips.com/sports/mens-soccer"
+    "siteUrl": "https://gozips.com/sports/mens-soccer",
+    "localeCode": 12
   },
   {
     "id": "creightonuniversity-mens",
@@ -1052,7 +1079,8 @@ const INITIAL_COLLEGES = [
     "strengthNote": "平均40位 (2026年 14位 / 2025年 50位 / 2024年 55位)",
     "siteUrl": "https://gocreighton.com/sports/mens-soccer",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "localeCode": 11
   },
   {
     "id": "providencecollege-mens",
@@ -1091,7 +1119,8 @@ const INITIAL_COLLEGES = [
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "assistantCoach": "John Mark Andrade (Associate Head Coach); Dave DeMello (Assistant Coach); Dominik Machado (Assistant Coach)",
-    "assistantCoachEmail": "jandrad4@providence.edu,ddemello@providence.edu,dmachado@providence.edu"
+    "assistantCoachEmail": "jandrad4@providence.edu,ddemello@providence.edu,dmachado@providence.edu",
+    "localeCode": 12
   },
   {
     "id": "stjohnsuniversity-mens",
@@ -1127,7 +1156,8 @@ const INITIAL_COLLEGES = [
     "strengthNote": "平均65位 (2026年 77位 / 2025年 45位 / 2024年 73位)",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "siteUrl": "https://redstormsports.com/sports/mens-soccer"
+    "siteUrl": "https://redstormsports.com/sports/mens-soccer",
+    "localeCode": 11
   },
   {
     "id": "uconnuniversityofcon-mens",
@@ -1164,7 +1194,8 @@ const INITIAL_COLLEGES = [
     "strengthNote": "平均49位 (2026年 52位 / 2025年 19位 / 2024年 75位)",
     "siteUrl": "https://uconnhuskies.com/sports/mens-soccer",
     "assistantCoach": "Stefan Defregger (Associate Head Coach)",
-    "assistantCoachEmail": "stefan.defregger@uconn.edu"
+    "assistantCoachEmail": "stefan.defregger@uconn.edu",
+    "localeCode": 31
   },
   {
     "id": "butleruniversity-mens",
@@ -1201,7 +1232,8 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://butlersports.com/sports/mens-soccer",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "coachVerified": true
+    "coachVerified": true,
+    "localeCode": 11
   },
   {
     "id": "xavieruniversity-mens",
@@ -1237,7 +1269,8 @@ const INITIAL_COLLEGES = [
     "strengthNote": "平均83位 (2026年 32位 / 2025年 116位 / 2024年 101位)",
     "siteUrl": "https://goxavier.com/sports/mens-soccer",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "localeCode": 11
   },
   {
     "id": "setonhalluniversity-mens",
@@ -1276,7 +1309,8 @@ const INITIAL_COLLEGES = [
     "strengthNote": "平均58位 (2026年 58位 / 2025年 26位 / 2024年 89位)",
     "siteUrl": "https://shupirates.com/sports/mens-soccer",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "localeCode": 21
   },
   {
     "id": "marquetteuniversity-mens",
@@ -1313,7 +1347,8 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://gomarquette.com/sports/mens-soccer",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "coachVerified": true
+    "coachVerified": true,
+    "localeCode": 11
   },
   {
     "id": "villanovauniversity-mens",
@@ -1352,7 +1387,8 @@ const INITIAL_COLLEGES = [
     "strengthNote": "平均126位 (2026年 119位 / 2025年 89位 / 2024年 171位)",
     "siteUrl": "https://villanova.com/sports/mens-soccer",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "localeCode": 21
   },
   {
     "id": "depauluniversity-mens",
@@ -1391,7 +1427,8 @@ const INITIAL_COLLEGES = [
     "strengthNote": "平均126位 (2026年 95位 / 2025年 182位 / 2024年 100位)",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "siteUrl": "https://depaulbluedemons.com/sports/mens-soccer"
+    "siteUrl": "https://depaulbluedemons.com/sports/mens-soccer",
+    "localeCode": 11
   },
   {
     "id": "marshalluniversity-mens",
@@ -1429,7 +1466,8 @@ const INITIAL_COLLEGES = [
     "coachVerified": true,
     "strengthLevel": 5,
     "strengthNote": "平均16位 (2026年 19位 / 2025年 22位 / 2024年 8位)",
-    "siteUrl": "https://herdzone.com/sports/mens-soccer"
+    "siteUrl": "https://herdzone.com/sports/mens-soccer",
+    "localeCode": 13
   },
   {
     "id": "westvirginiauniversi-mens",
@@ -1467,7 +1505,8 @@ const INITIAL_COLLEGES = [
     "coachVerified": true,
     "strengthLevel": 5,
     "strengthNote": "平均17位 (2026年 10位 / 2025年 24位 / 2024年 16位)",
-    "siteUrl": "https://wvusports.com/sports/mens-soccer"
+    "siteUrl": "https://wvusports.com/sports/mens-soccer",
+    "localeCode": 13
   },
   {
     "id": "universityofkentucky-mens",
@@ -1502,7 +1541,8 @@ const INITIAL_COLLEGES = [
     "campUrl": "https://www.google.com/search?q=University+of+Kentucky+Soccer+ID+Camp",
     "strengthLevel": 3,
     "strengthNote": "平均75位 (2026年 115位 / 2025年 40位 / 2024年 69位)",
-    "siteUrl": "https://ukathletics.com/sports/msoc"
+    "siteUrl": "https://ukathletics.com/sports/msoc",
+    "localeCode": 11
   },
   {
     "id": "ucfunivofcentralflor-mens",
@@ -1539,7 +1579,8 @@ const INITIAL_COLLEGES = [
     "strengthNote": "平均45位 (2026年 48位 / 2025年 32位 / 2024年 56位)",
     "siteUrl": "https://ucfknights.com/sports/mens-soccer",
     "assistantCoach": "Paul Souders (Associate Head Coach); Austin Nyquist (Assistant Coach/Recruiting Coordinator); Nick Jaramillo (Assistant Coach/Goalkeepers)",
-    "assistantCoachEmail": "soccer@athletics.ucf.edu,anyquist@athletics.ucf.edu"
+    "assistantCoachEmail": "soccer@athletics.ucf.edu,anyquist@athletics.ucf.edu",
+    "localeCode": 21
   },
   {
     "id": "jamesmadisonuniversi-mens",
@@ -1577,7 +1618,8 @@ const INITIAL_COLLEGES = [
     "coachVerified": true,
     "strengthLevel": 3,
     "strengthNote": "平均89位 (2026年 73位 / 2025年 124位 / 2024年 71位)",
-    "siteUrl": "https://jmusports.com/sports/mens-soccer"
+    "siteUrl": "https://jmusports.com/sports/mens-soccer",
+    "localeCode": 13
   },
   {
     "id": "universityofsouthcar-mens",
@@ -1613,7 +1655,8 @@ const INITIAL_COLLEGES = [
     "strengthLevel": 4,
     "strengthNote": "平均59位 (2026年 8位 / 2025年 104位 / 2024年 65位)",
     "siteUrl": "https://gamecocksonline.com/sports/msoc",
-    "assistantCoach": "Nat Hubert (Associate Head Coach); Josh Bronstorph (Assistant Coach); Jaxsen Wirth (Assistant Coach)"
+    "assistantCoach": "Nat Hubert (Associate Head Coach); Josh Bronstorph (Assistant Coach); Jaxsen Wirth (Assistant Coach)",
+    "localeCode": 12
   },
   {
     "id": "coastalcarolinaunive-mens",
@@ -1650,7 +1693,8 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://goccusports.com/sports/mens-soccer",
     "coachVerified": true,
     "assistantCoach": "Nick Melville (Assistant Men's Soccer Coach); Will Lukowski (Assistant Men's Soccer Coach); Chay Strine (Assistant Men's Soccer Coach)",
-    "assistantCoachEmail": "nmelville@coastal.edu,wlukowski@coastal.edu,cstrine@coastal.edu"
+    "assistantCoachEmail": "nmelville@coastal.edu,wlukowski@coastal.edu,cstrine@coastal.edu",
+    "localeCode": 13
   },
   {
     "id": "olddominionuniversit-mens",
@@ -1684,7 +1728,8 @@ const INITIAL_COLLEGES = [
     "campUrl": "https://www.google.com/search?q=Old+Dominion+University+(ODU)+Soccer+ID+Camp",
     "strengthLevel": 3,
     "strengthNote": "平均81位 (2026年 55位 / 2025年 97位 / 2024年 92位)",
-    "siteUrl": "https://odusports.com/sports/mens-soccer"
+    "siteUrl": "https://odusports.com/sports/mens-soccer",
+    "localeCode": 12
   },
   {
     "id": "georgiastateuniversi-mens",
@@ -1718,7 +1763,8 @@ const INITIAL_COLLEGES = [
     "campUrl": "https://www.google.com/search?q=Georgia+State+University+Soccer+ID+Camp",
     "strengthLevel": 1,
     "strengthNote": "平均153位 (2026年 132位 / 2025年 170位 / 2024年 156位)",
-    "siteUrl": "https://georgiastatesports.com/sports/mens-soccer"
+    "siteUrl": "https://georgiastatesports.com/sports/mens-soccer",
+    "localeCode": 11
   },
   {
     "id": "georgiasouthernunive-mens",
@@ -1755,7 +1801,8 @@ const INITIAL_COLLEGES = [
     "assistantCoachEmail": "jamessmith@georgiasouthern.edu",
     "strengthLevel": 4,
     "strengthNote": "平均65位 (2026年 68位 / 2025年 34位 / 2024年 94位)",
-    "siteUrl": "https://gseagles.com/sports/mens-soccer"
+    "siteUrl": "https://gseagles.com/sports/mens-soccer",
+    "localeCode": 32
   },
   {
     "id": "fiufloridainternatio-mens",
@@ -1792,7 +1839,8 @@ const INITIAL_COLLEGES = [
     "coachVerified": true,
     "strengthLevel": 4,
     "strengthNote": "平均66位 (2026年 64位 / 2025年 70位 / 2024年 64位)",
-    "siteUrl": "https://fiusports.com/sports/mens-soccer"
+    "siteUrl": "https://fiusports.com/sports/mens-soccer",
+    "localeCode": 21
   },
   {
     "id": "unccharlotte-mens",
@@ -1829,7 +1877,8 @@ const INITIAL_COLLEGES = [
     "coachVerified": true,
     "strengthLevel": 4,
     "strengthNote": "平均32位 (2026年 21位 / 2025年 49位 / 2024年 26位)",
-    "siteUrl": "https://charlotte49ers.com/sports/mens-soccer"
+    "siteUrl": "https://charlotte49ers.com/sports/mens-soccer",
+    "localeCode": 11
   },
   {
     "id": "universityoftulsa-mens",
@@ -1865,7 +1914,8 @@ const INITIAL_COLLEGES = [
     "strengthNote": "平均94位 (2026年 40位 / 2025年 111位 / 2024年 130位)",
     "siteUrl": "https://tulsahurricane.com/sports/mens-soccer",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "localeCode": 11
   },
   {
     "id": "usfunivofsouthflorid-mens",
@@ -1901,7 +1951,8 @@ const INITIAL_COLLEGES = [
     "strengthNote": "平均116位 (2026年 194位 / 2025年 55位 / 2024年 98位)",
     "siteUrl": "https://gousfbulls.com/sports/mens-soccer",
     "assistantCoach": "Joshua Oldroyd (Associate Head Coach); Armanté Marshall (Associate Head Coach); AJ Madero (Assistant Coach)",
-    "assistantCoachEmail": "joldroyd@usf.edu,msoccer@usf.edu"
+    "assistantCoachEmail": "joldroyd@usf.edu,msoccer@usf.edu",
+    "localeCode": 11
   },
   {
     "id": "universityofmemphis-mens",
@@ -1935,7 +1986,8 @@ const INITIAL_COLLEGES = [
     "campUrl": "https://www.google.com/search?q=University+of+Memphis+Soccer+ID+Camp",
     "strengthLevel": 3,
     "strengthNote": "平均107位 (2026年 72位 / 2025年 146位 / 2024年 102位)",
-    "siteUrl": "https://gotigersgo.com/sports/mens-soccer"
+    "siteUrl": "https://gotigersgo.com/sports/mens-soccer",
+    "localeCode": 11
   },
   {
     "id": "floridaatlanticfau-mens",
@@ -1969,7 +2021,8 @@ const INITIAL_COLLEGES = [
     "campUrl": "https://www.google.com/search?q=Florida+Atlantic+(FAU)+Soccer+ID+Camp",
     "strengthLevel": 4,
     "strengthNote": "平均69位 (2026年 74位 / 2025年 35位 / 2024年 97位)",
-    "siteUrl": "https://fausports.com/sports/mens-soccer"
+    "siteUrl": "https://fausports.com/sports/mens-soccer",
+    "localeCode": 13
   },
   {
     "id": "templeuniversity-mens",
@@ -2006,7 +2059,8 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://owlsports.com/sports/mens-soccer",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "coachVerified": true
+    "coachVerified": true,
+    "localeCode": 11
   },
   {
     "id": "uabunivofalabamabirm-mens",
@@ -2040,7 +2094,8 @@ const INITIAL_COLLEGES = [
     "campUrl": "https://www.google.com/search?q=UAB+(Univ+of+Alabama+Birmingham)+Soccer+ID+Camp",
     "strengthLevel": 2,
     "strengthNote": "平均121位 (2026年 131位 / 2025年 115位 / 2024年 117位)",
-    "siteUrl": "https://uabsports.com/sports/mens-soccer"
+    "siteUrl": "https://uabsports.com/sports/mens-soccer",
+    "localeCode": 12
   },
   {
     "id": "princetonuniversity-mens",
@@ -2079,7 +2134,8 @@ const INITIAL_COLLEGES = [
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "assistantCoach": "Steve Totten (Associate Head Coach); Sam Maira (Assistant Coach); Tom Moffat (Assistant Coach)",
-    "assistantCoachEmail": "stotten@princeton.edu,smaira@princeton.edu"
+    "assistantCoachEmail": "stotten@princeton.edu,smaira@princeton.edu",
+    "localeCode": 13
   },
   {
     "id": "pennuniversityofpenn-mens",
@@ -2117,7 +2173,8 @@ const INITIAL_COLLEGES = [
     "strengthNote": "平均42位 (2026年 43位 / 2025年 75位 / 2024年 7位)",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "siteUrl": "https://pennathletics.com/sports/mens-soccer"
+    "siteUrl": "https://pennathletics.com/sports/mens-soccer",
+    "localeCode": 11
   },
   {
     "id": "cornelluniversity-mens",
@@ -2156,7 +2213,8 @@ const INITIAL_COLLEGES = [
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "siteUrl": "https://cornellbigred.com/sports/mens-soccer",
     "assistantCoach": "Luke Staats (Associate Head Coach); Tyler Keever (Assistant Coach)",
-    "assistantCoachEmail": "msoccer@cornell.edu"
+    "assistantCoachEmail": "msoccer@cornell.edu",
+    "localeCode": 13
   },
   {
     "id": "harvarduniversity-mens",
@@ -2195,7 +2253,8 @@ const INITIAL_COLLEGES = [
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "coachVerified": true,
-    "assistantCoach": "Jordie Ciuffetelli (Assistant Coach); Bryan Harkin (Assistant Coach); Morgan Sawyer (Assistant Coach, Goalkeepers)"
+    "assistantCoach": "Jordie Ciuffetelli (Assistant Coach); Bryan Harkin (Assistant Coach); Morgan Sawyer (Assistant Coach, Goalkeepers)",
+    "localeCode": 12
   },
   {
     "id": "yaleuniversity-mens",
@@ -2233,7 +2292,8 @@ const INITIAL_COLLEGES = [
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "siteUrl": "https://yalebulldogs.com/sports/mens-soccer",
-    "assistantCoach": "Michael Mordocco (Assistant Coach); Tyler Sheikh (Assistant Coach); Sean Kelly (Assistant Coach)"
+    "assistantCoach": "Michael Mordocco (Assistant Coach); Tyler Sheikh (Assistant Coach); Sean Kelly (Assistant Coach)",
+    "localeCode": 12
   },
   {
     "id": "dartmouthcollege-mens",
@@ -2272,7 +2332,8 @@ const INITIAL_COLLEGES = [
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "siteUrl": "https://dartmouthsports.com/sports/mens-soccer",
     "assistantCoach": "Ross Macklin (Assistant Coach); Liam Abdalla (Assistant Coach)",
-    "assistantCoachEmail": "Ross.D.Macklin@dartmouth.edu,Liam.C.Abdalla@dartmouth.edu"
+    "assistantCoachEmail": "Ross.D.Macklin@dartmouth.edu,Liam.C.Abdalla@dartmouth.edu",
+    "localeCode": 33
   },
   {
     "id": "brownuniversity-mens",
@@ -2309,7 +2370,8 @@ const INITIAL_COLLEGES = [
     "strengthNote": "平均81位 (2026年 89位 / 2025年 73位 / 2024年 80位)",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "siteUrl": "https://brownbears.com/sports/mens-soccer"
+    "siteUrl": "https://brownbears.com/sports/mens-soccer",
+    "localeCode": 12
   },
   {
     "id": "columbiauniversity-mens",
@@ -2348,7 +2410,8 @@ const INITIAL_COLLEGES = [
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "coachVerified": true,
-    "assistantCoach": "Kevin Valdovinos (Assistant Coach); Tobias Esche (Assistant Coach)"
+    "assistantCoach": "Kevin Valdovinos (Assistant Coach); Tobias Esche (Assistant Coach)",
+    "localeCode": 11
   },
   {
     "id": "ucsantabarbaraucsb-mens",
@@ -2386,7 +2449,8 @@ const INITIAL_COLLEGES = [
     "coachVerified": true,
     "strengthLevel": 4,
     "strengthNote": "平均52位 (2026年 39位 / 2025年 79位 / 2024年 38位)",
-    "siteUrl": "https://ucsbgauchos.com/sports/mens-soccer"
+    "siteUrl": "https://ucsbgauchos.com/sports/mens-soccer",
+    "localeCode": 22
   },
   {
     "id": "calpolysanluisobispo-mens",
@@ -2423,7 +2487,8 @@ const INITIAL_COLLEGES = [
     "coachVerified": true,
     "strengthLevel": 3,
     "strengthNote": "平均109位 (2026年 118位 / 2025年 101位 / 2024年 108位)",
-    "siteUrl": "https://gopoly.com/sports/mens-soccer"
+    "siteUrl": "https://gopoly.com/sports/mens-soccer",
+    "localeCode": 23
   },
   {
     "id": "ucirvine-mens",
@@ -2460,7 +2525,8 @@ const INITIAL_COLLEGES = [
     "coachVerified": true,
     "strengthLevel": 4,
     "strengthNote": "平均61位 (2026年 49位 / 2025年 59位 / 2024年 74位)",
-    "siteUrl": "https://ucirvinesports.com/sports/mens-soccer"
+    "siteUrl": "https://ucirvinesports.com/sports/mens-soccer",
+    "localeCode": 11
   },
   {
     "id": "calstatefullerton-mens",
@@ -2497,7 +2563,8 @@ const INITIAL_COLLEGES = [
     "coachVerified": true,
     "strengthLevel": 2,
     "strengthNote": "平均112位 (2026年 128位 / 2025年 118位 / 2024年 90位)",
-    "siteUrl": "https://fullertontitans.com/sports/mens-soccer"
+    "siteUrl": "https://fullertontitans.com/sports/mens-soccer",
+    "localeCode": 21
   },
   {
     "id": "ucdavis-mens",
@@ -2534,7 +2601,8 @@ const INITIAL_COLLEGES = [
     "coachVerified": true,
     "strengthLevel": 2,
     "strengthNote": "平均138位 (2026年 206位 / 2025年 155位 / 2024年 54位)",
-    "siteUrl": "https://ucdavisaggies.com/sports/mens-soccer"
+    "siteUrl": "https://ucdavisaggies.com/sports/mens-soccer",
+    "localeCode": 23
   },
   {
     "id": "calstatenorthridgecs-mens",
@@ -2571,7 +2639,8 @@ const INITIAL_COLLEGES = [
     "coachVerified": true,
     "strengthLevel": 1,
     "strengthNote": "平均152位 (2026年 122位 / 2025年 165位 / 2024年 169位)",
-    "siteUrl": "https://gomatadors.com/sports/mens-soccer"
+    "siteUrl": "https://gomatadors.com/sports/mens-soccer",
+    "localeCode": 11
   },
   {
     "id": "ucriverside-mens",
@@ -2608,7 +2677,8 @@ const INITIAL_COLLEGES = [
     "coachVerified": true,
     "strengthLevel": 1,
     "strengthNote": "平均152位 (2026年 133位 / 2025年 179位 / 2024年 143位)",
-    "siteUrl": "https://gohighlanders.com/sports/mens-soccer"
+    "siteUrl": "https://gohighlanders.com/sports/mens-soccer",
+    "localeCode": 11
   },
   {
     "id": "ucsandiegoucsd-mens",
@@ -2645,7 +2715,8 @@ const INITIAL_COLLEGES = [
     "coachVerified": true,
     "strengthLevel": 1,
     "strengthNote": "平均157位 (2026年 124位 / 2025年 162位 / 2024年 184位)",
-    "siteUrl": "https://ucsdtritons.com/sports/mens-soccer"
+    "siteUrl": "https://ucsdtritons.com/sports/mens-soccer",
+    "localeCode": 11
   },
   {
     "id": "sacramentostate-mens",
@@ -2682,7 +2753,8 @@ const INITIAL_COLLEGES = [
     "strengthLevel": 1,
     "strengthNote": "平均169位 (2026年 175位 / 2025年 195位 / 2024年 138位)",
     "siteUrl": "https://hornetsports.com/sports/mens-soccer",
-    "coachVerified": true
+    "coachVerified": true,
+    "localeCode": 11
   },
   {
     "id": "calstatebakersfield-mens",
@@ -2719,7 +2791,8 @@ const INITIAL_COLLEGES = [
     "strengthLevel": 2,
     "strengthNote": "平均115位 (2026年 65位 / 2025年 178位 / 2024年 103位)",
     "siteUrl": "https://gorunners.com/sports/mens-soccer",
-    "coachVerified": true
+    "coachVerified": true,
+    "localeCode": 11
   },
   {
     "id": "universityofportland-mens",
@@ -2758,7 +2831,8 @@ const INITIAL_COLLEGES = [
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "siteUrl": "https://portlandpilots.com/sports/mens-soccer",
     "assistantCoach": "Ben Simon (Assistant Coach); Alex Hockborn (Assistant Coach); John Melito (Assistant Coach)",
-    "assistantCoachEmail": "simon@up.edu,hockborn@up.edu"
+    "assistantCoachEmail": "simon@up.edu,hockborn@up.edu",
+    "localeCode": 11
   },
   {
     "id": "universityofsandiego-mens",
@@ -2797,7 +2871,8 @@ const INITIAL_COLLEGES = [
     "strengthNote": "平均20位 (2026年 31位 / 2025年 9位 / 2024年 20位)",
     "siteUrl": "https://usdtoreros.com/sports/mens-soccer",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "localeCode": 11
   },
   {
     "id": "oregonstateuniversit-mens",
@@ -2833,7 +2908,8 @@ const INITIAL_COLLEGES = [
     "strengthNote": "平均30位 (2026年 28位 / 2025年 29位 / 2024年 32位)",
     "siteUrl": "https://osubeavers.com/sports/mens-soccer",
     "assistantCoach": "Matt Bersano (Assistant Coach); Michael Behonick (Assistant Coach)",
-    "assistantCoachEmail": "matt.bersano@oregonstate.edu"
+    "assistantCoachEmail": "matt.bersano@oregonstate.edu",
+    "localeCode": 13
   },
   {
     "id": "santaclarauniversity-mens",
@@ -2872,7 +2948,8 @@ const INITIAL_COLLEGES = [
     "strengthNote": "平均131位 (2026年 142位 / 2025年 94位 / 2024年 156位)",
     "siteUrl": "https://santaclarabroncos.com/sports/mens-soccer",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "localeCode": 12
   },
   {
     "id": "saintmaryscollegeca-mens",
@@ -2911,7 +2988,8 @@ const INITIAL_COLLEGES = [
     "strengthNote": "平均159位 (2026年 180位 / 2025年 139位 / 2024年 159位)",
     "siteUrl": "https://smcgaels.com/sports/mens-soccer",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "localeCode": 21
   },
   {
     "id": "sanfranciscousf-mens",
@@ -2950,7 +3028,8 @@ const INITIAL_COLLEGES = [
     "strengthNote": "平均70位 (2026年 98位 / 2025年 42位 / 2024年 70位)",
     "siteUrl": "https://usfdons.com/sports/mens-soccer",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "localeCode": 11
   },
   {
     "id": "gonzagauniversity-mens",
@@ -2989,7 +3068,8 @@ const INITIAL_COLLEGES = [
     "strengthNote": "平均139位 (2026年 127位 / 2025年 126位 / 2024年 163位)",
     "siteUrl": "https://gozags.com/sports/mens-soccer",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "localeCode": 12
   },
   {
     "id": "universityofthepacif-mens",
@@ -3028,7 +3108,8 @@ const INITIAL_COLLEGES = [
     "strengthNote": "平均163位 (2026年 187位 / 2025年 177位 / 2024年 125位)",
     "siteUrl": "https://pacifictigers.com/sports/mens-soccer",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "localeCode": 11
   },
   {
     "id": "saintlouisuniversity-mens",
@@ -3068,7 +3149,8 @@ const INITIAL_COLLEGES = [
     "strengthNote": "平均31位 (2026年 44位 / 2025年 12位 / 2024年 37位)",
     "siteUrl": "https://slubillikens.com/sports/mens-soccer",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "localeCode": 11
   },
   {
     "id": "universityofdayton-mens",
@@ -3106,7 +3188,8 @@ const INITIAL_COLLEGES = [
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "siteUrl": "https://daytonflyers.com/sports/mens-soccer",
     "assistantCoach": "Alex Ranalli (Associate Head Coach); Dillon Nino (Assistant Coach); Freddy Rogers (Graduate Assistant)",
-    "assistantCoachEmail": "aranalli1@udayton.edu,ninod1@udayton.edu,rogersf1@udayton.edu"
+    "assistantCoachEmail": "aranalli1@udayton.edu,ninod1@udayton.edu,rogersf1@udayton.edu",
+    "localeCode": 12
   },
   {
     "id": "vcu-mens",
@@ -3143,7 +3226,8 @@ const INITIAL_COLLEGES = [
     "coachVerified": true,
     "strengthLevel": 3,
     "strengthNote": "平均79位 (2026年 125位 / 2025年 44位 / 2024年 67位)",
-    "siteUrl": "https://vcuathletics.com/sports/mens-soccer"
+    "siteUrl": "https://vcuathletics.com/sports/mens-soccer",
+    "localeCode": 12
   },
   {
     "id": "fordhamuniversity-mens",
@@ -3182,7 +3266,8 @@ const INITIAL_COLLEGES = [
     "strengthNote": "平均72位 (2026年 101位 / 2025年 87位 / 2024年 29位)",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "siteUrl": "https://fordhamsports.com/sports/mens-soccer"
+    "siteUrl": "https://fordhamsports.com/sports/mens-soccer",
+    "localeCode": 11
   },
   {
     "id": "umassamherst-mens",
@@ -3217,7 +3302,8 @@ const INITIAL_COLLEGES = [
     "coachVerified": true,
     "strengthLevel": 4,
     "strengthNote": "平均62位 (2026年 84位 / 2025年 80位 / 2024年 23位)",
-    "siteUrl": "https://umassathletics.com/sports/mens-soccer"
+    "siteUrl": "https://umassathletics.com/sports/mens-soccer",
+    "localeCode": 13
   },
   {
     "id": "davidsoncollege-mens",
@@ -3254,7 +3340,8 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://davidsonwildcats.com/sports/mens-soccer",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "coachVerified": true
+    "coachVerified": true,
+    "localeCode": 21
   },
   {
     "id": "duquesneuniversity-mens",
@@ -3292,7 +3379,8 @@ const INITIAL_COLLEGES = [
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "assistantCoach": "Alex Suprise (Assistant Coach); Rodrigo Albayeros (Assistant Coach); Eric Cotton (Assistant Coach (Goalkeepers))",
-    "assistantCoachEmail": "suprisea@duq.edu,albayerosj@duq.edu,cottone1@duq.edu"
+    "assistantCoachEmail": "suprisea@duq.edu,albayerosj@duq.edu,cottone1@duq.edu",
+    "localeCode": 11
   },
   {
     "id": "georgemasonuniversit-mens",
@@ -3327,7 +3415,8 @@ const INITIAL_COLLEGES = [
     "strengthLevel": 4,
     "strengthNote": "平均67位 (2026年 83位 / 2025年 78位 / 2024年 41位)",
     "siteUrl": "https://gomason.com/sports/mens-soccer",
-    "coachVerified": true
+    "coachVerified": true,
+    "localeCode": 21
   },
   {
     "id": "georgewashingtongw-mens",
@@ -3366,7 +3455,8 @@ const INITIAL_COLLEGES = [
     "strengthNote": "平均185位 (2026年 166位 / 2025年 205位 / 2024年 183位)",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "siteUrl": "https://gwsports.com/sports/mens-soccer"
+    "siteUrl": "https://gwsports.com/sports/mens-soccer",
+    "localeCode": 11
   },
   {
     "id": "lasalleuniversity-mens",
@@ -3405,7 +3495,8 @@ const INITIAL_COLLEGES = [
     "strengthNote": "平均134位 (2026年 100位 / 2025年 164位 / 2024年 139位)",
     "siteUrl": "https://goexplorers.com/sports/mens-soccer",
     "financialRisk": 3,
-    "financialNote": "運営収支がやや赤字(収入が支出の91%)、純資産が支出の0.9年分と薄い、純資産が3年で27%減、負債が総資産の62% / IPEDS 2020-21～2022-23"
+    "financialNote": "運営収支がやや赤字(収入が支出の91%)、純資産が支出の0.9年分と薄い、純資産が3年で27%減、負債が総資産の62% / IPEDS 2020-21～2022-23",
+    "localeCode": 11
   },
   {
     "id": "rhodeislanduri-mens",
@@ -3439,7 +3530,8 @@ const INITIAL_COLLEGES = [
     "campUrl": "https://www.google.com/search?q=Rhode+Island+(URI)+Soccer+ID+Camp",
     "strengthLevel": 2,
     "strengthNote": "平均124位 (2026年 111位 / 2025年 135位 / 2024年 127位)",
-    "siteUrl": "https://gorhody.com/sports/mens-soccer"
+    "siteUrl": "https://gorhody.com/sports/mens-soccer",
+    "localeCode": 21
   },
   {
     "id": "saintjosephsuniversi-mens",
@@ -3477,7 +3569,8 @@ const INITIAL_COLLEGES = [
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "coachVerified": true,
-    "assistantCoach": "Tim Lazorko (Assistant Coach); Mike D'Angelo (Assistant Coach)"
+    "assistantCoach": "Tim Lazorko (Assistant Coach); Mike D'Angelo (Assistant Coach)",
+    "localeCode": 11
   },
   {
     "id": "stbonaventureunivers-mens",
@@ -3516,7 +3609,8 @@ const INITIAL_COLLEGES = [
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "coachVerified": true,
     "assistantCoach": "Dominic Galietta (Assistant Coach); Maddux Francis (Assistant Coach)",
-    "assistantCoachEmail": "dgalietta@sbu.edu,mfrancis@sbu.edu"
+    "assistantCoachEmail": "dgalietta@sbu.edu,mfrancis@sbu.edu",
+    "localeCode": 33
   },
   {
     "id": "hofstrauniversity-mens",
@@ -3555,7 +3649,8 @@ const INITIAL_COLLEGES = [
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "coachVerified": true,
     "assistantCoach": "Shaun Foster (Associate Head Coach); Tom Bowen (Assistant Coach); Dennis Mejia (Volunteer Assistant Coach Trainee)",
-    "assistantCoachEmail": "shaun.d.foster@hofstra.edu,thomas.bowen@hofstra.edu,dennis.e.mejia@hofstra.edu"
+    "assistantCoachEmail": "shaun.d.foster@hofstra.edu,thomas.bowen@hofstra.edu,dennis.e.mejia@hofstra.edu",
+    "localeCode": 21
   },
   {
     "id": "uncwilmingtonuncw-mens",
@@ -3589,7 +3684,8 @@ const INITIAL_COLLEGES = [
     "campUrl": "https://www.google.com/search?q=UNC+Wilmington+(UNCW)+Soccer+ID+Camp",
     "strengthLevel": 3,
     "strengthNote": "平均76位 (2026年 24位 / 2025年 128位 / 2024年 76位)",
-    "siteUrl": "https://uncwsports.com/sports/mens-soccer"
+    "siteUrl": "https://uncwsports.com/sports/mens-soccer",
+    "localeCode": 12
   },
   {
     "id": "elonuniversity-mens",
@@ -3627,7 +3723,8 @@ const INITIAL_COLLEGES = [
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "assistantCoach": "Jay O'Donnell (Associate Head Coach); Calum Erlenborn (Assistant Men's Soccer Coach); Roman Stanula (Assistant Goalkeepers Coach)",
-    "assistantCoachEmail": "jodonnell14@elon.edu,cerlenborn@elon.edu"
+    "assistantCoachEmail": "jodonnell14@elon.edu,cerlenborn@elon.edu",
+    "localeCode": 22
   },
   {
     "id": "drexeluniversity-mens",
@@ -3666,7 +3763,8 @@ const INITIAL_COLLEGES = [
     "strengthNote": "平均102位 (2026年 104位 / 2025年 119位 / 2024年 84位)",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "siteUrl": "https://drexeldragons.com/sports/mens-soccer"
+    "siteUrl": "https://drexeldragons.com/sports/mens-soccer",
+    "localeCode": 11
   },
   {
     "id": "campbelluniversity-mens",
@@ -3703,7 +3801,8 @@ const INITIAL_COLLEGES = [
     "strengthNote": "平均127位 (2026年 165位 / 2025年 113位 / 2024年 104位)",
     "siteUrl": "https://gocamels.com/sports/mens-soccer",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "localeCode": 31
   },
   {
     "id": "universityofdelaware-mens",
@@ -3739,7 +3838,8 @@ const INITIAL_COLLEGES = [
     "strengthNote": "平均79位 (2026年 90位 / 2025年 43位 / 2024年 105位)",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "siteUrl": "https://bluehens.com/sports/mens-soccer"
+    "siteUrl": "https://bluehens.com/sports/mens-soccer",
+    "localeCode": 21
   },
   {
     "id": "william&mary-mens",
@@ -3775,7 +3875,8 @@ const INITIAL_COLLEGES = [
     "strengthNote": "平均121位 (2026年 99位 / 2025年 171位 / 2024年 93位)",
     "siteUrl": "https://tribeathletics.com/sports/mens-soccer",
     "assistantCoach": "Kyle Symczak (Assistant Coach); Tyler Doll (Assistant Coach); Jeff Dominguez (Assistant Coach)",
-    "assistantCoachEmail": "ksymczak@wm.edu,tjdoll@wm.edu"
+    "assistantCoachEmail": "ksymczak@wm.edu,tjdoll@wm.edu",
+    "localeCode": 23
   },
   {
     "id": "collegeofcharleston-mens",
@@ -3809,7 +3910,8 @@ const INITIAL_COLLEGES = [
     "campUrl": "https://www.google.com/search?q=College+of+Charleston+Soccer+ID+Camp",
     "strengthLevel": 4,
     "strengthNote": "平均69位 (2026年 35位 / 2025年 106位 / 2024年 66位)",
-    "siteUrl": "https://cofcsports.com/sports/mens-soccer"
+    "siteUrl": "https://cofcsports.com/sports/mens-soccer",
+    "localeCode": 12
   },
   {
     "id": "monmouthuniversity-mens",
@@ -3846,7 +3948,8 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://monmouthhawks.com/sports/mens-soccer",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "assistantCoach": "Hugh MacDonald (Associate Head Coach); Otto Moosbrugger (Student Assistant Goalkeeper Coach)"
+    "assistantCoach": "Hugh MacDonald (Associate Head Coach); Otto Moosbrugger (Student Assistant Goalkeeper Coach)",
+    "localeCode": 21
   },
   {
     "id": "stonybrookuniversity-mens",
@@ -3882,7 +3985,8 @@ const INITIAL_COLLEGES = [
     "strengthNote": "平均95位 (2026年 57位 / 2025年 61位 / 2024年 166位)",
     "siteUrl": "https://stonybrookathletics.com/sports/mens-soccer",
     "assistantCoach": "Carlos Delcid (Assistant Coach); Gabriel Fernandes (Assistant Coach); Jon Zapata (Goalie Consultant)",
-    "assistantCoachEmail": "carlos.delcid@stonybrook.edu,gabriel.fernandes@stonybrook.edu"
+    "assistantCoachEmail": "carlos.delcid@stonybrook.edu,gabriel.fernandes@stonybrook.edu",
+    "localeCode": 21
   },
   {
     "id": "northeasternuniversi-mens",
@@ -3919,7 +4023,8 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://nuhuskies.com/sports/mens-soccer",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "coachVerified": true
+    "coachVerified": true,
+    "localeCode": 11
   },
   {
     "id": "newhampshireunh-mens",
@@ -3955,7 +4060,8 @@ const INITIAL_COLLEGES = [
     "strengthNote": "平均78位 (2026年 80位 / 2025年 112位 / 2024年 42位)",
     "siteUrl": "https://unhwildcats.com/sports/mens-soccer",
     "assistantCoach": "Ian de Oliveira (Assistant Coach); Alan Kehoe (Assistant Coach); David Williams (Goalkeeper Coach)",
-    "assistantCoachEmail": "ian.deoliveira@unh.edu,Alan.Kehoe@unh.edu"
+    "assistantCoachEmail": "ian.deoliveira@unh.edu,Alan.Kehoe@unh.edu",
+    "localeCode": 31
   },
   {
     "id": "vermontuvm-mens",
@@ -3991,7 +4097,8 @@ const INITIAL_COLLEGES = [
     "strengthNote": "平均16位 (2026年 25位 / 2025年 4位 / 2024年 19位)",
     "siteUrl": "https://uvmathletics.com/sports/mens-soccer",
     "assistantCoach": "Travis Brent (Associate Head Coach); Rory Twomey (Assistant Coach); Edgar Vargas (Assistant Coach); Randy Coble (Assistant Coach)",
-    "assistantCoachEmail": "mens.soccer@uvm.edu,Edgar.Vargas@uvm.edu"
+    "assistantCoachEmail": "mens.soccer@uvm.edu,Edgar.Vargas@uvm.edu",
+    "localeCode": 13
   },
   {
     "id": "umbc-mens",
@@ -4027,7 +4134,8 @@ const INITIAL_COLLEGES = [
     "strengthNote": "平均137位 (2026年 172位 / 2025年 156位 / 2024年 82位)",
     "siteUrl": "https://umbcretrievers.com/sports/mens-soccer",
     "assistantCoach": "Pete Caringi III (Assistant Coach); Bill Kerr (Assistant Coach); Quantrell Jones (Assistant Coach)",
-    "assistantCoachEmail": "Msoccer@umbc.edu"
+    "assistantCoachEmail": "Msoccer@umbc.edu",
+    "localeCode": 21
   },
   {
     "id": "bryantuniversity-mens",
@@ -4065,7 +4173,8 @@ const INITIAL_COLLEGES = [
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "siteUrl": "https://bryantbulldogs.com/sports/mens-soccer",
     "assistantCoach": "Brendan Pacheco (Associate Head Coach); Josep Silvestre (Assistant Coach); Justin DeSousa (Assistant Coach)",
-    "assistantCoachEmail": "bpacheco5@bryant.edu,jpitarch@bryant.edu,jdesousa2@bryant.edu"
+    "assistantCoachEmail": "bpacheco5@bryant.edu,jpitarch@bryant.edu,jdesousa2@bryant.edu",
+    "localeCode": 21
   },
   {
     "id": "njit-mens",
@@ -4101,7 +4210,8 @@ const INITIAL_COLLEGES = [
     "strengthNote": "平均120位 (2026年 59位 / 2025年 176位 / 2024年 126位)",
     "siteUrl": "https://njithighlanders.com/sports/mens-soccer",
     "assistantCoach": "John Velasco (Assistant Coach); Sean Furtek (Assistant Coach)",
-    "assistantCoachEmail": "john.velasco@njit.edu,smf48@njit.edu"
+    "assistantCoachEmail": "john.velasco@njit.edu,smf48@njit.edu",
+    "localeCode": 11
   },
   {
     "id": "binghamtonuniversity-mens",
@@ -4138,7 +4248,8 @@ const INITIAL_COLLEGES = [
     "assistantCoachEmail": "hdarling@binghamton.edu,Jcotton5@binghamton.edu",
     "strengthLevel": 2,
     "strengthNote": "平均148位 (2026年 177位 / 2025年 180位 / 2024年 88位)",
-    "siteUrl": "https://binghamtonbearcats.com/sports/mens-soccer"
+    "siteUrl": "https://binghamtonbearcats.com/sports/mens-soccer",
+    "localeCode": 22
   },
   {
     "id": "ualbany-mens",
@@ -4175,7 +4286,8 @@ const INITIAL_COLLEGES = [
     "assistantCoachEmail": "eehlin@albany.edu",
     "strengthLevel": 3,
     "strengthNote": "平均94位 (2026年 41位 / 2025年 100位 / 2024年 142位)",
-    "siteUrl": "https://ualbanysports.com/sports/mens-soccer"
+    "siteUrl": "https://ualbanysports.com/sports/mens-soccer",
+    "localeCode": 12
   },
   {
     "id": "umasslowell-mens",
@@ -4212,7 +4324,8 @@ const INITIAL_COLLEGES = [
     "assistantCoachEmail": "Jason_Stanton@uml.edu",
     "strengthLevel": 2,
     "strengthNote": "平均124位 (2026年 143位 / 2025年 108位 / 2024年 122位)",
-    "siteUrl": "https://goriverhawks.com/sports/mens-soccer"
+    "siteUrl": "https://goriverhawks.com/sports/mens-soccer",
+    "localeCode": 21
   },
   {
     "id": "westernmichigan-mens",
@@ -4249,7 +4362,8 @@ const INITIAL_COLLEGES = [
     "coachVerified": true,
     "strengthLevel": 3,
     "strengthNote": "平均80位 (2026年 141位 / 2025年 68位 / 2024年 30位)",
-    "siteUrl": "https://wmubroncos.com/sports/mens-soccer"
+    "siteUrl": "https://wmubroncos.com/sports/mens-soccer",
+    "localeCode": 13
   },
   {
     "id": "missouristate-mens",
@@ -4286,7 +4400,8 @@ const INITIAL_COLLEGES = [
     "coachVerified": true,
     "strengthLevel": 4,
     "strengthNote": "平均41位 (2026年 27位 / 2025年 83位 / 2024年 13位)",
-    "siteUrl": "https://missouristatebears.com/sports/mens-soccer"
+    "siteUrl": "https://missouristatebears.com/sports/mens-soccer",
+    "localeCode": 12
   },
   {
     "id": "uicunivofillinoischi-mens",
@@ -4323,7 +4438,8 @@ const INITIAL_COLLEGES = [
     "assistantCoachEmail": "korol@uic.edu",
     "strengthLevel": 2,
     "strengthNote": "平均115位 (2026年 157位 / 2025年 88位 / 2024年 99位)",
-    "siteUrl": "https://uicflames.com/sports/mens-soccer"
+    "siteUrl": "https://uicflames.com/sports/mens-soccer",
+    "localeCode": 11
   },
   {
     "id": "bowlinggreenbgsu-mens",
@@ -4357,7 +4473,8 @@ const INITIAL_COLLEGES = [
     "campUrl": "https://www.google.com/search?q=Bowling+Green+(BGSU)+Soccer+ID+Camp",
     "strengthLevel": 3,
     "strengthNote": "平均102位 (2026年 112位 / 2025年 137位 / 2024年 58位)",
-    "siteUrl": "https://bgsufalcons.com/sports/mens-soccer"
+    "siteUrl": "https://bgsufalcons.com/sports/mens-soccer",
+    "localeCode": 31
   },
   {
     "id": "drakeuniversity-mens",
@@ -4393,7 +4510,8 @@ const INITIAL_COLLEGES = [
     "strengthNote": "平均84位 (2026年 136位 / 2025年 72位 / 2024年 45位)",
     "siteUrl": "https://godrakebulldogs.com/sports/mens-soccer",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "localeCode": 12
   },
   {
     "id": "universityofevansvil-mens",
@@ -4432,7 +4550,8 @@ const INITIAL_COLLEGES = [
     "strengthNote": "平均83位 (2026年 110位 / 2025年 90位 / 2024年 49位)",
     "siteUrl": "https://gopurpleaces.com/sports/mens-soccer",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "localeCode": 12
   },
   {
     "id": "belmontuniversity-mens",
@@ -4471,7 +4590,8 @@ const INITIAL_COLLEGES = [
     "strengthNote": "平均141位 (2026年 163位 / 2025年 93位 / 2024年 167位)",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "siteUrl": "https://belmontbruins.com/sports/mens-soccer"
+    "siteUrl": "https://belmontbruins.com/sports/mens-soccer",
+    "localeCode": 11
   },
   {
     "id": "bradleyuniversity-mens",
@@ -4508,7 +4628,8 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://bradleybraves.com/sports/mens-soccer",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "coachVerified": true
+    "coachVerified": true,
+    "localeCode": 12
   },
   {
     "id": "northernillinoisniu-mens",
@@ -4542,7 +4663,8 @@ const INITIAL_COLLEGES = [
     "campUrl": "https://www.google.com/search?q=Northern+Illinois+(NIU)+Soccer+ID+Camp",
     "strengthLevel": 2,
     "strengthNote": "平均130位 (2026年 126位 / 2025年 85位 / 2024年 179位)",
-    "siteUrl": "https://niuhuskies.com/sports/mens-soccer"
+    "siteUrl": "https://niuhuskies.com/sports/mens-soccer",
+    "localeCode": 23
   },
   {
     "id": "seattleuniversity-mens",
@@ -4580,7 +4702,8 @@ const INITIAL_COLLEGES = [
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "assistantCoach": "Jason Farrell (Assistant Coach); Brooks Hopp (Assistant Coach); Jason McGlothern (Assistant Coach)",
-    "assistantCoachEmail": "jfarrell2@seattleu.edu,bhopp@seattleu.edu"
+    "assistantCoachEmail": "jfarrell2@seattleu.edu,bhopp@seattleu.edu",
+    "localeCode": 11
   },
   {
     "id": "grandcanyongcu-mens",
@@ -4615,7 +4738,8 @@ const INITIAL_COLLEGES = [
     "campUrl": "https://www.google.com/search?q=Grand+Canyon+(GCU)+Soccer+ID+Camp",
     "strengthLevel": 3,
     "strengthNote": "平均89位 (2026年 82位 / 2025年 33位 / 2024年 151位)",
-    "siteUrl": "https://gculopes.com/sports/mens-soccer"
+    "siteUrl": "https://gculopes.com/sports/mens-soccer",
+    "localeCode": 11
   },
   {
     "id": "californiabaptistcbu-mens",
@@ -4654,7 +4778,8 @@ const INITIAL_COLLEGES = [
     "strengthNote": "平均76位 (2026年 46位 / 2025年 54位 / 2024年 129位)",
     "siteUrl": "https://cbulancers.com/sports/mens-soccer",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "localeCode": 11
   },
   {
     "id": "sanjosestatesjsu-mens",
@@ -4691,7 +4816,8 @@ const INITIAL_COLLEGES = [
     "strengthLevel": 2,
     "strengthNote": "平均123位 (2026年 170位 / 2025年 51位 / 2024年 149位)",
     "siteUrl": "https://sjsuspartans.com/sports/mens-soccer",
-    "coachVerified": true
+    "coachVerified": true,
+    "localeCode": 11
   },
   {
     "id": "unlv-mens",
@@ -4727,7 +4853,8 @@ const INITIAL_COLLEGES = [
     "strengthNote": "平均116位 (2026年 97位 / 2025年 132位 / 2024年 120位)",
     "siteUrl": "https://unlvrebels.com/sports/mens-soccer",
     "assistantCoach": "David Casper (Associate Head Coach); Jesse Ortiz (Assistant Coach); Marc Ybarra (Assistant Coach)",
-    "assistantCoachEmail": "david.casper@unlv.edu,jesus.ortiz@unlv.edu,marc.ybarra@unlv.edu"
+    "assistantCoachEmail": "david.casper@unlv.edu,jesus.ortiz@unlv.edu,marc.ybarra@unlv.edu",
+    "localeCode": 12
   },
   {
     "id": "airforceacademy-mens",
@@ -4761,7 +4888,8 @@ const INITIAL_COLLEGES = [
     "campUrl": "https://www.google.com/search?q=Air+Force+Academy+Soccer+ID+Camp",
     "strengthLevel": 1,
     "strengthNote": "平均202位 (2026年 195位 / 2025年 206位 / 2024年 205位)",
-    "siteUrl": "https://goairforcefalcons.com/sports/mens-soccer"
+    "siteUrl": "https://goairforcefalcons.com/sports/mens-soccer",
+    "localeCode": 41
   },
   {
     "id": "utahvalleyuvu-mens",
@@ -4798,7 +4926,8 @@ const INITIAL_COLLEGES = [
     "assistantCoachEmail": "brett.jacobs@uvu.edu",
     "strengthLevel": 3,
     "strengthNote": "平均78位 (2026年 38位 / 2025年 84位 / 2024年 113位)",
-    "siteUrl": "https://gouvu.com/sports/mens-soccer"
+    "siteUrl": "https://gouvu.com/sports/mens-soccer",
+    "localeCode": 13
   },
   {
     "id": "utrgv-mens",
@@ -4832,7 +4961,8 @@ const INITIAL_COLLEGES = [
     "campUrl": "https://www.google.com/search?q=UTRGV+Soccer+ID+Camp",
     "strengthLevel": 1,
     "strengthNote": "平均192位 (2026年 202位 / 2025年 199位 / 2024年 175位)",
-    "siteUrl": "https://goutrgv.com/sports/mens-soccer"
+    "siteUrl": "https://goutrgv.com/sports/mens-soccer",
+    "localeCode": 12
   },
   {
     "id": "incarnateworduiw-mens",
@@ -4871,7 +5001,8 @@ const INITIAL_COLLEGES = [
     "strengthNote": "平均172位 (2026年 174位 / 2025年 173位 / 2024年 168位)",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "siteUrl": "https://uiwcardinals.com/sports/mens-soccer"
+    "siteUrl": "https://uiwcardinals.com/sports/mens-soccer",
+    "localeCode": 11
   },
   {
     "id": "houstonchristian-mens",
@@ -4907,7 +5038,8 @@ const INITIAL_COLLEGES = [
     "strengthNote": "平均143位 (2026年 169位 / 2025年 109位 / 2024年 150位)",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "siteUrl": "https://hcuhuskies.com/sports/mens-soccer"
+    "siteUrl": "https://hcuhuskies.com/sports/mens-soccer",
+    "localeCode": 11
   },
   {
     "id": "universityofdenver-mens",
@@ -4946,7 +5078,8 @@ const INITIAL_COLLEGES = [
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "siteUrl": "https://denverpioneers.com/sports/mens-soccer",
     "assistantCoach": "Brad Franks (Associate Head Coach); Jose Arenas (Assistant Coach); Jacob Lissek (Goalkeeper Coach)",
-    "assistantCoachEmail": "brad.franks@du.edu,jose.arenas@du.edu,Jacob.Lissek@du.edu"
+    "assistantCoachEmail": "brad.franks@du.edu,jose.arenas@du.edu,Jacob.Lissek@du.edu",
+    "localeCode": 11
   },
   {
     "id": "oralrobertsoru-mens",
@@ -4982,7 +5115,8 @@ const INITIAL_COLLEGES = [
     "strengthNote": "平均117位 (2026年 158位 / 2025年 133位 / 2024年 59位)",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "siteUrl": "https://oruathletics.com/sports/mens-soccer"
+    "siteUrl": "https://oruathletics.com/sports/mens-soccer",
+    "localeCode": 11
   },
   {
     "id": "omahanebraskaomaha-mens",
@@ -5016,7 +5150,8 @@ const INITIAL_COLLEGES = [
     "campUrl": "https://www.google.com/search?q=Omaha+(Nebraska+Omaha)+Soccer+ID+Camp",
     "strengthLevel": 3,
     "strengthNote": "平均94位 (2026年 63位 / 2025年 140位 / 2024年 79位)",
-    "siteUrl": "https://omahamavs.com/sports/mens-soccer"
+    "siteUrl": "https://omahamavs.com/sports/mens-soccer",
+    "localeCode": 11
   },
   {
     "id": "kansascityumkc-mens",
@@ -5050,7 +5185,8 @@ const INITIAL_COLLEGES = [
     "campUrl": "https://www.google.com/search?q=Kansas+City+(UMKC)+Soccer+ID+Camp",
     "strengthLevel": 5,
     "strengthNote": "平均20位 (2026年 13位 / 2025年 23位 / 2024年 24位)",
-    "siteUrl": "https://kcroos.com/sports/mens-soccer"
+    "siteUrl": "https://kcroos.com/sports/mens-soccer",
+    "localeCode": 11
   },
   {
     "id": "stthomasminnesota-mens",
@@ -5086,7 +5222,8 @@ const INITIAL_COLLEGES = [
     "strengthNote": "平均144位 (2026年 167位 / 2025年 121位 / 2024年 144位)",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "siteUrl": "https://tommiesports.com/sports/msoc"
+    "siteUrl": "https://tommiesports.com/sports/msoc",
+    "localeCode": 11
   },
   {
     "id": "westernillinoiswiu-mens",
@@ -5122,7 +5259,8 @@ const INITIAL_COLLEGES = [
     "strengthNote": "平均199位 (2026年 207位 / 2025年 189位 / 2024年 200位)",
     "coachVerified": true,
     "assistantCoach": "Josh Reddy (Graduate Assistant)",
-    "siteUrl": "https://goleathernecks.com/sports/mens-soccer"
+    "siteUrl": "https://goleathernecks.com/sports/mens-soccer",
+    "localeCode": 33
   },
   {
     "id": "bostonuniversitybu-mens",
@@ -5158,7 +5296,8 @@ const INITIAL_COLLEGES = [
     "strengthNote": "平均114位 (2026年 102位 / 2025年 67位 / 2024年 172位)",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "siteUrl": "https://goterriers.com/sports/mens-soccer"
+    "siteUrl": "https://goterriers.com/sports/mens-soccer",
+    "localeCode": 11
   },
   {
     "id": "loyolauniversitymary-mens",
@@ -5196,7 +5335,8 @@ const INITIAL_COLLEGES = [
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "assistantCoach": "Jamie Darvill (Assistant Coach); Jesse Haislip (Assistant Coach)",
-    "assistantCoachEmail": "jndarvill@loyola.edu,jhaislip@loyola.edu"
+    "assistantCoachEmail": "jndarvill@loyola.edu,jhaislip@loyola.edu",
+    "localeCode": 11
   },
   {
     "id": "colgateuniversity-mens",
@@ -5235,7 +5375,8 @@ const INITIAL_COLLEGES = [
     "strengthNote": "平均138位 (2026年 161位 / 2025年 134位 / 2024年 119位)",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "siteUrl": "https://colgateathletics.com/sports/mens-soccer"
+    "siteUrl": "https://colgateathletics.com/sports/mens-soccer",
+    "localeCode": 42
   },
   {
     "id": "americanuniversity-mens",
@@ -5274,7 +5415,8 @@ const INITIAL_COLLEGES = [
     "strengthNote": "平均103位 (2026年 120位 / 2025年 69位 / 2024年 121位)",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "siteUrl": "https://aueagles.com/sports/mens-soccer"
+    "siteUrl": "https://aueagles.com/sports/mens-soccer",
+    "localeCode": 11
   },
   {
     "id": "lafayettecollege-mens",
@@ -5312,7 +5454,8 @@ const INITIAL_COLLEGES = [
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "assistantCoach": "Gabriel Robinson (Associate Head Coach); Josh Bordwick (Assistant Coach); Ismar Tandir (Assistant Coach)",
-    "assistantCoachEmail": "robingab@lafayette.edu,bordwicj@lafayette.edu,tandiri@lafayette.edu"
+    "assistantCoachEmail": "robingab@lafayette.edu,bordwicj@lafayette.edu,tandiri@lafayette.edu",
+    "localeCode": 21
   },
   {
     "id": "lehighuniversity-mens",
@@ -5351,7 +5494,8 @@ const INITIAL_COLLEGES = [
     "strengthNote": "平均125位 (2026年 136位 / 2025年 62位 / 2024年 176位)",
     "siteUrl": "https://lehighsports.com/sports/mens-soccer",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "localeCode": 13
   },
   {
     "id": "collegeoftheholycros-mens",
@@ -5387,7 +5531,8 @@ const INITIAL_COLLEGES = [
     "strengthNote": "平均182位 (2026年 191位 / 2025年 175位 / 2024年 181位)",
     "siteUrl": "https://goholycross.com/sports/mens-soccer",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "localeCode": 12
   },
   {
     "id": "bucknelluniversity-mens",
@@ -5425,7 +5570,8 @@ const INITIAL_COLLEGES = [
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "assistantCoach": "Mark Tun (Assistant Coach); Justin Carey (Assistant Coach)",
-    "assistantCoachEmail": "mt041@bucknell.edu,jc112@bucknell.edu"
+    "assistantCoachEmail": "mt041@bucknell.edu,jc112@bucknell.edu",
+    "localeCode": 32
   },
   {
     "id": "armywestpoint-mens",
@@ -5459,7 +5605,8 @@ const INITIAL_COLLEGES = [
     "campUrl": "https://www.google.com/search?q=Army+West+Point+Soccer+ID+Camp",
     "strengthLevel": 1,
     "strengthNote": "平均168位 (2026年 197位 / 2025年 110位 / 2024年 196位)",
-    "siteUrl": "https://goarmywestpoint.com/sports/mens-soccer"
+    "siteUrl": "https://goarmywestpoint.com/sports/mens-soccer",
+    "localeCode": 31
   },
   {
     "id": "navyusnavalacademy-mens",
@@ -5495,7 +5642,8 @@ const INITIAL_COLLEGES = [
     "strengthNote": "平均203位 (2026年 204位 / 2025年 207位 / 2024年 197位)",
     "siteUrl": "https://navysports.com/sports/mens-soccer",
     "assistantCoach": "William Chiles (Assistant Coach); Brooks Wilson (Assistant Coach)",
-    "assistantCoachEmail": "chiles@usna.edu,bcwilson@usna.edu"
+    "assistantCoachEmail": "chiles@usna.edu,bcwilson@usna.edu",
+    "localeCode": 21
   },
   {
     "id": "oaklanduniversity-mens",
@@ -5532,7 +5680,8 @@ const INITIAL_COLLEGES = [
     "assistantCoachEmail": "jtinnion@oakland.edu",
     "strengthLevel": 1,
     "strengthNote": "平均150位 (2026年 162位 / 2025年 194位 / 2024年 95位)",
-    "siteUrl": "https://goldengrizzlies.com/sports/mens-soccer"
+    "siteUrl": "https://goldengrizzlies.com/sports/mens-soccer",
+    "localeCode": 21
   },
   {
     "id": "clevelandstate-mens",
@@ -5569,7 +5718,8 @@ const INITIAL_COLLEGES = [
     "assistantCoachEmail": "c.krus@csuohio.edu",
     "strengthLevel": 3,
     "strengthNote": "平均100位 (2026年 114位 / 2025年 96位 / 2024年 91位)",
-    "siteUrl": "https://csuvikings.com/sports/mens-soccer"
+    "siteUrl": "https://csuvikings.com/sports/mens-soccer",
+    "localeCode": 11
   },
   {
     "id": "wrightstateuniversit-mens",
@@ -5603,7 +5753,8 @@ const INITIAL_COLLEGES = [
     "campUrl": "https://www.google.com/search?q=Wright+State+University+Soccer+ID+Camp",
     "strengthLevel": 1,
     "strengthNote": "平均160位 (2026年 138位 / 2025年 202位 / 2024年 141位)",
-    "siteUrl": "https://wsuraiders.com/sports/mens-soccer"
+    "siteUrl": "https://wsuraiders.com/sports/mens-soccer",
+    "localeCode": 21
   },
   {
     "id": "detroitmercy-mens",
@@ -5640,7 +5791,8 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://detroittitans.com/sports/mens-soccer",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "coachVerified": true
+    "coachVerified": true,
+    "localeCode": 11
   },
   {
     "id": "uw-greenbay-mens",
@@ -5674,7 +5826,8 @@ const INITIAL_COLLEGES = [
     "campUrl": "https://www.google.com/search?q=UW-Green+Bay+Soccer+ID+Camp",
     "strengthLevel": 2,
     "strengthNote": "平均141位 (2026年 173位 / 2025年 136位 / 2024年 114位)",
-    "siteUrl": "https://greenbayphoenix.com/sports/mens-soccer"
+    "siteUrl": "https://greenbayphoenix.com/sports/mens-soccer",
+    "localeCode": 12
   },
   {
     "id": "uw-milwaukee-mens",
@@ -5708,7 +5861,8 @@ const INITIAL_COLLEGES = [
     "campUrl": "https://www.google.com/search?q=UW-Milwaukee+Soccer+ID+Camp",
     "strengthLevel": 1,
     "strengthNote": "平均152位 (2026年 155位 / 2025年 186位 / 2024年 115位)",
-    "siteUrl": "https://mkepanthers.com/sports/mens-soccer"
+    "siteUrl": "https://mkepanthers.com/sports/mens-soccer",
+    "localeCode": 11
   },
   {
     "id": "northernkentuckynku-mens",
@@ -5742,7 +5896,8 @@ const INITIAL_COLLEGES = [
     "campUrl": "https://www.google.com/search?q=Northern+Kentucky+(NKU)+Soccer+ID+Camp",
     "strengthLevel": 1,
     "strengthNote": "平均188位 (2026年 203位 / 2025年 187位 / 2024年 173位)",
-    "siteUrl": "https://nkunorse.com/sports/mens-soccer"
+    "siteUrl": "https://nkunorse.com/sports/mens-soccer",
+    "localeCode": 21
   },
   {
     "id": "purduefortwaynepfw-mens",
@@ -5776,7 +5931,8 @@ const INITIAL_COLLEGES = [
     "campUrl": "https://www.google.com/search?q=Purdue+Fort+Wayne+(PFW)+Soccer+ID+Camp",
     "strengthLevel": 2,
     "strengthNote": "平均136位 (2026年 121位 / 2025年 143位 / 2024年 145位)",
-    "siteUrl": "https://gomastodons.com/sports/mens-soccer"
+    "siteUrl": "https://gomastodons.com/sports/mens-soccer",
+    "localeCode": 11
   },
   {
     "id": "robertmorrisuniversi-mens",
@@ -5814,7 +5970,8 @@ const INITIAL_COLLEGES = [
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "assistantCoach": "Abraham Lopez-Mendoza (Associate Head Coach); Michael Francus (Goalkeeper Coach)",
-    "assistantCoachEmail": "lopezmendoza@rmu.edu,francus@rmu.edu"
+    "assistantCoachEmail": "lopezmendoza@rmu.edu,francus@rmu.edu",
+    "localeCode": 21
   },
   {
     "id": "uncgreensborouncg-mens",
@@ -5850,7 +6007,8 @@ const INITIAL_COLLEGES = [
     "strengthNote": "平均50位 (2026年 87位 / 2025年 27位 / 2024年 35位)",
     "siteUrl": "https://uncgspartans.com/sports/mens-soccer",
     "assistantCoach": "Jason O'Keefe (Associate Head Coach); Peter Merritt (Assistant Coach); Manbi Nyepon (Assistant Coach/Goalkeeper Coach)",
-    "assistantCoachEmail": "msoccer@uncg.edu"
+    "assistantCoachEmail": "msoccer@uncg.edu",
+    "localeCode": 11
   },
   {
     "id": "furmanuniversity-mens",
@@ -5888,7 +6046,8 @@ const INITIAL_COLLEGES = [
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "coachVerified": true,
-    "assistantCoach": "Bret Boulware (Associate Head Coach/Goalkeepers); Camilo Rodriguez (Associate Head Coach); Charlie Arndt (Volunteer Assistant Coach); Dawson Martin (Volunteer Assistant Coach/Director of Operations)"
+    "assistantCoach": "Bret Boulware (Associate Head Coach/Goalkeepers); Camilo Rodriguez (Associate Head Coach); Charlie Arndt (Volunteer Assistant Coach); Dawson Martin (Volunteer Assistant Coach/Director of Operations)",
+    "localeCode": 21
   },
   {
     "id": "merceruniversity-mens",
@@ -5924,7 +6083,8 @@ const INITIAL_COLLEGES = [
     "strengthNote": "平均159位 (2026年 200位 / 2025年 169位 / 2024年 109位)",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "siteUrl": "https://mercerbears.com/sports/mens-soccer"
+    "siteUrl": "https://mercerbears.com/sports/mens-soccer",
+    "localeCode": 12
   },
   {
     "id": "easttennesseestateet-mens",
@@ -5959,7 +6119,8 @@ const INITIAL_COLLEGES = [
     "strengthLevel": 2,
     "strengthNote": "平均144位 (2026年 123位 / 2025年 203位 / 2024年 106位)",
     "siteUrl": "https://etsubucs.com/sports/mens-soccer",
-    "coachVerified": true
+    "coachVerified": true,
+    "localeCode": 13
   },
   {
     "id": "woffordcollege-mens",
@@ -5998,7 +6159,8 @@ const INITIAL_COLLEGES = [
     "strengthNote": "平均120位 (2026年 92位 / 2025年 161位 / 2024年 107位)",
     "siteUrl": "https://woffordterriers.com/sports/mens-soccer",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "localeCode": 13
   },
   {
     "id": "vmi-mens",
@@ -6035,7 +6197,8 @@ const INITIAL_COLLEGES = [
     "assistantCoachEmail": "wyrickjd@vmi.edu",
     "strengthLevel": 1,
     "strengthNote": "平均211位 (2026年 211位 / 2025年 211位 / 2024年 212位)",
-    "siteUrl": "https://vmikeydets.com/sports/mens-soccer"
+    "siteUrl": "https://vmikeydets.com/sports/mens-soccer",
+    "localeCode": 32
   },
   {
     "id": "lipscombuniversity-mens",
@@ -6074,7 +6237,8 @@ const INITIAL_COLLEGES = [
     "strengthNote": "平均183位 (2026年 189位 / 2025年 174位 / 2024年 186位)",
     "siteUrl": "https://lipscombsports.com/sports/mens-soccer",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "localeCode": 11
   },
   {
     "id": "stetsonuniversity-mens",
@@ -6113,7 +6277,8 @@ const INITIAL_COLLEGES = [
     "strengthNote": "平均145位 (2026年 148位 / 2025年 123位 / 2024年 164位)",
     "siteUrl": "https://gohatters.com/sports/mens-soccer",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "localeCode": 13
   },
   {
     "id": "fgcufloridagulfcoast-mens",
@@ -6147,7 +6312,8 @@ const INITIAL_COLLEGES = [
     "campUrl": "https://www.google.com/search?q=FGCU+(Florida+Gulf+Coast)+Soccer+ID+Camp",
     "strengthLevel": 2,
     "strengthNote": "平均142位 (2026年 140位 / 2025年 95位 / 2024年 192位)",
-    "siteUrl": "https://fgcuathletics.com/sports/mens-soccer"
+    "siteUrl": "https://fgcuathletics.com/sports/mens-soccer",
+    "localeCode": 21
   },
   {
     "id": "bellarmineuniversity-mens",
@@ -6184,7 +6350,8 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://athletics.bellarmine.edu/sports/mens-soccer",
     "financialRisk": 2,
     "financialNote": "運営収支がやや赤字(収入が支出の90%)、純資産が3年で16%減、授業料収入への依存73% / IPEDS 2020-21～2022-23",
-    "coachVerified": true
+    "coachVerified": true,
+    "localeCode": 11
   },
   {
     "id": "centralarkansasuca-mens",
@@ -6218,7 +6385,8 @@ const INITIAL_COLLEGES = [
     "campUrl": "https://www.google.com/search?q=Central+Arkansas+(UCA)+Soccer+ID+Camp",
     "strengthLevel": 2,
     "strengthNote": "平均131位 (2026年 113位 / 2025年 147位 / 2024年 132位)",
-    "siteUrl": "https://ucasports.com/sports/mens-soccer"
+    "siteUrl": "https://ucasports.com/sports/mens-soccer",
+    "localeCode": 13
   },
   {
     "id": "jacksonvilleuniversi-mens",
@@ -6255,7 +6423,8 @@ const INITIAL_COLLEGES = [
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "siteUrl": "https://judolphins.com/sports/mens-soccer",
-    "assistantCoach": "Josh Moreira (Assistant Coach); Ivan Barriga (Assistant Coach); Natxo Faus (Graduate Assistant)"
+    "assistantCoach": "Josh Moreira (Assistant Coach); Ivan Barriga (Assistant Coach); Natxo Faus (Graduate Assistant)",
+    "localeCode": 11
   },
   {
     "id": "northfloridaunf-mens",
@@ -6289,7 +6458,8 @@ const INITIAL_COLLEGES = [
     "campUrl": "https://www.google.com/search?q=North+Florida+(UNF)+Soccer+ID+Camp",
     "strengthLevel": 3,
     "strengthNote": "平均84位 (2026年 54位 / 2025年 46位 / 2024年 152位)",
-    "siteUrl": "https://unfospreys.com/sports/mens-soccer"
+    "siteUrl": "https://unfospreys.com/sports/mens-soccer",
+    "localeCode": 11
   },
   {
     "id": "queensuniversityofch-mens",
@@ -6325,7 +6495,8 @@ const INITIAL_COLLEGES = [
     "strengthNote": "平均171位 (2026年 160位 / 2025年 163位 / 2024年 189位)",
     "siteUrl": "https://queensathletics.com/sports/mens-soccer",
     "financialRisk": 2,
-    "financialNote": "運営収支が赤字(収入が支出の85%)、純資産が3年で12%減 / IPEDS 2020-21～2022-23"
+    "financialNote": "運営収支が赤字(収入が支出の85%)、純資産が3年で12%減 / IPEDS 2020-21～2022-23",
+    "localeCode": 11
   },
   {
     "id": "ionauniversity-mens",
@@ -6363,7 +6534,8 @@ const INITIAL_COLLEGES = [
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "siteUrl": "https://ionagaels.com/sports/mens-soccer",
     "assistantCoach": "Adam Whitehead (Associate Head Coach); Zade Haobsh (Assistant Coach)",
-    "assistantCoachEmail": "awhitehead@iona.edu,zhaobsh@iona.edu"
+    "assistantCoachEmail": "awhitehead@iona.edu,zhaobsh@iona.edu",
+    "localeCode": 21
   },
   {
     "id": "quinnipiacuniversity-mens",
@@ -6401,7 +6573,8 @@ const INITIAL_COLLEGES = [
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "siteUrl": "https://gobobcats.com/sports/mens-soccer",
     "assistantCoach": "Matt Jones (Lead Assistant Coach); Sean O'Brien (Assistant Coach); George Kostelis (Assistant Coach)",
-    "assistantCoachEmail": "matthew.jones@qu.edu,Sean.O'Brien2@quinnipiac.edu,george.kostelis@quinnipiac.edu"
+    "assistantCoachEmail": "matthew.jones@qu.edu,Sean.O'Brien2@quinnipiac.edu,george.kostelis@quinnipiac.edu",
+    "localeCode": 21
   },
   {
     "id": "rideruniversity-mens",
@@ -6440,7 +6613,8 @@ const INITIAL_COLLEGES = [
     "strengthNote": "平均129位 (2026年 103位 / 2025年 197位 / 2024年 87位)",
     "siteUrl": "https://gobroncs.com/sports/mens-soccer",
     "financialRisk": 3,
-    "financialNote": "運営収支が赤字(収入が支出の82%)、純資産が支出の0.6年分しかない、純資産が3年で40%減、負債が総資産の65% / IPEDS 2020-21～2022-23"
+    "financialNote": "運営収支が赤字(収入が支出の82%)、純資産が支出の0.6年分しかない、純資産が3年で40%減、負債が総資産の65% / IPEDS 2020-21～2022-23",
+    "localeCode": 21
   },
   {
     "id": "maristcollege-mens",
@@ -6478,7 +6652,8 @@ const INITIAL_COLLEGES = [
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "siteUrl": "https://goredfoxes.com/sports/mens-soccer",
     "assistantCoach": "Ricky Cusano (Assistant Coach); Rob Esposito (Assistant Coach); Zack Decker (Assistant Coach)",
-    "assistantCoachEmail": "richard.cusano@marist.edu,Robert.Esposito@marist.edu"
+    "assistantCoachEmail": "richard.cusano@marist.edu,Robert.Esposito@marist.edu",
+    "localeCode": 21
   },
   {
     "id": "sienacollege-mens",
@@ -6515,7 +6690,8 @@ const INITIAL_COLLEGES = [
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "siteUrl": "https://sienasaints.com/sports/mens-soccer",
-    "assistantCoach": "Jim Clementi (Assistant Coach); Matt Cunningham (Assistant Coach); Ryan Brooks-Newton (Goalkeeper Coach)"
+    "assistantCoach": "Jim Clementi (Assistant Coach); Matt Cunningham (Assistant Coach); Ryan Brooks-Newton (Goalkeeper Coach)",
+    "localeCode": 21
   },
   {
     "id": "fairfielduniversity-mens",
@@ -6553,7 +6729,8 @@ const INITIAL_COLLEGES = [
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "siteUrl": "https://fairfieldstags.com/sports/mens-soccer",
     "assistantCoach": "Johnny Raj (Associate Head Soccer Coach/Recruiting Coordinator); Malcolm Johnston (Assistant Men's Soccer Coach); Jamie Cleland (Assistant Men's Soccer Coach)",
-    "assistantCoachEmail": "jonathan.raj@fairfield.edu,malcolm.johnston@student.fairfield.edu,jcleland@fairfield.edu"
+    "assistantCoachEmail": "jonathan.raj@fairfield.edu,malcolm.johnston@student.fairfield.edu,jcleland@fairfield.edu",
+    "localeCode": 21
   },
   {
     "id": "manhattanuniversity-mens",
@@ -6592,7 +6769,8 @@ const INITIAL_COLLEGES = [
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "coachVerified": true,
     "assistantCoach": "Jason Orban (Assistant Coach); Fabio Reato (Assistant Coach); Gary Philpott (Assistant Coach)",
-    "assistantCoachEmail": "jorban02@manhattan.edu,fr8834@manhattan.edu,gary.philpott@manhattan.edu"
+    "assistantCoachEmail": "jorban02@manhattan.edu,fr8834@manhattan.edu,gary.philpott@manhattan.edu",
+    "localeCode": 11
   },
   {
     "id": "mountstmarys-mens",
@@ -6630,7 +6808,8 @@ const INITIAL_COLLEGES = [
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "siteUrl": "https://mountathletics.com/sports/mens-soccer",
     "assistantCoach": "Daniel O'Rourke (Associate Head Coach); Marcos Garcia (Assistant Coach); Jereme Raley (Assistant Coach)",
-    "assistantCoachEmail": "d.j.orourke@msmary.edu,m.a.garcia@msmary.edu"
+    "assistantCoachEmail": "d.j.orourke@msmary.edu,m.a.garcia@msmary.edu",
+    "localeCode": 42
   },
   {
     "id": "niagarauniversity-mens",
@@ -6669,7 +6848,8 @@ const INITIAL_COLLEGES = [
     "strengthNote": "平均171位 (2026年 156位 / 2025年 150位 / 2024年 208位)",
     "siteUrl": "https://purpleeagles.com/sports/mens-soccer",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "localeCode": 21
   },
   {
     "id": "canisiusuniversity-mens",
@@ -6705,7 +6885,8 @@ const INITIAL_COLLEGES = [
     "strengthNote": "平均201位 (2026年 208位 / 2025年 196位 / 2024年 199位)",
     "siteUrl": "https://gogriffs.com/sports/mens-soccer",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "localeCode": 11
   },
   {
     "id": "saintpetersuniversit-mens",
@@ -6744,7 +6925,8 @@ const INITIAL_COLLEGES = [
     "strengthNote": "平均185位 (2026年 154位 / 2025年 193位 / 2024年 209位)",
     "siteUrl": "https://saintpeterspeacocks.com/sports/mens-soccer",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "localeCode": 11
   },
   {
     "id": "saintfrancisuniversi-mens",
@@ -6781,7 +6963,8 @@ const INITIAL_COLLEGES = [
     "assistantCoachEmail": "coechslin@francis.edu",
     "siteUrl": "https://sfuathletics.com/sports/mens-soccer",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "localeCode": 42
   },
   {
     "id": "liulongislandunivers-mens",
@@ -6819,7 +7002,8 @@ const INITIAL_COLLEGES = [
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "siteUrl": "https://liuathletics.com/sports/mens-soccer",
     "assistantCoach": "Kemar Johnson (Lead Assistant Coach/Recruiting Coordinator); Naeem Charles (Assistant Coach/Player Development); Aidan Abolfazli (Assistant Coach/Goalkeepers)",
-    "assistantCoachEmail": "Kemar.Johnson@liu.edu,Naeem.Charles@liu.edu,Aidan.Abolfazli@liu.edu"
+    "assistantCoachEmail": "Kemar.Johnson@liu.edu,Naeem.Charles@liu.edu,Aidan.Abolfazli@liu.edu",
+    "localeCode": 11
   },
   {
     "id": "fairleighdickinsonfd-mens",
@@ -6856,7 +7040,8 @@ const INITIAL_COLLEGES = [
     "assistantCoachEmail": "m.akentyers@fdu.edu,e.brandsdorfer@fdu.edu,s.tibythomas@student.fdu.edu",
     "strengthLevel": 3,
     "strengthNote": "平均91位 (2026年 71位 / 2025年 71位 / 2024年 131位)",
-    "siteUrl": "https://fduknights.com/sports/mens-soccer"
+    "siteUrl": "https://fduknights.com/sports/mens-soccer",
+    "localeCode": 21
   },
   {
     "id": "sacredheartuniversit-mens",
@@ -6895,7 +7080,8 @@ const INITIAL_COLLEGES = [
     "strengthNote": "平均100位 (2026年 62位 / 2025年 47位 / 2024年 191位)",
     "siteUrl": "https://sacredheartpioneers.com/sports/mens-soccer",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "localeCode": 21
   },
   {
     "id": "centralconnecticutst-mens",
@@ -6930,7 +7116,8 @@ const INITIAL_COLLEGES = [
     "strengthLevel": 1,
     "strengthNote": "平均199位 (2026年 178位 / 2025年 213位 / 2024年 207位)",
     "siteUrl": "https://www.ccsubluedevils.com/sports/msoc/index",
-    "coachVerified": true
+    "coachVerified": true,
+    "localeCode": 21
   },
   {
     "id": "lemoynecollege-mens",
@@ -6969,7 +7156,8 @@ const INITIAL_COLLEGES = [
     "strengthNote": "平均177位 (2026年 185位 / 2025年 184位 / 2024年 161位)",
     "siteUrl": "https://lemoynedolphins.com/sports/mens-soccer",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "localeCode": 21
   },
   {
     "id": "stonehillcollege-mens",
@@ -7005,7 +7193,8 @@ const INITIAL_COLLEGES = [
     "strengthNote": "平均196位 (2026年 199位 / 2025年 200位 / 2024年 190位)",
     "siteUrl": "https://stonehillskyhawks.com/sports/mens-soccer",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "localeCode": 21
   },
   {
     "id": "howarduniversity-mens",
@@ -7044,7 +7233,8 @@ const INITIAL_COLLEGES = [
     "strengthNote": "平均207位 (2026年 210位 / 2025年 208位 / 2024年 202位)",
     "siteUrl": "https://hubison.com/sports/mens-soccer",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "localeCode": 11
   },
   {
     "id": "mercyhurstuniversity-mens",
@@ -7082,7 +7272,8 @@ const INITIAL_COLLEGES = [
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "assistantCoach": "Andrew Bennett (Assistant Coach); Ross Stewart (Assistant Coach and Player Development Coordinator); Ethan Kinyo (Goalkeeper Coach); Ethan Aler (Graduate Assistant)",
-    "assistantCoachEmail": "abennett@mercyhurst.edu,rstewart@mercyhurst.edu"
+    "assistantCoachEmail": "abennett@mercyhurst.edu,rstewart@mercyhurst.edu",
+    "localeCode": 13
   },
   {
     "id": "chicagostateuniversi-mens",
@@ -7116,7 +7307,8 @@ const INITIAL_COLLEGES = [
     "campUrl": "https://www.google.com/search?q=Chicago+State+University+Soccer+ID+Camp",
     "strengthLevel": 1,
     "strengthNote": "平均208位 (2026年 212位 / 2025年 212位 / 2024年 201位)",
-    "siteUrl": "https://www.gocsucougars.com/sports/mens-soccer"
+    "siteUrl": "https://www.gocsucougars.com/sports/mens-soccer",
+    "localeCode": 11
   },
   {
     "id": "siuedwardsvillesiue-mens",
@@ -7150,7 +7342,8 @@ const INITIAL_COLLEGES = [
     "campUrl": "https://www.google.com/search?q=SIU+Edwardsville+(SIUE)+Soccer+ID+Camp",
     "strengthLevel": 2,
     "strengthNote": "平均136位 (2026年 181位 / 2025年 166位 / 2024年 62位)",
-    "siteUrl": "https://siuecougars.com/sports/mens-soccer"
+    "siteUrl": "https://siuecougars.com/sports/mens-soccer",
+    "localeCode": 21
   },
   {
     "id": "libertyuniversity-mens",
@@ -7188,7 +7381,8 @@ const INITIAL_COLLEGES = [
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "siteUrl": "https://libertyflames.com/sports/mens-soccer",
     "assistantCoach": "Carl Reynolds (Associate Head Coach); Alex Krakowiak (Assistant Coach); Dylan Lane (Director of Player Development)",
-    "assistantCoachEmail": "lumensoccer@liberty.edu"
+    "assistantCoachEmail": "lumensoccer@liberty.edu",
+    "localeCode": 13
   },
   {
     "id": "lindenwooduniversity-mens",
@@ -7224,7 +7418,8 @@ const INITIAL_COLLEGES = [
     "strengthNote": "平均132位 (2026年 171位 / 2025年 91位 / 2024年 134位)",
     "siteUrl": "https://lindenwoodlions.com/sports/mens-soccer",
     "financialRisk": 2,
-    "financialNote": "運営収支が赤字(収入が支出の79%)、純資産が3年で13%減、授業料収入への依存74% / IPEDS 2020-21～2022-23"
+    "financialNote": "運営収支が赤字(収入が支出の79%)、純資産が3年で13%減、授業料収入への依存74% / IPEDS 2020-21～2022-23",
+    "localeCode": 13
   },
   {
     "id": "easternillinoisunive-mens",
@@ -7261,7 +7456,8 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://eiupanthers.com/sports/mens-soccer",
     "coachVerified": true,
     "assistantCoach": "Andre Cavichione",
-    "assistantCoachEmail": "acavichione@eiu.edu"
+    "assistantCoachEmail": "acavichione@eiu.edu",
+    "localeCode": 33
   },
   {
     "id": "southernindianausi-mens",
@@ -7295,7 +7491,8 @@ const INITIAL_COLLEGES = [
     "campUrl": "https://www.google.com/search?q=Southern+Indiana+(USI)+Soccer+ID+Camp",
     "strengthLevel": 1,
     "strengthNote": "平均203位 (2026年 209位 / 2025年 190位 / 2024年 211位)",
-    "siteUrl": "https://usiscreamingeagles.com/sports/mens-soccer"
+    "siteUrl": "https://usiscreamingeagles.com/sports/mens-soccer",
+    "localeCode": 22
   },
   {
     "id": "highpointuniversity-mens",
@@ -7333,7 +7530,8 @@ const INITIAL_COLLEGES = [
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "assistantCoach": "Josh Gillon (Associate Head Coach); Mason Marcey (Associate Head Coach)",
-    "assistantCoachEmail": "jgillon@highpoint.edu,mmarcey1@highpoint.edu"
+    "assistantCoachEmail": "jgillon@highpoint.edu,mmarcey1@highpoint.edu",
+    "localeCode": 12
   },
   {
     "id": "winthropuniversity-mens",
@@ -7368,7 +7566,8 @@ const INITIAL_COLLEGES = [
     "strengthLevel": 1,
     "strengthNote": "平均181位 (2026年 151位 / 2025年 210位 / 2024年 182位)",
     "siteUrl": "https://winthropeagles.com/sports/mens-soccer",
-    "coachVerified": true
+    "coachVerified": true,
+    "localeCode": 13
   },
   {
     "id": "gardner-webbuniversi-mens",
@@ -7407,7 +7606,8 @@ const INITIAL_COLLEGES = [
     "strengthNote": "平均55位 (2026年 78位 / 2025年 37位 / 2024年 51位)",
     "siteUrl": "https://gwusports.com/sports/mens-soccer",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "localeCode": 42
   },
   {
     "id": "longwooduniversity-mens",
@@ -7444,7 +7644,8 @@ const INITIAL_COLLEGES = [
     "assistantCoachEmail": "sadulay@longwood.edu,david.martinez@live.longwood.edu",
     "strengthLevel": 1,
     "strengthNote": "平均155位 (2026年 96位 / 2025年 188位 / 2024年 180位)",
-    "siteUrl": "https://longwoodlancers.com/sports/mens-soccer"
+    "siteUrl": "https://longwoodlancers.com/sports/mens-soccer",
+    "localeCode": 32
   },
   {
     "id": "presbyteriancollege-mens",
@@ -7483,7 +7684,8 @@ const INITIAL_COLLEGES = [
     "strengthNote": "平均181位 (2026年 213位 / 2025年 145位 / 2024年 185位)",
     "siteUrl": "https://gobluehose.com/sports/mens-soccer",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "localeCode": 32
   },
   {
     "id": "uncasheville-mens",
@@ -7520,7 +7722,8 @@ const INITIAL_COLLEGES = [
     "assistantCoachEmail": "dneidlin@unca.edu",
     "strengthLevel": 2,
     "strengthNote": "平均141位 (2026年 130位 / 2025年 148位 / 2024年 146位)",
-    "siteUrl": "https://uncabulldogs.com/sports/mens-soccer"
+    "siteUrl": "https://uncabulldogs.com/sports/mens-soccer",
+    "localeCode": 13
   },
   {
     "id": "radforduniversity-mens",
@@ -7557,7 +7760,8 @@ const INITIAL_COLLEGES = [
     "assistantCoachEmail": "rpalmbaum@radford.edu",
     "strengthLevel": 1,
     "strengthNote": "平均199位 (2026年 188位 / 2025年 204位 / 2024年 206位)",
-    "siteUrl": "https://radfordathletics.com/sports/mens-soccer"
+    "siteUrl": "https://radfordathletics.com/sports/mens-soccer",
+    "localeCode": 31
   },
   {
     "id": "uscupstate-mens",
@@ -7591,7 +7795,8 @@ const INITIAL_COLLEGES = [
     "campUrl": "https://www.google.com/search?q=USC+Upstate+Soccer+ID+Camp",
     "strengthLevel": 1,
     "strengthNote": "平均162位 (2026年 134位 / 2025年 158位 / 2024年 195位)",
-    "siteUrl": "https://upstatespartans.com/sports/mens-soccer"
+    "siteUrl": "https://upstatespartans.com/sports/mens-soccer",
+    "localeCode": 22
   },
   {
     "id": "sdsu-mens",
@@ -7624,7 +7829,8 @@ const INITIAL_COLLEGES = [
     "assistantCoachEmail": "agomez@sdsu.edu",
     "strengthLevel": 3,
     "strengthNote": "平均95位 (2026年 129位 / 2025年 99位 / 2024年 57位)",
-    "siteUrl": "https://goaztecs.com/sports/mens-soccer"
+    "siteUrl": "https://goaztecs.com/sports/mens-soccer",
+    "localeCode": 11
   },
   {
     "id": "franklinpierce-mens",
@@ -7659,7 +7865,8 @@ const INITIAL_COLLEGES = [
     "coachVerified": true,
     "siteUrl": "https://fpuravens.com/sports/mens-soccer",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "localeCode": 42
   },
   {
     "id": "charleston-mens",
@@ -7696,7 +7903,8 @@ const INITIAL_COLLEGES = [
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "strengthLevel": 5,
-    "strengthNote": "United Soccer Coaches D2ポール 3位 (2026-12-08)"
+    "strengthNote": "United Soccer Coaches D2ポール 3位 (2026-12-08)",
+    "localeCode": 13
   },
   {
     "id": "calpolypomona-mens",
@@ -7729,7 +7937,8 @@ const INITIAL_COLLEGES = [
     "assistantCoach": "Eddie Hurtado",
     "assistantCoachEmail": "ehurtado@cpp.edu",
     "coachVerified": true,
-    "siteUrl": "https://broncoathletics.com/sports/mens-soccer"
+    "siteUrl": "https://broncoathletics.com/sports/mens-soccer",
+    "localeCode": 21
   },
   {
     "id": "lynn-mens",
@@ -7765,7 +7974,8 @@ const INITIAL_COLLEGES = [
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "strengthLevel": 4,
-    "strengthNote": "United Soccer Coaches D2ポール 22位 (2026-12-08)"
+    "strengthNote": "United Soccer Coaches D2ポール 22位 (2026-12-08)",
+    "localeCode": 13
   },
   {
     "id": "tampa-mens",
@@ -7799,7 +8009,8 @@ const INITIAL_COLLEGES = [
     "assistantCoachEmail": "mstewart@ut.edu",
     "siteUrl": "https://tampaspartans.com/sports/mens-soccer",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "localeCode": 11
   },
   {
     "id": "wingate-mens",
@@ -7834,7 +8045,8 @@ const INITIAL_COLLEGES = [
     "coachVerified": true,
     "siteUrl": "https://wingatebulldogs.com/sports/mens-soccer",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "localeCode": 21
   },
   {
     "id": "tufts-mens",
@@ -7865,7 +8077,8 @@ const INITIAL_COLLEGES = [
     "questionnaireUrl": "https://www.google.com/search?q=Tufts+University+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=Tufts+University+Soccer+ID+Camp",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "localeCode": 21
   },
   {
     "id": "chicago-mens",
@@ -7897,7 +8110,8 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://athletics.uchicago.edu/sports/mens-soccer",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "coachVerified": true
+    "coachVerified": true,
+    "localeCode": 11
   },
   {
     "id": "messiah-mens",
@@ -7928,7 +8142,8 @@ const INITIAL_COLLEGES = [
     "campUrl": "https://www.google.com/search?q=Messiah+University+Soccer+ID+Camp",
     "siteUrl": "https://gomessiah.com/sports/mens-soccer",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "localeCode": 21
   },
   {
     "id": "williams-mens",
@@ -7958,7 +8173,8 @@ const INITIAL_COLLEGES = [
     "questionnaireUrl": "https://www.google.com/search?q=Williams+College+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=Williams+College+Soccer+ID+Camp",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "localeCode": 31
   },
   {
     "id": "grandview-mens",
@@ -7997,7 +8213,8 @@ const INITIAL_COLLEGES = [
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "strengthLevel": 5,
-    "strengthNote": "NAIA全米優勝 (2025)"
+    "strengthNote": "NAIA全米優勝 (2025)",
+    "localeCode": 12
   },
   {
     "id": "keiser-mens",
@@ -8035,7 +8252,8 @@ const INITIAL_COLLEGES = [
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "strengthLevel": 5,
-    "strengthNote": "NAIA全米優勝 (2021)"
+    "strengthNote": "NAIA全米優勝 (2021)",
+    "localeCode": 12
   },
   {
     "id": "lindseywilson-mens",
@@ -8072,7 +8290,8 @@ const INITIAL_COLLEGES = [
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "strengthLevel": 5,
-    "strengthNote": "NAIA全米優勝9回 (最新2011) / 2025全米大会出場"
+    "strengthNote": "NAIA全米優勝9回 (最新2011) / 2025全米大会出場",
+    "localeCode": 33
   },
   {
     "id": "midamerica-mens",
@@ -8109,7 +8328,8 @@ const INITIAL_COLLEGES = [
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "strengthLevel": 5,
-    "strengthNote": "NAIA全米優勝 (2023)"
+    "strengthNote": "NAIA全米優勝 (2023)",
+    "localeCode": 21
   },
   {
     "id": "oklahomawesleyan-mens",
@@ -8143,7 +8363,8 @@ const INITIAL_COLLEGES = [
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "strengthLevel": 4,
-    "strengthNote": "NAIA 2025 全米大会出場校"
+    "strengthNote": "NAIA 2025 全米大会出場校",
+    "localeCode": 32
   },
   {
     "id": "riogrande-mens",
@@ -8178,7 +8399,8 @@ const INITIAL_COLLEGES = [
     "coachVerified": true,
     "siteUrl": "https://rioredstorm.com/sports/msoc/2026-27",
     "strengthLevel": 5,
-    "strengthNote": "NAIA全米優勝2回 (2003, 2015) / 2025全米大会出場"
+    "strengthNote": "NAIA全米優勝2回 (2003, 2015) / 2025全米大会出場",
+    "localeCode": 42
   },
   {
     "id": "iowawestern-mens",
@@ -8213,7 +8435,8 @@ const INITIAL_COLLEGES = [
     "fwStats": "FW 8名 / 全43名 (19%)",
     "siteUrl": "https://goreivers.com/sports/msoc",
     "graduatingStats": "2年生以上 17名 / 全43名 (40%)",
-    "japaneseGraduating": "日本人13名中 2年生以上 6名 (Shin Sasaki, Taiji Ikegame, Yamato Urakami, Shion Inagaki, Koki Ogawa, Taiyo Kushida)"
+    "japaneseGraduating": "日本人13名中 2年生以上 6名 (Shin Sasaki, Taiji Ikegame, Yamato Urakami, Shion Inagaki, Koki Ogawa, Taiyo Kushida)",
+    "localeCode": 21
   },
   {
     "id": "tylerjc-mens",
@@ -8248,7 +8471,8 @@ const INITIAL_COLLEGES = [
     "fwStats": "要確認 (公式ロスター取得不可)",
     "siteUrl": "https://www.apacheathletics.com/sports/mens-soccer",
     "graduatingStats": "要確認 (公式ロスター取得不可)",
-    "japaneseGraduating": "要確認 (公式ロスター取得不可)"
+    "japaneseGraduating": "要確認 (公式ロスター取得不可)",
+    "localeCode": 12
   },
   {
     "id": "monroe-mens",
@@ -8285,7 +8509,8 @@ const INITIAL_COLLEGES = [
     "japanesePct": "5% (3/60名)",
     "fwStats": "FW 15名 / 全60名 (25%) ※位置未掲載4名",
     "graduatingStats": "2年生以上 28名 / 全60名 (47%)",
-    "japaneseGraduating": "日本人3名中 2年生以上 3名 (Takuto Kawase, Jin Yamamoto, Ryoma Ichihara)"
+    "japaneseGraduating": "日本人3名中 2年生以上 3名 (Takuto Kawase, Jin Yamamoto, Ryoma Ichihara)",
+    "localeCode": 21
   },
   {
     "id": "caldwell-mens",
@@ -8323,7 +8548,8 @@ const INITIAL_COLLEGES = [
     "japanesePct": "0% (0/40名)",
     "fwStats": "FW 11名 / 全40名 (28%)",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21〜2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21〜2022-23",
+    "localeCode": 21
   },
   {
     "id": "saltlake-mens",
@@ -8358,7 +8584,8 @@ const INITIAL_COLLEGES = [
     "japanesePct": "0% (0/29名)",
     "fwStats": "FW 9名 / 全29名 (31%)",
     "graduatingStats": "2年生以上 13名 / 全29名 (45%)",
-    "japaneseGraduating": "日本人選手なし (0名)"
+    "japaneseGraduating": "日本人選手なし (0名)",
+    "localeCode": 21
   },
   {
     "id": "barton-mens",
@@ -8393,7 +8620,8 @@ const INITIAL_COLLEGES = [
     "fwStats": "FW 11名 / 全39名 (28%)",
     "siteUrl": "https://www.bartonsports.com/sports/msoc",
     "graduatingStats": "2年生以上 16名 / 全39名 (41%)",
-    "japaneseGraduating": "日本人10名中 2年生以上 3名 (Kotaro Kimura, Masaki Tsuji, Shoma Komata)"
+    "japaneseGraduating": "日本人10名中 2年生以上 3名 (Kotaro Kimura, Masaki Tsuji, Shoma Komata)",
+    "localeCode": 41
   },
   {
     "id": "calstatela-mens",
@@ -8428,7 +8656,8 @@ const INITIAL_COLLEGES = [
     "coachVerified": true,
     "siteUrl": "https://lagoldeneagles.com/sports/mens-soccer",
     "strengthLevel": 5,
-    "strengthNote": "United Soccer Coaches D2ポール 5位 (2026-12-08)"
+    "strengthNote": "United Soccer Coaches D2ポール 5位 (2026-12-08)",
+    "localeCode": 11
   },
   {
     "id": "barry-mens",
@@ -8463,7 +8692,8 @@ const INITIAL_COLLEGES = [
     "coachVerified": true,
     "siteUrl": "https://gobarrybucs.com/sports/mens-soccer",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "localeCode": 21
   },
   {
     "id": "midwesternstate-mens",
@@ -8498,7 +8728,8 @@ const INITIAL_COLLEGES = [
     "coachVerified": true,
     "siteUrl": "https://msumustangs.com/sports/mens-soccer",
     "strengthLevel": 5,
-    "strengthNote": "United Soccer Coaches D2ポール 9位 (2026-12-08)"
+    "strengthNote": "United Soccer Coaches D2ポール 9位 (2026-12-08)",
+    "localeCode": 12
   },
   {
     "id": "csupueblo-mens",
@@ -8533,7 +8764,8 @@ const INITIAL_COLLEGES = [
     "coachVerified": true,
     "siteUrl": "https://gothunderwolves.com/sports/mens-soccer",
     "strengthLevel": 4,
-    "strengthNote": "United Soccer Coaches D2ポール 14位 (2026-12-08)"
+    "strengthNote": "United Soccer Coaches D2ポール 14位 (2026-12-08)",
+    "localeCode": 12
   },
   {
     "id": "gannon-mens",
@@ -8570,7 +8802,8 @@ const INITIAL_COLLEGES = [
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "strengthLevel": 4,
-    "strengthNote": "United Soccer Coaches D2ポール 15位 (2026-12-08)"
+    "strengthNote": "United Soccer Coaches D2ポール 15位 (2026-12-08)",
+    "localeCode": 13
   },
   {
     "id": "simonfraser-mens",
@@ -8603,7 +8836,8 @@ const INITIAL_COLLEGES = [
     "questionnaireUrl": "https://athletics.sfu.ca/sports/mens-soccer/recruits",
     "campUrl": "https://sfusoccercamps.com/",
     "coachVerified": true,
-    "siteUrl": "https://athletics.sfu.ca/sports/mens-soccer"
+    "siteUrl": "https://athletics.sfu.ca/sports/mens-soccer",
+    "localeCode": 21
   },
   {
     "id": "lenoirrhyne-mens",
@@ -8638,7 +8872,8 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://lrbears.com/sports/mens-soccer",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "coachVerified": true
+    "coachVerified": true,
+    "localeCode": 13
   },
   {
     "id": "rollins-mens",
@@ -8673,7 +8908,8 @@ const INITIAL_COLLEGES = [
     "coachVerified": true,
     "siteUrl": "https://rollinssports.com/sports/mens-soccer",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "localeCode": 21
   },
   {
     "id": "fortlewis-mens",
@@ -8706,7 +8942,8 @@ const INITIAL_COLLEGES = [
     "questionnaireUrl": "https://goskyhawks.com/sports/mens-soccer/recruiting",
     "campUrl": "https://fortlewissoccercamps.com/",
     "coachVerified": true,
-    "siteUrl": "https://goskyhawks.com/sports/mens-soccer"
+    "siteUrl": "https://goskyhawks.com/sports/mens-soccer",
+    "localeCode": 32
   },
   {
     "id": "csumontereybay-mens",
@@ -8739,7 +8976,8 @@ const INITIAL_COLLEGES = [
     "questionnaireUrl": "https://otterathletics.com/sports/mens-soccer/recruiting",
     "campUrl": "https://csumbsoccercamps.com/",
     "coachVerified": true,
-    "siteUrl": "https://otterathletics.com/sports/mens-soccer"
+    "siteUrl": "https://otterathletics.com/sports/mens-soccer",
+    "localeCode": 22
   },
   {
     "id": "chicostate-mens",
@@ -8772,7 +9010,8 @@ const INITIAL_COLLEGES = [
     "questionnaireUrl": "https://chicowildcats.com/sports/mens-soccer/recruiting",
     "campUrl": "https://chicostatesoccercamps.com/",
     "coachVerified": true,
-    "siteUrl": "https://chicowildcats.com/sports/mens-soccer"
+    "siteUrl": "https://chicowildcats.com/sports/mens-soccer",
+    "localeCode": 12
   },
   {
     "id": "csusb-mens",
@@ -8807,7 +9046,8 @@ const INITIAL_COLLEGES = [
     "coachVerified": true,
     "siteUrl": "https://csusbathletics.com/sports/mens-soccer",
     "strengthLevel": 5,
-    "strengthNote": "United Soccer Coaches D2ポール 1位 (2026-12-08)"
+    "strengthNote": "United Soccer Coaches D2ポール 1位 (2026-12-08)",
+    "localeCode": 12
   },
   {
     "id": "pba-mens",
@@ -8842,7 +9082,8 @@ const INITIAL_COLLEGES = [
     "coachVerified": true,
     "siteUrl": "https://pbasailfish.com/sports/mens-soccer",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "localeCode": 12
   },
   {
     "id": "floridatech-mens",
@@ -8877,7 +9118,8 @@ const INITIAL_COLLEGES = [
     "coachVerified": true,
     "siteUrl": "https://floridatechsports.com/sports/mens-soccer",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "localeCode": 13
   },
   {
     "id": "pointloma-mens",
@@ -8912,7 +9154,8 @@ const INITIAL_COLLEGES = [
     "coachVerified": true,
     "siteUrl": "https://plnusealions.com/sports/mens-soccer",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "localeCode": 11
   },
   {
     "id": "saginawvalley-mens",
@@ -8947,7 +9190,8 @@ const INITIAL_COLLEGES = [
     "coachVerified": true,
     "siteUrl": "https://svsucardinals.com/sports/mens-soccer",
     "strengthLevel": 4,
-    "strengthNote": "United Soccer Coaches D2ポール 18位 (2026-12-08)"
+    "strengthNote": "United Soccer Coaches D2ポール 18位 (2026-12-08)",
+    "localeCode": 22
   },
   {
     "id": "uindy-mens",
@@ -8982,7 +9226,8 @@ const INITIAL_COLLEGES = [
     "coachVerified": true,
     "siteUrl": "https://athletics.uindy.edu/sports/mens-soccer",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "localeCode": 11
   },
   {
     "id": "lander-mens",
@@ -9015,7 +9260,8 @@ const INITIAL_COLLEGES = [
     "questionnaireUrl": "https://landerbearcats.com/sports/mens-soccer/recruiting",
     "campUrl": "https://landersoccercamps.com/",
     "coachVerified": true,
-    "siteUrl": "https://landerbearcats.com/sports/mens-soccer"
+    "siteUrl": "https://landerbearcats.com/sports/mens-soccer",
+    "localeCode": 32
   },
   {
     "id": "youngharris-mens",
@@ -9050,7 +9296,8 @@ const INITIAL_COLLEGES = [
     "coachVerified": true,
     "siteUrl": "https://yhcathletics.com/sports/mens-soccer",
     "financialRisk": 2,
-    "financialNote": "運営収支が赤字(収入が支出の79%)、純資産が3年で11%減 / IPEDS 2020-21～2022-23"
+    "financialNote": "運営収支が赤字(収入が支出の79%)、純資産が3年で11%減 / IPEDS 2020-21～2022-23",
+    "localeCode": 43
   },
   {
     "id": "snhu-mens",
@@ -9087,7 +9334,8 @@ const INITIAL_COLLEGES = [
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "strengthLevel": 5,
-    "strengthNote": "United Soccer Coaches D2ポール 10位 (2026-12-08)"
+    "strengthNote": "United Soccer Coaches D2ポール 10位 (2026-12-08)",
+    "localeCode": 22
   },
   {
     "id": "maryville-mens",
@@ -9124,7 +9372,8 @@ const INITIAL_COLLEGES = [
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "strengthLevel": 4,
-    "strengthNote": "United Soccer Coaches D2ポール 21位 (2026-12-08)"
+    "strengthNote": "United Soccer Coaches D2ポール 21位 (2026-12-08)",
+    "localeCode": 21
   },
   {
     "id": "tiffin-mens",
@@ -9158,7 +9407,8 @@ const INITIAL_COLLEGES = [
     "campUrl": "https://tiffinsoccercamps.com/",
     "siteUrl": "https://gotiffindragons.com/sports/mens-soccer",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "localeCode": 32
   },
   {
     "id": "seattlepacific-mens",
@@ -9195,7 +9445,8 @@ const INITIAL_COLLEGES = [
     "financialRisk": 2,
     "financialNote": "運営収支が赤字(収入が支出の86%)、純資産が3年で10%減 / IPEDS 2020-21～2022-23",
     "strengthLevel": 4,
-    "strengthNote": "United Soccer Coaches D2ポール 16位 (2026-12-08)"
+    "strengthNote": "United Soccer Coaches D2ポール 16位 (2026-12-08)",
+    "localeCode": 11
   },
   {
     "id": "southeastern-mens",
@@ -9228,7 +9479,8 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://fire.seu.edu/sports/mens-soccer",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "coachVerified": true
+    "coachVerified": true,
+    "localeCode": 12
   },
   {
     "id": "warner-mens",
@@ -9261,7 +9513,8 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://warnerroyals.com/sports/mens-soccer",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "coachVerified": true
+    "coachVerified": true,
+    "localeCode": 41
   },
   {
     "id": "avemaria-mens",
@@ -9294,7 +9547,8 @@ const INITIAL_COLLEGES = [
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "coachVerified": true,
-    "siteUrl": "https://avemariagyrenes.com/sports/mens-soccer"
+    "siteUrl": "https://avemariagyrenes.com/sports/mens-soccer",
+    "localeCode": 42
   },
   {
     "id": "floridamemorial-mens",
@@ -9327,7 +9581,8 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://athletics.fmu.edu/sports/mens-soccer",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "coachVerified": true
+    "coachVerified": true,
+    "localeCode": 21
   },
   {
     "id": "georgiagwinnett-mens",
@@ -9361,7 +9616,8 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://ggcathletics.com/sports/mens-soccer",
     "coachVerified": true,
     "strengthLevel": 4,
-    "strengthNote": "NAIA 2025 全米大会出場校"
+    "strengthNote": "NAIA 2025 全米大会出場校",
+    "localeCode": 21
   },
   {
     "id": "thomasuniversity-mens",
@@ -9394,7 +9650,8 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://tunighthawks.com/sports/mens-soccer",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "coachVerified": true
+    "coachVerified": true,
+    "localeCode": 32
   },
   {
     "id": "pointuniversity-mens",
@@ -9425,7 +9682,8 @@ const INITIAL_COLLEGES = [
     "questionnaireUrl": "https://www.google.com/search?q=Point+University+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=Point+University+Soccer+ID+Camp",
     "financialRisk": 2,
-    "financialNote": "純資産が支出の0.7年分しかない、純資産が3年で15%減、負債が総資産の62% / IPEDS 2020-21～2022-23"
+    "financialNote": "純資産が支出の0.7年分しかない、純資産が3年で15%減、負債が総資産の62% / IPEDS 2020-21～2022-23",
+    "localeCode": 32
   },
   {
     "id": "cumberlands-mens",
@@ -9461,7 +9719,8 @@ const INITIAL_COLLEGES = [
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "coachVerified": true,
     "strengthLevel": 4,
-    "strengthNote": "NAIA 2025 全米大会出場校"
+    "strengthNote": "NAIA 2025 全米大会出場校",
+    "localeCode": 33
   },
   {
     "id": "cumberlanduniversity-mens",
@@ -9497,7 +9756,8 @@ const INITIAL_COLLEGES = [
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "coachVerified": true,
     "strengthLevel": 4,
-    "strengthNote": "NAIA 2025 全米大会出場校"
+    "strengthNote": "NAIA 2025 全米大会出場校",
+    "localeCode": 31
   },
   {
     "id": "campbellsville-mens",
@@ -9530,7 +9790,8 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://campbellsvilletigers.com/sports/mens-soccer",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "coachVerified": true
+    "coachVerified": true,
+    "localeCode": 32
   },
   {
     "id": "georgetowncollege-mens",
@@ -9563,7 +9824,8 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://www.georgetowncollegeathletics.com/sports/msoc/index",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "coachVerified": true
+    "coachVerified": true,
+    "localeCode": 31
   },
   {
     "id": "faulkner-mens",
@@ -9601,7 +9863,8 @@ const INITIAL_COLLEGES = [
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "strengthLevel": 4,
-    "strengthNote": "NAIA 2025 全米大会出場校"
+    "strengthNote": "NAIA 2025 全米大会出場校",
+    "localeCode": 12
   },
   {
     "id": "williamcarey-mens",
@@ -9637,7 +9900,8 @@ const INITIAL_COLLEGES = [
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "strengthLevel": 4,
-    "strengthNote": "NAIA 2025 全米大会出場校"
+    "strengthNote": "NAIA 2025 全米大会出場校",
+    "localeCode": 13
   },
   {
     "id": "tennesseewesleyan-mens",
@@ -9670,7 +9934,8 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://www.twbulldogs.com/sports/msoc/index",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "coachVerified": true
+    "coachVerified": true,
+    "localeCode": 32
   },
   {
     "id": "reinhardt-mens",
@@ -9703,7 +9968,8 @@ const INITIAL_COLLEGES = [
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "coachVerified": true,
-    "siteUrl": "https://reinhardteagles.com/sports/msoc/2026-27"
+    "siteUrl": "https://reinhardteagles.com/sports/msoc/2026-27",
+    "localeCode": 41
   },
   {
     "id": "texaswesleyan-mens",
@@ -9736,7 +10002,8 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://ramsports.net/sports/mens-soccer",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "coachVerified": true
+    "coachVerified": true,
+    "localeCode": 11
   },
   {
     "id": "oklahomacity-mens",
@@ -9774,7 +10041,8 @@ const INITIAL_COLLEGES = [
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "strengthLevel": 4,
-    "strengthNote": "NAIA 2025 全米大会出場校"
+    "strengthNote": "NAIA 2025 全米大会出場校",
+    "localeCode": 11
   },
   {
     "id": "bellevue-mens",
@@ -9807,7 +10075,8 @@ const INITIAL_COLLEGES = [
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "coachVerified": true,
-    "siteUrl": "https://bubruins.com/sports/msoc/2026-27"
+    "siteUrl": "https://bubruins.com/sports/msoc/2026-27",
+    "localeCode": 21
   },
   {
     "id": "benedictine-mens",
@@ -9840,7 +10109,8 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://ravenathletics.com/sports/mens-soccer",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "coachVerified": true
+    "coachVerified": true,
+    "localeCode": 32
   },
   {
     "id": "baker-mens",
@@ -9876,7 +10146,8 @@ const INITIAL_COLLEGES = [
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "coachVerified": true,
     "strengthLevel": 4,
-    "strengthNote": "NAIA 2025 全米大会出場校"
+    "strengthNote": "NAIA 2025 全米大会出場校",
+    "localeCode": 42
   },
   {
     "id": "avila-mens",
@@ -9909,7 +10180,8 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://avilaathletics.com/sports/msoc/2026-27",
     "financialRisk": 2,
     "financialNote": "運営収支がやや赤字(収入が支出の94%)、純資産が支出の0.9年分と薄い、純資産が3年で19%減 / IPEDS 2020-21～2022-23",
-    "coachVerified": true
+    "coachVerified": true,
+    "localeCode": 11
   },
   {
     "id": "columbiacollegemo-mens",
@@ -9942,7 +10214,8 @@ const INITIAL_COLLEGES = [
     "financialRisk": 2,
     "financialNote": "運営収支が赤字(収入が支出の82%)、純資産が3年で14%減 / IPEDS 2020-21～2022-23",
     "coachVerified": true,
-    "siteUrl": "https://columbiacougars.com/sports/mens-soccer"
+    "siteUrl": "https://columbiacougars.com/sports/mens-soccer",
+    "localeCode": 12
   },
   {
     "id": "indianawesleyan-mens",
@@ -9978,7 +10251,8 @@ const INITIAL_COLLEGES = [
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "coachVerified": true,
     "strengthLevel": 4,
-    "strengthNote": "NAIA 2025 全米大会出場校"
+    "strengthNote": "NAIA 2025 全米大会出場校",
+    "localeCode": 32
   },
   {
     "id": "pikeville-mens",
@@ -10011,7 +10285,8 @@ const INITIAL_COLLEGES = [
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "coachVerified": true,
-    "siteUrl": "https://upikebears.com/sports/mens-soccer"
+    "siteUrl": "https://upikebears.com/sports/mens-soccer",
+    "localeCode": 33
   },
   {
     "id": "shawneestate-mens",
@@ -10042,7 +10317,8 @@ const INITIAL_COLLEGES = [
     "questionnaireUrl": "https://www.google.com/search?q=Shawnee+State+University+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=Shawnee+State+University+Soccer+ID+Camp",
     "siteUrl": "https://ssubears.com/sports/mens-soccer",
-    "coachVerified": true
+    "coachVerified": true,
+    "localeCode": 32
   },
   {
     "id": "westmont-mens",
@@ -10073,7 +10349,8 @@ const INITIAL_COLLEGES = [
     "questionnaireUrl": "https://www.google.com/search?q=Westmont+College+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=Westmont+College+Soccer+ID+Camp",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "localeCode": 22
   },
   {
     "id": "vanguard-mens",
@@ -10106,7 +10383,8 @@ const INITIAL_COLLEGES = [
     "coachVerified": true,
     "siteUrl": "https://vanguardlions.com/sports/mens-soccer",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "localeCode": 12
   },
   {
     "id": "corban-mens",
@@ -10139,7 +10417,8 @@ const INITIAL_COLLEGES = [
     "coachVerified": true,
     "siteUrl": "https://corbanwarriors.com/sports/mens-soccer",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "localeCode": 12
   },
   {
     "id": "saintleo-mens",
@@ -10174,7 +10453,8 @@ const INITIAL_COLLEGES = [
     "assistantCoachEmail": "graham.brown@saintleo.edu",
     "siteUrl": "https://saintleolions.com/sports/mens-soccer",
     "financialRisk": 2,
-    "financialNote": "純資産が支出の1.2年分と薄い、純資産が3年で14%減、授業料収入への依存74% / IPEDS 2020-21～2022-23"
+    "financialNote": "純資産が支出の1.2年分と薄い、純資産が3年で14%減、授業料収入への依存74% / IPEDS 2020-21～2022-23",
+    "localeCode": 31
   },
   {
     "id": "novasoutheastern-mens",
@@ -10207,7 +10487,8 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://nsusharks.com/sports/mens-soccer",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "coachVerified": true
+    "coachVerified": true,
+    "localeCode": 21
   },
   {
     "id": "floridasouthern-mens",
@@ -10240,7 +10521,8 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://fscmocs.com/sports/mens-soccer",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "coachVerified": true
+    "coachVerified": true,
+    "localeCode": 12
   },
   {
     "id": "eckerd-mens",
@@ -10271,7 +10553,8 @@ const INITIAL_COLLEGES = [
     "questionnaireUrl": "https://www.google.com/search?q=Eckerd+College+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=Eckerd+College+Soccer+ID+Camp",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "localeCode": 11
   },
   {
     "id": "flagler-mens",
@@ -10306,7 +10589,8 @@ const INITIAL_COLLEGES = [
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "coachVerified": true,
     "strengthLevel": 5,
-    "strengthNote": "United Soccer Coaches D2ポール 4位 (2026-12-08)"
+    "strengthNote": "United Soccer Coaches D2ポール 4位 (2026-12-08)",
+    "localeCode": 23
   },
   {
     "id": "westflorida-mens",
@@ -10337,7 +10621,8 @@ const INITIAL_COLLEGES = [
     "questionnaireUrl": "https://www.google.com/search?q=University+of+West+Florida+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=University+of+West+Florida+Soccer+ID+Camp",
     "siteUrl": "https://goargos.com/sports/mens-soccer",
-    "coachVerified": true
+    "coachVerified": true,
+    "localeCode": 41
   },
   {
     "id": "leeuniversity-mens",
@@ -10368,7 +10653,8 @@ const INITIAL_COLLEGES = [
     "questionnaireUrl": "https://www.google.com/search?q=Lee+University+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=Lee+University+Soccer+ID+Camp",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "localeCode": 13
   },
   {
     "id": "unionuniversity-mens",
@@ -10401,7 +10687,8 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://uuathletics.com/sports/mens-soccer",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "coachVerified": true
+    "coachVerified": true,
+    "localeCode": 13
   },
   {
     "id": "valdostastate-mens",
@@ -10431,7 +10718,8 @@ const INITIAL_COLLEGES = [
     "rosterStats": "要確認",
     "questionnaireUrl": "https://www.google.com/search?q=Valdosta+State+University+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=Valdosta+State+University+Soccer+ID+Camp",
-    "siteUrl": "https://vstateblazers.com/sports/mens-soccer"
+    "siteUrl": "https://vstateblazers.com/sports/mens-soccer",
+    "localeCode": 13
   },
   {
     "id": "columbusstate-mens",
@@ -10460,7 +10748,8 @@ const INITIAL_COLLEGES = [
     "japanesePlayers": "未確認 (要問合せ)",
     "rosterStats": "要確認",
     "questionnaireUrl": "https://www.google.com/search?q=Columbus+State+University+Men's+Soccer+Recruiting+Questionnaire",
-    "campUrl": "https://www.google.com/search?q=Columbus+State+University+Soccer+ID+Camp"
+    "campUrl": "https://www.google.com/search?q=Columbus+State+University+Soccer+ID+Camp",
+    "localeCode": 12
   },
   {
     "id": "northgeorgia-mens",
@@ -10495,7 +10784,8 @@ const INITIAL_COLLEGES = [
     "assistantCoachEmail": "alexander.mcilroy@ung.edu",
     "siteUrl": "https://ungathletics.com/sports/mens-soccer",
     "strengthLevel": 4,
-    "strengthNote": "United Soccer Coaches D2ポール 24位 (2026-12-08)"
+    "strengthNote": "United Soccer Coaches D2ポール 24位 (2026-12-08)",
+    "localeCode": 32
   },
   {
     "id": "uscaiken-mens",
@@ -10525,7 +10815,8 @@ const INITIAL_COLLEGES = [
     "rosterStats": "公式ロスター全31名 / 留学生18名 / MF 16名 (Sr・Gr 3名) / 出身地不明4名",
     "questionnaireUrl": "https://www.google.com/search?q=USC+Aiken+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=USC+Aiken+Soccer+ID+Camp",
-    "coachVerified": true
+    "coachVerified": true,
+    "localeCode": 21
   },
   {
     "id": "francismarion-mens",
@@ -10560,7 +10851,8 @@ const INITIAL_COLLEGES = [
     "assistantCoachEmail": "nicolas.rodriguez@fmarion.edu",
     "siteUrl": "https://fmupatriots.com/sports/mens-soccer",
     "strengthLevel": 4,
-    "strengthNote": "United Soccer Coaches D2ポール 13位 (2026-12-08)"
+    "strengthNote": "United Soccer Coaches D2ポール 13位 (2026-12-08)",
+    "localeCode": 41
   },
   {
     "id": "uncpembroke-mens",
@@ -10589,7 +10881,8 @@ const INITIAL_COLLEGES = [
     "japanesePlayers": "0名 (公式ロスター確認)",
     "rosterStats": "公式ロスター全19名 / 留学生6名 / MF 6名 (Sr・Gr 1名)",
     "questionnaireUrl": "https://www.google.com/search?q=UNC+Pembroke+Men's+Soccer+Recruiting+Questionnaire",
-    "campUrl": "https://www.google.com/search?q=UNC+Pembroke+Soccer+ID+Camp"
+    "campUrl": "https://www.google.com/search?q=UNC+Pembroke+Soccer+ID+Camp",
+    "localeCode": 32
   },
   {
     "id": "belmontabbey-mens",
@@ -10622,7 +10915,8 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://abbeyathletics.com/sports/mens-soccer",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "coachVerified": true
+    "coachVerified": true,
+    "localeCode": 22
   },
   {
     "id": "mountolive-mens",
@@ -10655,7 +10949,8 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://umotrojans.com/sports/mens-soccer",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "coachVerified": true
+    "coachVerified": true,
+    "localeCode": 42
   },
   {
     "id": "catawba-mens",
@@ -10690,7 +10985,8 @@ const INITIAL_COLLEGES = [
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "coachVerified": true,
     "strengthLevel": 4,
-    "strengthNote": "United Soccer Coaches D2ポール 11位 (2026-12-08)"
+    "strengthNote": "United Soccer Coaches D2ポール 11位 (2026-12-08)",
+    "localeCode": 21
   },
   {
     "id": "carsonnewman-mens",
@@ -10722,7 +11018,8 @@ const INITIAL_COLLEGES = [
     "campUrl": "https://www.google.com/search?q=Carson-Newman+University+Soccer+ID+Camp",
     "siteUrl": "https://www.cn.edu/event/mens-soccer-at-anderson-s-c",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "localeCode": 23
   },
   {
     "id": "marshill-mens",
@@ -10754,7 +11051,8 @@ const INITIAL_COLLEGES = [
     "campUrl": "https://www.google.com/search?q=Mars+Hill+University+Soccer+ID+Camp",
     "siteUrl": "https://www.mhu.edu/event/mens-soccer-alumni-weekend",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "localeCode": 41
   },
   {
     "id": "newberry-mens",
@@ -10786,7 +11084,8 @@ const INITIAL_COLLEGES = [
     "campUrl": "https://www.google.com/search?q=Newberry+College+Soccer+ID+Camp",
     "siteUrl": "https://newberrywolves.com/sports/mens-soccer",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "localeCode": 32
   },
   {
     "id": "tusculum-mens",
@@ -10817,7 +11116,8 @@ const INITIAL_COLLEGES = [
     "questionnaireUrl": "https://www.google.com/search?q=Tusculum+University+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=Tusculum+University+Soccer+ID+Camp",
     "financialRisk": 2,
-    "financialNote": "運営収支が赤字(収入が支出の89%)、純資産が3年で10%減 / IPEDS 2020-21～2022-23"
+    "financialNote": "運営収支が赤字(収入が支出の89%)、純資産が3年で10%減 / IPEDS 2020-21～2022-23",
+    "localeCode": 32
   },
   {
     "id": "lincolnmemorial-mens",
@@ -10852,7 +11152,8 @@ const INITIAL_COLLEGES = [
     "assistantCoachEmail": "august.harp@lmunet.edu",
     "siteUrl": "https://lmurailsplitters.com/sports/mens-soccer",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "localeCode": 32
   },
   {
     "id": "lewisuniversity-mens",
@@ -10885,7 +11186,8 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://lewisflyers.com/sports/mens-soccer",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "coachVerified": true
+    "coachVerified": true,
+    "localeCode": 21
   },
   {
     "id": "drury-mens",
@@ -10918,7 +11220,8 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://drurypanthers.com/sports/mens-soccer",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "coachVerified": true
+    "coachVerified": true,
+    "localeCode": 12
   },
   {
     "id": "rockhurst-mens",
@@ -10951,7 +11254,8 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://rockhursthawks.com/sports/mens-soccer",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "coachVerified": true
+    "coachVerified": true,
+    "localeCode": 11
   },
   {
     "id": "quincy-mens",
@@ -10984,7 +11288,8 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://quhawks.com/sports/mens-soccer",
     "financialRisk": 3,
     "financialNote": "運営収支がやや赤字(収入が支出の92%)、純資産が支出の0.5年分しかない、純資産が3年で24%減、負債が総資産の73% / IPEDS 2020-21～2022-23",
-    "coachVerified": true
+    "coachVerified": true,
+    "localeCode": 33
   },
   {
     "id": "trumanstate-mens",
@@ -11015,7 +11320,8 @@ const INITIAL_COLLEGES = [
     "questionnaireUrl": "https://www.google.com/search?q=Truman+State+University+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=Truman+State+University+Soccer+ID+Camp",
     "siteUrl": "https://trumanbulldogs.com/sports/mens-soccer",
-    "coachVerified": true
+    "coachVerified": true,
+    "localeCode": 33
   },
   {
     "id": "missouriST-mens",
@@ -11045,7 +11351,8 @@ const INITIAL_COLLEGES = [
     "rosterStats": "公式ロスター全41名 / 留学生13名 / MF 16名 (Sr・Gr 3名)",
     "questionnaireUrl": "https://www.google.com/search?q=Missouri+S%26T+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=Missouri+S%26T+Soccer+ID+Camp",
-    "coachVerified": true
+    "coachVerified": true,
+    "localeCode": 33
   },
   {
     "id": "kentuckywesleyan-mens",
@@ -11078,7 +11385,8 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://kwcpanthers.com/sports/mens-soccer",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "coachVerified": true
+    "coachVerified": true,
+    "localeCode": 13
   },
   {
     "id": "uwparkside-mens",
@@ -11107,7 +11415,8 @@ const INITIAL_COLLEGES = [
     "japanesePlayers": "0名 (公式ロスター確認)",
     "rosterStats": "公式ロスター全34名 / 留学生10名 / MF 14名 (Sr・Gr 4名)",
     "questionnaireUrl": "https://www.google.com/search?q=UW-Parkside+Men's+Soccer+Recruiting+Questionnaire",
-    "campUrl": "https://www.google.com/search?q=UW-Parkside+Soccer+ID+Camp"
+    "campUrl": "https://www.google.com/search?q=UW-Parkside+Soccer+ID+Camp",
+    "localeCode": 41
   },
   {
     "id": "illinoisspringfield-mens",
@@ -11136,7 +11445,8 @@ const INITIAL_COLLEGES = [
     "japanesePlayers": "0名 (公式ロスター確認)",
     "rosterStats": "公式ロスター全30名 / 留学生11名 / MF 9名 (Sr・Gr 6名)",
     "questionnaireUrl": "https://www.google.com/search?q=University+of+Illinois+Springfield+Men's+Soccer+Recruiting+Questionnaire",
-    "campUrl": "https://www.google.com/search?q=University+of+Illinois+Springfield+Soccer+ID+Camp"
+    "campUrl": "https://www.google.com/search?q=University+of+Illinois+Springfield+Soccer+ID+Camp",
+    "localeCode": 12
   },
   {
     "id": "walsh-mens",
@@ -11169,7 +11479,8 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://athletics.walsh.edu/sports/mens-soccer",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "coachVerified": true
+    "coachVerified": true,
+    "localeCode": 21
   },
   {
     "id": "findlay-mens",
@@ -11204,7 +11515,8 @@ const INITIAL_COLLEGES = [
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "coachVerified": true,
     "strengthLevel": 4,
-    "strengthNote": "United Soccer Coaches D2ポール 20位 (2026-12-08)"
+    "strengthNote": "United Soccer Coaches D2ポール 20位 (2026-12-08)",
+    "localeCode": 32
   },
   {
     "id": "malone-mens",
@@ -11237,7 +11549,8 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://malonepioneers.com/sports/mens-soccer",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "coachVerified": true
+    "coachVerified": true,
+    "localeCode": 13
   },
   {
     "id": "waynestate-mens",
@@ -11267,7 +11580,8 @@ const INITIAL_COLLEGES = [
     "rosterStats": "要確認",
     "questionnaireUrl": "https://www.google.com/search?q=Wayne+State+University+(Michigan)+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=Wayne+State+University+(Michigan)+Soccer+ID+Camp",
-    "siteUrl": "https://wsuathletics.com/sports/mens-soccer"
+    "siteUrl": "https://wsuathletics.com/sports/mens-soccer",
+    "localeCode": 11
   },
   {
     "id": "northwood-mens",
@@ -11298,7 +11612,8 @@ const INITIAL_COLLEGES = [
     "questionnaireUrl": "https://www.google.com/search?q=Northwood+University+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=Northwood+University+Soccer+ID+Camp",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "localeCode": 13
   },
   {
     "id": "adelphi-mens",
@@ -11331,7 +11646,8 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://aupanthers.com/sports/mens-soccer",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "coachVerified": true
+    "coachVerified": true,
+    "localeCode": 21
   },
   {
     "id": "bentley-mens",
@@ -11364,7 +11680,8 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://bentleyvanguard.com/sports/mens-soccer",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "coachVerified": true
+    "coachVerified": true,
+    "localeCode": 13
   },
   {
     "id": "saintanselm-mens",
@@ -11395,7 +11712,8 @@ const INITIAL_COLLEGES = [
     "questionnaireUrl": "https://www.google.com/search?q=Saint+Anselm+College+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=Saint+Anselm+College+Soccer+ID+Camp",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "localeCode": 22
   },
   {
     "id": "southernct-mens",
@@ -11426,7 +11744,8 @@ const INITIAL_COLLEGES = [
     "questionnaireUrl": "https://www.google.com/search?q=Southern+Connecticut+State+University+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=Southern+Connecticut+State+University+Soccer+ID+Camp",
     "siteUrl": "https://scsuowls.com/sports/mens-soccer",
-    "coachVerified": true
+    "coachVerified": true,
+    "localeCode": 12
   },
   {
     "id": "newhaven-mens",
@@ -11461,7 +11780,8 @@ const INITIAL_COLLEGES = [
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "coachVerified": true,
     "assistantCoach": "Vincenzo Diliberti (Assistant Men's Soccer Coach); Ritesh Mistry (Assistant Men's Soccer Coach); Sandro Branquinho (Graduate Assistant Men's Soccer Coach)",
-    "assistantCoachEmail": "vdiliberti@newhaven.edu,rmistry@newhaven.edu"
+    "assistantCoachEmail": "vdiliberti@newhaven.edu,rmistry@newhaven.edu",
+    "localeCode": 21
   },
   {
     "id": "assumption-mens",
@@ -11492,7 +11812,8 @@ const INITIAL_COLLEGES = [
     "questionnaireUrl": "https://www.google.com/search?q=Assumption+University+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=Assumption+University+Soccer+ID+Camp",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "localeCode": 12
   },
   {
     "id": "pace-mens",
@@ -11525,7 +11846,8 @@ const INITIAL_COLLEGES = [
     "coachVerified": true,
     "siteUrl": "https://paceuathletics.com/sports/mens-soccer",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "localeCode": 11
   },
   {
     "id": "saintmichaels-mens",
@@ -11558,7 +11880,8 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://smcathletics.com/sports/mens-soccer",
     "financialRisk": 2,
     "financialNote": "運営収支が赤字(収入が支出の89%)、純資産が3年で14%減 / IPEDS 2020-21～2022-23",
-    "coachVerified": true
+    "coachVerified": true,
+    "localeCode": 22
   },
   {
     "id": "nyit-mens",
@@ -11589,7 +11912,8 @@ const INITIAL_COLLEGES = [
     "questionnaireUrl": "https://www.google.com/search?q=New+York+Institute+of+Technology+(NYIT)+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=New+York+Institute+of+Technology+(NYIT)+Soccer+ID+Camp",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "localeCode": 41
   },
   {
     "id": "molloy-mens",
@@ -11622,7 +11946,8 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://molloylions.com/sports/mens-soccer",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "coachVerified": true
+    "coachVerified": true,
+    "localeCode": 21
   },
   {
     "id": "westchester-mens",
@@ -11653,7 +11978,8 @@ const INITIAL_COLLEGES = [
     "questionnaireUrl": "https://www.google.com/search?q=West+Chester+University+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=West+Chester+University+Soccer+ID+Camp",
     "coachVerified": true,
-    "siteUrl": "https://wcupagoldenrams.com/sports/mens-soccer"
+    "siteUrl": "https://wcupagoldenrams.com/sports/mens-soccer",
+    "localeCode": 21
   },
   {
     "id": "iup-mens",
@@ -11683,7 +12009,8 @@ const INITIAL_COLLEGES = [
     "rosterStats": "要確認",
     "questionnaireUrl": "https://www.google.com/search?q=Indiana+University+of+Pennsylvania+(IUP)+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=Indiana+University+of+Pennsylvania+(IUP)+Soccer+ID+Camp",
-    "siteUrl": "https://iupathletics.com/sports/mens-soccer"
+    "siteUrl": "https://iupathletics.com/sports/mens-soccer",
+    "localeCode": 32
   },
   {
     "id": "eaststroudsburg-mens",
@@ -11714,7 +12041,8 @@ const INITIAL_COLLEGES = [
     "questionnaireUrl": "https://www.google.com/search?q=East+Stroudsburg+University+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=East+Stroudsburg+University+Soccer+ID+Camp",
     "siteUrl": "https://esuwarriors.com/sports/mens-soccer",
-    "coachVerified": true
+    "coachVerified": true,
+    "localeCode": 31
   },
   {
     "id": "millersville-mens",
@@ -11745,7 +12073,8 @@ const INITIAL_COLLEGES = [
     "questionnaireUrl": "https://www.google.com/search?q=Millersville+University+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=Millersville+University+Soccer+ID+Camp",
     "siteUrl": "https://millersvilleathletics.com/sports/mens-soccer",
-    "coachVerified": true
+    "coachVerified": true,
+    "localeCode": 21
   },
   {
     "id": "setonhill-mens",
@@ -11778,7 +12107,8 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://athletics.setonhill.edu/sports/mens-soccer",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "coachVerified": true
+    "coachVerified": true,
+    "localeCode": 21
   },
   {
     "id": "wvwesleyan-mens",
@@ -11810,7 +12140,8 @@ const INITIAL_COLLEGES = [
     "campUrl": "https://www.google.com/search?q=West+Virginia+Wesleyan+College+Soccer+ID+Camp",
     "siteUrl": "https://wesleyanbobcats.com/sports/mens-soccer",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "localeCode": 33
   },
   {
     "id": "wheeling-mens",
@@ -11841,7 +12172,8 @@ const INITIAL_COLLEGES = [
     "questionnaireUrl": "https://www.google.com/search?q=Wheeling+University+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=Wheeling+University+Soccer+ID+Camp",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "localeCode": 13
   },
   {
     "id": "concordwv-mens",
@@ -11872,7 +12204,8 @@ const INITIAL_COLLEGES = [
     "questionnaireUrl": "https://www.google.com/search?q=Concord+University+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=Concord+University+Soccer+ID+Camp",
     "siteUrl": "https://cumountainlions.com/sports/mens-soccer",
-    "coachVerified": true
+    "coachVerified": true,
+    "localeCode": 41
   },
   {
     "id": "hawaiipacific-mens",
@@ -11905,7 +12238,8 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://hpusharks.com/sports/mens-soccer",
     "financialRisk": 3,
     "financialNote": "純資産が支出の0.7年分しかない、純資産が3年で19%減、授業料収入への依存74%、負債が総資産の72% / IPEDS 2020-21～2022-23",
-    "coachVerified": true
+    "coachVerified": true,
+    "localeCode": 11
   },
   {
     "id": "chaminade-mens",
@@ -11936,7 +12270,8 @@ const INITIAL_COLLEGES = [
     "questionnaireUrl": "https://www.google.com/search?q=Chaminade+University+of+Honolulu+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=Chaminade+University+of+Honolulu+Soccer+ID+Camp",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "localeCode": 11
   },
   {
     "id": "fresnopacific-mens",
@@ -11969,7 +12304,8 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://www.fpusunbirds.com/sports/mens-soccer",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "coachVerified": true
+    "coachVerified": true,
+    "localeCode": 11
   },
   {
     "id": "dominicanca-mens",
@@ -12004,7 +12340,8 @@ const INITIAL_COLLEGES = [
     "assistantCoachEmail": "ricardo.martin@dominican.edu",
     "siteUrl": "https://dominicanathletics.com/sports/mens-soccer",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "localeCode": 13
   },
   {
     "id": "csudh-mens",
@@ -12037,7 +12374,8 @@ const INITIAL_COLLEGES = [
     "coachVerified": true,
     "assistantCoach": "Patryk Tenorio",
     "assistantCoachEmail": "ptenorio@csudh.edu",
-    "siteUrl": "https://gotoros.com/sports/mens-soccer"
+    "siteUrl": "https://gotoros.com/sports/mens-soccer",
+    "localeCode": 13
   },
   {
     "id": "csueastbay-mens",
@@ -12069,7 +12407,8 @@ const INITIAL_COLLEGES = [
     "campUrl": "https://www.google.com/search?q=Cal+State+East+Bay+Soccer+ID+Camp",
     "coachVerified": true,
     "assistantCoach": "Dannylo Ayllon",
-    "assistantCoachEmail": "dannylo.ayllon@csueastbay.edu"
+    "assistantCoachEmail": "dannylo.ayllon@csueastbay.edu",
+    "localeCode": 21
   },
   {
     "id": "csusanmarcos-mens",
@@ -12102,7 +12441,8 @@ const INITIAL_COLLEGES = [
     "coachVerified": true,
     "assistantCoach": "Matt Aldama",
     "assistantCoachEmail": "maldama@csusm.edu",
-    "siteUrl": "https://csusmcougars.com/sports/mens-soccer"
+    "siteUrl": "https://csusmcougars.com/sports/mens-soccer",
+    "localeCode": 21
   },
   {
     "id": "sfstate-mens",
@@ -12131,7 +12471,8 @@ const INITIAL_COLLEGES = [
     "japanesePlayers": "未確認 (要問合せ)",
     "rosterStats": "要確認",
     "questionnaireUrl": "https://www.google.com/search?q=San+Francisco+State+University+Men's+Soccer+Recruiting+Questionnaire",
-    "campUrl": "https://www.google.com/search?q=San+Francisco+State+University+Soccer+ID+Camp"
+    "campUrl": "https://www.google.com/search?q=San+Francisco+State+University+Soccer+ID+Camp",
+    "localeCode": 11
   },
   {
     "id": "westernwashington-mens",
@@ -12163,7 +12504,8 @@ const INITIAL_COLLEGES = [
     "campUrl": "https://www.google.com/search?q=Western+Washington+University+Soccer+ID+Camp",
     "coachVerified": true,
     "assistantCoach": "Chuck Pitts",
-    "assistantCoachEmail": "wwumsoccer@wwu.edu"
+    "assistantCoachEmail": "wwumsoccer@wwu.edu",
+    "localeCode": 13
   },
   {
     "id": "saintmartins-mens",
@@ -12196,7 +12538,8 @@ const INITIAL_COLLEGES = [
     "coachVerified": true,
     "siteUrl": "https://smusaints.com/sports/mens-soccer",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "localeCode": 13
   },
   {
     "id": "coloradomesa-mens",
@@ -12227,7 +12570,8 @@ const INITIAL_COLLEGES = [
     "questionnaireUrl": "https://www.google.com/search?q=Colorado+Mesa+University+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=Colorado+Mesa+University+Soccer+ID+Camp",
     "siteUrl": "https://cmumavericks.com/sports/mens-soccer",
-    "coachVerified": true
+    "coachVerified": true,
+    "localeCode": 13
   },
   {
     "id": "regis-mens",
@@ -12264,7 +12608,8 @@ const INITIAL_COLLEGES = [
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "strengthLevel": 4,
-    "strengthNote": "United Soccer Coaches D2ポール 12位 (2026-12-08)"
+    "strengthNote": "United Soccer Coaches D2ポール 12位 (2026-12-08)",
+    "localeCode": 11
   },
   {
     "id": "metrostatedenver-mens",
@@ -12293,7 +12638,8 @@ const INITIAL_COLLEGES = [
     "japanesePlayers": "未確認 (要問合せ)",
     "rosterStats": "要確認",
     "questionnaireUrl": "https://www.google.com/search?q=Metropolitan+State+University+of+Denver+Men's+Soccer+Recruiting+Questionnaire",
-    "campUrl": "https://www.google.com/search?q=Metropolitan+State+University+of+Denver+Soccer+ID+Camp"
+    "campUrl": "https://www.google.com/search?q=Metropolitan+State+University+of+Denver+Soccer+ID+Camp",
+    "localeCode": 11
   },
   {
     "id": "coloradochristian-mens",
@@ -12324,7 +12670,8 @@ const INITIAL_COLLEGES = [
     "questionnaireUrl": "https://www.google.com/search?q=Colorado+Christian+University+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=Colorado+Christian+University+Soccer+ID+Camp",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "localeCode": 21
   },
   {
     "id": "stedwards-mens",
@@ -12357,7 +12704,8 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://gohilltoppers.com/sports/mens-soccer",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "coachVerified": true
+    "coachVerified": true,
+    "localeCode": 11
   },
   {
     "id": "stmarystx-mens",
@@ -12388,7 +12736,8 @@ const INITIAL_COLLEGES = [
     "questionnaireUrl": "https://www.google.com/search?q=St.+Mary's+University+(Texas)+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=St.+Mary's+University+(Texas)+Soccer+ID+Camp",
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "localeCode": 11
   },
   {
     "id": "uttyler-mens",
@@ -12417,7 +12766,8 @@ const INITIAL_COLLEGES = [
     "japanesePlayers": "0名 (公式ロスター確認 / 出身地不明3名)",
     "rosterStats": "公式ロスター全35名 / 留学生13名 / MF 10名 (Sr・Gr 1名) / 出身地不明3名",
     "questionnaireUrl": "https://www.google.com/search?q=UT+Tyler+Men's+Soccer+Recruiting+Questionnaire",
-    "campUrl": "https://www.google.com/search?q=UT+Tyler+Soccer+ID+Camp"
+    "campUrl": "https://www.google.com/search?q=UT+Tyler+Soccer+ID+Camp",
+    "localeCode": 12
   },
   {
     "id": "utpb-mens",
@@ -12447,7 +12797,8 @@ const INITIAL_COLLEGES = [
     "rosterStats": "要確認",
     "questionnaireUrl": "https://www.google.com/search?q=UT+Permian+Basin+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=UT+Permian+Basin+Soccer+ID+Camp",
-    "siteUrl": "https://www.utpb.edu/sports/mens-soccer"
+    "siteUrl": "https://www.utpb.edu/sports/mens-soccer",
+    "localeCode": 12
   },
   {
     "id": "lubbockchristian-mens",
@@ -12480,7 +12831,8 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://lcuchaps.com/sports/mens-soccer",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "coachVerified": true
+    "coachVerified": true,
+    "localeCode": 11
   },
   {
     "id": "daytonastate-mens",
@@ -12515,7 +12867,8 @@ const INITIAL_COLLEGES = [
     "japanesePct": "4% (1/28名)",
     "fwStats": "FW 7名 / 全28名 (25%)",
     "graduatingStats": "2年生以上 8名 / 全28名 (29%)",
-    "japaneseGraduating": "日本人1名中 2年生以上 0名"
+    "japaneseGraduating": "日本人1名中 2年生以上 0名",
+    "localeCode": 13
   },
   {
     "id": "easternflorida-mens",
@@ -12550,7 +12903,8 @@ const INITIAL_COLLEGES = [
     "japanesePct": "12% (4/32名)",
     "fwStats": "FW 8名 / 全32名 (25%)",
     "graduatingStats": "2年生以上 11名 / 全32名 (34%)",
-    "japaneseGraduating": "日本人4名中 2年生以上 2名 (Rio Narita, Yuto Inaba)"
+    "japaneseGraduating": "日本人4名中 2年生以上 2名 (Rio Narita, Yuto Inaba)",
+    "localeCode": 13
   },
   {
     "id": "arizonawestern-mens",
@@ -12586,7 +12940,8 @@ const INITIAL_COLLEGES = [
     "japanesePct": "27% (9/33名)",
     "fwStats": "FW 9名 / 全33名 (27%)",
     "graduatingStats": "2年生以上 15名 / 全33名 (45%)",
-    "japaneseGraduating": "日本人9名中 2年生以上 4名 (Yusei Nishida, Shota Kotera, Takuto Yamaguchi, Taikan Naito)"
+    "japaneseGraduating": "日本人9名中 2年生以上 4名 (Yusei Nishida, Shota Kotera, Takuto Yamaguchi, Taikan Naito)",
+    "localeCode": 13
   },
   {
     "id": "lewisandclark-mens",
@@ -12621,7 +12976,8 @@ const INITIAL_COLLEGES = [
     "japanesePct": "10% (3/29名)",
     "fwStats": "FW 9名 / 全29名 (31%)",
     "graduatingStats": "2年生以上 10名 / 全29名 (34%)",
-    "japaneseGraduating": "日本人3名中 2年生以上 1名 (Hikaru Nakagawa)"
+    "japaneseGraduating": "日本人3名中 2年生以上 1名 (Hikaru Nakagawa)",
+    "localeCode": 23
   },
   {
     "id": "cowley-mens",
@@ -12656,7 +13012,8 @@ const INITIAL_COLLEGES = [
     "japanesePct": "33% (9/27名)",
     "fwStats": "FW 8名 / 全27名 (30%)",
     "graduatingStats": "2年生以上 10名 / 全27名 (37%)",
-    "japaneseGraduating": "日本人9名中 2年生以上 3名 (Rikito Takeuchi, Yushin Nakano, Shuto Sasaki)"
+    "japaneseGraduating": "日本人9名中 2年生以上 3名 (Rikito Takeuchi, Yushin Nakano, Shuto Sasaki)",
+    "localeCode": 32
   },
   {
     "id": "northidaho-mens",
@@ -12691,7 +13048,8 @@ const INITIAL_COLLEGES = [
     "japanesePct": "3% (1/32名)",
     "fwStats": "FW 6名 / 全32名 (19%)",
     "graduatingStats": "2年生以上 14名 / 全32名 (44%)",
-    "japaneseGraduating": "日本人1名中 2年生以上 0名"
+    "japaneseGraduating": "日本人1名中 2年生以上 0名",
+    "localeCode": 13
   },
   {
     "id": "gardencity-mens",
@@ -12726,7 +13084,8 @@ const INITIAL_COLLEGES = [
     "japanesePct": "2% (1/40名)",
     "fwStats": "FW表記なし (公式ロスターはMF/DF/GKのみ)",
     "graduatingStats": "2年生以上 17名 / 全40名 (42%)",
-    "japaneseGraduating": "日本人1名中 2年生以上 0名"
+    "japaneseGraduating": "日本人1名中 2年生以上 0名",
+    "localeCode": 33
   },
   {
     "id": "northwest-mens",
@@ -12761,7 +13120,8 @@ const INITIAL_COLLEGES = [
     "japanesePct": "21% (7/33名)",
     "fwStats": "FW 8名 / 全33名 (24%)",
     "graduatingStats": "2年生以上 9名 / 全33名 (27%)",
-    "japaneseGraduating": "日本人7名中 2年生以上 1名 (Taenaka)"
+    "japaneseGraduating": "日本人7名中 2年生以上 1名 (Taenaka)",
+    "localeCode": 33
   },
   {
     "id": "hill-mens",
@@ -12796,7 +13156,8 @@ const INITIAL_COLLEGES = [
     "japanesePct": "要確認 (ホームタウン非公開)",
     "fwStats": "FW 8名 / 全28名 (29%)",
     "graduatingStats": "2年生以上 19名 / 全28名 (68%)",
-    "japaneseGraduating": "要確認 (ホームタウン非公開)"
+    "japaneseGraduating": "要確認 (ホームタウン非公開)",
+    "localeCode": 32
   },
   {
     "id": "ccbcessex-mens",
@@ -12829,7 +13190,8 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://ccbcessexknights.com/sports/msoc",
     "coachVerified": true,
     "graduatingStats": "2年生以上 14名 / 全30名 (47%)",
-    "japaneseGraduating": "日本人5名中 2年生以上 4名 (Taisuke Yamamoto, Tamaki Oba, Zen Shimono, Ryo Mayama)"
+    "japaneseGraduating": "日本人5名中 2年生以上 4名 (Taisuke Yamamoto, Tamaki Oba, Zen Shimono, Ryo Mayama)",
+    "localeCode": 21
   },
   {
     "id": "phoenixcollege-mens",
@@ -12862,7 +13224,8 @@ const INITIAL_COLLEGES = [
     "fwStats": "FW 9名 / 全33名 (27%) ※位置未掲載1名",
     "coachVerified": true,
     "graduatingStats": "2年生以上 12名 / 学年公開32名 (全33名中1名は学年未掲載・公開分のみ)",
-    "japaneseGraduating": "要確認 (ホームタウン非公開)"
+    "japaneseGraduating": "要確認 (ホームタウン非公開)",
+    "localeCode": 11
   },
   {
     "id": "northeastcc-mens",
@@ -12896,7 +13259,8 @@ const INITIAL_COLLEGES = [
     "fwStats": "FW 10名 / 全36名 (28%)",
     "coachVerified": true,
     "graduatingStats": "2年生以上 10名 / 全36名 (28%)",
-    "japaneseGraduating": "日本人2名中 2年生以上 0名"
+    "japaneseGraduating": "日本人2名中 2年生以上 0名",
+    "localeCode": 33
   },
   {
     "id": "iowalakes-mens",
@@ -12931,7 +13295,8 @@ const INITIAL_COLLEGES = [
     "japanesePct": "6% (3/47名)",
     "fwStats": "FW 16名 / 全47名 (34%)",
     "graduatingStats": "2年生以上 17名 / 全47名 (36%)",
-    "japaneseGraduating": "日本人3名中 2年生以上 1名 (Kohki Takeichi)"
+    "japaneseGraduating": "日本人3名中 2年生以上 1名 (Kohki Takeichi)",
+    "localeCode": 33
   },
   {
     "id": "madisoncollege-mens",
@@ -12965,7 +13330,8 @@ const INITIAL_COLLEGES = [
     "fwStats": "FW 5名 / 全26名 (19%)",
     "coachVerified": true,
     "graduatingStats": "2年生以上 7名 / 全26名 (27%)",
-    "japaneseGraduating": "日本人選手なし (0名)"
+    "japaneseGraduating": "日本人選手なし (0名)",
+    "localeCode": 11
   },
   {
     "id": "pearlriver-mens",
@@ -13000,7 +13366,8 @@ const INITIAL_COLLEGES = [
     "japanesePct": "0% (0/24名)",
     "fwStats": "FW 8名 / 全24名 (33%)",
     "graduatingStats": "2年生以上 11名 / 全24名 (46%)",
-    "japaneseGraduating": "日本人選手なし (0名)"
+    "japaneseGraduating": "日本人選手なし (0名)",
+    "localeCode": 43
   },
   {
     "id": "neosho-mens",
@@ -13033,7 +13400,8 @@ const INITIAL_COLLEGES = [
     "fwStats": "FW 6名 / 全32名 (19%) ※位置未掲載1名",
     "coachVerified": true,
     "graduatingStats": "2年生以上 9名 / 全32名 (28%)",
-    "japaneseGraduating": "日本人5名中 2年生以上 1名 (Yuki Suzuki)"
+    "japaneseGraduating": "日本人5名中 2年生以上 1名 (Yuki Suzuki)",
+    "localeCode": 33
   },
   {
     "id": "glendaleaz-mens",
@@ -13064,7 +13432,8 @@ const INITIAL_COLLEGES = [
     "japanesePct": "要確認 (公式ロスター取得不可)",
     "fwStats": "要確認 (公式ロスター取得不可)",
     "graduatingStats": "要確認 (公式ロスター取得不可)",
-    "japaneseGraduating": "要確認 (公式ロスター取得不可)"
+    "japaneseGraduating": "要確認 (公式ロスター取得不可)",
+    "localeCode": 21
   },
   {
     "id": "pima-mens",
@@ -13099,7 +13468,8 @@ const INITIAL_COLLEGES = [
     "japanesePct": "0% (0/28名)",
     "fwStats": "FW 2名 / 全28名 (7%)",
     "graduatingStats": "2年生以上 14名 / 全28名 (50%)",
-    "japaneseGraduating": "日本人選手なし (0名)"
+    "japaneseGraduating": "日本人選手なし (0名)",
+    "localeCode": 11
   },
   {
     "id": "wallacestate-mens",
@@ -13132,7 +13502,8 @@ const INITIAL_COLLEGES = [
     "japanesePct": "0% (0/12名・公開分のみ)",
     "fwStats": "FW 3名 / 公開12名 (25%・公開分のみ)",
     "graduatingStats": "2年生以上 13名 / 学年公開13名 (全31名中18名は学年未掲載・公開分のみ)",
-    "japaneseGraduating": "要確認 (ホームタウン非公開)"
+    "japaneseGraduating": "要確認 (ホームタウン非公開)",
+    "localeCode": 42
   },
   {
     "id": "schoolcraft-mens",
@@ -13167,7 +13538,8 @@ const INITIAL_COLLEGES = [
     "japanesePct": "0% (0/30名)",
     "fwStats": "FW 8名 / 全30名 (27%)",
     "graduatingStats": "2年生以上 15名 / 全30名 (50%)",
-    "japaneseGraduating": "日本人選手なし (0名)"
+    "japaneseGraduating": "日本人選手なし (0名)",
+    "localeCode": 13
   },
   {
     "id": "heartland-mens",
@@ -13202,7 +13574,8 @@ const INITIAL_COLLEGES = [
     "japanesePct": "0% (0/22名)",
     "fwStats": "FW 2名 / 全22名 (9%)",
     "graduatingStats": "2年生以上 4名 / 全22名 (18%)",
-    "japaneseGraduating": "日本人選手なし (0名)"
+    "japaneseGraduating": "日本人選手なし (0名)",
+    "localeCode": 22
   },
   {
     "id": "bethelind-mens",
@@ -13239,7 +13612,8 @@ const INITIAL_COLLEGES = [
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "strengthLevel": 5,
-    "strengthNote": "NAIA全米優勝 (2022)"
+    "strengthNote": "NAIA全米優勝 (2022)",
+    "localeCode": 13
   },
   {
     "id": "bethelten-mens",
@@ -13276,7 +13650,8 @@ const INITIAL_COLLEGES = [
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "strengthLevel": 4,
-    "strengthNote": "NAIA 2025 全米大会出場校"
+    "strengthNote": "NAIA 2025 全米大会出場校",
+    "localeCode": 32
   },
   {
     "id": "carrollmt-mens",
@@ -13313,7 +13688,8 @@ const INITIAL_COLLEGES = [
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "strengthLevel": 4,
-    "strengthNote": "NAIA 2025 全米大会出場校"
+    "strengthNote": "NAIA 2025 全米大会出場校",
+    "localeCode": 13
   },
   {
     "id": "concordianeb-mens",
@@ -13348,7 +13724,8 @@ const INITIAL_COLLEGES = [
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "strengthLevel": 4,
-    "strengthNote": "NAIA 2025 全米大会出場校"
+    "strengthNote": "NAIA 2025 全米大会出場校",
+    "localeCode": 32
   },
   {
     "id": "daltonstate-mens",
@@ -13383,7 +13760,8 @@ const INITIAL_COLLEGES = [
     "coachVerified": true,
     "siteUrl": "https://dsroadrunners.com/sports/mens-soccer",
     "strengthLevel": 5,
-    "strengthNote": "NAIA全米優勝 (2024)"
+    "strengthNote": "NAIA全米優勝 (2024)",
+    "localeCode": 13
   },
   {
     "id": "easternoregon-mens",
@@ -13418,7 +13796,8 @@ const INITIAL_COLLEGES = [
     "coachVerified": true,
     "siteUrl": "https://eousports.com/sports/mens-soccer",
     "strengthLevel": 4,
-    "strengthNote": "NAIA 2025 全米大会出場校"
+    "strengthNote": "NAIA 2025 全米大会出場校",
+    "localeCode": 33
   },
   {
     "id": "grace-mens",
@@ -13455,7 +13834,8 @@ const INITIAL_COLLEGES = [
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "strengthLevel": 4,
-    "strengthNote": "NAIA 2025 全米大会出場校"
+    "strengthNote": "NAIA 2025 全米大会出場校",
+    "localeCode": 32
   },
   {
     "id": "harrisstowe-mens",
@@ -13490,7 +13870,8 @@ const INITIAL_COLLEGES = [
     "coachVerified": true,
     "siteUrl": "https://hornetsathletics.com/sports/mens-soccer",
     "strengthLevel": 4,
-    "strengthNote": "NAIA 2025 全米大会出場校"
+    "strengthNote": "NAIA 2025 全米大会出場校",
+    "localeCode": 11
   },
   {
     "id": "indianatech-mens",
@@ -13527,7 +13908,8 @@ const INITIAL_COLLEGES = [
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "strengthLevel": 4,
-    "strengthNote": "NAIA 2025 全米大会出場校"
+    "strengthNote": "NAIA 2025 全米大会出場校",
+    "localeCode": 11
   },
   {
     "id": "johnbrown-mens",
@@ -13562,7 +13944,8 @@ const INITIAL_COLLEGES = [
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "strengthLevel": 4,
-    "strengthNote": "NAIA 2025 全米大会出場校"
+    "strengthNote": "NAIA 2025 全米大会出場校",
+    "localeCode": 32
   },
   {
     "id": "lasierra-mens",
@@ -13599,7 +13982,8 @@ const INITIAL_COLLEGES = [
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "strengthLevel": 4,
-    "strengthNote": "NAIA 2025 全米大会出場校"
+    "strengthNote": "NAIA 2025 全米大会出場校",
+    "localeCode": 11
   },
   {
     "id": "life-mens",
@@ -13636,7 +14020,8 @@ const INITIAL_COLLEGES = [
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "strengthLevel": 4,
-    "strengthNote": "NAIA 2025 全米大会出場校"
+    "strengthNote": "NAIA 2025 全米大会出場校",
+    "localeCode": 13
   },
   {
     "id": "lsualexandria-mens",
@@ -13671,7 +14056,8 @@ const INITIAL_COLLEGES = [
     "coachVerified": true,
     "siteUrl": "https://lsuagenerals.com/sports/mens-soccer",
     "strengthLevel": 4,
-    "strengthNote": "NAIA 2025 全米大会出場校"
+    "strengthNote": "NAIA 2025 全米大会出場校",
+    "localeCode": 41
   },
   {
     "id": "lsushreveport-mens",
@@ -13704,7 +14090,8 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://lsusathletics.com/sports/msoc/2026-27",
     "coachVerified": true,
     "strengthLevel": 4,
-    "strengthNote": "NAIA 2025 全米大会出場校"
+    "strengthNote": "NAIA 2025 全米大会出場校",
+    "localeCode": 12
   },
   {
     "id": "madonna-mens",
@@ -13741,7 +14128,8 @@ const INITIAL_COLLEGES = [
     "financialRisk": 2,
     "financialNote": "運営収支が赤字(収入が支出の90%)、純資産が3年で15%減、授業料収入への依存72% / IPEDS 2020-21～2022-23",
     "strengthLevel": 4,
-    "strengthNote": "NAIA 2025 全米大会出場校"
+    "strengthNote": "NAIA 2025 全米大会出場校",
+    "localeCode": 13
   },
   {
     "id": "milligan-mens",
@@ -13778,7 +14166,8 @@ const INITIAL_COLLEGES = [
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "strengthLevel": 4,
-    "strengthNote": "NAIA 2025 全米大会出場校"
+    "strengthNote": "NAIA 2025 全米大会出場校",
+    "localeCode": 22
   },
   {
     "id": "olivetnazarene-mens",
@@ -13813,7 +14202,8 @@ const INITIAL_COLLEGES = [
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "coachVerified": true,
     "strengthLevel": 4,
-    "strengthNote": "NAIA 2025 全米大会出場校"
+    "strengthNote": "NAIA 2025 全米大会出場校",
+    "localeCode": 23
   },
   {
     "id": "ottawa-mens",
@@ -13850,7 +14240,8 @@ const INITIAL_COLLEGES = [
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "strengthLevel": 4,
-    "strengthNote": "NAIA 2025 全米大会出場校"
+    "strengthNote": "NAIA 2025 全米大会出場校",
+    "localeCode": 32
   },
   {
     "id": "rockymountain-mens",
@@ -13887,7 +14278,8 @@ const INITIAL_COLLEGES = [
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "strengthLevel": 4,
-    "strengthNote": "NAIA 2025 全米大会出場校"
+    "strengthNote": "NAIA 2025 全米大会出場校",
+    "localeCode": 12
   },
   {
     "id": "unioncommonwealth-mens",
@@ -13920,7 +14312,8 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://gounionbulldogs.com/sports/msoc/2026-27",
     "coachVerified": true,
     "strengthLevel": 4,
-    "strengthNote": "NAIA 2025 全米大会出場校"
+    "strengthNote": "NAIA 2025 全米大会出場校",
+    "localeCode": 33
   },
   {
     "id": "warnerpacific-mens",
@@ -13957,7 +14350,8 @@ const INITIAL_COLLEGES = [
     "financialRisk": 3,
     "financialNote": "運営収支が赤字(収入が支出の83%)、純資産が支出の0.7年分しかない、純資産が3年で27%減 / IPEDS 2020-21～2022-23",
     "strengthLevel": 4,
-    "strengthNote": "NAIA 2025 全米大会出場校"
+    "strengthNote": "NAIA 2025 全米大会出場校",
+    "localeCode": 11
   },
   {
     "id": "westcliff-mens",
@@ -13992,7 +14386,8 @@ const INITIAL_COLLEGES = [
     "coachVerified": true,
     "siteUrl": "https://westcliffathletics.com/sports/msoc/2026-27",
     "strengthLevel": 4,
-    "strengthNote": "NAIA 2025 全米大会出場校"
+    "strengthNote": "NAIA 2025 全米大会出場校",
+    "localeCode": 11
   },
   {
     "id": "wiley-mens",
@@ -14026,7 +14421,8 @@ const INITIAL_COLLEGES = [
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "strengthLevel": 4,
-    "strengthNote": "NAIA 2025 全米大会出場校"
+    "strengthNote": "NAIA 2025 全米大会出場校",
+    "localeCode": 32
   },
   {
     "id": "williampenn-mens",
@@ -14061,7 +14457,8 @@ const INITIAL_COLLEGES = [
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "coachVerified": true,
     "strengthLevel": 4,
-    "strengthNote": "NAIA 2025 全米大会出場校"
+    "strengthNote": "NAIA 2025 全米大会出場校",
+    "localeCode": 33
   },
   {
     "id": "wvutech-mens",
@@ -14096,7 +14493,8 @@ const INITIAL_COLLEGES = [
     "coachVerified": true,
     "siteUrl": "https://goldenbearathletics.com/sports/mens-soccer",
     "strengthLevel": 4,
-    "strengthNote": "NAIA 2025 全米大会出場校"
+    "strengthNote": "NAIA 2025 全米大会出場校",
+    "localeCode": 13
   },
   {
     "id": "xavierla-mens",
@@ -14133,7 +14531,8 @@ const INITIAL_COLLEGES = [
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "strengthLevel": 4,
-    "strengthNote": "NAIA 2025 全米大会出場校"
+    "strengthNote": "NAIA 2025 全米大会出場校",
+    "localeCode": 11
   },
   {
     "id": "loyolauniversitychic-mens",
@@ -14167,7 +14566,8 @@ const INITIAL_COLLEGES = [
     "annualTuitionUSD": 58510,
     "roomAndBoardUSD": 17980,
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "localeCode": 11
   },
   {
     "id": "northwesternuniversi-mens",
@@ -14201,7 +14601,8 @@ const INITIAL_COLLEGES = [
     "annualTuitionUSD": 73062,
     "roomAndBoardUSD": 22941,
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "localeCode": 13
   },
   {
     "id": "merrimackcollege-mens",
@@ -14235,7 +14636,8 @@ const INITIAL_COLLEGES = [
     "annualTuitionUSD": 58087,
     "roomAndBoardUSD": 24634,
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "localeCode": 21
   },
   {
     "id": "iuindy-mens",
@@ -14267,7 +14669,8 @@ const INITIAL_COLLEGES = [
     "strengthLevel": 1,
     "strengthNote": "平均170位 (2026年 184位 / 2025年 168位 / 2024年 158位)",
     "annualTuitionUSD": 36110,
-    "roomAndBoardUSD": 14006
+    "roomAndBoardUSD": 14006,
+    "localeCode": 11
   },
   {
     "id": "utahtechuniversity-mens",
@@ -14300,7 +14703,8 @@ const INITIAL_COLLEGES = [
     "strengthNote": "平均178位 (2026年 205位 / 2025年 152位 / 2024年 177位)",
     "annualTuitionUSD": 19628,
     "roomAndBoardUSD": 7750,
-    "intlFriendlyRating": "High"
+    "intlFriendlyRating": "High",
+    "localeCode": 12
   },
   {
     "id": "loyolamarymountunive-mens",
@@ -14334,7 +14738,8 @@ const INITIAL_COLLEGES = [
     "annualTuitionUSD": 68939,
     "roomAndBoardUSD": 23602,
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23"
+    "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
+    "localeCode": 11
   },
   {
     "id": "indianhills-mens",
@@ -14368,7 +14773,8 @@ const INITIAL_COLLEGES = [
     "japanesePct": "15% (6/40名)",
     "fwStats": "FW 10名 / 全40名 (25%)",
     "graduatingStats": "2年生以上 14名 / 全40名 (35%)",
-    "japaneseGraduating": "日本人6名中 2年生以上 2名 (Taiga Kunishima, Rao Nishigami)"
+    "japaneseGraduating": "日本人6名中 2年生以上 2名 (Taiga Kunishima, Rao Nishigami)",
+    "localeCode": 33
   },
   {
     "id": "montgomery-mens",
@@ -14402,7 +14808,8 @@ const INITIAL_COLLEGES = [
     "japanesePct": "7% (2/28名)",
     "fwStats": "FW 5名 / 全28名 (18%)",
     "graduatingStats": "2年生以上 17名 / 全28名 (61%)",
-    "japaneseGraduating": "日本人2名中 2年生以上 0名"
+    "japaneseGraduating": "日本人2名中 2年生以上 0名",
+    "localeCode": 13
   },
   {
     "id": "mohave-mens",
@@ -14436,7 +14843,8 @@ const INITIAL_COLLEGES = [
     "japanesePct": "0% (0/25名)",
     "fwStats": "FW 6名 / 全25名 (24%)",
     "graduatingStats": "2年生以上 16名 / 全25名 (64%)",
-    "japaneseGraduating": "日本人選手なし (0名)"
+    "japaneseGraduating": "日本人選手なし (0名)",
+    "localeCode": 41
   },
   {
     "id": "otero-mens",
@@ -14470,7 +14878,8 @@ const INITIAL_COLLEGES = [
     "japanesePct": "22% (7/32名)",
     "fwStats": "FW 4名 / 全32名 (12%)",
     "graduatingStats": "2年生以上 13名 / 全32名 (41%)",
-    "japaneseGraduating": "日本人7名中 2年生以上 4名 (Soju Sekiguchi, Hikaru Maekawa, Shuma Arai, Rio Okamoto)"
+    "japaneseGraduating": "日本人7名中 2年生以上 4名 (Soju Sekiguchi, Hikaru Maekawa, Shuma Arai, Rio Okamoto)",
+    "localeCode": 33
   },
   {
     "id": "murraystate-mens",
@@ -14504,7 +14913,8 @@ const INITIAL_COLLEGES = [
     "japanesePct": "14% (3/21名)",
     "fwStats": "FW 6名 / 全21名 (29%)",
     "graduatingStats": "2年生以上 5名 / 全21名 (24%)",
-    "japaneseGraduating": "日本人3名中 2年生以上 2名 (Woohee Chung, Yui Hasegawa)"
+    "japaneseGraduating": "日本人3名中 2年生以上 2名 (Woohee Chung, Yui Hasegawa)",
+    "localeCode": 43
   },
   {
     "id": "blinn-mens",
@@ -14538,7 +14948,8 @@ const INITIAL_COLLEGES = [
     "japanesePct": "0% (0/36名)",
     "fwStats": "FW 12名 / 全36名 (33%)",
     "graduatingStats": "2年生以上 12名 / 全36名 (33%)",
-    "japaneseGraduating": "日本人選手なし (0名)"
+    "japaneseGraduating": "日本人選手なし (0名)",
+    "localeCode": 32
   },
   {
     "id": "angelina-mens",
@@ -14572,7 +14983,8 @@ const INITIAL_COLLEGES = [
     "japanesePct": "14% (3/22名)",
     "fwStats": "FW 5名 / 全22名 (23%) ※位置未掲載1名",
     "graduatingStats": "2年生以上 11名 / 全22名 (50%)",
-    "japaneseGraduating": "日本人3名中 2年生以上 3名 (Yumeki Matsumoto, Ryudai Seki, Kanta Maruyama)"
+    "japaneseGraduating": "日本人3名中 2年生以上 3名 (Yumeki Matsumoto, Ryudai Seki, Kanta Maruyama)",
+    "localeCode": 33
   },
   {
     "id": "chowan-mens",
@@ -14608,7 +15020,8 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://gocuhawks.com/sports/mens-soccer",
     "japanesePct": "6% (2/36名)",
     "graduatingStats": "2年生以上 24名 / 全36名 (67%)",
-    "japaneseGraduating": "日本人2名中 2年生以上 1名 (Ken Naito Jr.)"
+    "japaneseGraduating": "日本人2名中 2年生以上 1名 (Ken Naito Jr.)",
+    "localeCode": 43
   },
   {
     "id": "coloradoschoolofmines-mens",
@@ -14644,7 +15057,8 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://minesathletics.com/sports/mens-soccer",
     "japanesePct": "4% (1/27名)",
     "graduatingStats": "2年生以上 8名 / 全27名 (30%) ※R-Fr. 4名は2年目だが学年はFr.扱いのため除外",
-    "japaneseGraduating": "日本人1名中 2年生以上 0名 (Kaoru Kato Fr.)"
+    "japaneseGraduating": "日本人1名中 2年生以上 0名 (Kaoru Kato Fr.)",
+    "localeCode": 21
   },
   {
     "id": "southernnazarene-mens",
@@ -14680,7 +15094,8 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://snuathletics.com/sports/mens-soccer",
     "japanesePct": "3% (1/33名)",
     "graduatingStats": "2年生以上 23名 / 全33名 (70%)",
-    "japaneseGraduating": "日本人1名中 2年生以上 1名 (Ryunosuke Noda Jr.)"
+    "japaneseGraduating": "日本人1名中 2年生以上 1名 (Ryunosuke Noda Jr.)",
+    "localeCode": 21
   },
   {
     "id": "tennesseesouthern-mens",
@@ -14718,7 +15133,8 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://utsfirehawks.com/sports/mens-soccer",
     "japanesePct": "14% (4/28名)",
     "graduatingStats": "2年生以上 21名 / 全28名 (75%)",
-    "japaneseGraduating": "日本人4名中 2年生以上 0名 (全員Fr.)"
+    "japaneseGraduating": "日本人4名中 2年生以上 0名 (全員Fr.)",
+    "localeCode": 32
   },
   {
     "id": "utrgv-discontinued-mens",
@@ -14752,7 +15168,8 @@ const INITIAL_COLLEGES = [
     "campUrl": "",
     "siteUrl": "https://utrgvvaqueros.com/sports/mens-soccer",
     "strengthLevel": 1,
-    "strengthNote": "廃部予定につき参考外"
+    "strengthNote": "廃部予定につき参考外",
+    "localeCode": 12
   },
   {
     "id": "marianuniversity-indy-mens",
@@ -14783,7 +15200,8 @@ const INITIAL_COLLEGES = [
     "rosterStats": "要確認",
     "questionnaireUrl": "https://www.google.com/search?q=Marian+University+Indianapolis+Men%27s+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=Marian+University+Indianapolis+Soccer+ID+Camp",
-    "siteUrl": "https://marianknights.com/sports/mens-soccer"
+    "siteUrl": "https://marianknights.com/sports/mens-soccer",
+    "localeCode": 11
   },
   {
     "id": "forthaysstate-mens",
@@ -14817,7 +15235,8 @@ const INITIAL_COLLEGES = [
     "coachVerified": true,
     "siteUrl": "https://fhsuathletics.com/sports/mens-soccer",
     "strengthLevel": 5,
-    "strengthNote": "United Soccer Coaches D2ポール 2位 (2026-12-08)"
+    "strengthNote": "United Soccer Coaches D2ポール 2位 (2026-12-08)",
+    "localeCode": 33
   },
   {
     "id": "lincolnuniversitymo-mens",
@@ -14851,7 +15270,8 @@ const INITIAL_COLLEGES = [
     "coachVerified": true,
     "siteUrl": "https://lubluetigers.com/sports/mens-soccer",
     "strengthLevel": 5,
-    "strengthNote": "United Soccer Coaches D2ポール 6位 (2026-12-08)"
+    "strengthNote": "United Soccer Coaches D2ポール 6位 (2026-12-08)",
+    "localeCode": 13
   },
   {
     "id": "daviselkinscollege-mens",
@@ -14885,7 +15305,8 @@ const INITIAL_COLLEGES = [
     "coachVerified": true,
     "siteUrl": "https://senatornation.com/sports/mens-soccer",
     "strengthLevel": 5,
-    "strengthNote": "United Soccer Coaches D2ポール 7位 (2026-12-08)"
+    "strengthNote": "United Soccer Coaches D2ポール 7位 (2026-12-08)",
+    "localeCode": 33
   },
   {
     "id": "emoryhenry-mens",
@@ -14919,7 +15340,8 @@ const INITIAL_COLLEGES = [
     "coachVerified": true,
     "siteUrl": "https://www.gowasps.com/sports/msoc/index",
     "strengthLevel": 5,
-    "strengthNote": "United Soccer Coaches D2ポール 8位 (2026-12-08)"
+    "strengthNote": "United Soccer Coaches D2ポール 8位 (2026-12-08)",
+    "localeCode": 41
   },
   {
     "id": "treveccanazarene-mens",
@@ -14953,7 +15375,8 @@ const INITIAL_COLLEGES = [
     "coachVerified": true,
     "siteUrl": "https://tnutrojans.com/sports/mens-soccer",
     "strengthLevel": 4,
-    "strengthNote": "United Soccer Coaches D2ポール 17位 (2026-12-08)"
+    "strengthNote": "United Soccer Coaches D2ポール 17位 (2026-12-08)",
+    "localeCode": 11
   },
   {
     "id": "uccs-mens",
@@ -14987,7 +15410,8 @@ const INITIAL_COLLEGES = [
     "coachVerified": true,
     "siteUrl": "https://gomountainlions.com/sports/mens-soccer",
     "strengthLevel": 4,
-    "strengthNote": "United Soccer Coaches D2ポール 19位 (2026-12-08)"
+    "strengthNote": "United Soccer Coaches D2ポール 19位 (2026-12-08)",
+    "localeCode": 11
   },
   {
     "id": "leesmcrae-mens",
@@ -15021,7 +15445,8 @@ const INITIAL_COLLEGES = [
     "coachVerified": true,
     "siteUrl": "https://lmcbobcats.com/sports/mens-soccer",
     "strengthLevel": 4,
-    "strengthNote": "United Soccer Coaches D2ポール 23位 (2026-12-08)"
+    "strengthNote": "United Soccer Coaches D2ポール 23位 (2026-12-08)",
+    "localeCode": 42
   },
   {
     "id": "westernoregon-mens",
@@ -15054,7 +15479,8 @@ const INITIAL_COLLEGES = [
     "coachVerified": true,
     "siteUrl": "https://wouwolves.com/sports/mens-soccer",
     "strengthLevel": 4,
-    "strengthNote": "United Soccer Coaches D2ポール 25位 (2026-12-08)"
+    "strengthNote": "United Soccer Coaches D2ポール 25位 (2026-12-08)",
+    "localeCode": 31
   }
 ];
 
@@ -15077,6 +15503,10 @@ const COLLEGE_DATA_FIXES = {
     "assistantCoach": [
       "Phil Jones (Associate HC)",
       "Phil Jones (Associate HC); Gaye Diadie (Assistant Coach); Michal Gorszczaryk (Assistant Coach)"
+    ],
+    "localeCode": [
+      null,
+      22
     ]
   },
   "wakeforestuniversity-mens": {
@@ -15115,6 +15545,10 @@ const COLLEGE_DATA_FIXES = {
     "assistantCoachEmail": [
       "brennerd@wfu.edu",
       "brennerd@wfu.edu,Schilazj@wfu.edu,taiwoa@wfu.edu"
+    ],
+    "localeCode": [
+      null,
+      11
     ]
   },
   "universityofvirginia-mens": {
@@ -15137,6 +15571,10 @@ const COLLEGE_DATA_FIXES = {
     "assistantCoachEmail": [
       "mchulis@virginia.edu",
       "mchulis@virginia.edu,mrc5r@virginia.edu,jfenwick@virginia.edu"
+    ],
+    "localeCode": [
+      null,
+      22
     ]
   },
   "syracuseuniversity-mens": {
@@ -15175,6 +15613,10 @@ const COLLEGE_DATA_FIXES = {
     "assistantCoachEmail": [
       "jmasalin@syr.edu",
       "jmasalin@syr.edu,cevans21@syr.edu"
+    ],
+    "localeCode": [
+      null,
+      12
     ]
   },
   "southernmethodistuni-mens": {
@@ -15217,6 +15659,10 @@ const COLLEGE_DATA_FIXES = {
     "financialNote": [
       null,
       "指標上は問題なし / IPEDS 2020-21～2022-23"
+    ],
+    "localeCode": [
+      null,
+      21
     ]
   },
   "uncchapelhill-mens": {
@@ -15247,6 +15693,10 @@ const COLLEGE_DATA_FIXES = {
     "japanesePlayers": [
       "0名 (要問合せ)",
       "0名 (公式ロスター確認 / 出身地不明2名)"
+    ],
+    "localeCode": [
+      null,
+      13
     ]
   },
   "universityofnotredam-mens": {
@@ -15277,6 +15727,10 @@ const COLLEGE_DATA_FIXES = {
     "financialNote": [
       null,
       "指標上は問題なし / IPEDS 2020-21～2022-23"
+    ],
+    "localeCode": [
+      null,
+      21
     ]
   },
   "universityofpittsbur-mens": {
@@ -15307,6 +15761,10 @@ const COLLEGE_DATA_FIXES = {
     "coachEmail": [
       "pittmsoccer@athletics.pitt.edu",
       "msoccer@athletics.pitt.edu"
+    ],
+    "localeCode": [
+      null,
+      11
     ]
   },
   "dukeuniversity-mens": {
@@ -15345,6 +15803,10 @@ const COLLEGE_DATA_FIXES = {
     "financialNote": [
       null,
       "指標上は問題なし / IPEDS 2020-21～2022-23"
+    ],
+    "localeCode": [
+      null,
+      11
     ]
   },
   "ucberkeleycal-mens": {
@@ -15383,6 +15845,10 @@ const COLLEGE_DATA_FIXES = {
     "assistantCoachEmail": [
       "hfoulk@berkeley.edu",
       "hfoulk@berkeley.edu,ricardo.gutierrez@berkeley.edu,jake.wilson@berkeley.edu,philippe.dupont@berkeley.edu"
+    ],
+    "localeCode": [
+      null,
+      12
     ]
   },
   "universityoflouisvil-mens": {
@@ -15417,6 +15883,10 @@ const COLLEGE_DATA_FIXES = {
     "coachVerified": [
       null,
       true
+    ],
+    "localeCode": [
+      null,
+      11
     ]
   },
   "ncstateuniversity-mens": {
@@ -15443,6 +15913,10 @@ const COLLEGE_DATA_FIXES = {
     "japanesePlayers": [
       "0名 (要問合せ)",
       "1名 (公式ロスター確認) Hayato Takayama"
+    ],
+    "localeCode": [
+      null,
+      11
     ]
   },
   "virginiatech-mens": {
@@ -15469,6 +15943,10 @@ const COLLEGE_DATA_FIXES = {
     "japanesePlayers": [
       "0名 (要問合せ)",
       "0名 (公式ロスター確認)"
+    ],
+    "localeCode": [
+      null,
+      13
     ]
   },
   "bostoncollege-mens": {
@@ -15515,6 +15993,10 @@ const COLLEGE_DATA_FIXES = {
     "financialNote": [
       null,
       "指標上は問題なし / IPEDS 2020-21～2022-23"
+    ],
+    "localeCode": [
+      null,
+      13
     ]
   },
   "indianauniversityblo-mens": {
@@ -15541,6 +16023,10 @@ const COLLEGE_DATA_FIXES = {
     "japanesePlayers": [
       "0名 (要問合せ)",
       "0名 (公式ロスター確認)"
+    ],
+    "localeCode": [
+      null,
+      13
     ]
   },
   "universityofmaryland-mens": {
@@ -15563,6 +16049,10 @@ const COLLEGE_DATA_FIXES = {
     "japanesePlayers": [
       "0名 (要問合せ)",
       "0名 (公式ロスター確認)"
+    ],
+    "localeCode": [
+      null,
+      21
     ]
   },
   "universityofwashingt-mens": {
@@ -15605,6 +16095,10 @@ const COLLEGE_DATA_FIXES = {
     "notes": [
       "2021 National Runner-up. Top West Coast powerhouse.",
       "2021 National Runner-up. Top West Coast powerhouse. 【費用】公式2026-27年度 Seattleキャンパス非居住者(公式に『留学生は非居住者授業料』と明記)。学費=非居住者授業料・諸費$45,789(U-Pass $210含む)。寮費=Housing & food $18,858(On/Off campus共通の公式額)。留学生手数料・保険は公式表に記載なし(別途かかる可能性)。出典 admit.washington.edu/costs/coa"
+    ],
+    "localeCode": [
+      null,
+      11
     ]
   },
   "ohiostateuniversity-mens": {
@@ -15635,6 +16129,10 @@ const COLLEGE_DATA_FIXES = {
     "japanesePlayers": [
       "0名 (要問合せ)",
       "0名 (公式ロスター確認)"
+    ],
+    "localeCode": [
+      null,
+      11
     ]
   },
   "pennstateuniversity-mens": {
@@ -15657,6 +16155,10 @@ const COLLEGE_DATA_FIXES = {
     "japanesePlayers": [
       "0名 (要問合せ)",
       "0名 (公式ロスター確認)"
+    ],
+    "localeCode": [
+      null,
+      13
     ]
   },
   "universityofmichigan-mens": {
@@ -15683,6 +16185,10 @@ const COLLEGE_DATA_FIXES = {
     "japanesePlayers": [
       "0名 (要問合せ)",
       "0名 (公式ロスター確認)"
+    ],
+    "localeCode": [
+      null,
+      12
     ]
   },
   "michiganstateunivers-mens": {
@@ -15717,6 +16223,10 @@ const COLLEGE_DATA_FIXES = {
     "japanesePlayers": [
       "0名 (要問合せ)",
       "0名 (公式ロスター確認)"
+    ],
+    "localeCode": [
+      null,
+      13
     ]
   },
   "universityofwisconsi-mens": {
@@ -15751,6 +16261,10 @@ const COLLEGE_DATA_FIXES = {
     "coachVerified": [
       null,
       true
+    ],
+    "localeCode": [
+      null,
+      11
     ]
   },
   "rutgersuniversity-mens": {
@@ -15777,6 +16291,10 @@ const COLLEGE_DATA_FIXES = {
     "japanesePlayers": [
       "0名 (要問合せ)",
       "0名 (公式ロスター確認 / 出身地不明1名)"
+    ],
+    "localeCode": [
+      null,
+      21
     ]
   },
   "georgetownuniversity-mens": {
@@ -15815,6 +16333,10 @@ const COLLEGE_DATA_FIXES = {
     "financialNote": [
       null,
       "指標上は問題なし / IPEDS 2020-21～2022-23"
+    ],
+    "localeCode": [
+      null,
+      11
     ]
   },
   "universityofakron-mens": {
@@ -15845,6 +16367,10 @@ const COLLEGE_DATA_FIXES = {
     "coachEmail": [
       "jembick@uakron.edu",
       "menssoccer@uakron.edu"
+    ],
+    "localeCode": [
+      null,
+      12
     ]
   },
   "creightonuniversity-mens": {
@@ -15883,6 +16409,10 @@ const COLLEGE_DATA_FIXES = {
     "financialNote": [
       null,
       "指標上は問題なし / IPEDS 2020-21～2022-23"
+    ],
+    "localeCode": [
+      null,
+      11
     ]
   },
   "providencecollege-mens": {
@@ -15913,6 +16443,10 @@ const COLLEGE_DATA_FIXES = {
     "financialNote": [
       null,
       "指標上は問題なし / IPEDS 2020-21～2022-23"
+    ],
+    "localeCode": [
+      null,
+      12
     ]
   },
   "stjohnsuniversity-mens": {
@@ -15947,6 +16481,10 @@ const COLLEGE_DATA_FIXES = {
     "financialNote": [
       null,
       "指標上は問題なし / IPEDS 2020-21～2022-23"
+    ],
+    "localeCode": [
+      null,
+      11
     ]
   },
   "uconnuniversityofcon-mens": {
@@ -15973,6 +16511,10 @@ const COLLEGE_DATA_FIXES = {
     "headCoach": [
       "Chris Gbandi",
       "Caleb Porter"
+    ],
+    "localeCode": [
+      null,
+      31
     ]
   },
   "butleruniversity-mens": {
@@ -16019,6 +16561,10 @@ const COLLEGE_DATA_FIXES = {
     "coachVerified": [
       null,
       true
+    ],
+    "localeCode": [
+      null,
+      11
     ]
   },
   "xavieruniversity-mens": {
@@ -16053,6 +16599,10 @@ const COLLEGE_DATA_FIXES = {
     "financialNote": [
       null,
       "指標上は問題なし / IPEDS 2020-21～2022-23"
+    ],
+    "localeCode": [
+      null,
+      11
     ]
   },
   "setonhalluniversity-mens": {
@@ -16091,6 +16641,10 @@ const COLLEGE_DATA_FIXES = {
     "financialNote": [
       null,
       "指標上は問題なし / IPEDS 2020-21～2022-23"
+    ],
+    "localeCode": [
+      null,
+      21
     ]
   },
   "marquetteuniversity-mens": {
@@ -16133,6 +16687,10 @@ const COLLEGE_DATA_FIXES = {
     "coachVerified": [
       null,
       true
+    ],
+    "localeCode": [
+      null,
+      11
     ]
   },
   "villanovauniversity-mens": {
@@ -16171,6 +16729,10 @@ const COLLEGE_DATA_FIXES = {
     "financialNote": [
       null,
       "指標上は問題なし / IPEDS 2020-21～2022-23"
+    ],
+    "localeCode": [
+      null,
+      21
     ]
   },
   "depauluniversity-mens": {
@@ -16213,6 +16775,10 @@ const COLLEGE_DATA_FIXES = {
     "financialNote": [
       null,
       "指標上は問題なし / IPEDS 2020-21～2022-23"
+    ],
+    "localeCode": [
+      null,
+      11
     ]
   },
   "marshalluniversity-mens": {
@@ -16243,6 +16809,10 @@ const COLLEGE_DATA_FIXES = {
     "coachEmail": [
       "grassie@marshall.edu",
       "msoccer@marshall.edu"
+    ],
+    "localeCode": [
+      null,
+      13
     ]
   },
   "westvirginiauniversi-mens": {
@@ -16269,6 +16839,10 @@ const COLLEGE_DATA_FIXES = {
     "japanesePlayers": [
       "0名 (要問合せ)",
       "1名 (公式ロスター確認) Kanta Ishii"
+    ],
+    "localeCode": [
+      null,
+      13
     ]
   },
   "universityofkentucky-mens": {
@@ -16291,6 +16865,10 @@ const COLLEGE_DATA_FIXES = {
     "japanesePlayers": [
       "0名 (要問合せ)",
       "0名 (公式ロスター確認)"
+    ],
+    "localeCode": [
+      null,
+      11
     ]
   },
   "ucfunivofcentralflor-mens": {
@@ -16313,6 +16891,10 @@ const COLLEGE_DATA_FIXES = {
     "japanesePlayers": [
       "0名 (要問合せ)",
       "3名 (公式ロスター確認) Seiryu Ono, Sena Yamamoto, Takahiro Fujita"
+    ],
+    "localeCode": [
+      null,
+      21
     ]
   },
   "jamesmadisonuniversi-mens": {
@@ -16343,6 +16925,10 @@ const COLLEGE_DATA_FIXES = {
     "japanesePlayers": [
       "0名 (要問合せ)",
       "0名 (公式ロスター確認)"
+    ],
+    "localeCode": [
+      null,
+      13
     ]
   },
   "universityofsouthcar-mens": {
@@ -16365,6 +16951,10 @@ const COLLEGE_DATA_FIXES = {
     "japanesePlayers": [
       "0名 (要問合せ)",
       "0名 (公式ロスター確認)"
+    ],
+    "localeCode": [
+      null,
+      12
     ]
   },
   "coastalcarolinaunive-mens": {
@@ -16403,6 +16993,10 @@ const COLLEGE_DATA_FIXES = {
     "coachVerified": [
       null,
       true
+    ],
+    "localeCode": [
+      null,
+      13
     ]
   },
   "olddominionuniversit-mens": {
@@ -16429,6 +17023,10 @@ const COLLEGE_DATA_FIXES = {
     "japanesePlayers": [
       "0名 (要問合せ)",
       "0名 (公式ロスター確認)"
+    ],
+    "localeCode": [
+      null,
+      12
     ]
   },
   "georgiastateuniversi-mens": {
@@ -16455,6 +17053,10 @@ const COLLEGE_DATA_FIXES = {
     "japanesePlayers": [
       "0名 (要問合せ)",
       "0名 (公式ロスター確認 / 出身地不明1名)"
+    ],
+    "localeCode": [
+      null,
+      11
     ]
   },
   "georgiasouthernunive-mens": {
@@ -16489,6 +17091,10 @@ const COLLEGE_DATA_FIXES = {
     "coachVerified": [
       null,
       true
+    ],
+    "localeCode": [
+      null,
+      32
     ]
   },
   "fiufloridainternatio-mens": {
@@ -16523,6 +17129,10 @@ const COLLEGE_DATA_FIXES = {
     "japanesePlayers": [
       "0名 (要問合せ)",
       "0名 (公式ロスター確認 / 出身地不明1名)"
+    ],
+    "localeCode": [
+      null,
+      21
     ]
   },
   "unccharlotte-mens": {
@@ -16561,6 +17171,10 @@ const COLLEGE_DATA_FIXES = {
     "japanesePlayers": [
       "0名 (要問合せ)",
       "1名 (公式ロスター確認) Natsuki Ogata"
+    ],
+    "localeCode": [
+      null,
+      11
     ]
   },
   "universityoftulsa-mens": {
@@ -16599,6 +17213,10 @@ const COLLEGE_DATA_FIXES = {
     "financialNote": [
       null,
       "指標上は問題なし / IPEDS 2020-21～2022-23"
+    ],
+    "localeCode": [
+      null,
+      11
     ]
   },
   "usfunivofsouthflorid-mens": {
@@ -16629,6 +17247,10 @@ const COLLEGE_DATA_FIXES = {
     "japanesePlayers": [
       "0名 (要問合せ)",
       "0名 (公式ロスター確認 / 出身地不明2名)"
+    ],
+    "localeCode": [
+      null,
+      11
     ]
   },
   "universityofmemphis-mens": {
@@ -16659,6 +17281,10 @@ const COLLEGE_DATA_FIXES = {
     "japanesePlayers": [
       "0名 (要問合せ)",
       "1名 (公式ロスター確認) Jin Tokishi"
+    ],
+    "localeCode": [
+      null,
+      11
     ]
   },
   "floridaatlanticfau-mens": {
@@ -16689,6 +17315,10 @@ const COLLEGE_DATA_FIXES = {
     "japanesePlayers": [
       "0名 (要問合せ)",
       "1名 (公式ロスター確認) Manato Ogawa"
+    ],
+    "localeCode": [
+      null,
+      13
     ]
   },
   "templeuniversity-mens": {
@@ -16731,6 +17361,10 @@ const COLLEGE_DATA_FIXES = {
     "coachVerified": [
       null,
       true
+    ],
+    "localeCode": [
+      null,
+      11
     ]
   },
   "uabunivofalabamabirm-mens": {
@@ -16761,6 +17395,10 @@ const COLLEGE_DATA_FIXES = {
     "japanesePlayers": [
       "0名 (要問合せ)",
       "0名 (公式ロスター確認)"
+    ],
+    "localeCode": [
+      null,
+      12
     ]
   },
   "princetonuniversity-mens": {
@@ -16791,6 +17429,10 @@ const COLLEGE_DATA_FIXES = {
     "financialNote": [
       null,
       "指標上は問題なし / IPEDS 2020-21～2022-23"
+    ],
+    "localeCode": [
+      null,
+      13
     ]
   },
   "pennuniversityofpenn-mens": {
@@ -16829,6 +17471,10 @@ const COLLEGE_DATA_FIXES = {
     "financialNote": [
       null,
       "指標上は問題なし / IPEDS 2020-21～2022-23"
+    ],
+    "localeCode": [
+      null,
+      11
     ]
   },
   "cornelluniversity-mens": {
@@ -16859,6 +17505,10 @@ const COLLEGE_DATA_FIXES = {
     "financialNote": [
       null,
       "指標上は問題なし / IPEDS 2020-21～2022-23"
+    ],
+    "localeCode": [
+      null,
+      13
     ]
   },
   "harvarduniversity-mens": {
@@ -16897,6 +17547,10 @@ const COLLEGE_DATA_FIXES = {
     "coachVerified": [
       null,
       true
+    ],
+    "localeCode": [
+      null,
+      12
     ]
   },
   "yaleuniversity-mens": {
@@ -16927,6 +17581,10 @@ const COLLEGE_DATA_FIXES = {
     "financialNote": [
       null,
       "指標上は問題なし / IPEDS 2020-21～2022-23"
+    ],
+    "localeCode": [
+      null,
+      12
     ]
   },
   "dartmouthcollege-mens": {
@@ -16957,6 +17615,10 @@ const COLLEGE_DATA_FIXES = {
     "financialNote": [
       null,
       "指標上は問題なし / IPEDS 2020-21～2022-23"
+    ],
+    "localeCode": [
+      null,
+      33
     ]
   },
   "brownuniversity-mens": {
@@ -16987,6 +17649,10 @@ const COLLEGE_DATA_FIXES = {
     "financialNote": [
       null,
       "指標上は問題なし / IPEDS 2020-21～2022-23"
+    ],
+    "localeCode": [
+      null,
+      12
     ]
   },
   "columbiauniversity-mens": {
@@ -17025,6 +17691,10 @@ const COLLEGE_DATA_FIXES = {
     "coachVerified": [
       null,
       true
+    ],
+    "localeCode": [
+      null,
+      11
     ]
   },
   "ucsantabarbaraucsb-mens": {
@@ -17067,6 +17737,10 @@ const COLLEGE_DATA_FIXES = {
     "notes": [
       "2006年全米王者。観客動員1万人超のHarder Stadium。欧州留学生を積極採用。",
       "2006年全米王者。観客動員1万人超のHarder Stadium。欧州留学生を積極採用。 【費用】公式2026-27年度 新入生・非居住者(Residence Halls)。学費=学費$15,588+キャンパス諸費$2,085+非居住者追加$39,270+健康保険$4,008。寮費=家賃$13,203+食費$10,782。出典 finaid.ucsb.edu 2026-2027 Undergraduate Budget"
+    ],
+    "localeCode": [
+      null,
+      22
     ]
   },
   "calpolysanluisobispo-mens": {
@@ -17131,6 +17805,10 @@ const COLLEGE_DATA_FIXES = {
         "Mustangs",
         "D1 Men's Soccer"
       ]
+    ],
+    "localeCode": [
+      null,
+      23
     ]
   },
   "ucirvine-mens": {
@@ -17169,6 +17847,10 @@ const COLLEGE_DATA_FIXES = {
     "notes": [
       "Anteater Stadium in Orange County California.",
       "Anteater Stadium in Orange County California. 【費用】公式2026-27年度 新入生・非居住者(On Campus)。学費=システム諸費$15,588+キャンパス諸費$4,701+非居住者追加$39,270(健康保険は公式ページに記載なく含まず)。寮費=住居$12,053+食費$7,323。出典 ofas.uci.edu/cost/undergraduate-costs/new-students.php"
+    ],
+    "localeCode": [
+      null,
+      11
     ]
   },
   "calstatefullerton-mens": {
@@ -17203,6 +17885,10 @@ const COLLEGE_DATA_FIXES = {
     "assistantCoachEmail": [
       "caguilar@fullerton.edu",
       "caguilar@fullerton.edu,encardenas@fullerton.edu,ltoth@fullerton.edu,ipuglia@fullerton.edu"
+    ],
+    "localeCode": [
+      null,
+      21
     ]
   },
   "ucdavis-mens": {
@@ -17251,6 +17937,10 @@ const COLLEGE_DATA_FIXES = {
     "assistantCoach": [
       "Chris Leer (Associate HC)",
       "Chris Leer (Associate HC); Jason Hotaling (Associate Head Coach); Cayden Hotaling (Assistant Coach)"
+    ],
+    "localeCode": [
+      null,
+      23
     ]
   },
   "calstatenorthridgecs-mens": {
@@ -17297,6 +17987,10 @@ const COLLEGE_DATA_FIXES = {
     "assistantCoachEmail": [
       "adavila@csun.edu",
       "adavila@csun.edu,Milan.radovic@csun.edu,rafael.garcia@csun.edu"
+    ],
+    "localeCode": [
+      null,
+      11
     ]
   },
   "ucriverside-mens": {
@@ -17353,6 +18047,10 @@ const COLLEGE_DATA_FIXES = {
         "Highlanders",
         "D1 Men's Soccer"
       ]
+    ],
+    "localeCode": [
+      null,
+      11
     ]
   },
   "ucsandiegoucsd-mens": {
@@ -17409,6 +18107,10 @@ const COLLEGE_DATA_FIXES = {
         "Tritons",
         "D1 Men's Soccer"
       ]
+    ],
+    "localeCode": [
+      null,
+      11
     ]
   },
   "sacramentostate-mens": {
@@ -17459,6 +18161,10 @@ const COLLEGE_DATA_FIXES = {
     "assistantCoachEmail": [
       "mcdougall@csus.edu",
       "mcdougall@csus.edu,h.grajeda@csus.edu,e.centeno@csus.edu"
+    ],
+    "localeCode": [
+      null,
+      11
     ]
   },
   "calstatebakersfield-mens": {
@@ -17505,6 +18211,10 @@ const COLLEGE_DATA_FIXES = {
     "assistantCoachEmail": [
       "cdeluna@csub.edu",
       "cdeluna@csub.edu,ekeogh1@csub.edu,carmendariz-flores@csub.edu"
+    ],
+    "localeCode": [
+      null,
+      11
     ]
   },
   "universityofportland-mens": {
@@ -17547,6 +18257,10 @@ const COLLEGE_DATA_FIXES = {
     "notes": [
       "Historic Merlo Field. Unrivaled pro output & international recruiting.",
       "Historic Merlo Field. Unrivaled pro output & international recruiting. 【費用】公式2027-28年度(最新公開分、2026-27は未掲載)。学費=授業料$31,700×2学期+Campus Access Fee$545×2学期。寮費=Traditional Hall共用室$5,975×2+Meal Plan 1 $2,740×2。ASUP学生活動費・健康保険は公式表でTBDのため含まず。私立のため留学生も同額。出典 up.edu/admissions-aid/office-of-financial-aid/costs/undergraduate-cost-of-attendance.html"
+    ],
+    "localeCode": [
+      null,
+      11
     ]
   },
   "universityofsandiego-mens": {
@@ -17601,6 +18315,10 @@ const COLLEGE_DATA_FIXES = {
     "assistantCoachEmail": [
       "mditta@sandiego.edu",
       "mditta@sandiego.edu,michaelnicholson@sandiego.edu,fsanfilippo@sandiego.edu"
+    ],
+    "localeCode": [
+      null,
+      11
     ]
   },
   "oregonstateuniversit-mens": {
@@ -17657,6 +18375,10 @@ const COLLEGE_DATA_FIXES = {
         "Beavers",
         "D1 Men's Soccer"
       ]
+    ],
+    "localeCode": [
+      null,
+      13
     ]
   },
   "santaclarauniversity-mens": {
@@ -17707,6 +18429,10 @@ const COLLEGE_DATA_FIXES = {
     "assistantCoach": [
       "Eric Yamamoto (Associate HC)",
       "Eric Yamamoto (Associate HC); Riley Hanley (Assistant Coach); Jack Murphy (Assistant Coach/Director of Operations)"
+    ],
+    "localeCode": [
+      null,
+      12
     ]
   },
   "saintmaryscollegeca-mens": {
@@ -17761,6 +18487,10 @@ const COLLEGE_DATA_FIXES = {
     "notes": [
       "Saint Mary's Stadium. Elite defense & multiple WCC titles.",
       "Saint Mary's Stadium. Elite defense & multiple WCC titles. 【費用】公式2026-27年度 On Campus(非BSN)。学費=年間授業料$61,416+学生諸費$636(Student Body $216+Enhancement $320+Experience $100)。寮費=Food & Housing $18,900。私立のため留学生も同額、公式表に留学生手数料・保険の記載なし。出典 stmarys-ca.edu/financial-aid/tuition-and-fees"
+    ],
+    "localeCode": [
+      null,
+      21
     ]
   },
   "sanfranciscousf-mens": {
@@ -17815,6 +18545,10 @@ const COLLEGE_DATA_FIXES = {
     "assistantCoachEmail": [
       "jdonoho@usfca.edu",
       "jdonoho@usfca.edu,sreynolds1@usfca.edu,rrix@usfca.edu"
+    ],
+    "localeCode": [
+      null,
+      11
     ]
   },
   "gonzagauniversity-mens": {
@@ -17879,6 +18613,10 @@ const COLLEGE_DATA_FIXES = {
         "Bulldogs",
         "D1 Men's Soccer"
       ]
+    ],
+    "localeCode": [
+      null,
+      12
     ]
   },
   "universityofthepacif-mens": {
@@ -17933,6 +18671,10 @@ const COLLEGE_DATA_FIXES = {
     "assistantCoach": [
       "Brian Lanoye",
       "Brian Lanoye; Juan Cervantes (Assistant Coach); Edison Gonzalez (Assistant Coach); Hunter Stewart (Assistant Coach)"
+    ],
+    "localeCode": [
+      null,
+      11
     ]
   },
   "saintlouisuniversity-mens": {
@@ -17971,6 +18713,10 @@ const COLLEGE_DATA_FIXES = {
     "financialNote": [
       null,
       "指標上は問題なし / IPEDS 2020-21～2022-23"
+    ],
+    "localeCode": [
+      null,
+      11
     ]
   },
   "universityofdayton-mens": {
@@ -18005,6 +18751,10 @@ const COLLEGE_DATA_FIXES = {
     "financialNote": [
       null,
       "指標上は問題なし / IPEDS 2020-21～2022-23"
+    ],
+    "localeCode": [
+      null,
+      12
     ]
   },
   "vcu-mens": {
@@ -18039,6 +18789,10 @@ const COLLEGE_DATA_FIXES = {
     "japanesePlayers": [
       "0名 (要問合せ)",
       "0名 (公式ロスター確認)"
+    ],
+    "localeCode": [
+      null,
+      12
     ]
   },
   "fordhamuniversity-mens": {
@@ -18081,6 +18835,10 @@ const COLLEGE_DATA_FIXES = {
     "financialNote": [
       null,
       "指標上は問題なし / IPEDS 2020-21～2022-23"
+    ],
+    "localeCode": [
+      null,
+      11
     ]
   },
   "umassamherst-mens": {
@@ -18129,6 +18887,10 @@ const COLLEGE_DATA_FIXES = {
         "Minutemen",
         "D1 Men's Soccer"
       ]
+    ],
+    "localeCode": [
+      null,
+      13
     ]
   },
   "davidsoncollege-mens": {
@@ -18171,6 +18933,10 @@ const COLLEGE_DATA_FIXES = {
     "coachVerified": [
       null,
       true
+    ],
+    "localeCode": [
+      null,
+      21
     ]
   },
   "duquesneuniversity-mens": {
@@ -18205,6 +18971,10 @@ const COLLEGE_DATA_FIXES = {
     "financialNote": [
       null,
       "指標上は問題なし / IPEDS 2020-21～2022-23"
+    ],
+    "localeCode": [
+      null,
+      11
     ]
   },
   "georgemasonuniversit-mens": {
@@ -18239,6 +19009,10 @@ const COLLEGE_DATA_FIXES = {
     "coachVerified": [
       null,
       true
+    ],
+    "localeCode": [
+      null,
+      21
     ]
   },
   "georgewashingtongw-mens": {
@@ -18285,6 +19059,10 @@ const COLLEGE_DATA_FIXES = {
     "financialNote": [
       null,
       "指標上は問題なし / IPEDS 2020-21～2022-23"
+    ],
+    "localeCode": [
+      null,
+      11
     ]
   },
   "lasalleuniversity-mens": {
@@ -18327,6 +19105,10 @@ const COLLEGE_DATA_FIXES = {
     "financialNote": [
       null,
       "運営収支がやや赤字(収入が支出の91%)、純資産が支出の0.9年分と薄い、純資産が3年で27%減、負債が総資産の62% / IPEDS 2020-21～2022-23"
+    ],
+    "localeCode": [
+      null,
+      11
     ]
   },
   "rhodeislanduri-mens": {
@@ -18353,6 +19135,10 @@ const COLLEGE_DATA_FIXES = {
     "japanesePlayers": [
       "0名 (要問合せ)",
       "0名 (公式ロスター確認)"
+    ],
+    "localeCode": [
+      null,
+      21
     ]
   },
   "saintjosephsuniversi-mens": {
@@ -18399,6 +19185,10 @@ const COLLEGE_DATA_FIXES = {
     "coachVerified": [
       null,
       true
+    ],
+    "localeCode": [
+      null,
+      11
     ]
   },
   "stbonaventureunivers-mens": {
@@ -18441,6 +19231,10 @@ const COLLEGE_DATA_FIXES = {
     "coachVerified": [
       null,
       true
+    ],
+    "localeCode": [
+      null,
+      33
     ]
   },
   "hofstrauniversity-mens": {
@@ -18487,6 +19281,10 @@ const COLLEGE_DATA_FIXES = {
     "coachVerified": [
       null,
       true
+    ],
+    "localeCode": [
+      null,
+      21
     ]
   },
   "uncwilmingtonuncw-mens": {
@@ -18513,6 +19311,10 @@ const COLLEGE_DATA_FIXES = {
     "japanesePlayers": [
       "0名 (要問合せ)",
       "0名 (公式ロスター確認)"
+    ],
+    "localeCode": [
+      null,
+      12
     ]
   },
   "elonuniversity-mens": {
@@ -18547,6 +19349,10 @@ const COLLEGE_DATA_FIXES = {
     "financialNote": [
       null,
       "指標上は問題なし / IPEDS 2020-21～2022-23"
+    ],
+    "localeCode": [
+      null,
+      22
     ]
   },
   "drexeluniversity-mens": {
@@ -18593,6 +19399,10 @@ const COLLEGE_DATA_FIXES = {
     "financialNote": [
       null,
       "指標上は問題なし / IPEDS 2020-21～2022-23"
+    ],
+    "localeCode": [
+      null,
+      11
     ]
   },
   "campbelluniversity-mens": {
@@ -18635,6 +19445,10 @@ const COLLEGE_DATA_FIXES = {
     "financialNote": [
       null,
       "指標上は問題なし / IPEDS 2020-21～2022-23"
+    ],
+    "localeCode": [
+      null,
+      31
     ]
   },
   "universityofdelaware-mens": {
@@ -18687,6 +19501,10 @@ const COLLEGE_DATA_FIXES = {
         "Blue Hens",
         "D1 Men's Soccer"
       ]
+    ],
+    "localeCode": [
+      null,
+      21
     ]
   },
   "william&mary-mens": {
@@ -18713,6 +19531,10 @@ const COLLEGE_DATA_FIXES = {
     "japanesePlayers": [
       "0名 (要問合せ)",
       "0名 (公式ロスター確認)"
+    ],
+    "localeCode": [
+      null,
+      23
     ]
   },
   "collegeofcharleston-mens": {
@@ -18739,6 +19561,10 @@ const COLLEGE_DATA_FIXES = {
     "japanesePlayers": [
       "0名 (要問合せ)",
       "2名 (公式ロスター確認) Kira Fukuda, Michiharu Takanashi"
+    ],
+    "localeCode": [
+      null,
+      12
     ]
   },
   "monmouthuniversity-mens": {
@@ -18773,6 +19599,10 @@ const COLLEGE_DATA_FIXES = {
     "financialNote": [
       null,
       "指標上は問題なし / IPEDS 2020-21～2022-23"
+    ],
+    "localeCode": [
+      null,
+      21
     ]
   },
   "stonybrookuniversity-mens": {
@@ -18799,6 +19629,10 @@ const COLLEGE_DATA_FIXES = {
     "japanesePlayers": [
       "0名 (要問合せ)",
       "0名 (公式ロスター確認)"
+    ],
+    "localeCode": [
+      null,
+      21
     ]
   },
   "northeasternuniversi-mens": {
@@ -18845,6 +19679,10 @@ const COLLEGE_DATA_FIXES = {
     "coachVerified": [
       null,
       true
+    ],
+    "localeCode": [
+      null,
+      11
     ]
   },
   "newhampshireunh-mens": {
@@ -18871,6 +19709,10 @@ const COLLEGE_DATA_FIXES = {
     "japanesePlayers": [
       "0名 (要問合せ)",
       "2名 (公式ロスター確認 / 出身地不明1名) Kohsuke Fukudome, Ryo Miyata"
+    ],
+    "localeCode": [
+      null,
+      31
     ]
   },
   "vermontuvm-mens": {
@@ -18897,6 +19739,10 @@ const COLLEGE_DATA_FIXES = {
     "japanesePlayers": [
       "0名 (要問合せ)",
       "0名 (公式ロスター確認)"
+    ],
+    "localeCode": [
+      null,
+      13
     ]
   },
   "umbc-mens": {
@@ -18923,6 +19769,10 @@ const COLLEGE_DATA_FIXES = {
     "japanesePlayers": [
       "0名 (要問合せ)",
       "0名 (公式ロスター確認 / 出身地不明1名)"
+    ],
+    "localeCode": [
+      null,
+      21
     ]
   },
   "bryantuniversity-mens": {
@@ -18957,6 +19807,10 @@ const COLLEGE_DATA_FIXES = {
     "financialNote": [
       null,
       "指標上は問題なし / IPEDS 2020-21～2022-23"
+    ],
+    "localeCode": [
+      null,
+      21
     ]
   },
   "njit-mens": {
@@ -18983,6 +19837,10 @@ const COLLEGE_DATA_FIXES = {
     "japanesePlayers": [
       "0名 (要問合せ)",
       "1名 (公式ロスター確認) Harusumi Takesada"
+    ],
+    "localeCode": [
+      null,
+      11
     ]
   },
   "binghamtonuniversity-mens": {
@@ -19021,6 +19879,10 @@ const COLLEGE_DATA_FIXES = {
     "coachVerified": [
       null,
       true
+    ],
+    "localeCode": [
+      null,
+      22
     ]
   },
   "ualbany-mens": {
@@ -19055,6 +19917,10 @@ const COLLEGE_DATA_FIXES = {
     "coachVerified": [
       null,
       true
+    ],
+    "localeCode": [
+      null,
+      12
     ]
   },
   "umasslowell-mens": {
@@ -19089,6 +19955,10 @@ const COLLEGE_DATA_FIXES = {
     "coachVerified": [
       null,
       true
+    ],
+    "localeCode": [
+      null,
+      21
     ]
   },
   "westernmichigan-mens": {
@@ -19123,6 +19993,10 @@ const COLLEGE_DATA_FIXES = {
     "japanesePlayers": [
       "0名 (要問合せ)",
       "0名 (公式ロスター確認 / 出身地不明1名)"
+    ],
+    "localeCode": [
+      null,
+      13
     ]
   },
   "missouristate-mens": {
@@ -19175,6 +20049,10 @@ const COLLEGE_DATA_FIXES = {
         "Bears",
         "D1 Men's Soccer"
       ]
+    ],
+    "localeCode": [
+      null,
+      12
     ]
   },
   "uicunivofillinoischi-mens": {
@@ -19209,6 +20087,10 @@ const COLLEGE_DATA_FIXES = {
     "coachVerified": [
       null,
       true
+    ],
+    "localeCode": [
+      null,
+      11
     ]
   },
   "bowlinggreenbgsu-mens": {
@@ -19235,6 +20117,10 @@ const COLLEGE_DATA_FIXES = {
     "japanesePlayers": [
       "0名 (要問合せ)",
       "0名 (公式ロスター確認)"
+    ],
+    "localeCode": [
+      null,
+      31
     ]
   },
   "drakeuniversity-mens": {
@@ -19269,6 +20155,10 @@ const COLLEGE_DATA_FIXES = {
     "financialNote": [
       null,
       "指標上は問題なし / IPEDS 2020-21～2022-23"
+    ],
+    "localeCode": [
+      null,
+      12
     ]
   },
   "universityofevansvil-mens": {
@@ -19311,6 +20201,10 @@ const COLLEGE_DATA_FIXES = {
     "financialNote": [
       null,
       "指標上は問題なし / IPEDS 2020-21～2022-23"
+    ],
+    "localeCode": [
+      null,
+      12
     ]
   },
   "belmontuniversity-mens": {
@@ -19353,6 +20247,10 @@ const COLLEGE_DATA_FIXES = {
     "financialNote": [
       null,
       "指標上は問題なし / IPEDS 2020-21～2022-23"
+    ],
+    "localeCode": [
+      null,
+      11
     ]
   },
   "bradleyuniversity-mens": {
@@ -19399,6 +20297,10 @@ const COLLEGE_DATA_FIXES = {
     "coachVerified": [
       null,
       true
+    ],
+    "localeCode": [
+      null,
+      12
     ]
   },
   "northernillinoisniu-mens": {
@@ -19443,6 +20345,10 @@ const COLLEGE_DATA_FIXES = {
         "Huskies",
         "D1 Men's Soccer"
       ]
+    ],
+    "localeCode": [
+      null,
+      23
     ]
   },
   "seattleuniversity-mens": {
@@ -19507,6 +20413,10 @@ const COLLEGE_DATA_FIXES = {
         "Redhawks",
         "D1 Men's Soccer"
       ]
+    ],
+    "localeCode": [
+      null,
+      11
     ]
   },
   "grandcanyongcu-mens": {
@@ -19547,6 +20457,10 @@ const COLLEGE_DATA_FIXES = {
         "Antelopes",
         "D1 Men's Soccer"
       ]
+    ],
+    "localeCode": [
+      null,
+      11
     ]
   },
   "californiabaptistcbu-mens": {
@@ -19619,6 +20533,10 @@ const COLLEGE_DATA_FIXES = {
     "assistantCoachEmail": [
       "jgreaves@calbaptist.edu",
       "jgreaves@calbaptist.edu,stmarshall@calbaptist.edu,aapodaca@calbaptist.edu"
+    ],
+    "localeCode": [
+      null,
+      11
     ]
   },
   "sanjosestatesjsu-mens": {
@@ -19671,6 +20589,10 @@ const COLLEGE_DATA_FIXES = {
         "Spartans",
         "D1 Men's Soccer"
       ]
+    ],
+    "localeCode": [
+      null,
+      11
     ]
   },
   "unlv-mens": {
@@ -19715,6 +20637,10 @@ const COLLEGE_DATA_FIXES = {
         "Rebels",
         "D1 Men's Soccer"
       ]
+    ],
+    "localeCode": [
+      null,
+      12
     ]
   },
   "airforceacademy-mens": {
@@ -19759,6 +20685,10 @@ const COLLEGE_DATA_FIXES = {
         "Falcons",
         "D1 Men's Soccer"
       ]
+    ],
+    "localeCode": [
+      null,
+      41
     ]
   },
   "utahvalleyuvu-mens": {
@@ -19815,6 +20745,10 @@ const COLLEGE_DATA_FIXES = {
         "Wolverines",
         "D1 Men's Soccer"
       ]
+    ],
+    "localeCode": [
+      null,
+      13
     ]
   },
   "utrgv-mens": {
@@ -19859,6 +20793,10 @@ const COLLEGE_DATA_FIXES = {
         "Vaqueros",
         "D1 Men's Soccer"
       ]
+    ],
+    "localeCode": [
+      null,
+      12
     ]
   },
   "incarnateworduiw-mens": {
@@ -19919,6 +20857,10 @@ const COLLEGE_DATA_FIXES = {
         "Cardinals",
         "D1 Men's Soccer"
       ]
+    ],
+    "localeCode": [
+      null,
+      11
     ]
   },
   "houstonchristian-mens": {
@@ -19971,6 +20913,10 @@ const COLLEGE_DATA_FIXES = {
         "Huskies",
         "D1 Men's Soccer"
       ]
+    ],
+    "localeCode": [
+      null,
+      11
     ]
   },
   "universityofdenver-mens": {
@@ -20019,6 +20965,10 @@ const COLLEGE_DATA_FIXES = {
         "Pioneers",
         "D1 Men's Soccer"
       ]
+    ],
+    "localeCode": [
+      null,
+      11
     ]
   },
   "oralrobertsoru-mens": {
@@ -20053,6 +21003,10 @@ const COLLEGE_DATA_FIXES = {
     "financialNote": [
       null,
       "指標上は問題なし / IPEDS 2020-21～2022-23"
+    ],
+    "localeCode": [
+      null,
+      11
     ]
   },
   "omahanebraskaomaha-mens": {
@@ -20079,6 +21033,10 @@ const COLLEGE_DATA_FIXES = {
     "japanesePlayers": [
       "0名 (要問合せ)",
       "1名 (公式ロスター確認) Kamy Ndione"
+    ],
+    "localeCode": [
+      null,
+      11
     ]
   },
   "kansascityumkc-mens": {
@@ -20105,6 +21063,10 @@ const COLLEGE_DATA_FIXES = {
     "japanesePlayers": [
       "0名 (要問合せ)",
       "2名 (公式ロスター確認) Shotaro Kodama, Rihito Kaji"
+    ],
+    "localeCode": [
+      null,
+      11
     ]
   },
   "stthomasminnesota-mens": {
@@ -20139,6 +21101,10 @@ const COLLEGE_DATA_FIXES = {
     "financialNote": [
       null,
       "指標上は問題なし / IPEDS 2020-21～2022-23"
+    ],
+    "localeCode": [
+      null,
+      11
     ]
   },
   "westernillinoiswiu-mens": {
@@ -20195,6 +21161,10 @@ const COLLEGE_DATA_FIXES = {
         "Leathernecks",
         "D1 Men's Soccer"
       ]
+    ],
+    "localeCode": [
+      null,
+      33
     ]
   },
   "bostonuniversitybu-mens": {
@@ -20229,6 +21199,10 @@ const COLLEGE_DATA_FIXES = {
     "financialNote": [
       null,
       "指標上は問題なし / IPEDS 2020-21～2022-23"
+    ],
+    "localeCode": [
+      null,
+      11
     ]
   },
   "loyolauniversitymary-mens": {
@@ -20263,6 +21237,10 @@ const COLLEGE_DATA_FIXES = {
     "financialNote": [
       null,
       "指標上は問題なし / IPEDS 2020-21～2022-23"
+    ],
+    "localeCode": [
+      null,
+      11
     ]
   },
   "colgateuniversity-mens": {
@@ -20305,6 +21283,10 @@ const COLLEGE_DATA_FIXES = {
     "financialNote": [
       null,
       "指標上は問題なし / IPEDS 2020-21～2022-23"
+    ],
+    "localeCode": [
+      null,
+      42
     ]
   },
   "americanuniversity-mens": {
@@ -20347,6 +21329,10 @@ const COLLEGE_DATA_FIXES = {
     "financialNote": [
       null,
       "指標上は問題なし / IPEDS 2020-21～2022-23"
+    ],
+    "localeCode": [
+      null,
+      11
     ]
   },
   "lafayettecollege-mens": {
@@ -20381,6 +21367,10 @@ const COLLEGE_DATA_FIXES = {
     "financialNote": [
       null,
       "指標上は問題なし / IPEDS 2020-21～2022-23"
+    ],
+    "localeCode": [
+      null,
+      21
     ]
   },
   "lehighuniversity-mens": {
@@ -20423,6 +21413,10 @@ const COLLEGE_DATA_FIXES = {
     "financialNote": [
       null,
       "指標上は問題なし / IPEDS 2020-21～2022-23"
+    ],
+    "localeCode": [
+      null,
+      13
     ]
   },
   "collegeoftheholycros-mens": {
@@ -20457,6 +21451,10 @@ const COLLEGE_DATA_FIXES = {
     "financialNote": [
       null,
       "指標上は問題なし / IPEDS 2020-21～2022-23"
+    ],
+    "localeCode": [
+      null,
+      12
     ]
   },
   "bucknelluniversity-mens": {
@@ -20491,6 +21489,10 @@ const COLLEGE_DATA_FIXES = {
     "financialNote": [
       null,
       "指標上は問題なし / IPEDS 2020-21～2022-23"
+    ],
+    "localeCode": [
+      null,
+      32
     ]
   },
   "armywestpoint-mens": {
@@ -20517,6 +21519,10 @@ const COLLEGE_DATA_FIXES = {
     "japanesePlayers": [
       "0名 (要問合せ)",
       "0名 (公式ロスター確認)"
+    ],
+    "localeCode": [
+      null,
+      31
     ]
   },
   "navyusnavalacademy-mens": {
@@ -20551,6 +21557,10 @@ const COLLEGE_DATA_FIXES = {
     "coachEmail": [
       "navysoccer@usna.edu",
       "jhackwor@usna.edu"
+    ],
+    "localeCode": [
+      null,
+      21
     ]
   },
   "oaklanduniversity-mens": {
@@ -20589,6 +21599,10 @@ const COLLEGE_DATA_FIXES = {
     "coachVerified": [
       null,
       true
+    ],
+    "localeCode": [
+      null,
+      21
     ]
   },
   "clevelandstate-mens": {
@@ -20627,6 +21641,10 @@ const COLLEGE_DATA_FIXES = {
     "coachVerified": [
       null,
       true
+    ],
+    "localeCode": [
+      null,
+      11
     ]
   },
   "wrightstateuniversit-mens": {
@@ -20653,6 +21671,10 @@ const COLLEGE_DATA_FIXES = {
     "japanesePlayers": [
       "0名 (要問合せ)",
       "1名 (公式ロスター確認 / 出身地不明3名)"
+    ],
+    "localeCode": [
+      null,
+      21
     ]
   },
   "detroitmercy-mens": {
@@ -20695,6 +21717,10 @@ const COLLEGE_DATA_FIXES = {
     "coachVerified": [
       null,
       true
+    ],
+    "localeCode": [
+      null,
+      11
     ]
   },
   "uw-greenbay-mens": {
@@ -20721,6 +21747,10 @@ const COLLEGE_DATA_FIXES = {
     "japanesePlayers": [
       "0名 (要問合せ)",
       "0名 (公式ロスター確認)"
+    ],
+    "localeCode": [
+      null,
+      12
     ]
   },
   "uw-milwaukee-mens": {
@@ -20747,6 +21777,10 @@ const COLLEGE_DATA_FIXES = {
     "japanesePlayers": [
       "0名 (要問合せ)",
       "1名 (公式ロスター確認) Roy Nozawa"
+    ],
+    "localeCode": [
+      null,
+      11
     ]
   },
   "northernkentuckynku-mens": {
@@ -20773,6 +21807,10 @@ const COLLEGE_DATA_FIXES = {
     "japanesePlayers": [
       "0名 (要問合せ)",
       "0名 (公式ロスター確認)"
+    ],
+    "localeCode": [
+      null,
+      21
     ]
   },
   "purduefortwaynepfw-mens": {
@@ -20799,6 +21837,10 @@ const COLLEGE_DATA_FIXES = {
     "japanesePlayers": [
       "0名 (要問合せ)",
       "0名 (公式ロスター確認)"
+    ],
+    "localeCode": [
+      null,
+      11
     ]
   },
   "robertmorrisuniversi-mens": {
@@ -20833,6 +21875,10 @@ const COLLEGE_DATA_FIXES = {
     "financialNote": [
       null,
       "指標上は問題なし / IPEDS 2020-21～2022-23"
+    ],
+    "localeCode": [
+      null,
+      21
     ]
   },
   "uncgreensborouncg-mens": {
@@ -20859,6 +21905,10 @@ const COLLEGE_DATA_FIXES = {
     "japanesePlayers": [
       "0名 (要問合せ)",
       "0名 (公式ロスター確認)"
+    ],
+    "localeCode": [
+      null,
+      11
     ]
   },
   "furmanuniversity-mens": {
@@ -20905,6 +21955,10 @@ const COLLEGE_DATA_FIXES = {
     "coachVerified": [
       null,
       true
+    ],
+    "localeCode": [
+      null,
+      21
     ]
   },
   "merceruniversity-mens": {
@@ -20939,6 +21993,10 @@ const COLLEGE_DATA_FIXES = {
     "financialNote": [
       null,
       "指標上は問題なし / IPEDS 2020-21～2022-23"
+    ],
+    "localeCode": [
+      null,
+      12
     ]
   },
   "easttennesseestateet-mens": {
@@ -20977,6 +22035,10 @@ const COLLEGE_DATA_FIXES = {
     "coachVerified": [
       null,
       true
+    ],
+    "localeCode": [
+      null,
+      13
     ]
   },
   "woffordcollege-mens": {
@@ -21023,6 +22085,10 @@ const COLLEGE_DATA_FIXES = {
     "financialNote": [
       null,
       "指標上は問題なし / IPEDS 2020-21～2022-23"
+    ],
+    "localeCode": [
+      null,
+      13
     ]
   },
   "vmi-mens": {
@@ -21057,6 +22123,10 @@ const COLLEGE_DATA_FIXES = {
     "coachVerified": [
       null,
       true
+    ],
+    "localeCode": [
+      null,
+      32
     ]
   },
   "lipscombuniversity-mens": {
@@ -21099,6 +22169,10 @@ const COLLEGE_DATA_FIXES = {
     "financialNote": [
       null,
       "指標上は問題なし / IPEDS 2020-21～2022-23"
+    ],
+    "localeCode": [
+      null,
+      11
     ]
   },
   "stetsonuniversity-mens": {
@@ -21141,6 +22215,10 @@ const COLLEGE_DATA_FIXES = {
     "financialNote": [
       null,
       "指標上は問題なし / IPEDS 2020-21～2022-23"
+    ],
+    "localeCode": [
+      null,
+      13
     ]
   },
   "fgcufloridagulfcoast-mens": {
@@ -21167,6 +22245,10 @@ const COLLEGE_DATA_FIXES = {
     "japanesePlayers": [
       "0名 (要問合せ)",
       "0名 (公式ロスター確認 / 出身地不明2名)"
+    ],
+    "localeCode": [
+      null,
+      21
     ]
   },
   "bellarmineuniversity-mens": {
@@ -21213,6 +22295,10 @@ const COLLEGE_DATA_FIXES = {
     "coachVerified": [
       null,
       true
+    ],
+    "localeCode": [
+      null,
+      11
     ]
   },
   "centralarkansasuca-mens": {
@@ -21239,6 +22325,10 @@ const COLLEGE_DATA_FIXES = {
     "japanesePlayers": [
       "0名 (要問合せ)",
       "1名 (公式ロスター確認 / 出身地不明1名) Kaisei Matsudo"
+    ],
+    "localeCode": [
+      null,
+      13
     ]
   },
   "jacksonvilleuniversi-mens": {
@@ -21273,6 +22363,10 @@ const COLLEGE_DATA_FIXES = {
     "financialNote": [
       null,
       "指標上は問題なし / IPEDS 2020-21～2022-23"
+    ],
+    "localeCode": [
+      null,
+      11
     ]
   },
   "northfloridaunf-mens": {
@@ -21299,6 +22393,10 @@ const COLLEGE_DATA_FIXES = {
     "japanesePlayers": [
       "0名 (要問合せ)",
       "1名 (公式ロスター確認) Ryuta Morioka"
+    ],
+    "localeCode": [
+      null,
+      11
     ]
   },
   "queensuniversityofch-mens": {
@@ -21333,6 +22431,10 @@ const COLLEGE_DATA_FIXES = {
     "financialNote": [
       null,
       "運営収支が赤字(収入が支出の85%)、純資産が3年で12%減 / IPEDS 2020-21～2022-23"
+    ],
+    "localeCode": [
+      null,
+      11
     ]
   },
   "ionauniversity-mens": {
@@ -21385,6 +22487,10 @@ const COLLEGE_DATA_FIXES = {
         "Gaels",
         "D1 Men's Soccer"
       ]
+    ],
+    "localeCode": [
+      null,
+      21
     ]
   },
   "quinnipiacuniversity-mens": {
@@ -21437,6 +22543,10 @@ const COLLEGE_DATA_FIXES = {
         "Bobcats",
         "D1 Men's Soccer"
       ]
+    ],
+    "localeCode": [
+      null,
+      21
     ]
   },
   "rideruniversity-mens": {
@@ -21501,6 +22611,10 @@ const COLLEGE_DATA_FIXES = {
         "Broncs",
         "D1 Men's Soccer"
       ]
+    ],
+    "localeCode": [
+      null,
+      21
     ]
   },
   "maristcollege-mens": {
@@ -21553,6 +22667,10 @@ const COLLEGE_DATA_FIXES = {
         "Red Foxes",
         "D1 Men's Soccer"
       ]
+    ],
+    "localeCode": [
+      null,
+      21
     ]
   },
   "sienacollege-mens": {
@@ -21605,6 +22723,10 @@ const COLLEGE_DATA_FIXES = {
         "Saints",
         "D1 Men's Soccer"
       ]
+    ],
+    "localeCode": [
+      null,
+      21
     ]
   },
   "fairfielduniversity-mens": {
@@ -21657,6 +22779,10 @@ const COLLEGE_DATA_FIXES = {
         "Stags",
         "D1 Men's Soccer"
       ]
+    ],
+    "localeCode": [
+      null,
+      21
     ]
   },
   "manhattanuniversity-mens": {
@@ -21721,6 +22847,10 @@ const COLLEGE_DATA_FIXES = {
         "Jaspers",
         "D1 Men's Soccer"
       ]
+    ],
+    "localeCode": [
+      null,
+      11
     ]
   },
   "mountstmarys-mens": {
@@ -21773,6 +22903,10 @@ const COLLEGE_DATA_FIXES = {
         "Mountaineers",
         "D1 Men's Soccer"
       ]
+    ],
+    "localeCode": [
+      null,
+      42
     ]
   },
   "niagarauniversity-mens": {
@@ -21833,6 +22967,10 @@ const COLLEGE_DATA_FIXES = {
         "Purple Eagles",
         "D1 Men's Soccer"
       ]
+    ],
+    "localeCode": [
+      null,
+      21
     ]
   },
   "canisiusuniversity-mens": {
@@ -21885,6 +23023,10 @@ const COLLEGE_DATA_FIXES = {
         "Golden Griffins",
         "D1 Men's Soccer"
       ]
+    ],
+    "localeCode": [
+      null,
+      11
     ]
   },
   "saintpetersuniversit-mens": {
@@ -21945,6 +23087,10 @@ const COLLEGE_DATA_FIXES = {
         "Peacocks",
         "D1 Men's Soccer"
       ]
+    ],
+    "localeCode": [
+      null,
+      11
     ]
   },
   "saintfrancisuniversi-mens": {
@@ -22033,6 +23179,10 @@ const COLLEGE_DATA_FIXES = {
     "strengthNote": [
       "平均142位 (2025年 160位 / 2024年 123位)",
       null
+    ],
+    "localeCode": [
+      null,
+      42
     ]
   },
   "liulongislandunivers-mens": {
@@ -22067,6 +23217,10 @@ const COLLEGE_DATA_FIXES = {
     "financialNote": [
       null,
       "指標上は問題なし / IPEDS 2020-21～2022-23"
+    ],
+    "localeCode": [
+      null,
+      11
     ]
   },
   "fairleighdickinsonfd-mens": {
@@ -22105,6 +23259,10 @@ const COLLEGE_DATA_FIXES = {
     "coachVerified": [
       null,
       true
+    ],
+    "localeCode": [
+      null,
+      21
     ]
   },
   "sacredheartuniversit-mens": {
@@ -22169,6 +23327,10 @@ const COLLEGE_DATA_FIXES = {
         "Pioneers",
         "D1 Men's Soccer"
       ]
+    ],
+    "localeCode": [
+      null,
+      21
     ]
   },
   "centralconnecticutst-mens": {
@@ -22199,6 +23361,10 @@ const COLLEGE_DATA_FIXES = {
     "coachVerified": [
       null,
       true
+    ],
+    "localeCode": [
+      null,
+      21
     ]
   },
   "lemoynecollege-mens": {
@@ -22241,6 +23407,10 @@ const COLLEGE_DATA_FIXES = {
     "financialNote": [
       null,
       "指標上は問題なし / IPEDS 2020-21～2022-23"
+    ],
+    "localeCode": [
+      null,
+      21
     ]
   },
   "stonehillcollege-mens": {
@@ -22275,6 +23445,10 @@ const COLLEGE_DATA_FIXES = {
     "financialNote": [
       null,
       "指標上は問題なし / IPEDS 2020-21～2022-23"
+    ],
+    "localeCode": [
+      null,
+      21
     ]
   },
   "howarduniversity-mens": {
@@ -22317,6 +23491,10 @@ const COLLEGE_DATA_FIXES = {
     "financialNote": [
       null,
       "指標上は問題なし / IPEDS 2020-21～2022-23"
+    ],
+    "localeCode": [
+      null,
+      11
     ]
   },
   "mercyhurstuniversity-mens": {
@@ -22355,6 +23533,10 @@ const COLLEGE_DATA_FIXES = {
     "notes": [
       "Saxon Stadium in Erie PA.",
       "Saxon Stadium in Erie PA. 【参考】2024-25からNCAA D1へ移行中（正式なD1会員は2027-28の見込み）。"
+    ],
+    "localeCode": [
+      null,
+      13
     ]
   },
   "chicagostateuniversi-mens": {
@@ -22381,6 +23563,10 @@ const COLLEGE_DATA_FIXES = {
     "japanesePlayers": [
       "0名 (要問合せ)",
       "0名 (公式ロスター確認 / 出身地不明1名)"
+    ],
+    "localeCode": [
+      null,
+      11
     ]
   },
   "siuedwardsvillesiue-mens": {
@@ -22407,6 +23593,10 @@ const COLLEGE_DATA_FIXES = {
     "japanesePlayers": [
       "0名 (要問合せ)",
       "0名 (公式ロスター確認 / 出身地不明1名)"
+    ],
+    "localeCode": [
+      null,
+      21
     ]
   },
   "libertyuniversity-mens": {
@@ -22459,6 +23649,10 @@ const COLLEGE_DATA_FIXES = {
         "Flames",
         "D1 Men's Soccer"
       ]
+    ],
+    "localeCode": [
+      null,
+      13
     ]
   },
   "lindenwooduniversity-mens": {
@@ -22493,6 +23687,10 @@ const COLLEGE_DATA_FIXES = {
     "financialNote": [
       null,
       "運営収支が赤字(収入が支出の79%)、純資産が3年で13%減、授業料収入への依存74% / IPEDS 2020-21～2022-23"
+    ],
+    "localeCode": [
+      null,
+      13
     ]
   },
   "easternillinoisunive-mens": {
@@ -22531,6 +23729,10 @@ const COLLEGE_DATA_FIXES = {
     "coachVerified": [
       null,
       true
+    ],
+    "localeCode": [
+      null,
+      33
     ]
   },
   "southernindianausi-mens": {
@@ -22557,6 +23759,10 @@ const COLLEGE_DATA_FIXES = {
     "japanesePlayers": [
       "0名 (要問合せ)",
       "1名 (公式ロスター確認) Ahiro Nakamae"
+    ],
+    "localeCode": [
+      null,
+      22
     ]
   },
   "highpointuniversity-mens": {
@@ -22591,6 +23797,10 @@ const COLLEGE_DATA_FIXES = {
     "financialNote": [
       null,
       "指標上は問題なし / IPEDS 2020-21～2022-23"
+    ],
+    "localeCode": [
+      null,
+      12
     ]
   },
   "winthropuniversity-mens": {
@@ -22629,6 +23839,10 @@ const COLLEGE_DATA_FIXES = {
     "coachVerified": [
       null,
       true
+    ],
+    "localeCode": [
+      null,
+      13
     ]
   },
   "gardner-webbuniversi-mens": {
@@ -22675,6 +23889,10 @@ const COLLEGE_DATA_FIXES = {
     "financialNote": [
       null,
       "指標上は問題なし / IPEDS 2020-21～2022-23"
+    ],
+    "localeCode": [
+      null,
+      42
     ]
   },
   "longwooduniversity-mens": {
@@ -22709,6 +23927,10 @@ const COLLEGE_DATA_FIXES = {
     "coachVerified": [
       null,
       true
+    ],
+    "localeCode": [
+      null,
+      32
     ]
   },
   "presbyteriancollege-mens": {
@@ -22751,6 +23973,10 @@ const COLLEGE_DATA_FIXES = {
     "financialNote": [
       null,
       "指標上は問題なし / IPEDS 2020-21～2022-23"
+    ],
+    "localeCode": [
+      null,
+      32
     ]
   },
   "uncasheville-mens": {
@@ -22789,6 +24015,10 @@ const COLLEGE_DATA_FIXES = {
     "coachVerified": [
       null,
       true
+    ],
+    "localeCode": [
+      null,
+      13
     ]
   },
   "radforduniversity-mens": {
@@ -22827,6 +24057,10 @@ const COLLEGE_DATA_FIXES = {
     "coachVerified": [
       null,
       true
+    ],
+    "localeCode": [
+      null,
+      31
     ]
   },
   "uscupstate-mens": {
@@ -22853,6 +24087,10 @@ const COLLEGE_DATA_FIXES = {
     "japanesePlayers": [
       "0名 (要問合せ)",
       "0名 (公式ロスター確認)"
+    ],
+    "localeCode": [
+      null,
+      22
     ]
   },
   "sdsu-mens": {
@@ -22895,6 +24133,10 @@ const COLLEGE_DATA_FIXES = {
         "San Diego",
         "Aztecs"
       ]
+    ],
+    "localeCode": [
+      null,
+      11
     ]
   },
   "franklinpierce-mens": {
@@ -22945,6 +24187,10 @@ const COLLEGE_DATA_FIXES = {
     "strengthNote": [
       "United Soccer Coaches D2ポール 22位 (2026-11-10)",
       null
+    ],
+    "localeCode": [
+      null,
+      42
     ]
   },
   "charleston-mens": {
@@ -22991,6 +24237,10 @@ const COLLEGE_DATA_FIXES = {
     "strengthNote": [
       "United Soccer Coaches D2ポール 2位 (2026-11-10)",
       "United Soccer Coaches D2ポール 3位 (2026-12-08)"
+    ],
+    "localeCode": [
+      null,
+      13
     ]
   },
   "lynn-mens": {
@@ -23021,6 +24271,10 @@ const COLLEGE_DATA_FIXES = {
     "strengthNote": [
       "United Soccer Coaches D2ポール 25位 (2026-11-10)",
       "United Soccer Coaches D2ポール 22位 (2026-12-08)"
+    ],
+    "localeCode": [
+      null,
+      13
     ]
   },
   "tufts-mens": {
@@ -23051,6 +24305,10 @@ const COLLEGE_DATA_FIXES = {
     "financialNote": [
       null,
       "指標上は問題なし / IPEDS 2020-21～2022-23"
+    ],
+    "localeCode": [
+      null,
+      21
     ]
   },
   "chicago-mens": {
@@ -23093,6 +24351,10 @@ const COLLEGE_DATA_FIXES = {
     "coachVerified": [
       null,
       true
+    ],
+    "localeCode": [
+      null,
+      11
     ]
   },
   "messiah-mens": {
@@ -23123,6 +24385,10 @@ const COLLEGE_DATA_FIXES = {
     "financialNote": [
       null,
       "指標上は問題なし / IPEDS 2020-21～2022-23"
+    ],
+    "localeCode": [
+      null,
+      21
     ]
   },
   "williams-mens": {
@@ -23153,6 +24419,10 @@ const COLLEGE_DATA_FIXES = {
     "financialNote": [
       null,
       "指標上は問題なし / IPEDS 2020-21～2022-23"
+    ],
+    "localeCode": [
+      null,
+      31
     ]
   },
   "grandview-mens": {
@@ -23191,6 +24461,10 @@ const COLLEGE_DATA_FIXES = {
     "financialNote": [
       null,
       "指標上は問題なし / IPEDS 2020-21～2022-23"
+    ],
+    "localeCode": [
+      null,
+      12
     ]
   },
   "keiser-mens": {
@@ -23217,6 +24491,10 @@ const COLLEGE_DATA_FIXES = {
     "financialNote": [
       null,
       "指標上は問題なし / IPEDS 2020-21～2022-23"
+    ],
+    "localeCode": [
+      null,
+      12
     ]
   },
   "lindseywilson-mens": {
@@ -23259,6 +24537,10 @@ const COLLEGE_DATA_FIXES = {
     "financialNote": [
       null,
       "指標上は問題なし / IPEDS 2020-21～2022-23"
+    ],
+    "localeCode": [
+      null,
+      33
     ]
   },
   "midamerica-mens": {
@@ -23297,6 +24579,10 @@ const COLLEGE_DATA_FIXES = {
     "financialNote": [
       null,
       "指標上は問題なし / IPEDS 2020-21～2022-23"
+    ],
+    "localeCode": [
+      null,
+      21
     ]
   },
   "oklahomawesleyan-mens": {
@@ -23327,6 +24613,10 @@ const COLLEGE_DATA_FIXES = {
     "financialNote": [
       null,
       "指標上は問題なし / IPEDS 2020-21～2022-23"
+    ],
+    "localeCode": [
+      null,
+      32
     ]
   },
   "riogrande-mens": {
@@ -23365,6 +24655,10 @@ const COLLEGE_DATA_FIXES = {
     "siteUrl": [
       null,
       "https://rioredstorm.com/sports/msoc/2026-27"
+    ],
+    "localeCode": [
+      null,
+      42
     ]
   },
   "iowawestern-mens": {
@@ -23411,6 +24705,10 @@ const COLLEGE_DATA_FIXES = {
     "japaneseGraduating": [
       null,
       "日本人13名中 2年生以上 6名 (Shin Sasaki, Taiji Ikegame, Yamato Urakami, Shion Inagaki, Koki Ogawa, Taiyo Kushida)"
+    ],
+    "localeCode": [
+      null,
+      21
     ]
   },
   "tylerjc-mens": {
@@ -23465,6 +24763,10 @@ const COLLEGE_DATA_FIXES = {
     "japaneseGraduating": [
       null,
       "要確認 (公式ロスター取得不可)"
+    ],
+    "localeCode": [
+      null,
+      12
     ]
   },
   "monroe-mens": {
@@ -23561,6 +24863,10 @@ const COLLEGE_DATA_FIXES = {
     "japaneseGraduating": [
       null,
       "日本人3名中 2年生以上 3名 (Takuto Kawase, Jin Yamamoto, Ryoma Ichihara)"
+    ],
+    "localeCode": [
+      null,
+      21
     ]
   },
   "saltlake-mens": {
@@ -23626,6 +24932,10 @@ const COLLEGE_DATA_FIXES = {
     "japaneseGraduating": [
       null,
       "日本人選手なし (0名)"
+    ],
+    "localeCode": [
+      null,
+      21
     ]
   },
   "barton-mens": {
@@ -23680,6 +24990,10 @@ const COLLEGE_DATA_FIXES = {
     "japaneseGraduating": [
       null,
       "日本人10名中 2年生以上 3名 (Kotaro Kimura, Masaki Tsuji, Shoma Komata)"
+    ],
+    "localeCode": [
+      null,
+      41
     ]
   },
   "southeastern-mens": {
@@ -23718,6 +25032,10 @@ const COLLEGE_DATA_FIXES = {
     "notes": [
       "NAIA / The Sun。学費・寮費は概算。ヘッドコーチ・コーチ連絡先・ロースター(日本人在籍)は公式サイトで要確認。",
       "NAIA / The Sun。学費・寮費は概算。ヘッドコーチ・コーチ連絡先・ロースター(日本人在籍)は公式サイトの2026-27ロスター等で確認済み(2026-12)。"
+    ],
+    "localeCode": [
+      null,
+      12
     ]
   },
   "warner-mens": {
@@ -23752,6 +25070,10 @@ const COLLEGE_DATA_FIXES = {
     "coachEmail": [
       "",
       "drew.stacey@warner.edu"
+    ],
+    "localeCode": [
+      null,
+      41
     ]
   },
   "avemaria-mens": {
@@ -23794,6 +25116,10 @@ const COLLEGE_DATA_FIXES = {
     "notes": [
       "NAIA / The Sun。学費・寮費は概算。ヘッドコーチ・コーチ連絡先・ロースター(日本人在籍)は公式サイトで要確認。",
       "NAIA / The Sun。学費・寮費は概算。ヘッドコーチ・コーチ連絡先・ロースター(日本人在籍)は公式サイトの2026-27ロスター等で確認済み(2026-12)。"
+    ],
+    "localeCode": [
+      null,
+      42
     ]
   },
   "floridamemorial-mens": {
@@ -23828,6 +25154,10 @@ const COLLEGE_DATA_FIXES = {
     "notes": [
       "NAIA / The Sun。学費・寮費は概算。ヘッドコーチ・コーチ連絡先・ロースター(日本人在籍)は公式サイトで要確認。",
       "NAIA / The Sun。学費・寮費は概算。ヘッドコーチ・ロースター(日本人在籍)は公式サイトの2026-27ロスター等で確認済み(2026-12)。コーチ連絡先(メール)は要確認。"
+    ],
+    "localeCode": [
+      null,
+      21
     ]
   },
   "georgiagwinnett-mens": {
@@ -23878,6 +25208,10 @@ const COLLEGE_DATA_FIXES = {
     "rosterStats": [
       "要確認",
       "公式ロスター全30名 / 留学生18名 / MF 14名 (Sr・Gr 1名)"
+    ],
+    "localeCode": [
+      null,
+      21
     ]
   },
   "thomasuniversity-mens": {
@@ -23934,6 +25268,10 @@ const COLLEGE_DATA_FIXES = {
     "rosterStats": [
       "要確認",
       "公式ロスター全49名 / 留学生23名 / MF 13名 (Sr・Gr 3名)"
+    ],
+    "localeCode": [
+      null,
+      32
     ]
   },
   "pointuniversity-mens": {
@@ -23970,6 +25308,10 @@ const COLLEGE_DATA_FIXES = {
     "notes": [
       "NAIA / The Sun。学費・寮費は概算。ヘッドコーチ・コーチ連絡先・ロースター(日本人在籍)は公式サイトで要確認。",
       "NAIA / SSAC。学費・寮費は概算。ヘッドコーチ・コーチ連絡先・ロースター(日本人在籍)は公式サイトで要確認。 【所属変更】2023-24にThe SunからSSACへ移籍。"
+    ],
+    "localeCode": [
+      null,
+      32
     ]
   },
   "cumberlands-mens": {
@@ -24008,6 +25350,10 @@ const COLLEGE_DATA_FIXES = {
     "notes": [
       "NAIA / Mid-South。学費・寮費は概算。ヘッドコーチ・コーチ連絡先・ロースター(日本人在籍)は公式サイトで要確認。",
       "NAIA / Mid-South。学費・寮費は概算。ヘッドコーチ・コーチ連絡先・ロースター(日本人在籍)は公式サイトの2026-27ロスター等で確認済み(2026-12)。"
+    ],
+    "localeCode": [
+      null,
+      33
     ]
   },
   "cumberlanduniversity-mens": {
@@ -24046,6 +25392,10 @@ const COLLEGE_DATA_FIXES = {
     "notes": [
       "NAIA / Mid-South。学費・寮費は概算。ヘッドコーチ・コーチ連絡先・ロースター(日本人在籍)は公式サイトで要確認。",
       "NAIA / Mid-South。学費・寮費は概算。ヘッドコーチ・コーチ連絡先・ロースター(日本人在籍)は公式サイトの2026-27ロスター等で確認済み(2026-12)。"
+    ],
+    "localeCode": [
+      null,
+      31
     ]
   },
   "campbellsville-mens": {
@@ -24080,6 +25430,10 @@ const COLLEGE_DATA_FIXES = {
     "coachEmail": [
       "",
       "dwsin@campbellsville.edu"
+    ],
+    "localeCode": [
+      null,
+      32
     ]
   },
   "georgetowncollege-mens": {
@@ -24118,6 +25472,10 @@ const COLLEGE_DATA_FIXES = {
     "notes": [
       "NAIA / Mid-South。学費・寮費は概算。ヘッドコーチ・コーチ連絡先・ロースター(日本人在籍)は公式サイトで要確認。",
       "NAIA / Mid-South。学費・寮費は概算。ヘッドコーチ・コーチ連絡先・ロースター(日本人在籍)は公式サイトの2026-27ロスター等で確認済み(2026-12)。"
+    ],
+    "localeCode": [
+      null,
+      31
     ]
   },
   "faulkner-mens": {
@@ -24160,6 +25518,10 @@ const COLLEGE_DATA_FIXES = {
     "financialNote": [
       null,
       "指標上は問題なし / IPEDS 2020-21～2022-23"
+    ],
+    "localeCode": [
+      null,
+      12
     ]
   },
   "williamcarey-mens": {
@@ -24194,6 +25556,10 @@ const COLLEGE_DATA_FIXES = {
     "financialNote": [
       null,
       "指標上は問題なし / IPEDS 2020-21～2022-23"
+    ],
+    "localeCode": [
+      null,
+      13
     ]
   },
   "tennesseewesleyan-mens": {
@@ -24232,6 +25598,10 @@ const COLLEGE_DATA_FIXES = {
     "notes": [
       "NAIA / Appalachian Athletic。学費・寮費は概算。ヘッドコーチ・コーチ連絡先・ロースター(日本人在籍)は公式サイトで要確認。",
       "NAIA / Appalachian Athletic。学費・寮費は概算。ヘッドコーチ・コーチ連絡先・ロースター(日本人在籍)は公式サイトの2026-27ロスター等で確認済み(2026-12)。"
+    ],
+    "localeCode": [
+      null,
+      32
     ]
   },
   "reinhardt-mens": {
@@ -24270,6 +25640,10 @@ const COLLEGE_DATA_FIXES = {
     "notes": [
       "NAIA / Appalachian Athletic。学費・寮費は概算。ヘッドコーチ・コーチ連絡先・ロースター(日本人在籍)は公式サイトで要確認。",
       "NAIA / Appalachian Athletic。学費・寮費は概算。ヘッドコーチ・ロースター(日本人在籍)は公式サイトの2026-27ロスター等で確認済み(2026-12)。コーチ連絡先(メール)は要確認。"
+    ],
+    "localeCode": [
+      null,
+      41
     ]
   },
   "texaswesleyan-mens": {
@@ -24308,6 +25682,10 @@ const COLLEGE_DATA_FIXES = {
     "rosterStats": [
       "要確認",
       "公式ロスター全38名 / 留学生11名 / MF 15名 (Sr・Gr 6名)"
+    ],
+    "localeCode": [
+      null,
+      11
     ]
   },
   "oklahomacity-mens": {
@@ -24350,6 +25728,10 @@ const COLLEGE_DATA_FIXES = {
     "financialNote": [
       null,
       "指標上は問題なし / IPEDS 2020-21～2022-23"
+    ],
+    "localeCode": [
+      null,
+      11
     ]
   },
   "bellevue-mens": {
@@ -24406,6 +25788,10 @@ const COLLEGE_DATA_FIXES = {
     "siteUrl": [
       null,
       "https://bubruins.com/sports/msoc/2026-27"
+    ],
+    "localeCode": [
+      null,
+      21
     ]
   },
   "benedictine-mens": {
@@ -24444,6 +25830,10 @@ const COLLEGE_DATA_FIXES = {
     "notes": [
       "NAIA / Heart of America。学費・寮費は概算。ヘッドコーチ・コーチ連絡先・ロースター(日本人在籍)は公式サイトで要確認。",
       "NAIA / Heart of America。学費・寮費は概算。ヘッドコーチ・コーチ連絡先・ロースター(日本人在籍)は公式サイトの2026-27ロスター等で確認済み(2026-12)。"
+    ],
+    "localeCode": [
+      null,
+      32
     ]
   },
   "baker-mens": {
@@ -24482,6 +25872,10 @@ const COLLEGE_DATA_FIXES = {
     "notes": [
       "NAIA / Heart of America。学費・寮費は概算。ヘッドコーチ・コーチ連絡先・ロースター(日本人在籍)は公式サイトで要確認。",
       "NAIA / Heart of America。学費・寮費は概算。ヘッドコーチ・コーチ連絡先・ロースター(日本人在籍)は公式サイトの2026-27ロスター等で確認済み(2026-12)。"
+    ],
+    "localeCode": [
+      null,
+      42
     ]
   },
   "avila-mens": {
@@ -24542,6 +25936,10 @@ const COLLEGE_DATA_FIXES = {
     "siteUrl": [
       "https://www.avila.edu/calendar_event/mens-soccer-avila-at-bethany-ks",
       "https://avilaathletics.com/sports/msoc/2026-27"
+    ],
+    "localeCode": [
+      null,
+      11
     ]
   },
   "columbiacollegemo-mens": {
@@ -24584,6 +25982,10 @@ const COLLEGE_DATA_FIXES = {
     "notes": [
       "NAIA / American Midwest。学費・寮費は概算。ヘッドコーチ・コーチ連絡先・ロースター(日本人在籍)は公式サイトで要確認。",
       "NAIA / American Midwest。学費・寮費は概算。ヘッドコーチ・コーチ連絡先・ロースター(日本人在籍)は公式サイトの2026-27ロスター等で確認済み(2026-12)。"
+    ],
+    "localeCode": [
+      null,
+      12
     ]
   },
   "indianawesleyan-mens": {
@@ -24618,6 +26020,10 @@ const COLLEGE_DATA_FIXES = {
     "coachEmail": [
       "",
       "matt.reeb@indwes.edu"
+    ],
+    "localeCode": [
+      null,
+      32
     ]
   },
   "pikeville-mens": {
@@ -24674,6 +26080,10 @@ const COLLEGE_DATA_FIXES = {
     "siteUrl": [
       null,
       "https://upikebears.com/sports/mens-soccer"
+    ],
+    "localeCode": [
+      null,
+      33
     ]
   },
   "shawneestate-mens": {
@@ -24726,6 +26136,10 @@ const COLLEGE_DATA_FIXES = {
     "rosterStats": [
       "要確認",
       "公式ロスター全22名 / MF 9名 (Sr・Gr 1名) / 出身地不明3名(留学生数は算出せず)"
+    ],
+    "localeCode": [
+      null,
+      32
     ]
   },
   "westmont-mens": {
@@ -24778,6 +26192,10 @@ const COLLEGE_DATA_FIXES = {
         "California",
         "Needs Verification"
       ]
+    ],
+    "localeCode": [
+      null,
+      22
     ]
   },
   "vanguard-mens": {
@@ -24850,6 +26268,10 @@ const COLLEGE_DATA_FIXES = {
         "California",
         "Needs Verification"
       ]
+    ],
+    "localeCode": [
+      null,
+      12
     ]
   },
   "corban-mens": {
@@ -24896,6 +26318,10 @@ const COLLEGE_DATA_FIXES = {
     "notes": [
       "NAIA / Cascade Collegiate。学費・寮費は概算。ヘッドコーチ・コーチ連絡先・ロースター(日本人在籍)は公式サイトで要確認。",
       "NAIA / Cascade Collegiate。学費・寮費は概算。ヘッドコーチ・コーチ連絡先・ロースター(日本人在籍)は公式サイトで要確認。 【費用】公式2026-27年度。学費=授業料(12-18単位)$38,864+学生活動費$1,156+技術費$110。寮費=住居(平均)$7,860+食費(最大ミールプラン)$6,100。私立のため留学生も同額、公式表に留学生手数料・保険の記載なし。出典 corban.edu/admissions-aid/tuition-fees"
+    ],
+    "localeCode": [
+      null,
+      12
     ]
   },
   "saintleo-mens": {
@@ -24938,6 +26364,10 @@ const COLLEGE_DATA_FIXES = {
     "financialNote": [
       null,
       "純資産が支出の1.2年分と薄い、純資産が3年で14%減、授業料収入への依存74% / IPEDS 2020-21～2022-23"
+    ],
+    "localeCode": [
+      null,
+      31
     ]
   },
   "novasoutheastern-mens": {
@@ -24972,6 +26402,10 @@ const COLLEGE_DATA_FIXES = {
     "coachEmail": [
       "",
       "mmcarthu@nova.edu"
+    ],
+    "localeCode": [
+      null,
+      21
     ]
   },
   "floridasouthern-mens": {
@@ -25010,6 +26444,10 @@ const COLLEGE_DATA_FIXES = {
     "strengthNote": [
       "United Soccer Coaches D2ポール 16位 (2026-11-10)",
       null
+    ],
+    "localeCode": [
+      null,
+      12
     ]
   },
   "eckerd-mens": {
@@ -25032,6 +26470,10 @@ const COLLEGE_DATA_FIXES = {
     "financialNote": [
       null,
       "指標上は問題なし / IPEDS 2020-21～2022-23"
+    ],
+    "localeCode": [
+      null,
+      11
     ]
   },
   "flagler-mens": {
@@ -25092,6 +26534,10 @@ const COLLEGE_DATA_FIXES = {
     "strengthNote": [
       "United Soccer Coaches D2ポール 6位 (2026-11-10)",
       "United Soccer Coaches D2ポール 4位 (2026-12-08)"
+    ],
+    "localeCode": [
+      null,
+      23
     ]
   },
   "westflorida-mens": {
@@ -25148,6 +26594,10 @@ const COLLEGE_DATA_FIXES = {
     "notes": [
       "NCAA D2 / Gulf South。学費・寮費は概算。ヘッドコーチ・コーチ連絡先・ロースター(日本人在籍)は公式サイトで要確認。",
       "NCAA D1 / ASUN。学費・寮費は概算。ヘッドコーチ・コーチ連絡先・ロースター(日本人在籍)は公式サイトで要確認。 【所属変更】男子サッカーは2026-27からASUNでNCAA D1へ移行中（正式なD1会員は2029-30の見込み）。移行期間中はNCAA選手権に出場できない可能性があり、奨学金枠・編入規定は要確認。"
+    ],
+    "localeCode": [
+      null,
+      41
     ]
   },
   "leeuniversity-mens": {
@@ -25162,6 +26612,10 @@ const COLLEGE_DATA_FIXES = {
     "financialNote": [
       null,
       "指標上は問題なし / IPEDS 2020-21～2022-23"
+    ],
+    "localeCode": [
+      null,
+      13
     ]
   },
   "unionuniversity-mens": {
@@ -25196,18 +26650,30 @@ const COLLEGE_DATA_FIXES = {
     "intlRosterPct": [
       "要確認",
       "38% (11/29名)"
+    ],
+    "localeCode": [
+      null,
+      13
     ]
   },
   "valdostastate-mens": {
     "japanesePlayers": [
       "0名 (要問合せ)",
       "未確認 (要問合せ)"
+    ],
+    "localeCode": [
+      null,
+      13
     ]
   },
   "columbusstate-mens": {
     "japanesePlayers": [
       "0名 (要問合せ)",
       "未確認 (要問合せ)"
+    ],
+    "localeCode": [
+      null,
+      12
     ]
   },
   "northgeorgia-mens": {
@@ -25250,6 +26716,10 @@ const COLLEGE_DATA_FIXES = {
     "strengthNote": [
       null,
       "United Soccer Coaches D2ポール 24位 (2026-12-08)"
+    ],
+    "localeCode": [
+      null,
+      32
     ]
   },
   "uscaiken-mens": {
@@ -25276,6 +26746,10 @@ const COLLEGE_DATA_FIXES = {
     "coachVerified": [
       null,
       true
+    ],
+    "localeCode": [
+      null,
+      21
     ]
   },
   "francismarion-mens": {
@@ -25336,6 +26810,10 @@ const COLLEGE_DATA_FIXES = {
     "strengthNote": [
       "United Soccer Coaches D2ポール 24位 (2026-11-10)",
       "United Soccer Coaches D2ポール 13位 (2026-12-08)"
+    ],
+    "localeCode": [
+      null,
+      41
     ]
   },
   "uncpembroke-mens": {
@@ -25350,6 +26828,10 @@ const COLLEGE_DATA_FIXES = {
     "rosterStats": [
       "要確認",
       "公式ロスター全19名 / 留学生6名 / MF 6名 (Sr・Gr 1名)"
+    ],
+    "localeCode": [
+      null,
+      32
     ]
   },
   "belmontabbey-mens": {
@@ -25384,6 +26866,10 @@ const COLLEGE_DATA_FIXES = {
     "intlRosterPct": [
       "要確認",
       "20% (8/40名)"
+    ],
+    "localeCode": [
+      null,
+      22
     ]
   },
   "mountolive-mens": {
@@ -25418,6 +26904,10 @@ const COLLEGE_DATA_FIXES = {
     "coachEmail": [
       "",
       "ispooner@umo.edu"
+    ],
+    "localeCode": [
+      null,
+      42
     ]
   },
   "catawba-mens": {
@@ -25460,6 +26950,10 @@ const COLLEGE_DATA_FIXES = {
     "intlRosterPct": [
       "要確認",
       "84% (26/31名)"
+    ],
+    "localeCode": [
+      null,
+      21
     ]
   },
   "carsonnewman-mens": {
@@ -25474,6 +26968,10 @@ const COLLEGE_DATA_FIXES = {
     "financialNote": [
       null,
       "指標上は問題なし / IPEDS 2020-21～2022-23"
+    ],
+    "localeCode": [
+      null,
+      23
     ]
   },
   "marshill-mens": {
@@ -25488,6 +26986,10 @@ const COLLEGE_DATA_FIXES = {
     "financialNote": [
       null,
       "指標上は問題なし / IPEDS 2020-21～2022-23"
+    ],
+    "localeCode": [
+      null,
+      41
     ]
   },
   "newberry-mens": {
@@ -25510,6 +27012,10 @@ const COLLEGE_DATA_FIXES = {
     "financialNote": [
       null,
       "指標上は問題なし / IPEDS 2020-21～2022-23"
+    ],
+    "localeCode": [
+      null,
+      32
     ]
   },
   "tusculum-mens": {
@@ -25524,6 +27030,10 @@ const COLLEGE_DATA_FIXES = {
     "financialNote": [
       null,
       "運営収支が赤字(収入が支出の89%)、純資産が3年で10%減 / IPEDS 2020-21～2022-23"
+    ],
+    "localeCode": [
+      null,
+      32
     ]
   },
   "lincolnmemorial-mens": {
@@ -25566,6 +27076,10 @@ const COLLEGE_DATA_FIXES = {
     "financialNote": [
       null,
       "指標上は問題なし / IPEDS 2020-21～2022-23"
+    ],
+    "localeCode": [
+      null,
+      32
     ]
   },
   "lewisuniversity-mens": {
@@ -25600,6 +27114,10 @@ const COLLEGE_DATA_FIXES = {
     "coachEmail": [
       "",
       "fiffleev@lewisu.edu"
+    ],
+    "localeCode": [
+      null,
+      21
     ]
   },
   "drury-mens": {
@@ -25634,6 +27152,10 @@ const COLLEGE_DATA_FIXES = {
     "coachEmail": [
       "",
       "btaylor03@drury.edu"
+    ],
+    "localeCode": [
+      null,
+      12
     ]
   },
   "rockhurst-mens": {
@@ -25668,6 +27190,10 @@ const COLLEGE_DATA_FIXES = {
     "coachEmail": [
       "",
       "anthony.tocco@rockhurst.edu"
+    ],
+    "localeCode": [
+      null,
+      11
     ]
   },
   "quincy-mens": {
@@ -25702,6 +27228,10 @@ const COLLEGE_DATA_FIXES = {
     "intlRosterPct": [
       "要確認",
       "19% (9/47名)"
+    ],
+    "localeCode": [
+      null,
+      33
     ]
   },
   "trumanstate-mens": {
@@ -25728,6 +27258,10 @@ const COLLEGE_DATA_FIXES = {
     "coachEmail": [
       "",
       "dcochran@truman.edu"
+    ],
+    "localeCode": [
+      null,
+      33
     ]
   },
   "missouriST-mens": {
@@ -25754,6 +27288,10 @@ const COLLEGE_DATA_FIXES = {
     "coachVerified": [
       null,
       true
+    ],
+    "localeCode": [
+      null,
+      33
     ]
   },
   "kentuckywesleyan-mens": {
@@ -25810,6 +27348,10 @@ const COLLEGE_DATA_FIXES = {
     "notes": [
       "NCAA D2 / GLVC。学費・寮費は概算。ヘッドコーチ・コーチ連絡先・ロースター(日本人在籍)は公式サイトで要確認。",
       "NCAA D2 / G-MAC。学費・寮費は概算。ヘッドコーチ・コーチ連絡先・ロースター(日本人在籍)は公式サイトで要確認。 【所属変更】GLVCからG-MAC(Great Midwest Athletic Conference)へ（NCAA D2一覧に基づく。加盟時期は未確認）。"
+    ],
+    "localeCode": [
+      null,
+      13
     ]
   },
   "uwparkside-mens": {
@@ -25846,6 +27388,10 @@ const COLLEGE_DATA_FIXES = {
     "notes": [
       "NCAA D2 / GLVC。学費・寮費は概算。ヘッドコーチ・コーチ連絡先・ロースター(日本人在籍)は公式サイトで要確認。",
       "NCAA D2 / GLIAC。学費・寮費は概算。ヘッドコーチ・コーチ連絡先・ロースター(日本人在籍)は公式サイトで要確認。 【所属変更】GLVCからGLIACへ（NCAA D2一覧に基づく。加盟時期は未確認）。"
+    ],
+    "localeCode": [
+      null,
+      41
     ]
   },
   "illinoisspringfield-mens": {
@@ -25860,6 +27406,10 @@ const COLLEGE_DATA_FIXES = {
     "rosterStats": [
       "要確認",
       "公式ロスター全30名 / 留学生11名 / MF 9名 (Sr・Gr 6名)"
+    ],
+    "localeCode": [
+      null,
+      12
     ]
   },
   "walsh-mens": {
@@ -25894,6 +27444,10 @@ const COLLEGE_DATA_FIXES = {
     "intlRosterPct": [
       "要確認",
       "64% (27/42名)"
+    ],
+    "localeCode": [
+      null,
+      21
     ]
   },
   "findlay-mens": {
@@ -25936,6 +27490,10 @@ const COLLEGE_DATA_FIXES = {
     "strengthNote": [
       null,
       "United Soccer Coaches D2ポール 20位 (2026-12-08)"
+    ],
+    "localeCode": [
+      null,
+      32
     ]
   },
   "malone-mens": {
@@ -25970,12 +27528,20 @@ const COLLEGE_DATA_FIXES = {
     "coachEmail": [
       "",
       "blawrence@malone.edu"
+    ],
+    "localeCode": [
+      null,
+      13
     ]
   },
   "waynestate-mens": {
     "japanesePlayers": [
       "0名 (要問合せ)",
       "未確認 (要問合せ)"
+    ],
+    "localeCode": [
+      null,
+      11
     ]
   },
   "northwood-mens": {
@@ -26012,6 +27578,10 @@ const COLLEGE_DATA_FIXES = {
     "notes": [
       "NCAA D2 / GLIAC。学費・寮費は概算。ヘッドコーチ・コーチ連絡先・ロースター(日本人在籍)は公式サイトで要確認。",
       "NCAA D2 / G-MAC。学費・寮費は概算。ヘッドコーチ・コーチ連絡先・ロースター(日本人在籍)は公式サイトで要確認。 【所属変更】GLIACからG-MAC(Great Midwest Athletic Conference)へ（NCAA D2一覧に基づく。加盟時期は未確認）。"
+    ],
+    "localeCode": [
+      null,
+      13
     ]
   },
   "adelphi-mens": {
@@ -26046,6 +27616,10 @@ const COLLEGE_DATA_FIXES = {
     "coachEmail": [
       "",
       "cmegaloudis@adelphi.edu"
+    ],
+    "localeCode": [
+      null,
+      21
     ]
   },
   "bentley-mens": {
@@ -26080,6 +27654,10 @@ const COLLEGE_DATA_FIXES = {
     "coachVerified": [
       null,
       true
+    ],
+    "localeCode": [
+      null,
+      13
     ]
   },
   "saintanselm-mens": {
@@ -26098,6 +27676,10 @@ const COLLEGE_DATA_FIXES = {
     "notes": [
       "NCAA D2 / NE-10。学費・寮費は概算。ヘッドコーチ・コーチ連絡先・ロースター(日本人在籍)は公式サイトで要確認。",
       "NCAA D2 / NE-10。学費・寮費は概算。ヘッドコーチ・コーチ連絡先・ロースター(日本人在籍)は公式サイトで要確認。 【予定】2026-27シーズン終了後にNCAA D3(NEWMAC)へ移行予定。"
+    ],
+    "localeCode": [
+      null,
+      22
     ]
   },
   "southernct-mens": {
@@ -26124,6 +27706,10 @@ const COLLEGE_DATA_FIXES = {
     "coachEmail": [
       "",
       "ayarnar1@southernct.edu"
+    ],
+    "localeCode": [
+      null,
+      12
     ]
   },
   "newhaven-mens": {
@@ -26196,6 +27782,10 @@ const COLLEGE_DATA_FIXES = {
     "assistantCoachEmail": [
       null,
       "vdiliberti@newhaven.edu,rmistry@newhaven.edu"
+    ],
+    "localeCode": [
+      null,
+      21
     ]
   },
   "assumption-mens": {
@@ -26218,6 +27808,10 @@ const COLLEGE_DATA_FIXES = {
     "financialNote": [
       null,
       "指標上は問題なし / IPEDS 2020-21～2022-23"
+    ],
+    "localeCode": [
+      null,
+      12
     ]
   },
   "pace-mens": {
@@ -26252,6 +27846,10 @@ const COLLEGE_DATA_FIXES = {
     "financialNote": [
       null,
       "指標上は問題なし / IPEDS 2020-21～2022-23"
+    ],
+    "localeCode": [
+      null,
+      11
     ]
   },
   "saintmichaels-mens": {
@@ -26286,6 +27884,10 @@ const COLLEGE_DATA_FIXES = {
     "coachEmail": [
       "",
       "wjean@smcvt.edu"
+    ],
+    "localeCode": [
+      null,
+      22
     ]
   },
   "nyit-mens": {
@@ -26300,6 +27902,10 @@ const COLLEGE_DATA_FIXES = {
     "financialNote": [
       null,
       "指標上は問題なし / IPEDS 2020-21～2022-23"
+    ],
+    "localeCode": [
+      null,
+      41
     ]
   },
   "molloy-mens": {
@@ -26334,6 +27940,10 @@ const COLLEGE_DATA_FIXES = {
     "coachEmail": [
       "",
       "jfitzgerald1@molloy.edu"
+    ],
+    "localeCode": [
+      null,
+      21
     ]
   },
   "westchester-mens": {
@@ -26360,12 +27970,20 @@ const COLLEGE_DATA_FIXES = {
     "coachVerified": [
       null,
       true
+    ],
+    "localeCode": [
+      null,
+      21
     ]
   },
   "iup-mens": {
     "japanesePlayers": [
       "0名 (要問合せ)",
       "未確認 (要問合せ)"
+    ],
+    "localeCode": [
+      null,
+      32
     ]
   },
   "eaststroudsburg-mens": {
@@ -26392,6 +28010,10 @@ const COLLEGE_DATA_FIXES = {
     "coachEmail": [
       "",
       "tmustac@esu.edu"
+    ],
+    "localeCode": [
+      null,
+      31
     ]
   },
   "millersville-mens": {
@@ -26418,6 +28040,10 @@ const COLLEGE_DATA_FIXES = {
     "coachEmail": [
       "",
       "steven.widdowson@millersville.edu"
+    ],
+    "localeCode": [
+      null,
+      21
     ]
   },
   "setonhill-mens": {
@@ -26448,6 +28074,10 @@ const COLLEGE_DATA_FIXES = {
     "rosterStats": [
       "要確認",
       "公式ロスター全49名 / MF 14名 (Sr・Gr 2名) / 出身地不明5名(留学生数は算出せず)"
+    ],
+    "localeCode": [
+      null,
+      21
     ]
   },
   "wvwesleyan-mens": {
@@ -26462,6 +28092,10 @@ const COLLEGE_DATA_FIXES = {
     "financialNote": [
       null,
       "指標上は問題なし / IPEDS 2020-21～2022-23"
+    ],
+    "localeCode": [
+      null,
+      33
     ]
   },
   "wheeling-mens": {
@@ -26476,6 +28110,10 @@ const COLLEGE_DATA_FIXES = {
     "financialNote": [
       null,
       "指標上は問題なし / IPEDS 2020-21～2022-23"
+    ],
+    "localeCode": [
+      null,
+      13
     ]
   },
   "concordwv-mens": {
@@ -26502,6 +28140,10 @@ const COLLEGE_DATA_FIXES = {
     "intlRosterPct": [
       "要確認",
       "42% (34/81名)"
+    ],
+    "localeCode": [
+      null,
+      41
     ]
   },
   "hawaiipacific-mens": {
@@ -26528,6 +28170,10 @@ const COLLEGE_DATA_FIXES = {
     "coachEmail": [
       "",
       "cfisher@hpu.edu"
+    ],
+    "localeCode": [
+      null,
+      11
     ]
   },
   "chaminade-mens": {
@@ -26542,6 +28188,10 @@ const COLLEGE_DATA_FIXES = {
     "financialNote": [
       null,
       "指標上は問題なし / IPEDS 2020-21～2022-23"
+    ],
+    "localeCode": [
+      null,
+      11
     ]
   },
   "fresnopacific-mens": {
@@ -26606,6 +28256,10 @@ const COLLEGE_DATA_FIXES = {
         "California",
         "Needs Verification"
       ]
+    ],
+    "localeCode": [
+      null,
+      11
     ]
   },
   "dominicanca-mens": {
@@ -26660,6 +28314,10 @@ const COLLEGE_DATA_FIXES = {
     "notes": [
       "NCAA D2 / PacWest。学費・寮費は概算。ヘッドコーチ・コーチ連絡先・ロースター(日本人在籍)は公式サイトで要確認。",
       "NCAA D2 / PacWest。学費・寮費は概算。ヘッドコーチ・コーチ連絡先・ロースター(日本人在籍)は公式サイトで要確認。 【費用】公式2026-27年度 On campus。学費=授業料$54,441+諸費$1,185。寮費=住居$9,142+食事$7,477。私立のため留学生も同額、公式表に留学生手数料・保険の記載なし(別途かかる可能性)。出典 dominican.edu/matricula-costos-y-ayudas-para-estudios-profesionales"
+    ],
+    "localeCode": [
+      null,
+      13
     ]
   },
   "csudh-mens": {
@@ -26702,6 +28360,10 @@ const COLLEGE_DATA_FIXES = {
     "rosterStats": [
       "要確認",
       "公式ロスター全32名 / MF 14名 (Sr・Gr 3名) / 出身地不明28名(留学生数は算出せず)"
+    ],
+    "localeCode": [
+      null,
+      13
     ]
   },
   "csueastbay-mens": {
@@ -26748,6 +28410,10 @@ const COLLEGE_DATA_FIXES = {
     "notes": [
       "NCAA D2 / CCAA。学費・寮費は概算。ヘッドコーチ・コーチ連絡先・ロースター(日本人在籍)は公式サイトで要確認。",
       "NCAA D2 / CCAA。学費・寮費は概算。ヘッドコーチ・コーチ連絡先・ロースター(日本人在籍)は公式サイトで要確認。 【費用】公式2026-27年度 On-Campus。学費=授業料$6,838+諸費$1,616+非居住者追加$14,130(公式は$471/単位×30単位の試算)。寮費=住居$13,462+食費$7,096。留学生手数料・保険は公式表に記載なし(別途かかる可能性)。出典 csueastbay.edu/financialaid/prospective-students1/cost-of-attendance.html"
+    ],
+    "localeCode": [
+      null,
+      21
     ]
   },
   "csusanmarcos-mens": {
@@ -26794,12 +28460,20 @@ const COLLEGE_DATA_FIXES = {
     "notes": [
       "NCAA D2 / CCAA。学費・寮費は概算。ヘッドコーチ・コーチ連絡先・ロースター(日本人在籍)は公式サイトで要確認。",
       "NCAA D2 / CCAA。学費・寮費は概算。ヘッドコーチ・コーチ連絡先・ロースター(日本人在籍)は公式サイトで要確認。 【費用】公式2026-27年度 Non-Resident・Living On-Campus。学費=非居住者授業料(12単位×2学期)$18,790+必須諸費$2,496。寮費=住居$12,020+食費$3,368。留学生手数料・保険は公式表に記載なし(別途かかる可能性)。出典 csusm.edu/finaid/costofattendance"
+    ],
+    "localeCode": [
+      null,
+      21
     ]
   },
   "sfstate-mens": {
     "japanesePlayers": [
       "0名 (要問合せ)",
       "未確認 (要問合せ)"
+    ],
+    "localeCode": [
+      null,
+      11
     ]
   },
   "westernwashington-mens": {
@@ -26846,6 +28520,10 @@ const COLLEGE_DATA_FIXES = {
     "notes": [
       "NCAA D2 / GNAC。学費・寮費は概算。ヘッドコーチ・コーチ連絡先・ロースター(日本人在籍)は公式サイトで要確認。",
       "NCAA D2 / GNAC。学費・寮費は概算。ヘッドコーチ・コーチ連絡先・ロースター(日本人在籍)は公式サイトで要確認。 【費用】公式2026-27年度 州外学生(Out-of-State)。学費=授業料・諸費$27,717+必須追加諸費$1,449+新入生登録費$450。寮費=Housing and Meals $16,893。留学生手数料・保険は公式表に記載なし(別途かかる可能性)。出典 admissions.wwu.edu/cost"
+    ],
+    "localeCode": [
+      null,
+      13
     ]
   },
   "saintmartins-mens": {
@@ -26892,6 +28570,10 @@ const COLLEGE_DATA_FIXES = {
     "notes": [
       "NCAA D2 / GNAC。学費・寮費は概算。ヘッドコーチ・コーチ連絡先・ロースター(日本人在籍)は公式サイトで要確認。",
       "NCAA D2 / GNAC。学費・寮費は概算。ヘッドコーチ・コーチ連絡先・ロースター(日本人在籍)は公式サイトで要確認。 【費用】公式2026-27年度 留学生(International undergraduate)。学費=授業料$48,264(12-18単位)。寮費=住居(中間額)$7,295+食事(中間額)$9,856。教科書レンタル$742.50・預り金は除く。留学生手数料・保険は公式表に記載なし(別途かかる可能性)。出典 stmartin.edu/admissions-financial-aid/tuition-and-fees"
+    ],
+    "localeCode": [
+      null,
+      13
     ]
   },
   "coloradomesa-mens": {
@@ -26918,6 +28600,10 @@ const COLLEGE_DATA_FIXES = {
     "coachEmail": [
       "",
       "jfridal@coloradomesa.edu"
+    ],
+    "localeCode": [
+      null,
+      13
     ]
   },
   "regis-mens": {
@@ -26964,12 +28650,20 @@ const COLLEGE_DATA_FIXES = {
     "strengthNote": [
       "United Soccer Coaches D2ポール 13位 (2026-11-10)",
       "United Soccer Coaches D2ポール 12位 (2026-12-08)"
+    ],
+    "localeCode": [
+      null,
+      11
     ]
   },
   "metrostatedenver-mens": {
     "japanesePlayers": [
       "0名 (要問合せ)",
       "未確認 (要問合せ)"
+    ],
+    "localeCode": [
+      null,
+      11
     ]
   },
   "coloradochristian-mens": {
@@ -26992,6 +28686,10 @@ const COLLEGE_DATA_FIXES = {
     "financialNote": [
       null,
       "指標上は問題なし / IPEDS 2020-21～2022-23"
+    ],
+    "localeCode": [
+      null,
+      21
     ]
   },
   "stedwards-mens": {
@@ -27026,6 +28724,10 @@ const COLLEGE_DATA_FIXES = {
     "coachEmail": [
       "",
       "briany@stedwards.edu"
+    ],
+    "localeCode": [
+      null,
+      11
     ]
   },
   "stmarystx-mens": {
@@ -27040,6 +28742,10 @@ const COLLEGE_DATA_FIXES = {
     "financialNote": [
       null,
       "指標上は問題なし / IPEDS 2020-21～2022-23"
+    ],
+    "localeCode": [
+      null,
+      11
     ]
   },
   "uttyler-mens": {
@@ -27054,12 +28760,20 @@ const COLLEGE_DATA_FIXES = {
     "rosterStats": [
       "要確認",
       "公式ロスター全35名 / 留学生13名 / MF 10名 (Sr・Gr 1名) / 出身地不明3名"
+    ],
+    "localeCode": [
+      null,
+      12
     ]
   },
   "utpb-mens": {
     "japanesePlayers": [
       "0名 (要問合せ)",
       "未確認 (要問合せ)"
+    ],
+    "localeCode": [
+      null,
+      12
     ]
   },
   "lubbockchristian-mens": {
@@ -27094,6 +28808,10 @@ const COLLEGE_DATA_FIXES = {
     "coachEmail": [
       "",
       "Collin.Cone@lcu.edu"
+    ],
+    "localeCode": [
+      null,
+      11
     ]
   },
   "barry-mens": {
@@ -27128,6 +28846,10 @@ const COLLEGE_DATA_FIXES = {
     "financialNote": [
       null,
       "指標上は問題なし / IPEDS 2020-21～2022-23"
+    ],
+    "localeCode": [
+      null,
+      21
     ]
   },
   "calpolypomona-mens": {
@@ -27162,6 +28884,10 @@ const COLLEGE_DATA_FIXES = {
     "notes": [
       "西海岸トップD2。2015年全米準優勝。工学・ビジネス専攻に強く奨学金枠あり。",
       "西海岸トップD2。2015年全米準優勝。工学・ビジネス専攻に強く奨学金枠あり。 【費用】公式2026-27年度 Cost of Attendance(Non California Residents, On-Campus)。学費=Systemwide Tuition Fee$7,938+キャンパス諸費$1,728+非居住者授業料$471/単位×30単位=$14,130(他CSUと同じ年30単位の概算。公式COA表は年20単位=$9,420で計算しており、その場合の学費は$19,086)。寮費=Housing$11,310+Food$5,600。留学生手数料・保険は公式表に記載なし(別途かかる可能性)。出典 cpp.edu/financial-aid/credentials/prospective/costs.shtml"
+    ],
+    "localeCode": [
+      null,
+      21
     ]
   },
   "chicostate-mens": {
@@ -27196,6 +28922,10 @@ const COLLEGE_DATA_FIXES = {
     "notes": [
       "CCAAの伝統校。2003年全米準優勝。熱狂的な地元ファンとハイプレッシングスタイル。",
       "CCAAの伝統校。2003年全米準優勝。熱狂的な地元ファンとハイプレッシングスタイル。 【費用】公式2026-27年度 非居住者・留学生(12単位×2学期)。学費=授業料$18,142(=$6,838+$471×24単位)+必須キャンパス諸費$2,506。寮費=On Campus住居$9,628+食費$5,992。留学生手数料・保険は公式表に記載なし(別途かかる可能性)。出典 csuchico.edu/cost-aid/cost-of-attendance.shtml"
+    ],
+    "localeCode": [
+      null,
+      12
     ]
   },
   "csumontereybay-mens": {
@@ -27226,6 +28956,10 @@ const COLLEGE_DATA_FIXES = {
     "notes": [
       "2023年 CCAAトーナメント王者！西海岸で急成長を遂げるカリフォルニア州立大学。",
       "2023年 CCAAトーナメント王者！西海岸で急成長を遂げるカリフォルニア州立大学。 【費用】公式2026-27年度 On Campus。学費=授業料$6,838+キャンパス諸費$2,349+非居住者追加$14,130(CSU共通$471/単位×30単位の概算。CSUMBの公式表には非居住者額の記載なし)。寮費=住居$11,169+食費$6,279。留学生手数料・保険は公式表に記載なし(別途かかる可能性)。出典 csumb.edu/admissions-aid/costs-financial-aid/tuition-fees/"
+    ],
+    "localeCode": [
+      null,
+      22
     ]
   },
   "csupueblo-mens": {
@@ -27260,6 +28994,10 @@ const COLLEGE_DATA_FIXES = {
     "strengthNote": [
       "United Soccer Coaches D2ポール 5位 (2026-11-10)",
       "United Soccer Coaches D2ポール 14位 (2026-12-08)"
+    ],
+    "localeCode": [
+      null,
+      12
     ]
   },
   "csusb-mens": {
@@ -27302,6 +29040,10 @@ const COLLEGE_DATA_FIXES = {
     "strengthNote": [
       "United Soccer Coaches D2ポール 17位 (2026-11-10)",
       "United Soccer Coaches D2ポール 1位 (2026-12-08)"
+    ],
+    "localeCode": [
+      null,
+      12
     ]
   },
   "floridatech-mens": {
@@ -27336,6 +29078,10 @@ const COLLEGE_DATA_FIXES = {
     "financialNote": [
       null,
       "指標上は問題なし / IPEDS 2020-21～2022-23"
+    ],
+    "localeCode": [
+      null,
+      13
     ]
   },
   "fortlewis-mens": {
@@ -27358,6 +29104,10 @@ const COLLEGE_DATA_FIXES = {
     "coachVerified": [
       null,
       true
+    ],
+    "localeCode": [
+      null,
+      32
     ]
   },
   "gannon-mens": {
@@ -27392,6 +29142,10 @@ const COLLEGE_DATA_FIXES = {
     "strengthNote": [
       "United Soccer Coaches D2ポール 20位 (2026-11-10)",
       "United Soccer Coaches D2ポール 15位 (2026-12-08)"
+    ],
+    "localeCode": [
+      null,
+      13
     ]
   },
   "lander-mens": {
@@ -27418,6 +29172,10 @@ const COLLEGE_DATA_FIXES = {
     "coachVerified": [
       null,
       true
+    ],
+    "localeCode": [
+      null,
+      32
     ]
   },
   "lenoirrhyne-mens": {
@@ -27452,6 +29210,10 @@ const COLLEGE_DATA_FIXES = {
     "coachVerified": [
       null,
       true
+    ],
+    "localeCode": [
+      null,
+      13
     ]
   },
   "maryville-mens": {
@@ -27494,6 +29256,10 @@ const COLLEGE_DATA_FIXES = {
     "strengthNote": [
       null,
       "United Soccer Coaches D2ポール 21位 (2026-12-08)"
+    ],
+    "localeCode": [
+      null,
+      21
     ]
   },
   "pba-mens": {
@@ -27528,6 +29294,10 @@ const COLLEGE_DATA_FIXES = {
     "financialNote": [
       null,
       "指標上は問題なし / IPEDS 2020-21～2022-23"
+    ],
+    "localeCode": [
+      null,
+      12
     ]
   },
   "rollins-mens": {
@@ -27554,6 +29324,10 @@ const COLLEGE_DATA_FIXES = {
     "financialNote": [
       null,
       "指標上は問題なし / IPEDS 2020-21～2022-23"
+    ],
+    "localeCode": [
+      null,
+      21
     ]
   },
   "saginawvalley-mens": {
@@ -27580,6 +29354,10 @@ const COLLEGE_DATA_FIXES = {
     "strengthNote": [
       "United Soccer Coaches D2ポール 15位 (2026-11-10)",
       "United Soccer Coaches D2ポール 18位 (2026-12-08)"
+    ],
+    "localeCode": [
+      null,
+      22
     ]
   },
   "simonfraser-mens": {
@@ -27610,6 +29388,10 @@ const COLLEGE_DATA_FIXES = {
     "notes": [
       "NCAA唯一のカナダ加盟校。全米Final Four進出2回。バンクーバー近郊の最高峰環境。",
       "NCAA唯一のカナダ加盟校。全米Final Four進出2回。バンクーバー近郊の最高峰環境。 【注意】2025年11月にNCAA脱退を発表し、2027年からU Sports(カナダ)へ復帰予定。"
+    ],
+    "localeCode": [
+      null,
+      21
     ]
   },
   "snhu-mens": {
@@ -27644,6 +29426,10 @@ const COLLEGE_DATA_FIXES = {
     "strengthNote": [
       "United Soccer Coaches D2ポール 8位 (2026-11-10)",
       "United Soccer Coaches D2ポール 10位 (2026-12-08)"
+    ],
+    "localeCode": [
+      null,
+      22
     ]
   },
   "tiffin-mens": {
@@ -27666,6 +29452,10 @@ const COLLEGE_DATA_FIXES = {
     "financialNote": [
       null,
       "指標上は問題なし / IPEDS 2020-21～2022-23"
+    ],
+    "localeCode": [
+      null,
+      32
     ]
   },
   "uindy-mens": {
@@ -27696,6 +29486,10 @@ const COLLEGE_DATA_FIXES = {
     "financialNote": [
       null,
       "指標上は問題なし / IPEDS 2020-21～2022-23"
+    ],
+    "localeCode": [
+      null,
+      11
     ]
   },
   "wingate-mens": {
@@ -27726,6 +29520,10 @@ const COLLEGE_DATA_FIXES = {
     "financialNote": [
       null,
       "指標上は問題なし / IPEDS 2020-21～2022-23"
+    ],
+    "localeCode": [
+      null,
+      21
     ]
   },
   "youngharris-mens": {
@@ -27756,6 +29554,10 @@ const COLLEGE_DATA_FIXES = {
     "financialNote": [
       null,
       "運営収支が赤字(収入が支出の79%)、純資産が3年で11%減 / IPEDS 2020-21～2022-23"
+    ],
+    "localeCode": [
+      null,
+      43
     ]
   },
   "midwesternstate-mens": {
@@ -27778,6 +29580,10 @@ const COLLEGE_DATA_FIXES = {
     "strengthNote": [
       "United Soccer Coaches D2ポール 3位 (2026-11-10)",
       "United Soccer Coaches D2ポール 9位 (2026-12-08)"
+    ],
+    "localeCode": [
+      null,
+      12
     ]
   },
   "seattlepacific-mens": {
@@ -27828,6 +29634,10 @@ const COLLEGE_DATA_FIXES = {
     "strengthNote": [
       "United Soccer Coaches D2ポール 10位 (2026-11-10)",
       "United Soccer Coaches D2ポール 16位 (2026-12-08)"
+    ],
+    "localeCode": [
+      null,
+      11
     ]
   },
   "calstatela-mens": {
@@ -27862,6 +29672,10 @@ const COLLEGE_DATA_FIXES = {
     "strengthNote": [
       "United Soccer Coaches D2ポール 1位 (2026-11-10)",
       "United Soccer Coaches D2ポール 5位 (2026-12-08)"
+    ],
+    "localeCode": [
+      null,
+      11
     ]
   },
   "pointloma-mens": {
@@ -27896,6 +29710,10 @@ const COLLEGE_DATA_FIXES = {
     "notes": [
       "2023年 NCAA D2 西部地区王者！全米一美しいと言われるサンディエゴの海岸沿いキャンパス。",
       "2023年 NCAA D2 西部地区王者！全米一美しいと言われるサンディエゴの海岸沿いキャンパス。 【費用】公式2026-27年度 Living on Campus。学費=授業料$49,500(12-17単位)+General Fee$1,000。寮費=Housing$8,900+Dorm Fund$90+Meal Plan(標準240食)$6,520。私立のため留学生も同額、公式表に留学生手数料・保険の記載なし(別途かかる可能性)。出典 pointloma.edu/offices/student-financial-services/undergraduate-student-financial-services/costs"
+    ],
+    "localeCode": [
+      null,
+      11
     ]
   },
   "ucla-mens": {
@@ -27930,6 +29748,10 @@ const COLLEGE_DATA_FIXES = {
     "assistantCoachEmail": [
       "psnape@athletics.ucla.edu",
       "psnape@athletics.ucla.edu,msoccer@athletics.ucla.edu"
+    ],
+    "localeCode": [
+      null,
+      11
     ]
   },
   "stanforduniversity-mens": {
@@ -27960,6 +29782,10 @@ const COLLEGE_DATA_FIXES = {
     "notes": [
       "全米3連覇王者 (2015-17)。文武両道最高峰。2024年秋よりACC所属。日本人選手(Yujin Kikuchi)在籍。",
       "全米3連覇王者 (2015-17)。文武両道最高峰。2024年秋よりACC所属。日本人選手(Yujin Kikuchi)在籍。 【費用】公式2026-27年度 Student Budget。学費=授業料$67,731+学生諸費の目安$2,610。寮費=Housing and Food $22,944。留学生は公式上Cardinal Care保険が自動で予算に含まれるが、金額は未確認のため含まず(別途かかる)。新入生は一時金(オリエンテーション$525+書類$250)も別途。出典 financialaid.stanford.edu/undergrad/budget"
+    ],
+    "localeCode": [
+      null,
+      21
     ]
   },
   "tampa-mens": {
@@ -27978,6 +29804,10 @@ const COLLEGE_DATA_FIXES = {
     "financialNote": [
       null,
       "指標上は問題なし / IPEDS 2020-21～2022-23"
+    ],
+    "localeCode": [
+      null,
+      11
     ]
   },
   "madisoncollege-mens": {
@@ -28039,6 +29869,10 @@ const COLLEGE_DATA_FIXES = {
     "japaneseGraduating": [
       null,
       "日本人選手なし (0名)"
+    ],
+    "localeCode": [
+      null,
+      11
     ]
   },
   "neosho-mens": {
@@ -28101,6 +29935,10 @@ const COLLEGE_DATA_FIXES = {
     "japaneseGraduating": [
       null,
       "日本人5名中 2年生以上 1名 (Yuki Suzuki)"
+    ],
+    "localeCode": [
+      null,
+      33
     ]
   },
   "northeastcc-mens": {
@@ -28170,6 +30008,10 @@ const COLLEGE_DATA_FIXES = {
     "japaneseGraduating": [
       null,
       "日本人2名中 2年生以上 0名"
+    ],
+    "localeCode": [
+      null,
+      33
     ]
   },
   "phoenixcollege-mens": {
@@ -28216,6 +30058,10 @@ const COLLEGE_DATA_FIXES = {
     "japaneseGraduating": [
       null,
       "要確認 (ホームタウン非公開)"
+    ],
+    "localeCode": [
+      null,
+      11
     ]
   },
   "ccbcessex-mens": {
@@ -28270,6 +30116,10 @@ const COLLEGE_DATA_FIXES = {
     "japaneseGraduating": [
       null,
       "日本人5名中 2年生以上 4名 (Taisuke Yamamoto, Tamaki Oba, Zen Shimono, Ryo Mayama)"
+    ],
+    "localeCode": [
+      null,
+      21
     ]
   },
   "cowley-mens": {
@@ -28312,6 +30162,10 @@ const COLLEGE_DATA_FIXES = {
     "japaneseGraduating": [
       null,
       "日本人9名中 2年生以上 3名 (Rikito Takeuchi, Yushin Nakano, Shuto Sasaki)"
+    ],
+    "localeCode": [
+      null,
+      32
     ]
   },
   "daytonastate-mens": {
@@ -28342,6 +30196,10 @@ const COLLEGE_DATA_FIXES = {
     "japaneseGraduating": [
       null,
       "日本人1名中 2年生以上 0名"
+    ],
+    "localeCode": [
+      null,
+      13
     ]
   },
   "easternflorida-mens": {
@@ -28372,6 +30230,10 @@ const COLLEGE_DATA_FIXES = {
     "japaneseGraduating": [
       null,
       "日本人4名中 2年生以上 2名 (Rio Narita, Yuto Inaba)"
+    ],
+    "localeCode": [
+      null,
+      13
     ]
   },
   "arizonawestern-mens": {
@@ -28413,6 +30275,10 @@ const COLLEGE_DATA_FIXES = {
     "japaneseGraduating": [
       null,
       "日本人9名中 2年生以上 4名 (Yusei Nishida, Shota Kotera, Takuto Yamaguchi, Taikan Naito)"
+    ],
+    "localeCode": [
+      null,
+      13
     ]
   },
   "lewisandclark-mens": {
@@ -28439,6 +30305,10 @@ const COLLEGE_DATA_FIXES = {
     "japaneseGraduating": [
       null,
       "日本人3名中 2年生以上 1名 (Hikaru Nakagawa)"
+    ],
+    "localeCode": [
+      null,
+      23
     ]
   },
   "northidaho-mens": {
@@ -28469,6 +30339,10 @@ const COLLEGE_DATA_FIXES = {
     "japaneseGraduating": [
       null,
       "日本人1名中 2年生以上 0名"
+    ],
+    "localeCode": [
+      null,
+      13
     ]
   },
   "gardencity-mens": {
@@ -28499,6 +30373,10 @@ const COLLEGE_DATA_FIXES = {
     "japaneseGraduating": [
       null,
       "日本人1名中 2年生以上 0名"
+    ],
+    "localeCode": [
+      null,
+      33
     ]
   },
   "northwest-mens": {
@@ -28529,6 +30407,10 @@ const COLLEGE_DATA_FIXES = {
     "japaneseGraduating": [
       null,
       "日本人7名中 2年生以上 1名 (Taenaka)"
+    ],
+    "localeCode": [
+      null,
+      33
     ]
   },
   "hill-mens": {
@@ -28559,6 +30441,10 @@ const COLLEGE_DATA_FIXES = {
     "japaneseGraduating": [
       null,
       "要確認 (ホームタウン非公開)"
+    ],
+    "localeCode": [
+      null,
+      32
     ]
   },
   "iowalakes-mens": {
@@ -28589,6 +30475,10 @@ const COLLEGE_DATA_FIXES = {
     "japaneseGraduating": [
       null,
       "日本人3名中 2年生以上 1名 (Kohki Takeichi)"
+    ],
+    "localeCode": [
+      null,
+      33
     ]
   },
   "pearlriver-mens": {
@@ -28607,6 +30497,10 @@ const COLLEGE_DATA_FIXES = {
     "japaneseGraduating": [
       null,
       "日本人選手なし (0名)"
+    ],
+    "localeCode": [
+      null,
+      43
     ]
   },
   "glendaleaz-mens": {
@@ -28625,6 +30519,10 @@ const COLLEGE_DATA_FIXES = {
     "japaneseGraduating": [
       null,
       "要確認 (公式ロスター取得不可)"
+    ],
+    "localeCode": [
+      null,
+      21
     ]
   },
   "pima-mens": {
@@ -28643,6 +30541,10 @@ const COLLEGE_DATA_FIXES = {
     "japaneseGraduating": [
       null,
       "日本人選手なし (0名)"
+    ],
+    "localeCode": [
+      null,
+      11
     ]
   },
   "wallacestate-mens": {
@@ -28661,6 +30563,10 @@ const COLLEGE_DATA_FIXES = {
     "japaneseGraduating": [
       null,
       "要確認 (ホームタウン非公開)"
+    ],
+    "localeCode": [
+      null,
+      42
     ]
   },
   "schoolcraft-mens": {
@@ -28679,6 +30585,10 @@ const COLLEGE_DATA_FIXES = {
     "japaneseGraduating": [
       null,
       "日本人選手なし (0名)"
+    ],
+    "localeCode": [
+      null,
+      13
     ]
   },
   "heartland-mens": {
@@ -28697,6 +30607,10 @@ const COLLEGE_DATA_FIXES = {
     "japaneseGraduating": [
       null,
       "日本人選手なし (0名)"
+    ],
+    "localeCode": [
+      null,
+      22
     ]
   },
   "bethelind-mens": {
@@ -28707,6 +30621,10 @@ const COLLEGE_DATA_FIXES = {
     "financialNote": [
       null,
       "指標上は問題なし / IPEDS 2020-21～2022-23"
+    ],
+    "localeCode": [
+      null,
+      13
     ]
   },
   "bethelten-mens": {
@@ -28717,6 +30635,10 @@ const COLLEGE_DATA_FIXES = {
     "financialNote": [
       null,
       "指標上は問題なし / IPEDS 2020-21～2022-23"
+    ],
+    "localeCode": [
+      null,
+      32
     ]
   },
   "carrollmt-mens": {
@@ -28749,6 +30671,10 @@ const COLLEGE_DATA_FIXES = {
     "notes": [
       "NAIA 2025全米大会(男子サッカー)出場校 (Cascade Collegiate Conference / At Large)。学費・寮費は未確認 (公式サイトで要確認)。ロスターは公式サイトの現行(2026シーズン)ロスターから集計。",
       "NAIA 2025全米大会(男子サッカー)出場校 (Cascade Collegiate Conference / At Large)。学費・寮費は未確認 (公式サイトで要確認)。ロスターは公式サイトの現行(2026シーズン)ロスターから集計。 【所属変更】Cascade CollegiateからFrontier Conferenceへ（NAIA一覧に基づく。加盟時期は未確認）。"
+    ],
+    "localeCode": [
+      null,
+      13
     ]
   },
   "indianatech-mens": {
@@ -28771,6 +30697,10 @@ const COLLEGE_DATA_FIXES = {
     "notes": [
       "NAIA 2025全米大会(男子サッカー)出場校 (Wolverine-Hoosier Athletic Conference / Tournament Champion)。学費・寮費は未確認 (公式サイトで要確認)。ロスターは公式サイトの現行(2026シーズン)ロスターから集計。",
       "NAIA 2025全米大会(男子サッカー)出場校 (Wolverine-Hoosier Athletic Conference / Tournament Champion)。ロスターは公式サイトの現行(2026シーズン)ロスターから集計。 【費用】公式2026-27年度(伝統的な学部生・12〜18単位×2学期)。学費=授業料$16,436×2学期=$32,872+学生サービス費$280×2=$560(内訳の合計は$33,432だが、公式の「Tuition and Fees」の合計欄は$33,342で$90差がある。登録値は公式の合計欄$33,342を採用。要確認)。寮費食費=公式の生活費の予算(寮生)$15,969。寮は2人部屋$7,350〜$9,650/年、食事はフルプラン$5,972/年(5食/週$1,826、10食/週$3,548)。別途 留学生の健康保険$2,486/年、駐車許可証$75、工学・計算機科学等のプログラム費$2,106/年。出典 financialservices.indianatech.edu/costs/undergrad/"
+    ],
+    "localeCode": [
+      null,
+      11
     ]
   },
   "johnbrown-mens": {
@@ -28781,6 +30711,10 @@ const COLLEGE_DATA_FIXES = {
     "financialNote": [
       null,
       "指標上は問題なし / IPEDS 2020-21～2022-23"
+    ],
+    "localeCode": [
+      null,
+      32
     ]
   },
   "lasierra-mens": {
@@ -28803,6 +30737,10 @@ const COLLEGE_DATA_FIXES = {
     "notes": [
       "NAIA 2025全米大会(男子サッカー)出場校 (Great Southwest Athletic Conference / Tournament Champion)。学費・寮費は未確認 (公式サイトで要確認)。ロスターは公式サイトの現行(2026シーズン)ロスターから集計。",
       "NAIA 2025全米大会(男子サッカー)出場校 (Great Southwest Athletic Conference / Tournament Champion)。学費・寮費は未確認 (公式サイトで要確認)。ロスターは公式サイトの現行(2026シーズン)ロスターから集計。 【費用】公式2026-27年度(3クォーター制)。学費=授業料$39,000+一般諸費$990。寮費=Double Room $5,520+ミールプラン(100食/クォーター)$4,860。私立のため留学生も同額、留学生保険は金額未定(TBD)のため含まず。出典 lasierra.edu/tuition-and-costs"
+    ],
+    "localeCode": [
+      null,
+      11
     ]
   },
   "life-mens": {
@@ -28825,6 +30763,10 @@ const COLLEGE_DATA_FIXES = {
     "notes": [
       "NAIA 2025全米大会(男子サッカー)出場校 (Southern States Athletic Conference / Tournament Champion)。学費・寮費は未確認 (公式サイトで要確認)。ロスターは公式サイトの現行(2026シーズン)ロスターから集計。",
       "NAIA 2025全米大会(男子サッカー)出場校 (Southern States Athletic Conference / Tournament Champion)。ロスターは公式サイトの現行(2026シーズン)ロスターから集計。 【費用】公式2026-27年度(3学期制・学部・平均15単位/学期)。学費=授業料$310/単位×15単位×3学期=$13,950+学生諸費$497×3学期=$1,491=$15,441。寮費食費=公式Cost of Attendanceの生活費(寮生)$6,045(公式の予算額。実際の寮費と食事プラン$1,800/学期は別途確認)。留学生はInternational Discountの対象。別途 教科書等$750・交通費$1,800・個人費$1,500、国際健康保険。出典 life.edu/admissions-pages/cost-of-attendance/、life.edu/campus-life-pages/eagle-card-services/meal-plans/"
+    ],
+    "localeCode": [
+      null,
+      13
     ]
   },
   "madonna-mens": {
@@ -28843,6 +30785,10 @@ const COLLEGE_DATA_FIXES = {
     "notes": [
       "NAIA 2025全米大会(男子サッカー)出場校 (Wolverine-Hoosier Athletic Conference / Regular-Season Champion)。60名の大所帯ロスター(JV含む可能性)。 学費・寮費は未確認 (公式サイトで要確認)。ロスターは公式サイトの現行(2026シーズン)ロスターから集計。",
       "NAIA 2025全米大会(男子サッカー)出場校 (Wolverine-Hoosier Athletic Conference / Regular-Season Champion)。60名の大所帯ロスター(JV含む可能性)。ロスターは公式サイトの現行(2026シーズン)ロスターから集計。 【費用】公式2026-27年度(ミシガン州リヴォニアのキャンパス・学部フルタイム12〜18単位×2学期)。学費=$15,300/学期×2=$30,600(16〜18単位は無料。1〜11単位は$1,020/単位。留学生向けの別料金の記載なし)。公式の年間総額の目安は、寮・食事プラン(Room Rate 4・Meal Plan A)・駐車許可証込みで$44,112(24〜36単位の場合)。寮費食費の個別の金額は公式ページで確認できず未登録(0)で、差額の$13,512が寮・食事・諸費の目安。要確認。出典 madonna.edu/pdf/Tuition-Fees-2026-2027.pdf"
+    ],
+    "localeCode": [
+      null,
+      13
     ]
   },
   "milligan-mens": {
@@ -28853,6 +30799,10 @@ const COLLEGE_DATA_FIXES = {
     "financialNote": [
       null,
       "指標上は問題なし / IPEDS 2020-21～2022-23"
+    ],
+    "localeCode": [
+      null,
+      22
     ]
   },
   "olivetnazarene-mens": {
@@ -28875,6 +30825,10 @@ const COLLEGE_DATA_FIXES = {
     "coachVerified": [
       null,
       true
+    ],
+    "localeCode": [
+      null,
+      23
     ]
   },
   "rockymountain-mens": {
@@ -28907,6 +30861,10 @@ const COLLEGE_DATA_FIXES = {
     "notes": [
       "NAIA 2025全米大会(男子サッカー)出場校 (Cascade Collegiate Conference / At-Large)。学費・寮費は未確認 (公式サイトで要確認)。ロスターは公式サイトの現行(2026シーズン)ロスターから集計。",
       "NAIA 2025全米大会(男子サッカー)出場校 (Cascade Collegiate Conference / At-Large)。学費・寮費は未確認 (公式サイトで要確認)。ロスターは公式サイトの現行(2026シーズン)ロスターから集計。 【所属変更】Cascade CollegiateからFrontier Conferenceへ（NAIA一覧に基づく。加盟時期は未確認）。"
+    ],
+    "localeCode": [
+      null,
+      12
     ]
   },
   "warnerpacific-mens": {
@@ -28929,6 +30887,10 @@ const COLLEGE_DATA_FIXES = {
     "notes": [
       "NAIA 2025全米大会(男子サッカー)出場校 (Cascade Collegiate Conference / Tournament Champion)。53名の大所帯ロスター(JV含む可能性)。 学費・寮費は未確認 (公式サイトで要確認)。ロスターは公式サイトの現行(2026シーズン)ロスターから集計。",
       "NAIA 2025全米大会(男子サッカー)出場校 (Cascade Collegiate Conference / Tournament Champion)。53名の大所帯ロスター(JV含む可能性)。 学費・寮費は未確認 (公式サイトで要確認)。ロスターは公式サイトの現行(2026シーズン)ロスターから集計。 【費用】公式2026-27年度 Standard Budget(扶養学生・伝統的プログラム)。学費・諸費=$24,850(授業料$23,890+諸費)。寮費=公式の生活費(Living Expenses)$15,668(住居・食事を含む標準予算)。私立のため留学生も同額、公式表に留学生手数料・保険の記載なし。出典 warnerpacific.edu/admissions-aid/financial-aid/cost-of-attendance"
+    ],
+    "localeCode": [
+      null,
+      11
     ]
   },
   "wiley-mens": {
@@ -28951,6 +30913,10 @@ const COLLEGE_DATA_FIXES = {
     "japanesePlayers": [
       "3名 (公式ロスター確認)",
       "3名 (公式ロスター確認: Rihito Tagami RS Fr. 福岡、Rintaro Sakai Sr. 名古屋、Kazuma Ichioka Sr. 名古屋)"
+    ],
+    "localeCode": [
+      null,
+      32
     ]
   },
   "williampenn-mens": {
@@ -28985,6 +30951,10 @@ const COLLEGE_DATA_FIXES = {
     "notes": [
       "NAIA 2025全米大会(男子サッカー)出場校 (Heart of America Athletic Conference / At-Large)。ロスターは公式サイトの現行(2026シーズン)ロスターから集計。ヘッドコーチ情報は公式サイトから取得できず未確認。 【費用】公式2025-26年度(2026-27年度の列は公式ページに未掲載)。学費=フルタイム$32,000(公式の2027-28年度は$33,500、パートタイムは$420/単位)。寮費食費=寮費(平均)$4,090+食事(無制限)$4,900=$8,990(公式の2025-26年度の合計見積り$40,990)。2027-28年度の寮費は未掲載、食事は$5,100。2026-27年度の金額は公式サイトで要確認。出典 wmpenn.edu/admissions-aid/tuition-fees/",
       "NAIA 2025全米大会(男子サッカー)出場校 (Heart of America Athletic Conference / At-Large)。ロスターは公式サイトの現行(2026シーズン)ロスターから集計。ヘッドコーチ情報は公式サイトから取得できず未確認。 【費用】公式2027-28年度(最新公開分、2026-27年度の列は公式ページに未掲載)。学費=フルタイム$33,500(2025-26年度は$32,000、パートタイムは$420/単位)。寮費食費=食事(無制限)$5,100(2027-28年度)+寮費(平均)$4,090(2027-28年度の寮費は未掲載のため2025-26年度の値)=$9,190。2026-27年度の金額は公式サイトで要確認。出典 wmpenn.edu/admissions-aid/tuition-fees/"
+    ],
+    "localeCode": [
+      null,
+      33
     ]
   },
   "xavierla-mens": {
@@ -29017,6 +30987,10 @@ const COLLEGE_DATA_FIXES = {
     "notes": [
       "NAIA 2025全米大会(男子サッカー)出場校 (Red River Athletic Conference / Regular-Season Champion)。ポジション表記Wは中盤として集計せず(MF表記のみ)。 学費・寮費は未確認 (公式サイトで要確認)。ロスターは公式サイトの現行(2026シーズン)ロスターから集計。",
       "NAIA 2025全米大会(男子サッカー)出場校 (Red River Athletic Conference / Regular-Season Champion)。ポジション表記Wは中盤として集計せず(MF表記のみ)。 学費・寮費は未確認 (公式サイトで要確認)。ロスターは公式サイトの現行(2026シーズン)ロスターから集計。 【所属変更】2026-27にRed River AthleticからSSACへ移籍。"
+    ],
+    "localeCode": [
+      null,
+      11
     ]
   },
   "concordianeb-mens": {
@@ -29027,6 +31001,10 @@ const COLLEGE_DATA_FIXES = {
     "financialNote": [
       null,
       "指標上は問題なし / IPEDS 2020-21～2022-23"
+    ],
+    "localeCode": [
+      null,
+      32
     ]
   },
   "grace-mens": {
@@ -29037,6 +31015,10 @@ const COLLEGE_DATA_FIXES = {
     "financialNote": [
       null,
       "指標上は問題なし / IPEDS 2020-21～2022-23"
+    ],
+    "localeCode": [
+      null,
+      32
     ]
   },
   "ottawa-mens": {
@@ -29047,6 +31029,10 @@ const COLLEGE_DATA_FIXES = {
     "financialNote": [
       null,
       "指標上は問題なし / IPEDS 2020-21～2022-23"
+    ],
+    "localeCode": [
+      null,
+      32
     ]
   },
   "lsushreveport-mens": {
@@ -29069,6 +31055,10 @@ const COLLEGE_DATA_FIXES = {
     "notes": [
       "NAIA 2025全米大会(男子サッカー)出場校 (Red River Athletic Conference / At-Large)。学費・寮費は未確認 (公式サイトで要確認)。ロスターは公式サイトの現行(2026シーズン)ロスターから集計。ヘッドコーチ情報は公式サイトから取得できず未確認。",
       "NAIA 2025全米大会(男子サッカー)出場校 (Red River Athletic Conference / At-Large)。ロスターは公式サイトの現行(2026シーズン)ロスターから集計。ヘッドコーチ情報は公式サイトから取得できず未確認。 【費用】公式2026-27年度の予算(寮生・12単位・秋春)。寮費食費=公式Cost of Attendanceの「Living On-Campus」の住居・食費$11,578(公式の予算額)。学費は、公式の予算の$7,668がルイジアナ州民の金額で、州外の留学生の料金は料金表(Word形式)のリンクが開けず取得できなかったため未登録(0)。要確認。別途 教科書等$1,386(公式の概算)。出典 lsus.edu/costs-and-aid/cost-of-attendance、lsus.edu/costs-and-aid/tuition-and-fees"
+    ],
+    "localeCode": [
+      null,
+      12
     ]
   },
   "unioncommonwealth-mens": {
@@ -29083,6 +31073,10 @@ const COLLEGE_DATA_FIXES = {
     "coachVerified": [
       null,
       true
+    ],
+    "localeCode": [
+      null,
+      33
     ]
   },
   "easternoregon-mens": {
@@ -29097,6 +31091,10 @@ const COLLEGE_DATA_FIXES = {
     "notes": [
       "NAIA 2025全米大会(男子サッカー)出場校 (Cascade Collegiate Conference / Regular-Season Champion)。ポジション表記C/W/Sは中盤として集計せず(MF表記のみ)。 学費・寮費は未確認 (公式サイトで要確認)。ロスターは公式サイトの現行(2026シーズン)ロスターから集計。",
       "NAIA 2025全米大会(男子サッカー)出場校 (Cascade Collegiate Conference / Regular-Season Champion)。ポジション表記C/W/Sは中盤として集計せず(MF表記のみ)。 学費・寮費は未確認 (公式サイトで要確認)。ロスターは公式サイトの現行(2026シーズン)ロスターから集計。 【費用】公式2026-27年度 On Campus 非居住者(F-1留学生を含む)・15単位×3学期($8,719.50×3)。寮費=North/Daugherty Double $7,343+Best Valueミールプラン$5,160。入学時に一回限りの登録費$350が別途。留学生保険は公式表に記載なし(別途かかる可能性)。出典 eou.edu/student-financial-services/tuition-and-fees, eou.edu/reslife/rates-billing"
+    ],
+    "localeCode": [
+      null,
+      33
     ]
   },
   "westcliff-mens": {
@@ -29107,6 +31105,10 @@ const COLLEGE_DATA_FIXES = {
     "notes": [
       "NAIA 2025全米大会(男子サッカー)出場校 (California Pacific Conference / Tournament Champion)。学費・寮費は未確認 (公式サイトで要確認)。ロスターは公式サイトの現行(2026シーズン)ロスターから集計。 【費用】公式F-1留学生(学士)の年間授業料。寮費は公式に住居・食費の内訳がなく(Housing, Living Expenses, Transportation 合計$20,616のみ)、算入せず0のまま。留学生手数料・保険は記載なし(別途かかる可能性)。出典 westcliff.edu/admissions/international-students/",
       "NAIA 2025全米大会(男子サッカー)出場校 (California Pacific Conference / Tournament Champion)。学費・寮費は未確認 (公式サイトで要確認)。ロスターは公式サイトの現行(2026シーズン)ロスターから集計。 【費用】公式2026-27年度(F-1留学生・学士課程・年間24単位)。学費=$797/単位×24単位=$19,128(公式の2026-2027 Tuition and Fees International Students)。別途 テクノロジー費$150/学期、アスリート費$300/学期、I-20手続き費$200など。寮費食費は2026-27年度の公式見積りが確認できず0のまま(参考: 2025-26年度Cost of Attendanceは住居$13,528+食費$6,696、国際学生ページは住居・生活費・交通費の合計$20,616)。出典 westcliff.edu/financial-aid/tuition-fees/、westcliff.edu/admissions/international-students/"
+    ],
+    "localeCode": [
+      null,
+      11
     ]
   },
   "loyolauniversitychic-mens": {
@@ -29141,6 +31143,10 @@ const COLLEGE_DATA_FIXES = {
     "roomAndBoardUSD": [
       16894,
       17980
+    ],
+    "localeCode": [
+      null,
+      11
     ]
   },
   "northwesternuniversi-mens": {
@@ -29175,6 +31181,10 @@ const COLLEGE_DATA_FIXES = {
     "roomAndBoardUSD": [
       20334,
       22941
+    ],
+    "localeCode": [
+      null,
+      13
     ]
   },
   "merrimackcollege-mens": {
@@ -29209,6 +31219,10 @@ const COLLEGE_DATA_FIXES = {
     "roomAndBoardUSD": [
       19995,
       24634
+    ],
+    "localeCode": [
+      null,
+      21
     ]
   },
   "iuindy-mens": {
@@ -29235,6 +31249,10 @@ const COLLEGE_DATA_FIXES = {
     "roomAndBoardUSD": [
       13010,
       14006
+    ],
+    "localeCode": [
+      null,
+      11
     ]
   },
   "loyolamarymountunive-mens": {
@@ -29269,6 +31287,10 @@ const COLLEGE_DATA_FIXES = {
     "roomAndBoardUSD": [
       20713,
       23602
+    ],
+    "localeCode": [
+      null,
+      11
     ]
   },
   "lsualexandria-mens": {
@@ -29283,30 +31305,182 @@ const COLLEGE_DATA_FIXES = {
     "notes": [
       "NAIA 2025全米大会(男子サッカー)出場校 (Red River Athletic Conference / At-Large)。学費・寮費は未確認 (公式サイトで要確認)。ロスターは公式サイトの現行(2026シーズン)ロスターから集計。",
       "NAIA 2025全米大会(男子サッカー)出場校 (Red River Athletic Conference / At-Large)。ロスターは公式サイトの現行(2026シーズン)ロスターから集計。 【費用】公式2026-27年度(非居住者・12単位×2学期)。学費=$7,097.83/学期×2=$14,196(ルイジアナ州民は$3,465.95/学期)。公式は2026年秋学期の料金が変更される可能性があると注記。寮費食費=学生寮The Oaks Apartmentsの2ベッドルーム$3,655/学期×2=$7,310(寮費のみ。寮生は食事プランが必須だが、食事プランの金額は公式ページで確認できず含めていない。要確認)。1年生は原則入寮必須。別途 寮の申請料$75・予約料$100・活動費$25/学期。出典 lsua.edu/administration/operations/accounting/tuition-and-fees、lsua.edu/student-engagement/the-oaks/rates"
+    ],
+    "localeCode": [
+      null,
+      41
     ]
   },
   "indianhills-mens": {
     "notes": [
       "NJCAA D1。カンファレンスは未確認 (公式サイトで要確認)。2年制のため「2年生以上」を卒業見込みとして集計。 【費用】公式2025-26年度(アイオワ州外・留学生共通。2026-27年度は未掲載)。学費=$255/単位×30単位=$7,650+諸費用(Web・ICN)$300=$7,950(アイオワ州民は$228/単位)。寮費食費=ダブルルーム$880/学期×3学期=$2,640+留学生のミールプラン(Maroon Plan)$3,750=$6,390。別途 留学生は健康保険が必須で$1,867、教科書・教材$800(公式の直接費合計は留学生$17,007)。出典 indianhills.edu/payingforcollege/tuition_fees.php",
       "NJCAA D1。カンファレンスは未確認 (公式サイトで要確認)。2年制のため「2年生以上」を卒業見込みとして集計。 【費用】公式2026-27年度の授業料(Rates Effective Fall 2026: 州外・留学生$255/単位、アイオワ州民$228/単位。2025-26年度から据え置き)。学費=$255/単位×30単位=$7,650+諸費用(Web・ICN)$300=$7,950(諸費用は学費ページ記載の金額)。寮費食費=ダブルルーム$880/学期×3学期=$2,640+留学生のミールプラン(Maroon Plan)$3,750=$6,390(学費ページの記載。2026-27年度の寮・食事料金の改定は公式で確認できず)。なお公式の2026-27年度Cost of Attendance(2026年3月更新)は寮生の見積りで学費・諸費$9,600、食費・住居$10,400だが、州外の追加授業料を含まない予算額のため採用していない。別途 留学生は健康保険が必須で$1,867、教科書・教材$800。出典 indianhills.edu/payingforcollege/tuition_fees.php、indianhills.edu/payingforcollege/docs/costsheet.pdf、indianhills.edu/payingforcollege/docs/CostOfAttendance.pdf"
+    ],
+    "localeCode": [
+      null,
+      33
     ]
   },
   "otero-mens": {
     "notes": [
       "NJCAA D1。カンファレンスは未確認 (公式サイトで要確認)。2年制のため「2年生以上」を卒業見込みとして集計。 【費用】公式の費用見積もり(学費ページ・コロラド州外の寮生・15単位×2学期。年度表記はなし)。学費・諸費用=$9,766、寮費食費=Wunsch Hallのダブル+週19食=$9,562(州民は学費$6,087)。参考: 留学生ページ(2025-26)は学費$8,737+全学生費$707+留学生費$290、寮+食事$8,989、健康保険$1,825、教科書$800、合計$21,348(I-20の資金証明は$22,500)。出典 otero.edu/pay-for-college/tuition-fees/、otero.edu/international/",
       "NJCAA D1。カンファレンスは未確認 (公式サイトで要確認)。2年制のため「2年生以上」を卒業見込みとして集計。 【費用】公式2026-27年度(コロラド州外の寮生・15単位×2学期)。学費・諸費用=$9,766(公式Cost of Attendanceのコロラド州外の学費・諸費用。2026-27年度料金表で確認。州民は$6,087)。寮費食費=Wunsch Hallのダブル+週19食=$9,562(公式Cost of Attendanceの見積り)。参考: 留学生ページ(2025-26)は学費$8,737+全学生費$707+留学生費$290、寮+食費$8,989、健康保険$1,825、教科書$800、合計$21,348(I-20の資金証明は$22,500)。出典 otero.edu/pay-for-college/tuition-fees/、otero.edu/wp-content/uploads/2026/07/Otero-Tuition-Schedule-2026-27-revised-6-30v2.pdf、otero.edu/international/"
+    ],
+    "localeCode": [
+      null,
+      33
     ]
   },
   "chowan-mens": {
     "rosterStats": [
       "公式ロスター全36名 / 留学生12名 (イングランド6、日本2、オランダ・コロンビア・ブラジル・アルゼンチン各1) / 2年生以上 24名 (So 13・Jr 5・Sr 5・Gr 1)",
       "公式ロスター全36名 / 留学生12名 (イングランド6、日本2、オランダ・コロンビア・ブラジル・アルゼンチン各1) / 2年生以上 24名 (So 13・Jr 5・Sr 5・Gr 1) / MF 14名 (Sr・Gr 5名)"
+    ],
+    "localeCode": [
+      null,
+      43
     ]
   },
   "southernnazarene-mens": {
     "rosterStats": [
       "公式ロスター全33名 / 留学生14名 (フランス2、スペイン2、ブラジル2、日本・オーストラリア・ポルトガル・ドイツ・モンテネグロ・ベネズエラ・セルビア・ドミニカ共和国各1) / 2年生以上 23名 (So 8・Jr 8・Sr 4・R-Sr 1・Gr 2)",
       "公式ロスター全33名 / 留学生14名 (フランス2、スペイン2、ブラジル2、日本・オーストラリア・ポルトガル・ドイツ・モンテネグロ・ベネズエラ・セルビア・ドミニカ共和国各1) / 2年生以上 23名 (So 8・Jr 8・Sr 4・R-Sr 1・Gr 2) / MF 10名 (Sr・Gr 4名)"
+    ],
+    "localeCode": [
+      null,
+      21
+    ]
+  },
+  "caldwell-mens": {
+    "localeCode": [
+      null,
+      21
+    ]
+  },
+  "daltonstate-mens": {
+    "localeCode": [
+      null,
+      13
+    ]
+  },
+  "harrisstowe-mens": {
+    "localeCode": [
+      null,
+      11
+    ]
+  },
+  "wvutech-mens": {
+    "localeCode": [
+      null,
+      13
+    ]
+  },
+  "utahtechuniversity-mens": {
+    "localeCode": [
+      null,
+      12
+    ]
+  },
+  "montgomery-mens": {
+    "localeCode": [
+      null,
+      13
+    ]
+  },
+  "mohave-mens": {
+    "localeCode": [
+      null,
+      41
+    ]
+  },
+  "murraystate-mens": {
+    "localeCode": [
+      null,
+      43
+    ]
+  },
+  "blinn-mens": {
+    "localeCode": [
+      null,
+      32
+    ]
+  },
+  "angelina-mens": {
+    "localeCode": [
+      null,
+      33
+    ]
+  },
+  "coloradoschoolofmines-mens": {
+    "localeCode": [
+      null,
+      21
+    ]
+  },
+  "tennesseesouthern-mens": {
+    "localeCode": [
+      null,
+      32
+    ]
+  },
+  "utrgv-discontinued-mens": {
+    "localeCode": [
+      null,
+      12
+    ]
+  },
+  "marianuniversity-indy-mens": {
+    "localeCode": [
+      null,
+      11
+    ]
+  },
+  "forthaysstate-mens": {
+    "localeCode": [
+      null,
+      33
+    ]
+  },
+  "lincolnuniversitymo-mens": {
+    "localeCode": [
+      null,
+      13
+    ]
+  },
+  "daviselkinscollege-mens": {
+    "localeCode": [
+      null,
+      33
+    ]
+  },
+  "emoryhenry-mens": {
+    "localeCode": [
+      null,
+      41
+    ]
+  },
+  "treveccanazarene-mens": {
+    "localeCode": [
+      null,
+      11
+    ]
+  },
+  "uccs-mens": {
+    "localeCode": [
+      null,
+      11
+    ]
+  },
+  "leesmcrae-mens": {
+    "localeCode": [
+      null,
+      42
+    ]
+  },
+  "westernoregon-mens": {
+    "localeCode": [
+      null,
+      31
     ]
   }
 };
