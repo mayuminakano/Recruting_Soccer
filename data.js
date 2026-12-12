@@ -17,8 +17,7 @@ const INITIAL_COLLEGES = [
     "headCoach": "Mike Noonan",
     "coachEmail": "mnoonan@clemson.edu",
     "stadium": "Historic Riggs Field",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
+    "minTOEFL": 80,
     "annualTuitionUSD": 39500,
     "roomAndBoardUSD": 13500,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -40,7 +39,13 @@ const INITIAL_COLLEGES = [
     "strengthLevel": 5,
     "strengthNote": "平均18位 (2026年 4位 / 2025年 38位 / 2024年 12位)",
     "siteUrl": "https://clemsontigers.com/sports/mens-soccer",
-    "localeCode": 22
+    "localeCode": 22,
+    "transferMinGPA": 2.5,
+    "minIELTS": 6.5,
+    "admissionsSource": "https://www.clemson.edu/admissions/undergraduate-admissions/apply/international.html",
+    "admissionsYear": "2026",
+    "admissionsConfidence": "high",
+    "admissionsNote": "Transfer: cumulative 2.5 minimum, 3.0 preferred. TOEFL iBT 80 (4 on new scale); IELTS 6.5 with 6.0 subscores. No admitted GPA found."
   },
   {
     "id": "wakeforestuniversity-mens",
@@ -55,8 +60,6 @@ const INITIAL_COLLEGES = [
     "headCoach": "Bobby Muuss",
     "coachEmail": "muussrp@wfu.edu",
     "stadium": "W. Dennie Spry Soccer Stadium",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
     "annualTuitionUSD": 64758,
     "roomAndBoardUSD": 17290,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -96,8 +99,6 @@ const INITIAL_COLLEGES = [
     "headCoach": "George Gelnovatch",
     "coachEmail": "cavaliersoccer@virginia.edu",
     "stadium": "Klöckner Stadium",
-    "targetGPA": 3.7,
-    "minTOEFL": 100,
     "annualTuitionUSD": 56837,
     "roomAndBoardUSD": 14750,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール) + 100% Need-based Aid",
@@ -134,8 +135,6 @@ const INITIAL_COLLEGES = [
     "headCoach": "Jeremy Gunn",
     "coachEmail": "jgunn@stanford.edu",
     "stadium": "Laird Q. Cagan Stadium",
-    "targetGPA": 3.85,
-    "minTOEFL": 100,
     "annualTuitionUSD": 70341,
     "roomAndBoardUSD": 22944,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール) + 100% Need-based Aid",
@@ -174,8 +173,7 @@ const INITIAL_COLLEGES = [
     "headCoach": "Ian McIntyre",
     "coachEmail": "ismcinty@syr.edu",
     "stadium": "SU Soccer Stadium",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
+    "minTOEFL": 85,
     "annualTuitionUSD": 61310,
     "roomAndBoardUSD": 18050,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -200,7 +198,12 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://cuse.com/sports/mens-soccer",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "localeCode": 12
+    "localeCode": 12,
+    "minIELTS": 6.5,
+    "admissionsSource": "https://www.syracuse.edu/admissions-aid/apply/international/undergraduate/requirements/",
+    "admissionsYear": "2025-26",
+    "admissionsConfidence": "medium",
+    "admissionsNote": "Page table gives PREFERRED scores by college: TOEFL 85+ (new scale 4.5) / IELTS 6.5+ for most colleges (Arts & Sciences etc.); Whitman/Architecture 90 (5) / 7.0; Newhouse 102 (5) / 7.0. No GPA found."
   },
   {
     "id": "southernmethodistuni-mens",
@@ -214,8 +217,7 @@ const INITIAL_COLLEGES = [
     "mascot": "Mustangs",
     "headCoach": "Kevin Hudson",
     "coachEmail": "khudson@smu.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
+    "minTOEFL": 90,
     "annualTuitionUSD": 64460,
     "roomAndBoardUSD": 18500,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -240,7 +242,13 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://smumustangs.com/sports/mens-soccer",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "localeCode": 21
+    "localeCode": 21,
+    "transferMinGPA": 2.7,
+    "minIELTS": 6.5,
+    "admissionsSource": "https://www.smu.edu/admission/apply/international/application-checklist; https://www.smu.edu/admission/apply/transfer",
+    "admissionsYear": "2026",
+    "admissionsConfidence": "high",
+    "admissionsNote": "TOEFL iBT 90 minimum (taken before Jan 2026; new scale 4.5 min, subscores 4+). IELTS 6.5 (6.5 each section). Transfer requirement: 24 transferable credits with 2.7 GPA. CDS not located; no admit-average GPA."
   },
   {
     "id": "uncchapelhill-mens",
@@ -255,8 +263,6 @@ const INITIAL_COLLEGES = [
     "headCoach": "Carlos Somoano",
     "coachEmail": "csomoano@uncaa.unc.edu",
     "stadium": "Dorrance Field",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
     "annualTuitionUSD": 39228,
     "roomAndBoardUSD": 13800,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -294,8 +300,7 @@ const INITIAL_COLLEGES = [
     "headCoach": "Chad Riley",
     "coachEmail": "irishsoccer@nd.edu",
     "stadium": "Alumni Stadium",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
+    "targetGPA": 3.75,
     "annualTuitionUSD": 62693,
     "roomAndBoardUSD": 17320,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -317,7 +322,12 @@ const INITIAL_COLLEGES = [
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "siteUrl": "https://fightingirish.com/sports/msoc",
-    "localeCode": 21
+    "localeCode": 21,
+    "gpaBasis": "transfer",
+    "admissionsSource": "https://admissions.nd.edu/information-for/transfer-applicants/",
+    "admissionsYear": "recent years",
+    "admissionsConfidence": "high",
+    "admissionsNote": "Average GPA of admitted transfers 3.75 or higher. No minimum GPA for freshmen. TOEFL minimum not found."
   },
   {
     "id": "universityofpittsbur-mens",
@@ -332,8 +342,7 @@ const INITIAL_COLLEGES = [
     "headCoach": "Jay Vidovich",
     "coachEmail": "msoccer@athletics.pitt.edu",
     "stadium": "Ambrose Urbanic Field",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
+    "targetGPA": 4.06,
     "annualTuitionUSD": 39890,
     "roomAndBoardUSD": 14200,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -356,7 +365,12 @@ const INITIAL_COLLEGES = [
     "strengthLevel": 5,
     "strengthNote": "平均25位 (2026年 9位 / 2025年 63位 / 2024年 4位)",
     "siteUrl": "https://pittsburghpanthers.com/sports/mens-soccer",
-    "localeCode": 11
+    "localeCode": 11,
+    "gpaBasis": "freshman-avg",
+    "admissionsSource": "https://www.ir.pitt.edu/sites/default/files/2026-12/2025-2026%20Pittsburgh%20Common%20Data%20Set.pdf",
+    "admissionsYear": "2025-2026",
+    "admissionsConfidence": "medium",
+    "admissionsNote": "CDS C12 avg HS GPA of enrolled first-years (weighted, exceeds 4.0). TOEFL/IELTS minimums not found on fetchable official pages (admissions.pitt.edu blocks bots)."
   },
   {
     "id": "dukeuniversity-mens",
@@ -397,7 +411,13 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://goduke.com/sports/mens-soccer",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "localeCode": 11
+    "localeCode": 11,
+    "gpaBasis": "stated",
+    "minIELTS": 7,
+    "admissionsSource": "https://admissions.duke.edu/transfer/ ; https://admissions.duke.edu/apply/",
+    "admissionsYear": "2025-2026",
+    "admissionsConfidence": "medium",
+    "admissionsNote": "Transfer: successful applicants typically present college GPA of at least 3.7. TOEFL 100 (tests before Jan 21 2026; 5.0 on new 1-6 scale) is stated as minimum score expected; IELTS 7."
   },
   {
     "id": "ucberkeleycal-mens",
@@ -411,8 +431,8 @@ const INITIAL_COLLEGES = [
     "mascot": "Golden Bears",
     "headCoach": "Leonard Griffin",
     "coachEmail": "calsoccer@berkeley.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 85,
+    "targetGPA": 3.825,
+    "minTOEFL": 80,
     "annualTuitionUSD": 62550,
     "roomAndBoardUSD": 23640,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -434,7 +454,14 @@ const INITIAL_COLLEGES = [
     "strengthLevel": 4,
     "strengthNote": "平均40位 (2026年 33位 / 2025年 53位 / 2024年 33位)",
     "siteUrl": "https://calbears.com/sports/mens-soccer",
-    "localeCode": 12
+    "localeCode": 12,
+    "gpaBasis": "transfer",
+    "transferMinGPA": 3,
+    "minIELTS": 6.5,
+    "admissionsSource": "https://admissions.berkeley.edu/student-profile/ ; https://admissions.berkeley.edu/apply-to-berkeley/transfer/ ; https://admission.universityofcalifornia.edu/admission-requirements/international-applicants/english-language-proficiency-toefl-ielts.html",
+    "admissionsYear": "Fall 2026 admitted class",
+    "admissionsConfidence": "high",
+    "admissionsNote": "Transfer college GPA middle 50% 3.69-3.96 (midpoint). gpaMin 3.0 = minimum UC-transferable GPA for most majors (some majors 3.5). First-year unweighted 3.90-4.00. TOEFL 80 is UC system-wide (prior to Jan 2026); from Jan 2026 UC lists 4.5 on new TOEFL scale. Not a Berkeley-specific page."
   },
   {
     "id": "universityoflouisvil-mens",
@@ -448,8 +475,7 @@ const INITIAL_COLLEGES = [
     "mascot": "Cardinals",
     "headCoach": "John Michael Hayden",
     "coachEmail": "johnh@GoCards.com",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
+    "minTOEFL": 79,
     "annualTuitionUSD": 29194,
     "roomAndBoardUSD": 11800,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -472,7 +498,12 @@ const INITIAL_COLLEGES = [
     "strengthLevel": 4,
     "strengthNote": "平均55位 (2026年 15位 / 2025年 77位 / 2024年 72位)",
     "siteUrl": "https://gocards.com/sports/mens-soccer",
-    "localeCode": 11
+    "localeCode": 11,
+    "minIELTS": 6.5,
+    "admissionsSource": "https://louisville.edu/admissions/apply/undergraduate-international-application-requirements",
+    "admissionsYear": "current (pre Jan 2026 scale)",
+    "admissionsConfidence": "high",
+    "admissionsNote": "TOEFL iBT 79 (4.0 on new scale after Jan 2026), IELTS 6.5. GPA not found."
   },
   {
     "id": "ncstateuniversity-mens",
@@ -486,8 +517,7 @@ const INITIAL_COLLEGES = [
     "mascot": "Wolfpack",
     "headCoach": "Marc Hubbard",
     "coachEmail": "wolfpacksoccer@ncsu.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
+    "minTOEFL": 80,
     "annualTuitionUSD": 30869,
     "roomAndBoardUSD": 13600,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -507,7 +537,12 @@ const INITIAL_COLLEGES = [
     "strengthLevel": 5,
     "strengthNote": "平均23位 (2026年 30位 / 2025年 3位 / 2024年 36位)",
     "siteUrl": "https://gopack.com/sports/mens-soccer",
-    "localeCode": 11
+    "localeCode": 11,
+    "minIELTS": 6.5,
+    "admissionsSource": "https://admissions.ncsu.edu/apply/international/first-year/",
+    "admissionsYear": "2026",
+    "admissionsConfidence": "high",
+    "admissionsNote": "Full undergraduate admission: TOEFL iBT 80 (min 18 each sub-score) for exams before Jan 21 2026; 4.5 on new scale after. IELTS 6.5 (6.0 each sub-score). No admitted GPA found."
   },
   {
     "id": "virginiatech-mens",
@@ -521,8 +556,8 @@ const INITIAL_COLLEGES = [
     "mascot": "Hokies",
     "headCoach": "Mike Brizendine",
     "coachEmail": "hokiesoccer@vt.edu",
-    "targetGPA": 3.7,
-    "minTOEFL": 100,
+    "targetGPA": 3,
+    "minTOEFL": 80,
     "annualTuitionUSD": 35450,
     "roomAndBoardUSD": 12800,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール) + 100% Need-based Aid",
@@ -542,7 +577,13 @@ const INITIAL_COLLEGES = [
     "strengthLevel": 4,
     "strengthNote": "平均51位 (2026年 53位 / 2025年 56位 / 2024年 44位)",
     "siteUrl": "https://hokiesports.com/sports/mens-soccer",
-    "localeCode": 13
+    "localeCode": 13,
+    "gpaBasis": "stated",
+    "minIELTS": 6.5,
+    "admissionsSource": "https://www.vt.edu/admissions/international/requirements.html ; https://www.vt.edu/admissions/transfer/requirements.html",
+    "admissionsYear": "2026",
+    "admissionsConfidence": "medium",
+    "admissionsNote": "Transfer: no minimum GPA; most competitive applicants present cumulative 3.0 or higher (stated competitive value, not an admit average). TOEFL 80 (no subsection <16) for exams before Jan 21 2026; 4.5 new scale; IELTS 6.5."
   },
   {
     "id": "bostoncollege-mens",
@@ -556,8 +597,7 @@ const INITIAL_COLLEGES = [
     "mascot": "Eagles",
     "headCoach": "Francesco D'Agostino",
     "coachEmail": "msoccer@bc.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
+    "minTOEFL": 100,
     "annualTuitionUSD": 67450,
     "roomAndBoardUSD": 17200,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -581,7 +621,12 @@ const INITIAL_COLLEGES = [
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "assistantCoach": "Luke Perry (Associate Head Coach); Braima Samati (Assistant Coach); Pedro Zampilli (Director of Operations/Goalkeeping Coach)",
-    "localeCode": 13
+    "localeCode": 13,
+    "minIELTS": 7.5,
+    "admissionsSource": "https://www.bc.edu/admission/apply/international.html",
+    "admissionsYear": "current",
+    "admissionsConfidence": "medium",
+    "admissionsNote": "TOEFL 100 / IELTS 7.5 are RECOMMENDED minimums, not hard requirements. GPA not found."
   },
   {
     "id": "indianauniversityblo-mens",
@@ -596,8 +641,7 @@ const INITIAL_COLLEGES = [
     "headCoach": "Todd Yeagley",
     "coachEmail": "tyeagley@indiana.edu",
     "stadium": "Bill Armstrong Stadium",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
+    "targetGPA": 3.87,
     "annualTuitionUSD": 40480,
     "roomAndBoardUSD": 13200,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -620,7 +664,13 @@ const INITIAL_COLLEGES = [
     "strengthLevel": 5,
     "strengthNote": "平均15位 (2026年 5位 / 2025年 18位 / 2024年 21位)",
     "siteUrl": "https://iuhoosiers.com/sports/mens-soccer",
-    "localeCode": 13
+    "localeCode": 13,
+    "gpaBasis": "freshman-avg",
+    "transferMinGPA": 2.5,
+    "admissionsSource": "https://bloomington.iu.edu/admissions/class-profile.html; https://bloomington.iu.edu/admissions/apply/transfer/admission-standards.html",
+    "admissionsYear": "2026 class profile",
+    "admissionsConfidence": "medium",
+    "admissionsNote": "Freshman admit GPA middle range 3.74-4.00 (midpoint 3.87), average/median listed 3.99; weighted if reported by school. gpaMin 2.5 = suggested min college GPA for nonresident transfers (2.3 residents), not strictly required. TOEFL not found."
   },
   {
     "id": "universityofmaryland-mens",
@@ -635,8 +685,7 @@ const INITIAL_COLLEGES = [
     "headCoach": "Sasho Cirovski",
     "coachEmail": "terpsoccer@umd.edu",
     "stadium": "Ludwig Field",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
+    "minTOEFL": 95,
     "annualTuitionUSD": 40306,
     "roomAndBoardUSD": 15300,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -656,7 +705,12 @@ const INITIAL_COLLEGES = [
     "strengthLevel": 5,
     "strengthNote": "平均14位 (2026年 6位 / 2025年 8位 / 2024年 27位)",
     "siteUrl": "https://umterps.com/sports/mens-soccer",
-    "localeCode": 21
+    "localeCode": 21,
+    "minIELTS": 7,
+    "admissionsSource": "https://admissions.umd.edu/apply/english-language-proficiency; https://admissions.umd.edu/apply/transfer-applicants",
+    "admissionsYear": "current",
+    "admissionsConfidence": "high",
+    "admissionsNote": "TOEFL iBT 95, IELTS 7. No GPA published on transfer page."
   },
   {
     "id": "ucla-mens",
@@ -671,8 +725,8 @@ const INITIAL_COLLEGES = [
     "headCoach": "Ryan Jorden",
     "coachEmail": "rjorden@athletics.ucla.edu",
     "stadium": "Wallis Annenberg Stadium",
-    "targetGPA": 3.2,
-    "minTOEFL": 85,
+    "targetGPA": 3.885,
+    "minTOEFL": 80,
     "annualTuitionUSD": 59585,
     "roomAndBoardUSD": 19867,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -694,7 +748,13 @@ const INITIAL_COLLEGES = [
     "strengthLevel": 4,
     "strengthNote": "平均30位 (2026年 22位 / 2025年 30位 / 2024年 39位)",
     "siteUrl": "https://uclabruins.com/sports/mens-soccer",
-    "localeCode": 11
+    "localeCode": 11,
+    "gpaBasis": "transfer",
+    "minIELTS": 6.5,
+    "admissionsSource": "https://admission.ucla.edu/apply/transfer/transfer-profile ; https://admission.ucla.edu/apply/international-applicants ; https://admission.universityofcalifornia.edu/admission-requirements/international-applicants/english-language-proficiency-toefl-ielts.html",
+    "admissionsYear": "Fall 2025 admits",
+    "admissionsConfidence": "high",
+    "admissionsNote": "Transfer GPA median 3.91, middle 50% 3.77-4.00 (midpoint used). UCLA page lists UC-transferable GPA 3.2+ in transfer requirements list (not clearly a stated minimum; gpaMin left null). TOEFL 80 = UC system minimum; UCLA recommends competitive TOEFL above 100 (old scale) / 5.0 on revised scale, IELTS 7.5."
   },
   {
     "id": "universityofwashingt-mens",
@@ -708,8 +768,8 @@ const INITIAL_COLLEGES = [
     "mascot": "Huskies",
     "headCoach": "Jamie Clark",
     "coachEmail": "clarkj8@uw.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
+    "targetGPA": 3.56,
+    "minTOEFL": 76,
     "annualTuitionUSD": 45789,
     "roomAndBoardUSD": 18858,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -732,7 +792,13 @@ const INITIAL_COLLEGES = [
     "strengthLevel": 5,
     "strengthNote": "平均15位 (2026年 16位 / 2025年 1位 / 2024年 28位)",
     "siteUrl": "https://gohuskies.com/sports/mens-soccer",
-    "localeCode": 11
+    "localeCode": 11,
+    "gpaBasis": "transfer",
+    "minIELTS": 6,
+    "admissionsSource": "https://admit.washington.edu/apply/transfer/by-the-numbers/ ; https://admit.washington.edu/apply/transfer/how-to-apply/english-proficiency/",
+    "admissionsYear": "2023-25 3-yr avg",
+    "admissionsConfidence": "high",
+    "admissionsNote": "Transfer average college GPA middle 50%: 3.26-3.86 (midpoint 3.56). First-year HS GPA middle 50% 3.75-3.98. TOEFL 76 before Jan 21 2026 (4.0 new scale); IELTS 6.0."
   },
   {
     "id": "ohiostateuniversity-mens",
@@ -747,8 +813,6 @@ const INITIAL_COLLEGES = [
     "headCoach": "Brian Maisonneuve",
     "coachEmail": "maisonneuve.2@osu.edu",
     "stadium": "Jesse Owens Memorial Stadium",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
     "annualTuitionUSD": 38365,
     "roomAndBoardUSD": 14350,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -786,8 +850,7 @@ const INITIAL_COLLEGES = [
     "headCoach": "Jeff Cook",
     "coachEmail": "nittanysoccer@psu.edu",
     "stadium": "Jeffrey Field",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
+    "minTOEFL": 80,
     "annualTuitionUSD": 40146,
     "roomAndBoardUSD": 13420,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -809,7 +872,12 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://gopsusports.com/sports/mens-soccer",
     "assistantCoach": "Brad Cole (Associate Head Coach); Owen Jack (Assistant Coach); Oscar Umar (Assistant Coach)",
     "assistantCoachEmail": "msoc@athletics.psu.edu",
-    "localeCode": 13
+    "localeCode": 13,
+    "minIELTS": 6.5,
+    "admissionsSource": "https://www.psu.edu/resources/international-students/admission-requirements",
+    "admissionsYear": "2026",
+    "admissionsConfidence": "high",
+    "admissionsNote": "TOEFL iBT 80 (taken before Jan 21 2026); new 1-6 scale min 4.5. IELTS 6.5. No GPA found."
   },
   {
     "id": "universityofmichigan-mens",
@@ -824,8 +892,6 @@ const INITIAL_COLLEGES = [
     "headCoach": "Chaka Daley",
     "coachEmail": "wolverinesoccer@umich.edu",
     "stadium": "U-M Soccer Stadium",
-    "targetGPA": 3.2,
-    "minTOEFL": 85,
     "annualTuitionUSD": 57273,
     "roomAndBoardUSD": 14450,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -862,8 +928,8 @@ const INITIAL_COLLEGES = [
     "mascot": "Spartans",
     "headCoach": "Damon Rensing",
     "coachEmail": "rensingd@ath.msu.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 85,
+    "targetGPA": 3.75,
+    "minTOEFL": 79,
     "annualTuitionUSD": 43372,
     "roomAndBoardUSD": 11754,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -886,7 +952,14 @@ const INITIAL_COLLEGES = [
     "strengthLevel": 4,
     "strengthNote": "平均64位 (2026年 17位 / 2025年 92位 / 2024年 83位)",
     "siteUrl": "https://msuspartans.com/sports/mens-soccer",
-    "localeCode": 13
+    "localeCode": 13,
+    "gpaBasis": "stated",
+    "transferMinGPA": 2.5,
+    "minIELTS": 6.5,
+    "admissionsSource": "https://admissions.msu.edu/apply/international/admission-criteria; https://admissions.msu.edu/apply/transfer/admission-criteria; https://admissions.msu.edu/apply/international/language-requirements",
+    "admissionsYear": "fall 2026 profile",
+    "admissionsConfidence": "medium",
+    "admissionsNote": "Midpoint of middle-50% enrolled first-year HS GPA 3.5-4.0 (weighting unknown). Transfer minimum cumulative GPA 2.5. TOEFL 79 regular admission for tests before Jan 21 2026 (4 on new scale); IELTS 6.5."
   },
   {
     "id": "universityofwisconsi-mens",
@@ -900,8 +973,7 @@ const INITIAL_COLLEGES = [
     "mascot": "Badgers",
     "headCoach": "Neil Jones",
     "coachEmail": "wisconsinmsoc@athletics.wisc.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
+    "minTOEFL": 80,
     "annualTuitionUSD": 40603,
     "roomAndBoardUSD": 13900,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -922,7 +994,12 @@ const INITIAL_COLLEGES = [
     "strengthLevel": 4,
     "strengthNote": "平均40位 (2026年 18位 / 2025年 57位 / 2024年 46位)",
     "siteUrl": "https://uwbadgers.com/sports/mens-soccer",
-    "localeCode": 11
+    "localeCode": 11,
+    "minIELTS": 6.5,
+    "admissionsSource": "https://admissions.wisc.edu/international/",
+    "admissionsYear": "2026",
+    "admissionsConfidence": "high",
+    "admissionsNote": "TOEFL 80 for tests on/before 1/20/26; 4.5 new scale after. GPA not found."
   },
   {
     "id": "rutgersuniversity-mens",
@@ -936,8 +1013,7 @@ const INITIAL_COLLEGES = [
     "mascot": "Scarlet Knights",
     "headCoach": "Jim McElderry",
     "coachEmail": "scarletsoccer@rutgers.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
+    "minTOEFL": 79,
     "annualTuitionUSD": 35350,
     "roomAndBoardUSD": 15100,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -959,7 +1035,12 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://scarletknights.com/sports/mens-soccer",
     "assistantCoach": "Gavin Wyse (Associate Head Coach); Tyler Stakiwicz (Associate Head Coach); Joe Mortarulo (Assistant Coach)",
     "assistantCoachEmail": "gwyse@scarletknights.com,tstakiwicz@scarletknights.com,jmortarulo@scarletknights.com",
-    "localeCode": 21
+    "localeCode": 21,
+    "minIELTS": 6.5,
+    "admissionsSource": "https://admissions.rutgers.edu/apply/international-applicants",
+    "admissionsYear": "2026",
+    "admissionsConfidence": "high",
+    "admissionsNote": "TOEFL 79 for exams through 1/21/2026 (New Brunswick, Newark, Camden); new 1-6 scale from 1/22/2026: 4.5 NB, 4.0 Newark/Camden. Nursing/Pharmacy 100. GPA not found."
   },
   {
     "id": "georgetownuniversity-mens",
@@ -974,8 +1055,6 @@ const INITIAL_COLLEGES = [
     "headCoach": "Brian Wiese",
     "coachEmail": "gumenssoccer@georgetown.edu",
     "stadium": "Shaw Field",
-    "targetGPA": 3.7,
-    "minTOEFL": 100,
     "annualTuitionUSD": 65088,
     "roomAndBoardUSD": 19478,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール) + 100% Need-based Aid",
@@ -1015,8 +1094,7 @@ const INITIAL_COLLEGES = [
     "headCoach": "Jared Embick",
     "coachEmail": "menssoccer@uakron.edu",
     "stadium": "FirstEnergy Stadium - Cub Cadet Field",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
+    "minTOEFL": 71,
     "annualTuitionUSD": 17980,
     "roomAndBoardUSD": 12200,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -1039,7 +1117,12 @@ const INITIAL_COLLEGES = [
     "strengthLevel": 5,
     "strengthNote": "平均17位 (2026年 2位 / 2025年 16位 / 2024年 34位)",
     "siteUrl": "https://gozips.com/sports/mens-soccer",
-    "localeCode": 12
+    "localeCode": 12,
+    "minIELTS": 6,
+    "admissionsSource": "https://www.uakron.edu/admissions/international",
+    "admissionsYear": "2025-26",
+    "admissionsConfidence": "high",
+    "admissionsNote": "TOEFL iBT 71 (3.5 on new scale for tests after 1/21/2026), IELTS 6.0, Duolingo 95. No GPA data found on official pages."
   },
   {
     "id": "creightonuniversity-mens",
@@ -1054,8 +1137,7 @@ const INITIAL_COLLEGES = [
     "headCoach": "Johnny Torres",
     "coachEmail": "creightonsocceracademy@creighton.edu",
     "stadium": "Michael G. Morrison, S.J., Stadium",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
+    "minTOEFL": 88,
     "annualTuitionUSD": 47250,
     "roomAndBoardUSD": 13100,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -1080,7 +1162,12 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://gocreighton.com/sports/mens-soccer",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "localeCode": 11
+    "localeCode": 11,
+    "minIELTS": 6.5,
+    "admissionsSource": "https://www.creighton.edu/admissions/admissions-requirements/international; https://www.creighton.edu/admissions/admissions-requirements/undergrad-transfer",
+    "admissionsYear": "current (undated)",
+    "admissionsConfidence": "high",
+    "admissionsNote": "Creighton states no minimum GPA or test requirements. TOEFL 88+ (no section below 20) / IELTS 6.5 for unconditional admission; bridge admission at TOEFL 68-87. No admitted GPA found (CDS page not located)."
   },
   {
     "id": "providencecollege-mens",
@@ -1095,8 +1182,7 @@ const INITIAL_COLLEGES = [
     "headCoach": "Craig Stewart",
     "coachEmail": "friarssoccer@providence.edu",
     "stadium": "Chapey Field at Anderson Stadium",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
+    "minTOEFL": 90,
     "annualTuitionUSD": 60130,
     "roomAndBoardUSD": 17150,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -1120,7 +1206,13 @@ const INITIAL_COLLEGES = [
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "assistantCoach": "John Mark Andrade (Associate Head Coach); Dave DeMello (Assistant Coach); Dominik Machado (Assistant Coach)",
     "assistantCoachEmail": "jandrad4@providence.edu,ddemello@providence.edu,dmachado@providence.edu",
-    "localeCode": 12
+    "localeCode": 12,
+    "transferMinGPA": 3,
+    "minIELTS": 7,
+    "admissionsSource": "https://admission.providence.edu/transfer-information/; https://admission.providence.edu/international-applicants-2/app-requirements/",
+    "admissionsYear": "2026",
+    "admissionsConfidence": "high",
+    "admissionsNote": "Transfer: min cumulative 3.0 to be competitive. TOEFL 90 (exams before Jan 21 2026), 5 on new scale after. DET 120. No admitted GPA found."
   },
   {
     "id": "stjohnsuniversity-mens",
@@ -1134,8 +1226,7 @@ const INITIAL_COLLEGES = [
     "mascot": "Red Storm",
     "headCoach": "Dr. Dave Masur",
     "coachEmail": "redstormsoccer@stjohns.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
+    "minTOEFL": 80,
     "annualTuitionUSD": 49160,
     "roomAndBoardUSD": 19200,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -1157,7 +1248,12 @@ const INITIAL_COLLEGES = [
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "siteUrl": "https://redstormsports.com/sports/mens-soccer",
-    "localeCode": 11
+    "localeCode": 11,
+    "minIELTS": 6.5,
+    "admissionsSource": "https://www.stjohns.edu/admission/international-admission/undergraduate-application-requirements",
+    "admissionsYear": "2025-26",
+    "admissionsConfidence": "medium",
+    "admissionsNote": "TOEFL iBT 80+/IELTS 6.5+ for Direct Admission; Elite pathway 61-79 / IELTS 6. No admitted GPA found on official pages."
   },
   {
     "id": "uconnuniversityofcon-mens",
@@ -1172,8 +1268,7 @@ const INITIAL_COLLEGES = [
     "headCoach": "Caleb Porter",
     "coachEmail": "uconnsoccer@uconn.edu",
     "stadium": "Joseph J. Morrone Stadium",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
+    "minTOEFL": 79,
     "annualTuitionUSD": 43444,
     "roomAndBoardUSD": 14750,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -1195,7 +1290,13 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://uconnhuskies.com/sports/mens-soccer",
     "assistantCoach": "Stefan Defregger (Associate Head Coach)",
     "assistantCoachEmail": "stefan.defregger@uconn.edu",
-    "localeCode": 31
+    "localeCode": 31,
+    "transferMinGPA": 2.7,
+    "minIELTS": 6.5,
+    "admissionsSource": "https://admissions.uconn.edu/apply/transfer/requirements ; https://admissions.uconn.edu/apply/international/first-year ; https://admissions.uconn.edu/apply/international/transfer",
+    "admissionsYear": "2026-27",
+    "admissionsConfidence": "high",
+    "admissionsNote": "Transfer min cumulative GPA 2.7 (some limited-enrollment programs 3.0+); international transfer w/ US coursework 3.0. TOEFL 79 per official first-year page (UConn Storrs). Typical admitted GPA not found."
   },
   {
     "id": "butleruniversity-mens",
@@ -1209,8 +1310,7 @@ const INITIAL_COLLEGES = [
     "mascot": "Bulldogs",
     "headCoach": "Ian Sarachan",
     "coachEmail": "isarachan@butler.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
+    "minTOEFL": 79,
     "annualTuitionUSD": 46280,
     "roomAndBoardUSD": 15400,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -1233,7 +1333,12 @@ const INITIAL_COLLEGES = [
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "coachVerified": true,
-    "localeCode": 11
+    "localeCode": 11,
+    "minIELTS": 6,
+    "admissionsSource": "https://www.butler.edu/admission-aid/international/english-profiency-requirements/",
+    "admissionsYear": "current",
+    "admissionsConfidence": "high",
+    "admissionsNote": "TOEFL iBT 79 / IELTS 6.0. GPA not found."
   },
   {
     "id": "xavieruniversity-mens",
@@ -1247,8 +1352,7 @@ const INITIAL_COLLEGES = [
     "mascot": "Musketeers",
     "headCoach": "John Higgins",
     "coachEmail": "musketeersoccer@xavier.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
+    "minTOEFL": 79,
     "annualTuitionUSD": 46400,
     "roomAndBoardUSD": 14350,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -1270,7 +1374,12 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://goxavier.com/sports/mens-soccer",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "localeCode": 11
+    "localeCode": 11,
+    "minIELTS": 6.5,
+    "admissionsSource": "https://www.xavier.edu/international-admission/applications-and-requirements/freshman",
+    "admissionsYear": "2026",
+    "admissionsConfidence": "high",
+    "admissionsNote": "TOEFL 79 for full admission (70 with extra English courses, Fall only); IELTS 6.5 (6.0 with courses). No GPA published; CDS PDFs temporarily removed; holistic review."
   },
   {
     "id": "setonhalluniversity-mens",
@@ -1284,8 +1393,8 @@ const INITIAL_COLLEGES = [
     "mascot": "Pirates",
     "headCoach": "Andreas Lindberg",
     "coachEmail": "piratessoccer@shu.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
+    "targetGPA": 3.4,
+    "minTOEFL": 79,
     "annualTuitionUSD": 49830,
     "roomAndBoardUSD": 16900,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -1310,7 +1419,13 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://shupirates.com/sports/mens-soccer",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "localeCode": 21
+    "localeCode": 21,
+    "gpaBasis": "stated",
+    "minIELTS": 6,
+    "admissionsSource": "https://www.shu.edu/undergraduate-admissions/international-and-esl-applicants.html",
+    "admissionsYear": "current",
+    "admissionsConfidence": "medium",
+    "admissionsNote": "Page says average Seton Hall student has about 3.4 (B+) GPA (weighting not stated). TOEFL 79 iBT / IELTS 6.0 for students submitting in lieu of SAT."
   },
   {
     "id": "marquetteuniversity-mens",
@@ -1324,8 +1439,6 @@ const INITIAL_COLLEGES = [
     "mascot": "Golden Eagles",
     "headCoach": "David Korn",
     "coachEmail": "marquettesoccer@marquette.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
     "annualTuitionUSD": 48700,
     "roomAndBoardUSD": 15200,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -1362,8 +1475,7 @@ const INITIAL_COLLEGES = [
     "mascot": "Wildcats",
     "headCoach": "Mark Fetrow",
     "coachEmail": "villanovasoccer@villanova.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
+    "targetGPA": 3.975,
     "annualTuitionUSD": 63585,
     "roomAndBoardUSD": 16400,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -1388,7 +1500,12 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://villanova.com/sports/mens-soccer",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "localeCode": 21
+    "localeCode": 21,
+    "gpaBasis": "stated",
+    "admissionsSource": "https://www.villanova.edu/university/undergraduate-admission/applying-to-villanova/admission-profile.html; https://www.villanova.edu/university/undergraduate-admission/applying-to-villanova/first-year-applicants.html",
+    "admissionsYear": "Class of 2030 (fall 2026)",
+    "admissionsConfidence": "medium",
+    "admissionsNote": "Class profile middle 50% unweighted GPA 3.85-4.10 (midpoint); weighted 4.20-4.55. No TOEFL/IELTS minimum stated."
   },
   {
     "id": "depauluniversity-mens",
@@ -1402,8 +1519,6 @@ const INITIAL_COLLEGES = [
     "mascot": "Blue Demons",
     "headCoach": "Mark Plotkin",
     "coachEmail": "mplotkin@depaul.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
     "annualTuitionUSD": 43905,
     "roomAndBoardUSD": 16800,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -1443,8 +1558,7 @@ const INITIAL_COLLEGES = [
     "headCoach": "Chris Grassie",
     "coachEmail": "msoccer@marshall.edu",
     "stadium": "Hoops Family Field",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
+    "minTOEFL": 61,
     "annualTuitionUSD": 20264,
     "roomAndBoardUSD": 11500,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -1467,7 +1581,13 @@ const INITIAL_COLLEGES = [
     "strengthLevel": 5,
     "strengthNote": "平均16位 (2026年 19位 / 2025年 22位 / 2024年 8位)",
     "siteUrl": "https://herdzone.com/sports/mens-soccer",
-    "localeCode": 13
+    "localeCode": 13,
+    "transferMinGPA": 2,
+    "minIELTS": 6,
+    "admissionsSource": "https://www.marshall.edu/international-admissions/proof-of-english-proficiency/; https://www.marshall.edu/international-admissions/international-admissions-requirements/",
+    "admissionsYear": "2025-26",
+    "admissionsConfidence": "high",
+    "admissionsNote": "Undergrad TOEFL iBT min 61 (exam before 1/21/2026); exams after 1/20/2026: 4.0 (new scale) or 72 per page. IELTS 6.0. gpaMin 2.0 is stated min GPA on US college transcripts for international applicants. No admitted GPA found."
   },
   {
     "id": "westvirginiauniversi-mens",
@@ -1482,8 +1602,6 @@ const INITIAL_COLLEGES = [
     "headCoach": "Dan Stratford",
     "coachEmail": "wvusoccer@mail.wvu.edu",
     "stadium": "Dick Dlesk Soccer Stadium",
-    "targetGPA": 3.7,
-    "minTOEFL": 100,
     "annualTuitionUSD": 28056,
     "roomAndBoardUSD": 12400,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール) + 100% Need-based Aid",
@@ -1521,8 +1639,6 @@ const INITIAL_COLLEGES = [
     "headCoach": "Johan Cedergren",
     "coachEmail": "uksoccer@uky.edu",
     "stadium": "The Wendell & Vickie Bell Soccer Complex",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
     "annualTuitionUSD": 33406,
     "roomAndBoardUSD": 14900,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -1557,8 +1673,8 @@ const INITIAL_COLLEGES = [
     "headCoach": "Scott Calabrese",
     "coachEmail": "ucfsoccer@athletics.ucf.edu",
     "stadium": "UCF Soccer and Track Complex",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
+    "targetGPA": 4.34,
+    "minTOEFL": 80,
     "annualTuitionUSD": 22467,
     "roomAndBoardUSD": 11900,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -1580,7 +1696,13 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://ucfknights.com/sports/mens-soccer",
     "assistantCoach": "Paul Souders (Associate Head Coach); Austin Nyquist (Assistant Coach/Recruiting Coordinator); Nick Jaramillo (Assistant Coach/Goalkeepers)",
     "assistantCoachEmail": "soccer@athletics.ucf.edu,anyquist@athletics.ucf.edu",
-    "localeCode": 21
+    "localeCode": 21,
+    "gpaBasis": "freshman-avg",
+    "minIELTS": 6.5,
+    "admissionsSource": "https://www.ucf.edu/admissions/undergraduate/freshman/ ; https://www.ucf.edu/admissions/undergraduate/international/ ; https://www.ucf.edu/admissions/undergraduate/transfer/",
+    "admissionsYear": "Fall 2026 admitted freshman profile",
+    "admissionsConfidence": "high",
+    "admissionsNote": "Midpoint of mid-range admitted freshman HS GPA 4.11-4.57 (weighted; UCF adds weight for AP/IB/AICE/DE/honors). No transfer-admit GPA published (transfer requires a competitive college GPA that varies by semester; 2.0 only for good standing). TOEFL iBT 80 (for tests prior to Jan 2026; new TOEFL scale from Jan 2026 not specified), IELTS 6.5."
   },
   {
     "id": "jamesmadisonuniversi-mens",
@@ -1595,8 +1717,8 @@ const INITIAL_COLLEGES = [
     "headCoach": "Paul Zazenski",
     "coachEmail": "zazenspm@jmu.edu",
     "stadium": "Sentara Park",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
+    "targetGPA": 3,
+    "minTOEFL": 81,
     "annualTuitionUSD": 31050,
     "roomAndBoardUSD": 12600,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -1619,7 +1741,13 @@ const INITIAL_COLLEGES = [
     "strengthLevel": 3,
     "strengthNote": "平均89位 (2026年 73位 / 2025年 124位 / 2024年 71位)",
     "siteUrl": "https://jmusports.com/sports/mens-soccer",
-    "localeCode": 13
+    "localeCode": 13,
+    "gpaBasis": "stated",
+    "minIELTS": 6.5,
+    "admissionsSource": "https://www.jmu.edu/admissions/apply/international/admissions-process.shtml; https://www.jmu.edu/admissions/apply/transfer.shtml",
+    "admissionsYear": "2026",
+    "admissionsConfidence": "high",
+    "admissionsNote": "Transfer: competitive applicants should have at least a 3.0 cumulative GPA (stated competitive threshold, not a hard minimum). TOEFL iBT 81 (or 4.5 on new scale for tests after Jan 21 2026); IELTS 6.5 with 3 subscores 6.5+ and one 6.0+. No admit-average GPA on official pages found."
   },
   {
     "id": "universityofsouthcar-mens",
@@ -1634,8 +1762,8 @@ const INITIAL_COLLEGES = [
     "headCoach": "Tony Annan",
     "coachEmail": "gamecocksoccer@sc.edu",
     "stadium": "Stone Stadium (The Graveyard)",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
+    "targetGPA": 4.45,
+    "minTOEFL": 77,
     "annualTuitionUSD": 34978,
     "roomAndBoardUSD": 12300,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -1656,7 +1784,14 @@ const INITIAL_COLLEGES = [
     "strengthNote": "平均59位 (2026年 8位 / 2025年 104位 / 2024年 65位)",
     "siteUrl": "https://gamecocksonline.com/sports/msoc",
     "assistantCoach": "Nat Hubert (Associate Head Coach); Josh Bronstorph (Assistant Coach); Jaxsen Wirth (Assistant Coach)",
-    "localeCode": 12
+    "localeCode": 12,
+    "gpaBasis": "stated",
+    "transferMinGPA": 2.25,
+    "minIELTS": 6.5,
+    "admissionsSource": "https://www.sc.edu/about/offices_and_divisions/undergraduate_admissions/apply/for_freshmen/index.php; .../for_international_students/index.php; .../for_transfers/index.php",
+    "admissionsYear": "2026",
+    "admissionsConfidence": "high",
+    "admissionsNote": "Middle 50% freshman HS GPA 4.1-4.8 (weighted; midpoint). Transfer min cumulative 2.25. TOEFL iBT 77 (4.5 on new scale after Jan 21 2026)."
   },
   {
     "id": "coastalcarolinaunive-mens",
@@ -1670,8 +1805,8 @@ const INITIAL_COLLEGES = [
     "mascot": "Chanticleers",
     "headCoach": "Adam Perron",
     "coachEmail": "aperron@coastal.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
+    "targetGPA": 2.9,
+    "minTOEFL": 71,
     "annualTuitionUSD": 29870,
     "roomAndBoardUSD": 11500,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -1694,7 +1829,14 @@ const INITIAL_COLLEGES = [
     "coachVerified": true,
     "assistantCoach": "Nick Melville (Assistant Men's Soccer Coach); Will Lukowski (Assistant Men's Soccer Coach); Chay Strine (Assistant Men's Soccer Coach)",
     "assistantCoachEmail": "nmelville@coastal.edu,wlukowski@coastal.edu,cstrine@coastal.edu",
-    "localeCode": 13
+    "localeCode": 13,
+    "gpaBasis": "transfer",
+    "transferMinGPA": 2,
+    "minIELTS": 6,
+    "admissionsSource": "https://www.coastal.edu/admissions/transfer/; https://www.coastal.edu/admissions/international/englishproficiencyrequirements/",
+    "admissionsYear": "2026",
+    "admissionsConfidence": "high",
+    "admissionsNote": "Transfer collegiate GPA average 2.9 (as stated on transfer page); min 2.0. TOEFL iBT 71; IELTS 6.0 (no subscore below 5.0)."
   },
   {
     "id": "olddominionuniversit-mens",
@@ -1708,8 +1850,8 @@ const INITIAL_COLLEGES = [
     "mascot": "Monarchs",
     "headCoach": "Tennant McVea",
     "coachEmail": "odusoccer@odu.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
+    "targetGPA": 3.45,
+    "minTOEFL": 79,
     "annualTuitionUSD": 32800,
     "roomAndBoardUSD": 13900,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -1729,7 +1871,13 @@ const INITIAL_COLLEGES = [
     "strengthLevel": 3,
     "strengthNote": "平均81位 (2026年 55位 / 2025年 97位 / 2024年 92位)",
     "siteUrl": "https://odusports.com/sports/mens-soccer",
-    "localeCode": 12
+    "localeCode": 12,
+    "gpaBasis": "freshman-avg",
+    "minIELTS": 6.5,
+    "admissionsSource": "https://www.odu.edu/sites/default/files/2025/documents/common-data-set-2024-2025.pdf ; https://www.odu.edu/admission/proficiency",
+    "admissionsYear": "2024-25",
+    "admissionsConfidence": "medium",
+    "admissionsNote": "CDS C12 avg HS GPA 3.45 (2024-25; 2025-26 CDS shows 3.52 per different copy not verified for ODU). TOEFL 79 for exams before Jan 21 2026 (new scale 4.5 after); IELTS 6.5; transfer min GPA not verified."
   },
   {
     "id": "georgiastateuniversi-mens",
@@ -1743,8 +1891,6 @@ const INITIAL_COLLEGES = [
     "mascot": "Panthers",
     "headCoach": "Brett Surrency",
     "coachEmail": "gsusoccer@gsu.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
     "annualTuitionUSD": 24900,
     "roomAndBoardUSD": 14200,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -1778,8 +1924,7 @@ const INITIAL_COLLEGES = [
     "mascot": "Eagles",
     "headCoach": "Lee Squires",
     "coachEmail": "gsumenssoccer@georgiasouthern.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
+    "minTOEFL": 69,
     "annualTuitionUSD": 21500,
     "roomAndBoardUSD": 11200,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -1802,7 +1947,11 @@ const INITIAL_COLLEGES = [
     "strengthLevel": 4,
     "strengthNote": "平均65位 (2026年 68位 / 2025年 34位 / 2024年 94位)",
     "siteUrl": "https://gseagles.com/sports/mens-soccer",
-    "localeCode": 32
+    "localeCode": 32,
+    "minIELTS": 6,
+    "admissionsSource": "https://www.georgiasouthern.edu/admissions-aid/international/admission-requirements ; https://www.georgiasouthern.edu/admissions-aid/first-year/admission-requirements",
+    "admissionsYear": "2026",
+    "admissionsNote": "No admitted-student average GPA found on official pages (CDS not located). First-year min HS GPA 2.5 (not a transfer min). TOEFL: page says 3.5 on new scale (69 if taken prior to 2026); IELTS 6.0; Duolingo 115. toefl value is the legacy iBT 69."
   },
   {
     "id": "fiufloridainternatio-mens",
@@ -1816,8 +1965,6 @@ const INITIAL_COLLEGES = [
     "mascot": "Panthers",
     "headCoach": "Kyle Russell",
     "coachEmail": "krussell@fiu.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
     "annualTuitionUSD": 18900,
     "roomAndBoardUSD": 11800,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -1854,8 +2001,8 @@ const INITIAL_COLLEGES = [
     "mascot": "49ers",
     "headCoach": "Kevin Langan",
     "coachEmail": "klangan1@charlotte.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
+    "targetGPA": 3.56,
+    "minTOEFL": 70,
     "annualTuitionUSD": 21800,
     "roomAndBoardUSD": 13500,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -1878,7 +2025,14 @@ const INITIAL_COLLEGES = [
     "strengthLevel": 4,
     "strengthNote": "平均32位 (2026年 21位 / 2025年 49位 / 2024年 26位)",
     "siteUrl": "https://charlotte49ers.com/sports/mens-soccer",
-    "localeCode": 11
+    "localeCode": 11,
+    "gpaBasis": "freshman-avg",
+    "transferMinGPA": 2,
+    "minIELTS": 6,
+    "admissionsSource": "https://ir.charlotte.edu/wp-content/uploads/sites/871/2026/10/CDS-2025-26.pdf; https://admissions.charlotte.edu/apply/international-students/proof-of-english-proficiency/; https://admissions.charlotte.edu/apply/transfer-students/transfer-requirements/",
+    "admissionsYear": "2025-26",
+    "admissionsConfidence": "medium",
+    "admissionsNote": "CDS C12 average HS GPA of first-year students 3.56 (weighted/unweighted not stated). Transfer min 2.0 cumulative college GPA (does not guarantee admission). TOEFL iBT 70+ (min 14 per subscore); IELTS 6.0+."
   },
   {
     "id": "universityoftulsa-mens",
@@ -1892,8 +2046,7 @@ const INITIAL_COLLEGES = [
     "mascot": "Golden Hurricane",
     "headCoach": "Tom McIntosh",
     "coachEmail": "tulsasoccer@utulsa.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
+    "minTOEFL": 70,
     "annualTuitionUSD": 46500,
     "roomAndBoardUSD": 12800,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -1915,7 +2068,12 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://tulsahurricane.com/sports/mens-soccer",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "localeCode": 11
+    "localeCode": 11,
+    "minIELTS": 6,
+    "admissionsSource": "https://utulsa.edu/admissions/apply/international-students/evidence-of-english-proficiency/",
+    "admissionsYear": "2026",
+    "admissionsConfidence": "high",
+    "admissionsNote": "TOEFL iBT 70, IELTS 6.0 (page does not separate UG/grad). No GPA found."
   },
   {
     "id": "usfunivofsouthflorid-mens",
@@ -1929,8 +2087,7 @@ const INITIAL_COLLEGES = [
     "mascot": "Bulls",
     "headCoach": "Bob Butehorn",
     "coachEmail": "bullssoccer@usf.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
+    "targetGPA": 4.355,
     "annualTuitionUSD": 17300,
     "roomAndBoardUSD": 12500,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -1952,7 +2109,12 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://gousfbulls.com/sports/mens-soccer",
     "assistantCoach": "Joshua Oldroyd (Associate Head Coach); Armanté Marshall (Associate Head Coach); AJ Madero (Assistant Coach)",
     "assistantCoachEmail": "joldroyd@usf.edu,msoccer@usf.edu",
-    "localeCode": 11
+    "localeCode": 11,
+    "gpaBasis": "freshman-avg",
+    "admissionsSource": "https://www.usf.edu/admissions/international/admission-information/undergraduate/freshmen-academic-requirements.aspx",
+    "admissionsYear": "Fall 2026 admitted freshman profile",
+    "admissionsConfidence": "high",
+    "admissionsNote": "Midpoint of Fall 2026 admitted class average GPA range 4.13-4.58 (USF recalculated, weighted). USF states TOEFL/IELTS/Duolingo are NOT accepted as substitutes; international freshmen must meet SAT/ACT/CLT minimums instead (SAT RW>=490, ACT E>=17 R>=19, CLT V+W>=38). No transfer GPA found."
   },
   {
     "id": "universityofmemphis-mens",
@@ -1966,8 +2128,7 @@ const INITIAL_COLLEGES = [
     "mascot": "Tigers",
     "headCoach": "Richard Mulrooney",
     "coachEmail": "memphissoccer@memphis.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
+    "minTOEFL": 61,
     "annualTuitionUSD": 21500,
     "roomAndBoardUSD": 11200,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -1987,7 +2148,13 @@ const INITIAL_COLLEGES = [
     "strengthLevel": 3,
     "strengthNote": "平均107位 (2026年 72位 / 2025年 146位 / 2024年 102位)",
     "siteUrl": "https://gotigersgo.com/sports/mens-soccer",
-    "localeCode": 11
+    "localeCode": 11,
+    "transferMinGPA": 2,
+    "minIELTS": 6,
+    "admissionsSource": "https://www.memphis.edu/admissions/basics/int-english.php; https://www.memphis.edu/admissions/basics/transfer_requirements.php; https://www.memphis.edu/admissions/basics/int-requirements.php",
+    "admissionsYear": "2026",
+    "admissionsConfidence": "high",
+    "admissionsNote": "TOEFL iBT 61 (exams before 2026; 4 on new 1-6 scale after 2025), IELTS 6, Duolingo 95. Transfer: cumulative 2.0 typically expected. No admit-average GPA found."
   },
   {
     "id": "floridaatlanticfau-mens",
@@ -2001,8 +2168,6 @@ const INITIAL_COLLEGES = [
     "mascot": "Owls",
     "headCoach": "Joey Worthen",
     "coachEmail": "owlssoccer@fau.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
     "annualTuitionUSD": 18200,
     "roomAndBoardUSD": 12900,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -2022,7 +2187,12 @@ const INITIAL_COLLEGES = [
     "strengthLevel": 4,
     "strengthNote": "平均69位 (2026年 74位 / 2025年 35位 / 2024年 97位)",
     "siteUrl": "https://fausports.com/sports/mens-soccer",
-    "localeCode": 13
+    "localeCode": 13,
+    "minIELTS": 6.5,
+    "admissionsSource": "https://www.fau.edu/admissions/international/how-to-apply/english-proficiency-tests/",
+    "admissionsYear": "current",
+    "admissionsConfidence": "medium",
+    "admissionsNote": "FAU lists TOEFL iBT minimum as \"(4.5)\" (new 1-6 band scale, not a 0-120 total) so no numeric total recorded; IELTS 6.5. Transfer: only program-specific GPAs (Business 2.5). No admitted average found."
   },
   {
     "id": "templeuniversity-mens",
@@ -2036,8 +2206,8 @@ const INITIAL_COLLEGES = [
     "mascot": "Owls",
     "headCoach": "Bryan Green",
     "coachEmail": "templesoccer@temple.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
+    "targetGPA": 3.22,
+    "minTOEFL": 79,
     "annualTuitionUSD": 35800,
     "roomAndBoardUSD": 15400,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -2060,7 +2230,13 @@ const INITIAL_COLLEGES = [
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "coachVerified": true,
-    "localeCode": 11
+    "localeCode": 11,
+    "gpaBasis": "transfer",
+    "minIELTS": 6,
+    "admissionsSource": "https://admissions.temple.edu/apply/transfer-students/transfer-student-profile; https://admissions.temple.edu/apply/international-students/first-year-international-students",
+    "admissionsYear": "Fall 2025",
+    "admissionsConfidence": "high",
+    "admissionsNote": "3.22 is average GPA of ENROLLED transfers (not admitted). TOEFL 79 (old scale)/4.0 new scale for University Admission; 74-78 bridge. IELTS 6.0."
   },
   {
     "id": "uabunivofalabamabirm-mens",
@@ -2074,8 +2250,7 @@ const INITIAL_COLLEGES = [
     "mascot": "Blazers",
     "headCoach": "David Giffard / Staff",
     "coachEmail": "blazerssoccer@uab.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
+    "minTOEFL": 77,
     "annualTuitionUSD": 26800,
     "roomAndBoardUSD": 11900,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -2095,7 +2270,12 @@ const INITIAL_COLLEGES = [
     "strengthLevel": 2,
     "strengthNote": "平均121位 (2026年 131位 / 2025年 115位 / 2024年 117位)",
     "siteUrl": "https://uabsports.com/sports/mens-soccer",
-    "localeCode": 12
+    "localeCode": 12,
+    "minIELTS": 6,
+    "admissionsSource": "https://www.uab.edu/admissions/apply/international/freshman",
+    "admissionsYear": "2026",
+    "admissionsConfidence": "high",
+    "admissionsNote": "TOEFL iBT 77 (page: \"4.0 new scoring, old scoring 77\"); IELTS 6.0 overall, 5.5 each section. Typical admitted GPA not found on official pages."
   },
   {
     "id": "princetonuniversity-mens",
@@ -2110,8 +2290,6 @@ const INITIAL_COLLEGES = [
     "headCoach": "Jim Barlow",
     "coachEmail": "tigersoccer@princeton.edu",
     "stadium": "Roberts Stadium / Myslik Field",
-    "targetGPA": 3.85,
-    "minTOEFL": 100,
     "annualTuitionUSD": 59710,
     "roomAndBoardUSD": 19380,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール) + 100% Need-based Aid",
@@ -2150,8 +2328,6 @@ const INITIAL_COLLEGES = [
     "headCoach": "Brian Gill",
     "coachEmail": "brgill@upenn.edu",
     "stadium": "Rhodes Field",
-    "targetGPA": 3.7,
-    "minTOEFL": 100,
     "annualTuitionUSD": 63452,
     "roomAndBoardUSD": 18496,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール) + 100% Need-based Aid",
@@ -2189,7 +2365,6 @@ const INITIAL_COLLEGES = [
     "headCoach": "John Smith",
     "coachEmail": "cornellsoccer@cornell.edu",
     "stadium": "Charles F. Berman Field",
-    "targetGPA": 3.7,
     "minTOEFL": 100,
     "annualTuitionUSD": 65204,
     "roomAndBoardUSD": 17564,
@@ -2214,7 +2389,12 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://cornellbigred.com/sports/mens-soccer",
     "assistantCoach": "Luke Staats (Associate Head Coach); Tyler Keever (Assistant Coach)",
     "assistantCoachEmail": "msoccer@cornell.edu",
-    "localeCode": 13
+    "localeCode": 13,
+    "minIELTS": 7.5,
+    "admissionsSource": "https://admissions.cornell.edu/policies/standardized-testing-policy",
+    "admissionsYear": "2026",
+    "admissionsConfidence": "high",
+    "admissionsNote": "TOEFL min 100 for exams before Jan 2026; new scale min 5.0 (recommended 5.5). IELTS 7.5 min. GPA not found (CDS fields empty)."
   },
   {
     "id": "harvarduniversity-mens",
@@ -2229,8 +2409,7 @@ const INITIAL_COLLEGES = [
     "headCoach": "Josh Shapiro",
     "coachEmail": "msoccer@fas.harvard.edu",
     "stadium": "Jordan Field",
-    "targetGPA": 3.85,
-    "minTOEFL": 100,
+    "targetGPA": 4.21,
     "annualTuitionUSD": 57261,
     "roomAndBoardUSD": 19502,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール) + 100% Need-based Aid",
@@ -2254,7 +2433,12 @@ const INITIAL_COLLEGES = [
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "coachVerified": true,
     "assistantCoach": "Jordie Ciuffetelli (Assistant Coach); Bryan Harkin (Assistant Coach); Morgan Sawyer (Assistant Coach, Goalkeepers)",
-    "localeCode": 12
+    "localeCode": 12,
+    "gpaBasis": "freshman-avg",
+    "admissionsSource": "https://oira.harvard.edu/files/2025/06/HarvardUniversity_CDS_2024-2025.pdf (CDS C12); https://college.harvard.edu/admissions/apply/international-applicants",
+    "admissionsYear": "2024-2025",
+    "admissionsConfidence": "medium",
+    "admissionsNote": "CDS C12 average HS GPA (4.21; likely weighted). Harvard does not require TOEFL/IELTS."
   },
   {
     "id": "yaleuniversity-mens",
@@ -2269,8 +2453,6 @@ const INITIAL_COLLEGES = [
     "headCoach": "Kylie Stannard",
     "coachEmail": "yalesoccer@yale.edu",
     "stadium": "Reese Stadium",
-    "targetGPA": 3.85,
-    "minTOEFL": 100,
     "annualTuitionUSD": 64700,
     "roomAndBoardUSD": 18450,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール) + 100% Need-based Aid",
@@ -2308,8 +2490,6 @@ const INITIAL_COLLEGES = [
     "headCoach": "Bo Oshoniyi",
     "coachEmail": "dartmouthsoccer@dartmouth.edu",
     "stadium": "Burnham Field",
-    "targetGPA": 3.7,
-    "minTOEFL": 100,
     "annualTuitionUSD": 63684,
     "roomAndBoardUSD": 18600,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール) + 100% Need-based Aid",
@@ -2348,8 +2528,7 @@ const INITIAL_COLLEGES = [
     "headCoach": "Chase Wileman",
     "coachEmail": "brownsoccer@brown.edu",
     "stadium": "Stevenson-Pincince Field",
-    "targetGPA": 3.7,
-    "minTOEFL": 100,
+    "minTOEFL": 105,
     "annualTuitionUSD": 65656,
     "roomAndBoardUSD": 16900,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール) + 100% Need-based Aid",
@@ -2371,7 +2550,12 @@ const INITIAL_COLLEGES = [
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "siteUrl": "https://brownbears.com/sports/mens-soccer",
-    "localeCode": 12
+    "localeCode": 12,
+    "minIELTS": 8,
+    "admissionsSource": "https://admission.brown.edu/international/english-proficiency",
+    "admissionsYear": "2026",
+    "admissionsConfidence": "high",
+    "admissionsNote": "TOEFL 105 for tests before Jan 2026 (5.5 on new scale after); IELTS 8.0; \"expected in most cases\". No GPA found."
   },
   {
     "id": "columbiauniversity-mens",
@@ -2386,8 +2570,6 @@ const INITIAL_COLLEGES = [
     "headCoach": "Michael Casper",
     "coachEmail": "columbiamsoccer@gmail.com",
     "stadium": "Rocco B. Commisso Stadium",
-    "targetGPA": 3.7,
-    "minTOEFL": 100,
     "annualTuitionUSD": 66139,
     "roomAndBoardUSD": 16800,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール) + 100% Need-based Aid",
@@ -2426,8 +2608,8 @@ const INITIAL_COLLEGES = [
     "headCoach": "Tim Vom Steeg",
     "coachEmail": "menssoccer@athletics.ucsb.edu",
     "stadium": "Harder Stadium",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
+    "targetGPA": 3.4,
+    "minTOEFL": 80,
     "annualTuitionUSD": 60951,
     "roomAndBoardUSD": 23985,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -2450,7 +2632,14 @@ const INITIAL_COLLEGES = [
     "strengthLevel": 4,
     "strengthNote": "平均52位 (2026年 39位 / 2025年 79位 / 2024年 38位)",
     "siteUrl": "https://ucsbgauchos.com/sports/mens-soccer",
-    "localeCode": 22
+    "localeCode": 22,
+    "gpaBasis": "stated",
+    "transferMinGPA": 2.4,
+    "minIELTS": 6.5,
+    "admissionsSource": "https://admissions.sa.ucsb.edu/transfer-eligibility-selection ; https://admissions.sa.ucsb.edu/international ; https://admission.universityofcalifornia.edu/admission-requirements/international-applicants/english-language-proficiency-toefl-ielts.html",
+    "admissionsYear": "2026",
+    "admissionsConfidence": "medium",
+    "admissionsNote": "UCSB states a selective transfer GPA for most majors is 3.4 and above (stated threshold, not an admit average). gpaMin 2.4 CA residents (2.8 nonresident). TOEFL 80 is UC-system minimum (prior to Jan 2026; 4.5 new scale), not UCSB-specific page."
   },
   {
     "id": "calpolysanluisobispo-mens",
@@ -2464,8 +2653,8 @@ const INITIAL_COLLEGES = [
     "mascot": "Mustangs",
     "headCoach": "Oige Kennedy",
     "coachEmail": "mensoccer@calpoly.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 85,
+    "targetGPA": 3.65,
+    "minTOEFL": 80,
     "annualTuitionUSD": 40049,
     "roomAndBoardUSD": 20338,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -2488,7 +2677,14 @@ const INITIAL_COLLEGES = [
     "strengthLevel": 3,
     "strengthNote": "平均109位 (2026年 118位 / 2025年 101位 / 2024年 108位)",
     "siteUrl": "https://gopoly.com/sports/mens-soccer",
-    "localeCode": 23
+    "localeCode": 23,
+    "gpaBasis": "transfer",
+    "transferMinGPA": 2,
+    "minIELTS": 6.5,
+    "admissionsSource": "https://calpoly.edu/admissions/transfer-student/selection-criteria/transfer-student-profile ; https://calpoly.edu/admissions/international-student/selection-criteria/english-exam-requirements",
+    "admissionsYear": "2025 (transfer profile); English reqs 2026",
+    "admissionsConfidence": "high",
+    "admissionsNote": "Selected transfer target GPA range 3.39-3.91 (2025 preliminary), midpoint 3.65; GPA type not stated. gpaMin 2.00 is the CSU minimum cited by Cal Poly. TOEFL iBT 80 (or 4.5 on new 1-6 scale), IELTS 6.5; Duolingo also accepted."
   },
   {
     "id": "ucirvine-mens",
@@ -2502,8 +2698,8 @@ const INITIAL_COLLEGES = [
     "mascot": "Anteaters",
     "headCoach": "Yossi Raz",
     "coachEmail": "yraz@uci.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
+    "targetGPA": 3.8,
+    "minTOEFL": 80,
     "annualTuitionUSD": 59559,
     "roomAndBoardUSD": 19376,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -2526,7 +2722,14 @@ const INITIAL_COLLEGES = [
     "strengthLevel": 4,
     "strengthNote": "平均61位 (2026年 49位 / 2025年 59位 / 2024年 74位)",
     "siteUrl": "https://ucirvinesports.com/sports/mens-soccer",
-    "localeCode": 11
+    "localeCode": 11,
+    "gpaBasis": "transfer",
+    "transferMinGPA": 2.4,
+    "minIELTS": 6.5,
+    "admissionsSource": "https://admissions.uci.edu/discover/why-uci/admitted.php ; https://admissions.uci.edu/apply/transfer-students/index.php ; https://admissions.uci.edu/apply/international-students.php",
+    "admissionsYear": "Fall 2025 (data as of Sept 2025)",
+    "admissionsConfidence": "high",
+    "admissionsNote": "Median GPA of California community college transfer admits 3.8 (median, not midpoint). gpaMin 2.4 UC-transferable for CA residents (2.8 non-residents/4-year transfers). First-year unweighted median 3.95 (middle 50% 3.84-4.00). TOEFL 80 (prior to Jan 2026; 4.5 on new scale from Jan 2026), UC-wide standard."
   },
   {
     "id": "calstatefullerton-mens",
@@ -2540,8 +2743,6 @@ const INITIAL_COLLEGES = [
     "mascot": "Titans",
     "headCoach": "George Kuntz",
     "coachEmail": "gkuntz@fullerton.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 85,
     "annualTuitionUSD": 19800,
     "roomAndBoardUSD": 16900,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -2578,8 +2779,8 @@ const INITIAL_COLLEGES = [
     "mascot": "Aggies",
     "headCoach": "Dwayne Shaffer",
     "coachEmail": "ucdavissoccer@ucdavis.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
+    "targetGPA": 3.68,
+    "minTOEFL": 80,
     "annualTuitionUSD": 44900,
     "roomAndBoardUSD": 18400,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -2602,7 +2803,14 @@ const INITIAL_COLLEGES = [
     "strengthLevel": 2,
     "strengthNote": "平均138位 (2026年 206位 / 2025年 155位 / 2024年 54位)",
     "siteUrl": "https://ucdavisaggies.com/sports/mens-soccer",
-    "localeCode": 23
+    "localeCode": 23,
+    "gpaBasis": "transfer",
+    "transferMinGPA": 2.8,
+    "minIELTS": 6.5,
+    "admissionsSource": "https://www.ucdavis.edu/admissions ; https://admission.universityofcalifornia.edu/admission-requirements/international-applicants/english-language-proficiency-toefl-ielts.html",
+    "admissionsYear": "Fall 2026 admitted class",
+    "admissionsConfidence": "high",
+    "admissionsNote": "Transfer GPA middle 50% 3.46-3.90 (midpoint). gpaMin 2.80 required for admission (UC min 2.4; 2.8 non-residents). First-year unweighted 3.79-4.00. TOEFL 80 is UC system-wide (prior to Jan 2026; new scale 4.5 from Jan 2026)."
   },
   {
     "id": "calstatenorthridgecs-mens",
@@ -2616,8 +2824,7 @@ const INITIAL_COLLEGES = [
     "mascot": "Matadors",
     "headCoach": "Terry Davila",
     "coachEmail": "terry.davila@csun.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 85,
+    "minTOEFL": 61,
     "annualTuitionUSD": 22458,
     "roomAndBoardUSD": 15320,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -2640,7 +2847,13 @@ const INITIAL_COLLEGES = [
     "strengthLevel": 1,
     "strengthNote": "平均152位 (2026年 122位 / 2025年 165位 / 2024年 169位)",
     "siteUrl": "https://gomatadors.com/sports/mens-soccer",
-    "localeCode": 11
+    "localeCode": 11,
+    "transferMinGPA": 2,
+    "minIELTS": 6,
+    "admissionsSource": "https://www.csun.edu/admissions-financial-aid/how-to-apply/transfer-admissions ; https://www.csun.edu/admissions-financial-aid/how-to-apply/international-students/international-first-time-freshman",
+    "admissionsYear": "2026",
+    "admissionsConfidence": "high",
+    "admissionsNote": "Transfer min college GPA 2.0 (higher for impacted majors). Intl freshman min GPA 3.0. TOEFL iBT 61 (old scale) / 3.5 (new scale). No typical admit GPA found."
   },
   {
     "id": "ucriverside-mens",
@@ -2654,8 +2867,7 @@ const INITIAL_COLLEGES = [
     "mascot": "Highlanders",
     "headCoach": "Tim Cupello",
     "coachEmail": "tim.cupello@ucr.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
+    "minTOEFL": 80,
     "annualTuitionUSD": 58884,
     "roomAndBoardUSD": 21075,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -2678,7 +2890,12 @@ const INITIAL_COLLEGES = [
     "strengthLevel": 1,
     "strengthNote": "平均152位 (2026年 133位 / 2025年 179位 / 2024年 143位)",
     "siteUrl": "https://gohighlanders.com/sports/mens-soccer",
-    "localeCode": 11
+    "localeCode": 11,
+    "transferMinGPA": 2.4,
+    "minIELTS": 6.5,
+    "admissionsSource": "https://admissions.ucr.edu/transfer ; https://admissions.ucr.edu/international",
+    "admissionsYear": "2026",
+    "admissionsNote": "No admitted-student GPA found on official admissions pages (profiles.ucr.edu not retrievable). gpaMin 2.4 UC-transferable (2.8 non-resident). TOEFL 80 (prior to Jan 2026; 4.5 on new scale from Jan 2026)."
   },
   {
     "id": "ucsandiegoucsd-mens",
@@ -2692,8 +2909,8 @@ const INITIAL_COLLEGES = [
     "mascot": "Tritons",
     "headCoach": "Jon Pascale",
     "coachEmail": "jpascale@ucsd.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
+    "targetGPA": 3.78,
+    "minTOEFL": 83,
     "annualTuitionUSD": 60789,
     "roomAndBoardUSD": 20742,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -2716,7 +2933,13 @@ const INITIAL_COLLEGES = [
     "strengthLevel": 1,
     "strengthNote": "平均157位 (2026年 124位 / 2025年 162位 / 2024年 184位)",
     "siteUrl": "https://ucsdtritons.com/sports/mens-soccer",
-    "localeCode": 11
+    "localeCode": 11,
+    "gpaBasis": "transfer",
+    "minIELTS": 7,
+    "admissionsSource": "https://admissions.ucsd.edu/transfer/index.html ; https://admissions.ucsd.edu/international/index.html",
+    "admissionsYear": "Fall 2026 transfer profile",
+    "admissionsConfidence": "high",
+    "admissionsNote": "Transfer GPA middle 50% 3.61-3.95 (midpoint). TOEFL 83 (exams before Jan 2026; 4.5 on new scale) and IELTS 7 from UCSD international transfer English-proficiency section; UC-wide freshman minimum is 80/6.5."
   },
   {
     "id": "sacramentostate-mens",
@@ -2730,8 +2953,7 @@ const INITIAL_COLLEGES = [
     "mascot": "Hornets",
     "headCoach": "Matt McDougall (暫定)",
     "coachEmail": "mmcdougall@csus.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
+    "minTOEFL": 64,
     "annualTuitionUSD": 23786,
     "roomAndBoardUSD": 20212,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -2754,7 +2976,13 @@ const INITIAL_COLLEGES = [
     "strengthNote": "平均169位 (2026年 175位 / 2025年 195位 / 2024年 138位)",
     "siteUrl": "https://hornetsports.com/sports/mens-soccer",
     "coachVerified": true,
-    "localeCode": 11
+    "localeCode": 11,
+    "transferMinGPA": 2.4,
+    "minIELTS": 6,
+    "admissionsSource": "http://www.csus.edu/apply/international-admissions/undergraduate.html",
+    "admissionsYear": "2026",
+    "admissionsConfidence": "high",
+    "admissionsNote": "Transfer min post-secondary GPA 2.4 (higher for impacted majors); freshman min HS GPA 3.0. TOEFL iBT 64 (3.5 new scale). No typical admit GPA found."
   },
   {
     "id": "calstatebakersfield-mens",
@@ -2768,8 +2996,6 @@ const INITIAL_COLLEGES = [
     "mascot": "Roadrunners",
     "headCoach": "Adam Grant",
     "coachEmail": "runnersoccer@csub.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 85,
     "annualTuitionUSD": 20247,
     "roomAndBoardUSD": 17432,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -2792,7 +3018,12 @@ const INITIAL_COLLEGES = [
     "strengthNote": "平均115位 (2026年 65位 / 2025年 178位 / 2024年 103位)",
     "siteUrl": "https://gorunners.com/sports/mens-soccer",
     "coachVerified": true,
-    "localeCode": 11
+    "localeCode": 11,
+    "transferMinGPA": 2.4,
+    "admissionsSource": "https://www.csub.edu/admissions/transfer/apply.shtml",
+    "admissionsYear": "2026",
+    "admissionsConfidence": "medium",
+    "admissionsNote": "Transfer min college GPA 2.00 for CA residents, 2.40 for non-residents (applies to international). No typical admit GPA or TOEFL/IELTS found on accessible pages."
   },
   {
     "id": "universityofportland-mens",
@@ -2807,8 +3038,7 @@ const INITIAL_COLLEGES = [
     "headCoach": "Nick Carlin-Voigt",
     "coachEmail": "portlandsoccer@up.edu",
     "stadium": "Merlo Field (Clive Charles Soccer Complex)",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
+    "minTOEFL": 71,
     "annualTuitionUSD": 64490,
     "roomAndBoardUSD": 17430,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -2832,7 +3062,12 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://portlandpilots.com/sports/mens-soccer",
     "assistantCoach": "Ben Simon (Assistant Coach); Alex Hockborn (Assistant Coach); John Melito (Assistant Coach)",
     "assistantCoachEmail": "simon@up.edu,hockborn@up.edu",
-    "localeCode": 11
+    "localeCode": 11,
+    "minIELTS": 6.5,
+    "admissionsSource": "https://www.up.edu/student-life/international-student-services/prospective-students/english-language-proficiency.html",
+    "admissionsYear": "2026",
+    "admissionsConfidence": "high",
+    "admissionsNote": "TOEFL iBT 71 overall (min 16 reading and writing); IELTS 6.5 overall (min 6.0 reading and writing). No GPA found."
   },
   {
     "id": "universityofsandiego-mens",
@@ -2846,8 +3081,7 @@ const INITIAL_COLLEGES = [
     "mascot": "Toreros",
     "headCoach": "Brian Quinn",
     "coachEmail": "brianq@sandiego.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
+    "targetGPA": 4,
     "annualTuitionUSD": 69357,
     "roomAndBoardUSD": 19200,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -2872,7 +3106,12 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://usdtoreros.com/sports/mens-soccer",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "localeCode": 11
+    "localeCode": 11,
+    "gpaBasis": "stated",
+    "admissionsSource": "https://www.sandiego.edu/admission-and-aid/undergraduate/apply/",
+    "admissionsYear": "Fall 2026",
+    "admissionsConfidence": "medium",
+    "admissionsNote": "First-year middle 50% admitted WEIGHTED GPA 3.8-4.2 (midpoint 4.0; weighted so can exceed 4.0); another USD page cites 3.9-4.3. No transfer GPA or TOEFL/IELTS minimum found on retrievable official pages (international tabs not retrievable)."
   },
   {
     "id": "oregonstateuniversit-mens",
@@ -2886,8 +3125,7 @@ const INITIAL_COLLEGES = [
     "mascot": "Beavers",
     "headCoach": "Greg Dalby",
     "coachEmail": "beaverssoccer@oregonstate.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
+    "minTOEFL": 70,
     "annualTuitionUSD": 42459,
     "roomAndBoardUSD": 18066,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -2909,7 +3147,13 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://osubeavers.com/sports/mens-soccer",
     "assistantCoach": "Matt Bersano (Assistant Coach); Michael Behonick (Assistant Coach)",
     "assistantCoachEmail": "matt.bersano@oregonstate.edu",
-    "localeCode": 13
+    "localeCode": 13,
+    "transferMinGPA": 2.25,
+    "minIELTS": 6,
+    "admissionsSource": "https://admissions.oregonstate.edu/international/programs/undergraduate-degree-programs/first-year-freshman ; https://admissions.oregonstate.edu/international/programs/undergraduate-programs/transfer",
+    "admissionsYear": "2026",
+    "admissionsConfidence": "high",
+    "admissionsNote": "International first-year: TOEFL iBT 70, IELTS 6.0, min 3.0 HS GPA. Transfer: 2.25-2.49 college GPA with college math, 2.50 without (gpaMin=2.25); transfer English req 80 TOEFL / 6.5 IELTS. No admit-average GPA published."
   },
   {
     "id": "santaclarauniversity-mens",
@@ -2923,8 +3167,8 @@ const INITIAL_COLLEGES = [
     "mascot": "Broncos",
     "headCoach": "Cam Rast",
     "coachEmail": "msoccer@scu.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
+    "targetGPA": 3.4,
+    "minTOEFL": 90,
     "annualTuitionUSD": 65736,
     "roomAndBoardUSD": 20094,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -2949,7 +3193,13 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://santaclarabroncos.com/sports/mens-soccer",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "localeCode": 12
+    "localeCode": 12,
+    "gpaBasis": "stated",
+    "minIELTS": 6.5,
+    "admissionsSource": "https://www.scu.edu/admission/undergraduate/transfer-students/ ; https://www.scu.edu/admission/undergraduate/international-students/undergraduate-english-proficiency/",
+    "admissionsYear": "2026",
+    "admissionsConfidence": "low",
+    "admissionsNote": "GPA 3.4 = midpoint of recommended GPAs listed by school (Arts&Sci 3.3, Business 3.5, Engineering 3.5); not stated whether min or average. TOEFL iBT 90 pre-2026-01-21 (4.5 new scale), IELTS 6.5."
   },
   {
     "id": "saintmaryscollegeca-mens",
@@ -2963,8 +3213,6 @@ const INITIAL_COLLEGES = [
     "mascot": "Gaels",
     "headCoach": "Adam Cooper",
     "coachEmail": "acooper@stmarys-ca.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
     "annualTuitionUSD": 62052,
     "roomAndBoardUSD": 18900,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -3003,8 +3251,7 @@ const INITIAL_COLLEGES = [
     "mascot": "Dons",
     "headCoach": "Chris Brown",
     "coachEmail": "cbrown14@usfca.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
+    "minTOEFL": 65,
     "annualTuitionUSD": 64492,
     "roomAndBoardUSD": 19150,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -3029,7 +3276,13 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://usfdons.com/sports/mens-soccer",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "localeCode": 11
+    "localeCode": 11,
+    "transferMinGPA": 2.5,
+    "minIELTS": 6,
+    "admissionsSource": "https://www.usfca.edu/admission/undergraduate/english-language-proficiency ; https://www.usfca.edu/admission/undergraduate/transfer",
+    "admissionsYear": "2026",
+    "admissionsConfidence": "high",
+    "admissionsNote": "TOEFL iBT 65 minimum (80 preferred), IELTS 6.0 min (6.5 preferred). Transfer min cumulative 2.5 (3.0 engineering, 3.3 nursing). No typical admit GPA found."
   },
   {
     "id": "gonzagauniversity-mens",
@@ -3043,8 +3296,6 @@ const INITIAL_COLLEGES = [
     "mascot": "Bulldogs",
     "headCoach": "Chris McGaughey",
     "coachEmail": "mcgaughey@gonzaga.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
     "annualTuitionUSD": 51200,
     "roomAndBoardUSD": 14900,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -3083,8 +3334,7 @@ const INITIAL_COLLEGES = [
     "mascot": "Tigers",
     "headCoach": "Andres Ochoa",
     "coachEmail": "pacificmsoccer@pacific.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
+    "minTOEFL": 80,
     "annualTuitionUSD": 60760,
     "roomAndBoardUSD": 17776,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -3109,7 +3359,12 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://pacifictigers.com/sports/mens-soccer",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "localeCode": 11
+    "localeCode": 11,
+    "minIELTS": 6.5,
+    "admissionsSource": "https://www.pacific.edu/admission/undergraduate/english-language-proficiency",
+    "admissionsYear": "2026",
+    "admissionsConfidence": "high",
+    "admissionsNote": "TOEFL 80 (0-120 scale; 4.5 on 1-6 scale), IELTS 6.5, Duolingo 110, PTE 53. No admitted GPA found on official pages."
   },
   {
     "id": "saintlouisuniversity-mens",
@@ -3124,8 +3379,7 @@ const INITIAL_COLLEGES = [
     "headCoach": "Kevin Kalish",
     "coachEmail": "kkalish2@slu.edu",
     "stadium": "Robert R. Hermann Stadium",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
+    "minTOEFL": 80,
     "annualTuitionUSD": 52260,
     "roomAndBoardUSD": 14400,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -3150,7 +3404,12 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://slubillikens.com/sports/mens-soccer",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "localeCode": 11
+    "localeCode": 11,
+    "minIELTS": 6.5,
+    "admissionsSource": "https://www.slu.edu/admission/international/english-proficiency.php",
+    "admissionsYear": "current",
+    "admissionsConfidence": "high",
+    "admissionsNote": "Admission English proficiency minimums TOEFL iBT 80, IELTS 6.5 (page notes graduate programs may be higher). No GPA found on pages fetched."
   },
   {
     "id": "universityofdayton-mens",
@@ -3164,8 +3423,6 @@ const INITIAL_COLLEGES = [
     "mascot": "Flyers",
     "headCoach": "Dennis Currier",
     "coachEmail": "flyerssoccer@udayton.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
     "annualTuitionUSD": 47600,
     "roomAndBoardUSD": 15100,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -3203,8 +3460,7 @@ const INITIAL_COLLEGES = [
     "mascot": "Rams",
     "headCoach": "Dave Giffard",
     "coachEmail": "drgiffard@vcu.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
+    "minTOEFL": 70,
     "annualTuitionUSD": 38100,
     "roomAndBoardUSD": 13500,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -3227,7 +3483,12 @@ const INITIAL_COLLEGES = [
     "strengthLevel": 3,
     "strengthNote": "平均79位 (2026年 125位 / 2025年 44位 / 2024年 67位)",
     "siteUrl": "https://vcuathletics.com/sports/mens-soccer",
-    "localeCode": 12
+    "localeCode": 12,
+    "minIELTS": 6,
+    "admissionsSource": "https://admissions.vcu.edu/apply-to-vcu/international/undergraduate/ ; https://admissions.vcu.edu/apply-to-vcu/undergraduate/transfer/transfer-requirements/",
+    "admissionsYear": "2026",
+    "admissionsConfidence": "high",
+    "admissionsNote": "TOEFL 70 for exams on/before Jan 20 2026 (4.0 on new scale); IELTS 6.0. Transfer: 'minimum cumulative GPA of 2.5 preferred' (not a hard minimum). No admitted-GPA stat found."
   },
   {
     "id": "fordhamuniversity-mens",
@@ -3241,8 +3502,7 @@ const INITIAL_COLLEGES = [
     "mascot": "Rams",
     "headCoach": "Carlo Acquista",
     "coachEmail": "cacquista@fordham.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
+    "minTOEFL": 90,
     "annualTuitionUSD": 60300,
     "roomAndBoardUSD": 21500,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -3267,7 +3527,12 @@ const INITIAL_COLLEGES = [
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "siteUrl": "https://fordhamsports.com/sports/mens-soccer",
-    "localeCode": 11
+    "localeCode": 11,
+    "minIELTS": 7,
+    "admissionsSource": "https://www.fordham.edu/undergraduate-admission/international-students/",
+    "admissionsYear": "2026",
+    "admissionsConfidence": "high",
+    "admissionsNote": "TOEFL 90+ for scores prior to Jan 2026; new scale 4.5+. IELTS 7.0+. GPA not found."
   },
   {
     "id": "umassamherst-mens",
@@ -3281,8 +3546,6 @@ const INITIAL_COLLEGES = [
     "mascot": "Minutemen",
     "headCoach": "Fran O'Leary",
     "coachEmail": "umasssoccer@umass.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
     "annualTuitionUSD": 38900,
     "roomAndBoardUSD": 14900,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -3317,8 +3580,6 @@ const INITIAL_COLLEGES = [
     "mascot": "Wildcats",
     "headCoach": "Mike Babst",
     "coachEmail": "mibabst@davidson.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
     "annualTuitionUSD": 58900,
     "roomAndBoardUSD": 16400,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -3355,8 +3616,6 @@ const INITIAL_COLLEGES = [
     "mascot": "Dukes",
     "headCoach": "Chase Brooks",
     "coachEmail": "duquesnesoccer@duq.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
     "annualTuitionUSD": 47100,
     "roomAndBoardUSD": 15200,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -3394,8 +3653,7 @@ const INITIAL_COLLEGES = [
     "mascot": "Patriots",
     "headCoach": "Rich Costanzo",
     "coachEmail": "rcostanz@gmu.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
+    "minTOEFL": 80,
     "annualTuitionUSD": 37900,
     "roomAndBoardUSD": 13900,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -3416,7 +3674,13 @@ const INITIAL_COLLEGES = [
     "strengthNote": "平均67位 (2026年 83位 / 2025年 78位 / 2024年 41位)",
     "siteUrl": "https://gomason.com/sports/mens-soccer",
     "coachVerified": true,
-    "localeCode": 21
+    "localeCode": 21,
+    "transferMinGPA": 2.5,
+    "minIELTS": 6.5,
+    "admissionsSource": "https://www.gmu.edu/international/english-language-requirements; https://www.gmu.edu/transfer/requirements",
+    "admissionsYear": "2026",
+    "admissionsConfidence": "high",
+    "admissionsNote": "TOEFL iBT 80 with 18 per subsection for tests before Jan 21 2026 (new scale 4.5 overall, 4.0 each subsection); IELTS 6.5 with 6.0 each subsection; Duolingo 110. Competitive transfer applicants: min 2.5 cumulative GPA and 24 credits (stated as competitive minimum). CDS page blocked (403); no admit-average GPA."
   },
   {
     "id": "georgewashingtongw-mens",
@@ -3430,8 +3694,6 @@ const INITIAL_COLLEGES = [
     "mascot": "Revolutionaries",
     "headCoach": "Matt Watts",
     "coachEmail": "m.watts1@gwu.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
     "annualTuitionUSD": 63500,
     "roomAndBoardUSD": 16500,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -3470,8 +3732,7 @@ const INITIAL_COLLEGES = [
     "mascot": "Explorers",
     "headCoach": "Taylor Thames",
     "coachEmail": "thames@lasalle.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
+    "minTOEFL": 80,
     "annualTuitionUSD": 35200,
     "roomAndBoardUSD": 16100,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -3496,7 +3757,12 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://goexplorers.com/sports/mens-soccer",
     "financialRisk": 3,
     "financialNote": "運営収支がやや赤字(収入が支出の91%)、純資産が支出の0.9年分と薄い、純資産が3年で27%減、負債が総資産の62% / IPEDS 2020-21～2022-23",
-    "localeCode": 11
+    "localeCode": 11,
+    "minIELTS": 6,
+    "admissionsSource": "https://www.lasalle.edu/admissions-and-aid/international/english-language-proficiency/",
+    "admissionsYear": "2026",
+    "admissionsConfidence": "high",
+    "admissionsNote": "TOEFL iBT 80+, IELTS 6.0+, Duolingo 105 for undergrad freshman and transfer. No GPA stated on transfer page."
   },
   {
     "id": "rhodeislanduri-mens",
@@ -3510,8 +3776,7 @@ const INITIAL_COLLEGES = [
     "mascot": "Rams",
     "headCoach": "Gareth Elliott",
     "coachEmail": "urisoccer@uri.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
+    "targetGPA": 3.65,
     "annualTuitionUSD": 35100,
     "roomAndBoardUSD": 14600,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -3531,7 +3796,12 @@ const INITIAL_COLLEGES = [
     "strengthLevel": 2,
     "strengthNote": "平均124位 (2026年 111位 / 2025年 135位 / 2024年 127位)",
     "siteUrl": "https://gorhody.com/sports/mens-soccer",
-    "localeCode": 21
+    "localeCode": 21,
+    "gpaBasis": "stated",
+    "admissionsSource": "https://www.uri.edu/admission/",
+    "admissionsYear": "2026",
+    "admissionsConfidence": "high",
+    "admissionsNote": "Middle 50% GPA for admitted first-years 3.2-4.1 (midpoint; weighted/unweighted not stated). TOEFL/IELTS minimum not found on fetchable page."
   },
   {
     "id": "saintjosephsuniversi-mens",
@@ -3545,8 +3815,6 @@ const INITIAL_COLLEGES = [
     "mascot": "Hawks",
     "headCoach": "Tim Mulqueen",
     "coachEmail": "tmulqueen@sju.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
     "annualTuitionUSD": 51200,
     "roomAndBoardUSD": 16400,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -3570,7 +3838,11 @@ const INITIAL_COLLEGES = [
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "coachVerified": true,
     "assistantCoach": "Tim Lazorko (Assistant Coach); Mike D'Angelo (Assistant Coach)",
-    "localeCode": 11
+    "localeCode": 11,
+    "minIELTS": 6.5,
+    "admissionsSource": "https://www.sju.edu/admission/undergraduate/international; https://www.sju.edu/admission/transfer",
+    "admissionsYear": "2026",
+    "admissionsNote": "No GPA published (transfer page states no minimum/average; no CDS found). TOEFL listed only as new 1-6 scale: 4 iBT with consistent subsection scores. IELTS 6.5."
   },
   {
     "id": "stbonaventureunivers-mens",
@@ -3584,8 +3856,7 @@ const INITIAL_COLLEGES = [
     "mascot": "Bonnies",
     "headCoach": "Mick Giordano",
     "coachEmail": "bonniessoccer@sbu.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
+    "minTOEFL": 80,
     "annualTuitionUSD": 39500,
     "roomAndBoardUSD": 15100,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -3610,7 +3881,12 @@ const INITIAL_COLLEGES = [
     "coachVerified": true,
     "assistantCoach": "Dominic Galietta (Assistant Coach); Maddux Francis (Assistant Coach)",
     "assistantCoachEmail": "dgalietta@sbu.edu,mfrancis@sbu.edu",
-    "localeCode": 33
+    "localeCode": 33,
+    "minIELTS": 6,
+    "admissionsSource": "https://www.sbu.edu/admissions/international-students; https://www.sbu.edu/admissions/transfer-admissions",
+    "admissionsYear": "2025-26",
+    "admissionsConfidence": "medium",
+    "admissionsNote": "TOEFL 80 and IELTS 6 are listed as RECOMMENDED scores (Duolingo min 105). Transfer page: majority of transfer applicants have cumulative GPA 2.5 or better (not a stated minimum). No admitted average GPA found."
   },
   {
     "id": "hofstrauniversity-mens",
@@ -3624,8 +3900,6 @@ const INITIAL_COLLEGES = [
     "mascot": "Pride",
     "headCoach": "Stephen Roche",
     "coachEmail": "stephen.roche@hofstra.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
     "annualTuitionUSD": 54200,
     "roomAndBoardUSD": 18200,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -3664,8 +3938,8 @@ const INITIAL_COLLEGES = [
     "mascot": "Seahawks",
     "headCoach": "Aidan Heaney",
     "coachEmail": "uncwsoccer@uncw.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
+    "targetGPA": 4.115,
+    "minTOEFL": 71,
     "annualTuitionUSD": 23400,
     "roomAndBoardUSD": 12800,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -3685,7 +3959,13 @@ const INITIAL_COLLEGES = [
     "strengthLevel": 3,
     "strengthNote": "平均76位 (2026年 24位 / 2025年 128位 / 2024年 76位)",
     "siteUrl": "https://uncwsports.com/sports/mens-soccer",
-    "localeCode": 12
+    "localeCode": 12,
+    "gpaBasis": "stated",
+    "minIELTS": 6,
+    "admissionsSource": "https://uncw.edu/admissions/undergraduate/first-year/requirements/index.html; https://uncw.edu/admissions/undergraduate/transfer/requirements.html; https://uncw.edu/seahawk-life/support-success/international/students-scholars/prospective-students/international.html",
+    "admissionsYear": "current (undated)",
+    "admissionsConfidence": "high",
+    "admissionsNote": "Middle 50% weighted GPA of admitted seniors 3.80-4.43 (midpoint 4.115, weighted; exceeds 4.0). Transfer: cumulative 2.4 college GPA is a recommendation, not stated minimum. TOEFL iBT min 71 (new-scale 4.0); IELTS 6.0."
   },
   {
     "id": "elonuniversity-mens",
@@ -3699,8 +3979,6 @@ const INITIAL_COLLEGES = [
     "mascot": "Phoenix",
     "headCoach": "Marc Reeves",
     "coachEmail": "elonsoccer@elon.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
     "annualTuitionUSD": 42500,
     "roomAndBoardUSD": 14200,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -3738,8 +4016,6 @@ const INITIAL_COLLEGES = [
     "mascot": "Dragons",
     "headCoach": "David Castellanos",
     "coachEmail": "dc3369@drexel.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
     "annualTuitionUSD": 58900,
     "roomAndBoardUSD": 17800,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -3778,8 +4054,7 @@ const INITIAL_COLLEGES = [
     "mascot": "Fighting Camels",
     "headCoach": "Ricky Davey",
     "coachEmail": "campbellsoccer@campbell.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
+    "minTOEFL": 61,
     "annualTuitionUSD": 39800,
     "roomAndBoardUSD": 13900,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -3802,7 +4077,12 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://gocamels.com/sports/mens-soccer",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "localeCode": 31
+    "localeCode": 31,
+    "minIELTS": 5.5,
+    "admissionsSource": "https://www.campbell.edu/admissions/international/",
+    "admissionsYear": "current",
+    "admissionsConfidence": "high",
+    "admissionsNote": "TOEFL iBT 61 minimum; IELTS 5.5 accepted instead. No GPA found."
   },
   {
     "id": "universityofdelaware-mens",
@@ -3816,8 +4096,7 @@ const INITIAL_COLLEGES = [
     "mascot": "Blue Hens",
     "headCoach": "Tommy McMenemy",
     "coachEmail": "bluehensoccer@udel.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
+    "minTOEFL": 79,
     "annualTuitionUSD": 38600,
     "roomAndBoardUSD": 14800,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -3839,7 +4118,12 @@ const INITIAL_COLLEGES = [
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "siteUrl": "https://bluehens.com/sports/mens-soccer",
-    "localeCode": 21
+    "localeCode": 21,
+    "minIELTS": 6.5,
+    "admissionsSource": "https://www.udel.edu/apply/undergraduate-admissions/apply-to-ud/international-admissions/",
+    "admissionsYear": "2026-27",
+    "admissionsConfidence": "high",
+    "admissionsNote": "Direct-admission TOEFL iBT 79 for tests before 21 Jan 2026 (new 1-6 scale: 4); IELTS 6.5; Duolingo 110. Transfer GPA requirements vary by major (2.5-3.0+); no overall admitted GPA found (CDS not retrievable)."
   },
   {
     "id": "william&mary-mens",
@@ -3853,8 +4137,6 @@ const INITIAL_COLLEGES = [
     "mascot": "Tribe",
     "headCoach": "Chris Norris",
     "coachEmail": "tribesoccer@wm.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
     "annualTuitionUSD": 48900,
     "roomAndBoardUSD": 14500,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -3890,8 +4172,6 @@ const INITIAL_COLLEGES = [
     "mascot": "Cougars",
     "headCoach": "Keith Wiggans",
     "coachEmail": "cougarssoccer@cofc.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
     "annualTuitionUSD": 36100,
     "roomAndBoardUSD": 14200,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -3925,8 +4205,7 @@ const INITIAL_COLLEGES = [
     "mascot": "Hawks",
     "headCoach": "Robert McCourt",
     "coachEmail": "hawkssoccer@monmouth.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
+    "minTOEFL": 79,
     "annualTuitionUSD": 44100,
     "roomAndBoardUSD": 16200,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -3949,7 +4228,12 @@ const INITIAL_COLLEGES = [
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "assistantCoach": "Hugh MacDonald (Associate Head Coach); Otto Moosbrugger (Student Assistant Goalkeeper Coach)",
-    "localeCode": 21
+    "localeCode": 21,
+    "minIELTS": 6,
+    "admissionsSource": "https://www.monmouth.edu/international-students/admissions/",
+    "admissionsYear": "current (undated)",
+    "admissionsConfidence": "high",
+    "admissionsNote": "Internet-based TOEFL 79 (550 paper); IELTS 6.0. No GPA figures found on admissions pages; CDS not located."
   },
   {
     "id": "stonybrookuniversity-mens",
@@ -3963,8 +4247,8 @@ const INITIAL_COLLEGES = [
     "mascot": "Seawolves",
     "headCoach": "Ryan Anatol",
     "coachEmail": "seawolvessoccer@stonybrook.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
+    "targetGPA": 2.8,
+    "minTOEFL": 80,
     "annualTuitionUSD": 29800,
     "roomAndBoardUSD": 16500,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -3986,7 +4270,13 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://stonybrookathletics.com/sports/mens-soccer",
     "assistantCoach": "Carlos Delcid (Assistant Coach); Gabriel Fernandes (Assistant Coach); Jon Zapata (Goalie Consultant)",
     "assistantCoachEmail": "carlos.delcid@stonybrook.edu,gabriel.fernandes@stonybrook.edu",
-    "localeCode": 21
+    "localeCode": 21,
+    "gpaBasis": "stated",
+    "minIELTS": 6.5,
+    "admissionsSource": "https://www.stonybrook.edu/undergraduate-admissions/apply/transfer.php; https://www.stonybrook.edu/undergraduate-admissions/first-year/international.html; https://www.stonybrook.edu/irpe/_media/Common_data_sets/CDS_2025-2026.xlsx",
+    "admissionsYear": "2025-26",
+    "admissionsConfidence": "medium",
+    "admissionsNote": "Transfer page: admitted transfers typically have 24+ credits with cumulative GPA 2.8 or higher (stated typical, not a formal minimum). TOEFL iBT 80 (tests before 1/21/2026; new scale 4), IELTS 6.5, Duolingo 105. CDS C12 first-year avg HS GPA is 94.48 on a 100-point scale, not 4.0, so not used."
   },
   {
     "id": "northeasternuniversi-mens",
@@ -4000,8 +4290,7 @@ const INITIAL_COLLEGES = [
     "mascot": "Huskies",
     "headCoach": "Jeremy Bonomo",
     "coachEmail": "j.bonomo@northeastern.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
+    "targetGPA": 3.3,
     "annualTuitionUSD": 60500,
     "roomAndBoardUSD": 19200,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -4024,7 +4313,12 @@ const INITIAL_COLLEGES = [
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "coachVerified": true,
-    "localeCode": 11
+    "localeCode": 11,
+    "gpaBasis": "stated",
+    "admissionsSource": "https://admissions.northeastern.edu/transfer/; https://admissions.northeastern.edu/international/",
+    "admissionsYear": "current",
+    "admissionsConfidence": "low",
+    "admissionsNote": "Transfer page: most successful transfer applicants have cumulative GPA 3.3+ (benchmark, not average). No TOEFL minimum; admitted middle-50% TOEFL 102-110, IELTS 7.5-8.0 (not a cutoff)."
   },
   {
     "id": "newhampshireunh-mens",
@@ -4038,8 +4332,7 @@ const INITIAL_COLLEGES = [
     "mascot": "Wildcats",
     "headCoach": "Rich Weinrebe / Staff",
     "coachEmail": "unhsoccer@unh.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
+    "minTOEFL": 87,
     "annualTuitionUSD": 38900,
     "roomAndBoardUSD": 13900,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -4061,7 +4354,12 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://unhwildcats.com/sports/mens-soccer",
     "assistantCoach": "Ian de Oliveira (Assistant Coach); Alan Kehoe (Assistant Coach); David Williams (Goalkeeper Coach)",
     "assistantCoachEmail": "ian.deoliveira@unh.edu,Alan.Kehoe@unh.edu",
-    "localeCode": 31
+    "localeCode": 31,
+    "minIELTS": 6.5,
+    "admissionsSource": "https://admissions.unh.edu/apply/international-students; https://admissions.unh.edu/apply/transfer-students; https://www.unh.edu/institutional-research/data-reports/common-data-set",
+    "admissionsYear": "2025-26",
+    "admissionsConfidence": "high",
+    "admissionsNote": "TOEFL iBT min 87 (taken before Jan 2026; 4.5 on new scale); IELTS 6.5. Transfer GPA is college-specific (e.g. most admitted COLA transfers 2.80+); no overall admitted GPA. CDS 2025-26 C12 average not extractable."
   },
   {
     "id": "vermontuvm-mens",
@@ -4075,8 +4373,8 @@ const INITIAL_COLLEGES = [
     "mascot": "Catamounts",
     "headCoach": "Rob Dow",
     "coachEmail": "catamountsoccer@uvm.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
+    "targetGPA": 3,
+    "minTOEFL": 80,
     "annualTuitionUSD": 43800,
     "roomAndBoardUSD": 14200,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -4098,7 +4396,14 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://uvmathletics.com/sports/mens-soccer",
     "assistantCoach": "Travis Brent (Associate Head Coach); Rory Twomey (Assistant Coach); Edgar Vargas (Assistant Coach); Randy Coble (Assistant Coach)",
     "assistantCoachEmail": "mens.soccer@uvm.edu,Edgar.Vargas@uvm.edu",
-    "localeCode": 13
+    "localeCode": 13,
+    "gpaBasis": "stated",
+    "transferMinGPA": 3,
+    "minIELTS": 6.5,
+    "admissionsSource": "https://www.uvm.edu/admissions/undergraduate/transfer-students-how-apply ; https://www.uvm.edu/admissions/undergraduate/international-students-how-apply",
+    "admissionsYear": "2026",
+    "admissionsConfidence": "medium",
+    "admissionsNote": "Transfer: 'minimum requirements... cumulative GPA of at least 3.0 in college coursework; most successful applicants exceed'. TOEFL 80 (4.5 new scale); IELTS 6.5."
   },
   {
     "id": "umbc-mens",
@@ -4112,8 +4417,7 @@ const INITIAL_COLLEGES = [
     "mascot": "Retrievers",
     "headCoach": "Anthony Adams",
     "coachEmail": "retrieversoccer@umbc.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
+    "minTOEFL": 80,
     "annualTuitionUSD": 30500,
     "roomAndBoardUSD": 13900,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -4135,7 +4439,12 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://umbcretrievers.com/sports/mens-soccer",
     "assistantCoach": "Pete Caringi III (Assistant Coach); Bill Kerr (Assistant Coach); Quantrell Jones (Assistant Coach)",
     "assistantCoachEmail": "Msoccer@umbc.edu",
-    "localeCode": 21
+    "localeCode": 21,
+    "minIELTS": 6.5,
+    "admissionsSource": "https://umbc.edu/admissions/undergraduate/international/first-year-international/",
+    "admissionsYear": "current",
+    "admissionsConfidence": "medium",
+    "admissionsNote": "Recommended levels: TOEFL iBT 80 (before Jan 21 2026; 4.5 on new scale), IELTS 6.5; exceptions possible. No GPA stated."
   },
   {
     "id": "bryantuniversity-mens",
@@ -4149,8 +4458,8 @@ const INITIAL_COLLEGES = [
     "mascot": "Bulldogs",
     "headCoach": "Ruben Resendes",
     "coachEmail": "bryantsoccer@bryant.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
+    "targetGPA": 3.6,
+    "minTOEFL": 80,
     "annualTuitionUSD": 51200,
     "roomAndBoardUSD": 17200,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -4174,7 +4483,13 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://bryantbulldogs.com/sports/mens-soccer",
     "assistantCoach": "Brendan Pacheco (Associate Head Coach); Josep Silvestre (Assistant Coach); Justin DeSousa (Assistant Coach)",
     "assistantCoachEmail": "bpacheco5@bryant.edu,jpitarch@bryant.edu,jdesousa2@bryant.edu",
-    "localeCode": 21
+    "localeCode": 21,
+    "gpaBasis": "stated",
+    "minIELTS": 6.5,
+    "admissionsSource": "https://www.bryant.edu/undergraduate/undergraduate-admission/admitted-class-profile; https://www.bryant.edu/undergraduate/undergraduate-admission/applying-bryant/international-students",
+    "admissionsYear": "Fall 2026",
+    "admissionsConfidence": "high",
+    "admissionsNote": "GPA 3.60 on 4.0 is guideline for admitted first-years (weighted/unweighted not stated). TOEFL 80 for tests before Jan 21 2027; 4.0 on new scale after."
   },
   {
     "id": "njit-mens",
@@ -4188,8 +4503,7 @@ const INITIAL_COLLEGES = [
     "mascot": "Highlanders",
     "headCoach": "Fernando Barboto",
     "coachEmail": "njitsoccer@njit.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
+    "minTOEFL": 79,
     "annualTuitionUSD": 35900,
     "roomAndBoardUSD": 15400,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -4211,7 +4525,13 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://njithighlanders.com/sports/mens-soccer",
     "assistantCoach": "John Velasco (Assistant Coach); Sean Furtek (Assistant Coach)",
     "assistantCoachEmail": "john.velasco@njit.edu,smf48@njit.edu",
-    "localeCode": 11
+    "localeCode": 11,
+    "transferMinGPA": 2,
+    "minIELTS": 6,
+    "admissionsSource": "https://www.njit.edu/admissions/how-apply-international-students; https://www.njit.edu/admissions/transfer-faqs",
+    "admissionsYear": "current (undated)",
+    "admissionsConfidence": "high",
+    "admissionsNote": "TOEFL 79, IELTS 6.0 for international applicants. Transfers below 2.0 cumulative GPA not admitted (gpaMin 2.0). First-year: top 25% of class or about 3.0 GPA equivalent (a general expectation, not an admitted average, so gpa left null)."
   },
   {
     "id": "binghamtonuniversity-mens",
@@ -4225,8 +4545,7 @@ const INITIAL_COLLEGES = [
     "mascot": "Bearcats",
     "headCoach": "Tommy Moon",
     "coachEmail": "tmoon@binghamton.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
+    "targetGPA": 3,
     "annualTuitionUSD": 28900,
     "roomAndBoardUSD": 17200,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -4249,7 +4568,12 @@ const INITIAL_COLLEGES = [
     "strengthLevel": 2,
     "strengthNote": "平均148位 (2026年 177位 / 2025年 180位 / 2024年 88位)",
     "siteUrl": "https://binghamtonbearcats.com/sports/mens-soccer",
-    "localeCode": 22
+    "localeCode": 22,
+    "gpaBasis": "stated",
+    "admissionsSource": "https://www.binghamton.edu/admissions/undergraduate/apply/transfer/index.html; https://www.binghamton.edu/admissions/undergraduate/apply/international/first-year.html",
+    "admissionsYear": "2026",
+    "admissionsConfidence": "medium",
+    "admissionsNote": "Transfer: previous successful Harpur applicants had GPA 3.0 or higher (SOM 3.4; Watson 3.0-3.2 preferred). No stated TOEFL minimum; mid-50% TOEFL 80-95 (new scale 4.0-5.0), IELTS 6.5-7.0."
   },
   {
     "id": "ualbany-mens",
@@ -4263,8 +4587,7 @@ const INITIAL_COLLEGES = [
     "mascot": "Great Danes",
     "headCoach": "Trevor Gorman",
     "coachEmail": "tgorman@albany.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
+    "minTOEFL": 70,
     "annualTuitionUSD": 28500,
     "roomAndBoardUSD": 16200,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -4287,7 +4610,13 @@ const INITIAL_COLLEGES = [
     "strengthLevel": 3,
     "strengthNote": "平均94位 (2026年 41位 / 2025年 100位 / 2024年 142位)",
     "siteUrl": "https://ualbanysports.com/sports/mens-soccer",
-    "localeCode": 12
+    "localeCode": 12,
+    "transferMinGPA": 2.5,
+    "minIELTS": 6,
+    "admissionsSource": "https://www.albany.edu/international-admissions/apply-international-undergraduate-student; https://www.albany.edu/admissions/how-apply-transfer-student",
+    "admissionsYear": "2025-26",
+    "admissionsConfidence": "high",
+    "admissionsNote": "Transfer admission criteria: 2.5 GPA for most programs (3.0 for Accounting, Business Admin, Education etc.; 3.2 Financial Market Regulation). TOEFL iBT 70 (4 on new scale), IELTS 6.0. No average admitted GPA published on those pages."
   },
   {
     "id": "umasslowell-mens",
@@ -4301,8 +4630,6 @@ const INITIAL_COLLEGES = [
     "mascot": "River Hawks",
     "headCoach": "Kyle Zenoni",
     "coachEmail": "Kyle_Zenoni@uml.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
     "annualTuitionUSD": 35200,
     "roomAndBoardUSD": 14900,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -4339,8 +4666,7 @@ const INITIAL_COLLEGES = [
     "mascot": "Broncos",
     "headCoach": "Chad Wiseman",
     "coachEmail": "chad.wiseman@wmich.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 85,
+    "minTOEFL": 71,
     "annualTuitionUSD": 19200,
     "roomAndBoardUSD": 11800,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -4363,7 +4689,13 @@ const INITIAL_COLLEGES = [
     "strengthLevel": 3,
     "strengthNote": "平均80位 (2026年 141位 / 2025年 68位 / 2024年 30位)",
     "siteUrl": "https://wmubroncos.com/sports/mens-soccer",
-    "localeCode": 13
+    "localeCode": 13,
+    "transferMinGPA": 2,
+    "minIELTS": 6,
+    "admissionsSource": "https://wmich.edu/international/english-proficiency ; https://wmich.edu/transfer/criteria",
+    "admissionsYear": "2026",
+    "admissionsConfidence": "high",
+    "admissionsNote": "gpaMin = minimum cumulative 2.00 for transfer consideration. TOEFL 71 is undergrad most-programs minimum (91 for Aviation Flight Science). No typical admitted GPA found."
   },
   {
     "id": "missouristate-mens",
@@ -4377,8 +4709,7 @@ const INITIAL_COLLEGES = [
     "mascot": "Bears",
     "headCoach": "Michael Seabolt",
     "coachEmail": "mseabolt@missouristate.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
+    "minTOEFL": 61,
     "annualTuitionUSD": 18500,
     "roomAndBoardUSD": 10500,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -4401,7 +4732,13 @@ const INITIAL_COLLEGES = [
     "strengthLevel": 4,
     "strengthNote": "平均41位 (2026年 27位 / 2025年 83位 / 2024年 13位)",
     "siteUrl": "https://missouristatebears.com/sports/mens-soccer",
-    "localeCode": 12
+    "localeCode": 12,
+    "transferMinGPA": 2.5,
+    "minIELTS": 5.5,
+    "admissionsSource": "https://www.missouristate.edu/InternationalServices/IntlFreshApp.htm ; https://www.missouristate.edu/InternationalServices/IntlTransferApp.htm",
+    "admissionsYear": "current",
+    "admissionsConfidence": "high",
+    "admissionsNote": "International applicants (freshman and transfer): minimum GPA 2.5/4.0; standard admission TOEFL iBT 61, IELTS 5.5. No typical admitted GPA found."
   },
   {
     "id": "uicunivofillinoischi-mens",
@@ -4415,8 +4752,7 @@ const INITIAL_COLLEGES = [
     "mascot": "Flames",
     "headCoach": "Sean Phillips",
     "coachEmail": "sephill@uic.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
+    "minTOEFL": 80,
     "annualTuitionUSD": 30200,
     "roomAndBoardUSD": 14900,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -4439,7 +4775,12 @@ const INITIAL_COLLEGES = [
     "strengthLevel": 2,
     "strengthNote": "平均115位 (2026年 157位 / 2025年 88位 / 2024年 99位)",
     "siteUrl": "https://uicflames.com/sports/mens-soccer",
-    "localeCode": 11
+    "localeCode": 11,
+    "minIELTS": 6.5,
+    "admissionsSource": "https://admissions.uic.edu/international/",
+    "admissionsYear": "current",
+    "admissionsConfidence": "high",
+    "admissionsNote": "TOEFL iBT 80 / IELTS 6.5 minimums. GPA not found."
   },
   {
     "id": "bowlinggreenbgsu-mens",
@@ -4453,8 +4794,7 @@ const INITIAL_COLLEGES = [
     "mascot": "Falcons",
     "headCoach": "Eric Nichols",
     "coachEmail": "falconssoccer@bgsu.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
+    "minTOEFL": 71,
     "annualTuitionUSD": 21800,
     "roomAndBoardUSD": 11900,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -4474,7 +4814,12 @@ const INITIAL_COLLEGES = [
     "strengthLevel": 3,
     "strengthNote": "平均102位 (2026年 112位 / 2025年 137位 / 2024年 58位)",
     "siteUrl": "https://bgsufalcons.com/sports/mens-soccer",
-    "localeCode": 31
+    "localeCode": 31,
+    "minIELTS": 6,
+    "admissionsSource": "https://www.bgsu.edu/admissions/international/undergraduate/admission-requirements.html",
+    "admissionsYear": "2025-26",
+    "admissionsConfidence": "high",
+    "admissionsNote": "TOEFL iBT 71 for tests 2025 and before (new scale 4 for 2026+), IELTS 6.0, Duolingo 100. Min cumulative HS GPA for international first-year applicants 2.5 (not a transfer min). No admitted average GPA found."
   },
   {
     "id": "drakeuniversity-mens",
@@ -4488,8 +4833,8 @@ const INITIAL_COLLEGES = [
     "mascot": "Bulldogs",
     "headCoach": "Pat Flinn / Staff",
     "coachEmail": "drakesoccer@drake.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
+    "targetGPA": 3.68,
+    "minTOEFL": 71,
     "annualTuitionUSD": 49800,
     "roomAndBoardUSD": 12800,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -4511,7 +4856,13 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://godrakebulldogs.com/sports/mens-soccer",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "localeCode": 12
+    "localeCode": 12,
+    "gpaBasis": "freshman-avg",
+    "minIELTS": 6,
+    "admissionsSource": "https://www.drake.edu/about/at-a-glance/class-profile ; https://www.drake.edu/admission-aid/international-students",
+    "admissionsYear": "current class profile (year not stated on page)",
+    "admissionsConfidence": "high",
+    "admissionsNote": "Average HS GPA 3.68 (4.0 scale) of entering first-year class; weighting not stated. No transfer GPA published. TOEFL iBT min 4.0 on new scale (71 on old scale); IELTS 6.0; Duolingo 105."
   },
   {
     "id": "universityofevansvil-mens",
@@ -4525,8 +4876,7 @@ const INITIAL_COLLEGES = [
     "mascot": "Purple Aces",
     "headCoach": "Robbe Tarver",
     "coachEmail": "rt134@evansville.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
+    "minTOEFL": 85,
     "annualTuitionUSD": 41200,
     "roomAndBoardUSD": 13900,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -4551,7 +4901,13 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://gopurpleaces.com/sports/mens-soccer",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "localeCode": 12
+    "localeCode": 12,
+    "transferMinGPA": 2.5,
+    "minIELTS": 6.5,
+    "admissionsSource": "https://www.evansville.edu/intladmission/admission-requirements.cfm; https://www.evansville.edu/transfer/admission-requirements.cfm",
+    "admissionsYear": "pre Jan 2026 tests",
+    "admissionsConfidence": "high",
+    "admissionsNote": "Undergrad TOEFL iBT min 85 (old scale; 4.5 on new scale from Jan 21 2026), IELTS 6.5. Transfer min cumulative GPA 2.5. (TOEFL 90 on same page is graduate.) Admit GPA not found."
   },
   {
     "id": "belmontuniversity-mens",
@@ -4565,8 +4921,7 @@ const INITIAL_COLLEGES = [
     "mascot": "Bruins",
     "headCoach": "David Costa",
     "coachEmail": "menssoccer@belmont.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
+    "minTOEFL": 80,
     "annualTuitionUSD": 41500,
     "roomAndBoardUSD": 14200,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -4591,7 +4946,12 @@ const INITIAL_COLLEGES = [
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "siteUrl": "https://belmontbruins.com/sports/mens-soccer",
-    "localeCode": 11
+    "localeCode": 11,
+    "minIELTS": 6.5,
+    "admissionsSource": "https://www.belmont.edu/admissions/international/apply.html; https://www.belmont.edu/admissions/transfer/apply.html",
+    "admissionsYear": "2026",
+    "admissionsConfidence": "high",
+    "admissionsNote": "TOEFL 80 (or 4 on new 1-6 scale), IELTS 6.5, Duolingo 115 (first-year); transfer page lists Duolingo 105. GPA not found (CDS page 403)."
   },
   {
     "id": "bradleyuniversity-mens",
@@ -4605,8 +4965,7 @@ const INITIAL_COLLEGES = [
     "mascot": "Braves",
     "headCoach": "Tim Regan",
     "coachEmail": "tregan@fsmail.bradley.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
+    "minTOEFL": 79,
     "annualTuitionUSD": 38900,
     "roomAndBoardUSD": 12800,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -4629,7 +4988,11 @@ const INITIAL_COLLEGES = [
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "coachVerified": true,
-    "localeCode": 12
+    "localeCode": 12,
+    "minIELTS": 6.5,
+    "admissionsSource": "https://www.bradley.edu/admissions/first-year/ ; https://www.bradley.edu/admissions/transfer/",
+    "admissionsYear": "2026",
+    "admissionsNote": "No GPA stated on first-year or transfer pages (transfer requires good standing only); CDS not located. TOEFL iBT 79 for exams before Jan 21 2026 (4.5 on new scale after); IELTS 6.5; Duolingo 115."
   },
   {
     "id": "northernillinoisniu-mens",
@@ -4643,8 +5006,7 @@ const INITIAL_COLLEGES = [
     "mascot": "Huskies",
     "headCoach": "Ryan Swan",
     "coachEmail": "niuhuskysoccer@niu.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
+    "minTOEFL": 71,
     "annualTuitionUSD": 15800,
     "roomAndBoardUSD": 11500,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -4664,7 +5026,13 @@ const INITIAL_COLLEGES = [
     "strengthLevel": 2,
     "strengthNote": "平均130位 (2026年 126位 / 2025年 85位 / 2024年 179位)",
     "siteUrl": "https://niuhuskies.com/sports/mens-soccer",
-    "localeCode": 23
+    "localeCode": 23,
+    "transferMinGPA": 2,
+    "minIELTS": 6,
+    "admissionsSource": "https://www.niu.edu/international-admissions/admissions/freshman/index.shtml ; https://www.niu.edu/admissions/apply/requirements/index.shtml ; https://www.niu.edu/admissions/path/first-year/index.shtml",
+    "admissionsYear": "2026",
+    "admissionsConfidence": "high",
+    "admissionsNote": "No admitted-class average GPA found. Transfer min 2.00 cumulative GPA; freshman guaranteed admission at 3.00 HS GPA. TOEFL iBT 71 (3.5 on new scale for tests after Jan 21 2026), IELTS 6.0, PTE 48, Duolingo 105."
   },
   {
     "id": "seattleuniversity-mens",
@@ -4678,8 +5046,7 @@ const INITIAL_COLLEGES = [
     "mascot": "Redhawks",
     "headCoach": "Nate Daligcon",
     "coachEmail": "seattlesoccer@seattleu.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
+    "minTOEFL": 68,
     "annualTuitionUSD": 63148,
     "roomAndBoardUSD": 17628,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -4703,7 +5070,12 @@ const INITIAL_COLLEGES = [
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "assistantCoach": "Jason Farrell (Assistant Coach); Brooks Hopp (Assistant Coach); Jason McGlothern (Assistant Coach)",
     "assistantCoachEmail": "jfarrell2@seattleu.edu,bhopp@seattleu.edu",
-    "localeCode": 11
+    "localeCode": 11,
+    "minIELTS": 6,
+    "admissionsSource": "https://www.seattleu.edu/admissions-aid/international-admissions/international-undergraduate/",
+    "admissionsYear": "2026",
+    "admissionsConfidence": "high",
+    "admissionsNote": "TOEFL 68 minimum (admitted with ELCB bridge program; 86 to be exempt); new scale 4.0/4.5. IELTS 6.0 (6.5 exempt). GPA not found."
   },
   {
     "id": "grandcanyongcu-mens",
@@ -4718,8 +5090,6 @@ const INITIAL_COLLEGES = [
     "headCoach": "Mike Kraus",
     "coachEmail": "gcusoccer@gcu.edu",
     "stadium": "GCU Soccer Stadium",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
     "annualTuitionUSD": 17800,
     "roomAndBoardUSD": 9800,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -4739,7 +5109,12 @@ const INITIAL_COLLEGES = [
     "strengthLevel": 3,
     "strengthNote": "平均89位 (2026年 82位 / 2025年 33位 / 2024年 151位)",
     "siteUrl": "https://gculopes.com/sports/mens-soccer",
-    "localeCode": 11
+    "localeCode": 11,
+    "transferMinGPA": 2.25,
+    "admissionsSource": "https://www.gcu.edu/admissions ; https://www.gcu.edu/admissions/undergraduate ; https://www.gcu.edu/why-gcu/international-students",
+    "admissionsYear": "2026-27",
+    "admissionsConfidence": "medium",
+    "admissionsNote": "Transfer min 2.25 GPA + 25 credits. Freshman min unweighted 2.8 (or 2.5 with test). No TOEFL/IELTS stated on international page (mentions Berlitz/Duolingo only)."
   },
   {
     "id": "californiabaptistcbu-mens",
@@ -4753,8 +5128,7 @@ const INITIAL_COLLEGES = [
     "mascot": "Lancers",
     "headCoach": "Coe Michaelson",
     "coachEmail": "msoccer@calbaptist.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 85,
+    "minTOEFL": 72,
     "annualTuitionUSD": 46116,
     "roomAndBoardUSD": 13794,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -4779,7 +5153,12 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://cbulancers.com/sports/mens-soccer",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "localeCode": 11
+    "localeCode": 11,
+    "minIELTS": 5.5,
+    "admissionsSource": "https://www.calbaptist.edu/admissions-aid/international/how-to-apply/international-undergraduate-applicants.php",
+    "admissionsYear": "2026",
+    "admissionsConfidence": "high",
+    "admissionsNote": "TOEFL iBT 72, IELTS 5.5 (no band below 4.5). Typical admit GPA not found."
   },
   {
     "id": "sanjosestatesjsu-mens",
@@ -4793,8 +5172,7 @@ const INITIAL_COLLEGES = [
     "mascot": "Spartans",
     "headCoach": "Jesus Sanchez (暫定)",
     "coachEmail": "sjsusoccer@sjsu.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
+    "minTOEFL": 61,
     "annualTuitionUSD": 23928,
     "roomAndBoardUSD": 22912,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -4817,7 +5195,13 @@ const INITIAL_COLLEGES = [
     "strengthNote": "平均123位 (2026年 170位 / 2025年 51位 / 2024年 149位)",
     "siteUrl": "https://sjsuspartans.com/sports/mens-soccer",
     "coachVerified": true,
-    "localeCode": 11
+    "localeCode": 11,
+    "transferMinGPA": 2,
+    "minIELTS": 6,
+    "admissionsSource": "https://www.sjsu.edu/admissions/international-freshman/admission-requirements/english-proficiency.php ; https://www.sjsu.edu/admissions/transfer/admission-requirements/csu-eligibility/index.php",
+    "admissionsYear": "2026",
+    "admissionsConfidence": "high",
+    "admissionsNote": "TOEFL iBT 61 (old scale; 3.5 new) non-engineering; engineering 80. Transfer min 2.00 (CSU eligibility). No typical admit GPA found."
   },
   {
     "id": "unlv-mens",
@@ -4831,8 +5215,7 @@ const INITIAL_COLLEGES = [
     "mascot": "Rebels",
     "headCoach": "BJ Craig",
     "coachEmail": "unlvsoccer@unlv.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
+    "minTOEFL": 72,
     "annualTuitionUSD": 26800,
     "roomAndBoardUSD": 12800,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -4854,7 +5237,13 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://unlvrebels.com/sports/mens-soccer",
     "assistantCoach": "David Casper (Associate Head Coach); Jesse Ortiz (Assistant Coach); Marc Ybarra (Assistant Coach)",
     "assistantCoachEmail": "david.casper@unlv.edu,jesus.ortiz@unlv.edu,marc.ybarra@unlv.edu",
-    "localeCode": 12
+    "localeCode": 12,
+    "transferMinGPA": 2.5,
+    "minIELTS": 6,
+    "admissionsSource": "https://www.unlv.edu/admissions/international/undergraduate/english-proficiency; https://www.unlv.edu/admissions/transfer; https://www.unlv.edu/admissions/freshman",
+    "admissionsYear": "2026",
+    "admissionsConfidence": "high",
+    "admissionsNote": "Transfer min 2.5 GPA in transferable coursework; freshman min 3.0 core GPA (minimum, not typical). TOEFL 72 legacy scale (new scale 4.0 from Jan 2026); IELTS 6.0 overall."
   },
   {
     "id": "airforceacademy-mens",
@@ -4868,8 +5257,6 @@ const INITIAL_COLLEGES = [
     "mascot": "Falcons",
     "headCoach": "Doug Hill",
     "coachEmail": "airforcesoccer@afacademy.af.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
     "annualTuitionUSD": 0,
     "roomAndBoardUSD": 0,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -4903,8 +5290,7 @@ const INITIAL_COLLEGES = [
     "mascot": "Wolverines",
     "headCoach": "Michael Chesler",
     "coachEmail": "michael.chesler@uvu.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
+    "minTOEFL": 66,
     "annualTuitionUSD": 18200,
     "roomAndBoardUSD": 10500,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -4927,7 +5313,12 @@ const INITIAL_COLLEGES = [
     "strengthLevel": 3,
     "strengthNote": "平均78位 (2026年 38位 / 2025年 84位 / 2024年 113位)",
     "siteUrl": "https://gouvu.com/sports/mens-soccer",
-    "localeCode": 13
+    "localeCode": 13,
+    "minIELTS": 6,
+    "admissionsSource": "https://www.uvu.edu/admissions/faq/",
+    "admissionsYear": "2026",
+    "admissionsConfidence": "high",
+    "admissionsNote": "TOEFL iBT 66 (or 3.5 on new scale), IELTS 6.0, Duolingo 100. Open-enrollment; no GPA stated; CDS not located."
   },
   {
     "id": "utrgv-mens",
@@ -4941,8 +5332,7 @@ const INITIAL_COLLEGES = [
     "mascot": "Vaqueros",
     "headCoach": "Bryheem Hancock",
     "coachEmail": "utrgvsoccer@utrgv.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
+    "minTOEFL": 61,
     "annualTuitionUSD": 19500,
     "roomAndBoardUSD": 9800,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -4962,7 +5352,13 @@ const INITIAL_COLLEGES = [
     "strengthLevel": 1,
     "strengthNote": "平均192位 (2026年 202位 / 2025年 199位 / 2024年 175位)",
     "siteUrl": "https://goutrgv.com/sports/mens-soccer",
-    "localeCode": 12
+    "localeCode": 12,
+    "transferMinGPA": 2,
+    "minIELTS": 6,
+    "admissionsSource": "https://www.utrgv.edu/admissions/international/undergraduate-international-admissions/index.htm; https://www.utrgv.edu/admissions/transfer/index.htm",
+    "admissionsYear": "2026",
+    "admissionsConfidence": "high",
+    "admissionsNote": "Undergrad TOEFL iBT 61 (4 on new scale for tests on/after Jan 21 2026), IELTS 6, Duolingo 95, PTE 45. Transfer minimum cumulative GPA 2.0 (0-23 hours also need freshman requirements). No admit-average GPA found."
   },
   {
     "id": "incarnateworduiw-mens",
@@ -4976,8 +5372,8 @@ const INITIAL_COLLEGES = [
     "mascot": "Cardinals",
     "headCoach": "Kiki Lara",
     "coachEmail": "rlara@uiwtx.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
+    "targetGPA": 3.54,
+    "minTOEFL": 79,
     "annualTuitionUSD": 34800,
     "roomAndBoardUSD": 13900,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -5002,7 +5398,14 @@ const INITIAL_COLLEGES = [
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "siteUrl": "https://uiwcardinals.com/sports/mens-soccer",
-    "localeCode": 11
+    "localeCode": 11,
+    "gpaBasis": "freshman-avg",
+    "transferMinGPA": 2.5,
+    "minIELTS": 6.5,
+    "admissionsSource": "https://www.uiw.edu/ir/_docs/cds-24-25.pdf; https://www.uiw.edu/admissions/internationaladmissions/english_proficiency.html; https://www.uiw.edu/admissions/transfer-admissions/index.html",
+    "admissionsYear": "2024-2025",
+    "admissionsConfidence": "medium",
+    "admissionsNote": "CDS 2024-25 C12: average HS GPA of enrolled first-time first-year students 3.54 (enrolled, not admitted; weighting unspecified). Min 2.5 GPA for unconditional admission (transfer and freshman). TOEFL iBT 79 undergrad, IELTS 6.5, Duolingo 110."
   },
   {
     "id": "houstonchristian-mens",
@@ -5016,8 +5419,8 @@ const INITIAL_COLLEGES = [
     "mascot": "Huskies",
     "headCoach": "Ryan Pratt",
     "coachEmail": "hcusoccer@hc.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
+    "targetGPA": 3,
+    "minTOEFL": 80,
     "annualTuitionUSD": 37200,
     "roomAndBoardUSD": 11800,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -5039,7 +5442,14 @@ const INITIAL_COLLEGES = [
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "siteUrl": "https://hcuhuskies.com/sports/mens-soccer",
-    "localeCode": 11
+    "localeCode": 11,
+    "gpaBasis": "stated",
+    "transferMinGPA": 2,
+    "minIELTS": 6.5,
+    "admissionsSource": "https://hc.edu/admissions/freshman/; https://hc.edu/admissions/transfer/; https://hc.edu/admissions/international/english-proficiency/",
+    "admissionsYear": "2026",
+    "admissionsConfidence": "high",
+    "admissionsNote": "Freshman: generally seeks 3.0+ unweighted GPA, top half of class (stated, not admit average). Transfer min 2.0 cumulative (nursing 3.0). TOEFL iBT 80 for exams before Jan 21 2026; 4.0 on new scale after. IELTS 6.5."
   },
   {
     "id": "universityofdenver-mens",
@@ -5054,8 +5464,8 @@ const INITIAL_COLLEGES = [
     "headCoach": "Jamie Franks",
     "coachEmail": "denversoccer@du.edu",
     "stadium": "CIBER Field at University of Denver Soccer Stadium",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
+    "targetGPA": 3.79,
+    "minTOEFL": 80,
     "annualTuitionUSD": 56430,
     "roomAndBoardUSD": 16100,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -5079,7 +5489,14 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://denverpioneers.com/sports/mens-soccer",
     "assistantCoach": "Brad Franks (Associate Head Coach); Jose Arenas (Assistant Coach); Jacob Lissek (Goalkeeper Coach)",
     "assistantCoachEmail": "brad.franks@du.edu,jose.arenas@du.edu,Jacob.Lissek@du.edu",
-    "localeCode": 11
+    "localeCode": 11,
+    "gpaBasis": "freshman-avg",
+    "transferMinGPA": 3,
+    "minIELTS": 6.5,
+    "admissionsSource": "https://www.du.edu/admission-aid/undergraduate/first-year-applicants/admission-standards ; https://www.du.edu/admission-aid/undergraduate/transfer-applicants/admission-standards ; https://www.du.edu/admission-aid/undergraduate/international-applicants/english-proficiency-requirements",
+    "admissionsYear": "Fall 2025",
+    "admissionsConfidence": "high",
+    "admissionsNote": "Average GPA of accepted first-years Fall 2025 3.79 weighted (middle 50% 3.58-4.0 weighted, 3.4-3.9 unweighted). Transfer: GPA around 3.0 or better is usual expectation (stated, not hard minimum; gpaMin 3.0 approximate). TOEFL 80 for exams before Jan 21 2026 (section min 18); 4 on new scale after. IELTS 6.5 (no band below 5.5)."
   },
   {
     "id": "oralrobertsoru-mens",
@@ -5093,8 +5510,7 @@ const INITIAL_COLLEGES = [
     "mascot": "Golden Eagles",
     "headCoach": "Ryan Bush",
     "coachEmail": "orusoccer@oru.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
+    "minTOEFL": 61,
     "annualTuitionUSD": 32900,
     "roomAndBoardUSD": 10500,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -5116,7 +5532,12 @@ const INITIAL_COLLEGES = [
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "siteUrl": "https://oruathletics.com/sports/mens-soccer",
-    "localeCode": 11
+    "localeCode": 11,
+    "minIELTS": 6,
+    "admissionsSource": "https://oru.edu/admissions/complete-enrollment/application-checklist/international-application-steps.php",
+    "admissionsYear": "2026",
+    "admissionsConfidence": "high",
+    "admissionsNote": "Min TOEFL iBT 61, IELTS 6.0. No GPA found."
   },
   {
     "id": "omahanebraskaomaha-mens",
@@ -5130,8 +5551,7 @@ const INITIAL_COLLEGES = [
     "mascot": "Mavericks",
     "headCoach": "Donovan Dowling",
     "coachEmail": "omahasoccer@unomaha.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
+    "minTOEFL": 61,
     "annualTuitionUSD": 22800,
     "roomAndBoardUSD": 11800,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -5151,7 +5571,12 @@ const INITIAL_COLLEGES = [
     "strengthLevel": 3,
     "strengthNote": "平均94位 (2026年 63位 / 2025年 140位 / 2024年 79位)",
     "siteUrl": "https://omahamavs.com/sports/mens-soccer",
-    "localeCode": 11
+    "localeCode": 11,
+    "minIELTS": 6,
+    "admissionsSource": "https://www.unomaha.edu/admissions/undergraduate/international-students/english-proficiency.php",
+    "admissionsYear": "current (2026)",
+    "admissionsConfidence": "high",
+    "admissionsNote": "Undergraduate general admission: TOEFL iBT 61 (80 for Engineering, 100 for English major); IELTS 6.0. Transfer GPA requirement is program-specific and no number found; no admitted GPA found."
   },
   {
     "id": "kansascityumkc-mens",
@@ -5165,8 +5590,6 @@ const INITIAL_COLLEGES = [
     "mascot": "Roos",
     "headCoach": "Ryan Pore",
     "coachEmail": "umkcsoccer@umkc.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
     "annualTuitionUSD": 27500,
     "roomAndBoardUSD": 12400,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -5200,8 +5623,7 @@ const INITIAL_COLLEGES = [
     "mascot": "Tommies",
     "headCoach": "Jon Lowery",
     "coachEmail": "tommiessoccer@stthomas.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
+    "minTOEFL": 79,
     "annualTuitionUSD": 49800,
     "roomAndBoardUSD": 13900,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -5223,7 +5645,12 @@ const INITIAL_COLLEGES = [
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "siteUrl": "https://tommiesports.com/sports/msoc",
-    "localeCode": 11
+    "localeCode": 11,
+    "minIELTS": 6,
+    "admissionsSource": "https://www.stthomas.edu/admissions/international/undergraduate/english-proficiency/index.html",
+    "admissionsYear": "2026",
+    "admissionsConfidence": "high",
+    "admissionsNote": "TOEFL 79 / IELTS 6.0 for direct admission. No admitted GPA found (3.7 appears only as GHR scholarship eligibility)."
   },
   {
     "id": "westernillinoiswiu-mens",
@@ -5237,8 +5664,6 @@ const INITIAL_COLLEGES = [
     "mascot": "Leathernecks",
     "headCoach": "Kooten Johnson",
     "coachEmail": "kl-johnson5@wiu.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
     "annualTuitionUSD": 14900,
     "roomAndBoardUSD": 10500,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -5260,7 +5685,12 @@ const INITIAL_COLLEGES = [
     "coachVerified": true,
     "assistantCoach": "Josh Reddy (Graduate Assistant)",
     "siteUrl": "https://goleathernecks.com/sports/mens-soccer",
-    "localeCode": 33
+    "localeCode": 33,
+    "transferMinGPA": 2,
+    "admissionsSource": "https://www.wiu.edu/student_services/undergraduate_admissions/prospective/; https://www.wiu.edu/admissions/transfer/",
+    "admissionsYear": "current",
+    "admissionsConfidence": "high",
+    "admissionsNote": "Transfer min 2.0 cumulative GPA after 24 semester hours. Freshman auto-admit standard 2.75 (4.0 scale) is a threshold, not an admit average, so gpa left null. International TOEFL page not found."
   },
   {
     "id": "bostonuniversitybu-mens",
@@ -5274,8 +5704,7 @@ const INITIAL_COLLEGES = [
     "mascot": "Terriers",
     "headCoach": "Kevin Nylen",
     "coachEmail": "terriersoccer@bu.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
+    "targetGPA": 3.7,
     "annualTuitionUSD": 63798,
     "roomAndBoardUSD": 18420,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -5297,7 +5726,12 @@ const INITIAL_COLLEGES = [
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "siteUrl": "https://goterriers.com/sports/mens-soccer",
-    "localeCode": 11
+    "localeCode": 11,
+    "gpaBasis": "transfer",
+    "admissionsSource": "https://www.bu.edu/admissions/apply/transfer/; https://www.bu.edu/admissions/why-bu/class-profile/",
+    "admissionsYear": "Fall 2025",
+    "admissionsConfidence": "high",
+    "admissionsNote": "Average college GPA of transfer applicants 3.7 (Fall 2025 profile). Freshman mid-50% GPA 3.7-4.0. TOEFL: no stated minimum, most competitive 90-100 so left null."
   },
   {
     "id": "loyolauniversitymary-mens",
@@ -5311,8 +5745,7 @@ const INITIAL_COLLEGES = [
     "mascot": "Greyhounds",
     "headCoach": "Steve Nichols",
     "coachEmail": "greyhoundsoccer@loyola.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
+    "minTOEFL": 80,
     "annualTuitionUSD": 54900,
     "roomAndBoardUSD": 16800,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -5336,7 +5769,12 @@ const INITIAL_COLLEGES = [
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "assistantCoach": "Jamie Darvill (Assistant Coach); Jesse Haislip (Assistant Coach)",
     "assistantCoachEmail": "jndarvill@loyola.edu,jhaislip@loyola.edu",
-    "localeCode": 11
+    "localeCode": 11,
+    "minIELTS": 6.5,
+    "admissionsSource": "https://www.loyola.edu/admission/undergraduate/application-process/international/first-year/",
+    "admissionsYear": "2026",
+    "admissionsConfidence": "high",
+    "admissionsNote": "TOEFL iBT 80+ (4.5+ on new scale from Jan 21 2026); IELTS 6.5+. No GPA found."
   },
   {
     "id": "colgateuniversity-mens",
@@ -5350,8 +5788,6 @@ const INITIAL_COLLEGES = [
     "mascot": "Raiders",
     "headCoach": "Erik Ronning",
     "coachEmail": "colgatemenssoccer@colgate.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
     "annualTuitionUSD": 65900,
     "roomAndBoardUSD": 17200,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -5376,7 +5812,12 @@ const INITIAL_COLLEGES = [
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "siteUrl": "https://colgateathletics.com/sports/mens-soccer",
-    "localeCode": 42
+    "localeCode": 42,
+    "minIELTS": 7,
+    "admissionsSource": "https://www.colgate.edu/admission-financial-aid/apply/transfer-students",
+    "admissionsYear": "2026",
+    "admissionsConfidence": "high",
+    "admissionsNote": "Only new-scale TOEFL stated: iBT 4.5 minimum. IELTS 7, Duolingo 130. GPA not found."
   },
   {
     "id": "americanuniversity-mens",
@@ -5390,8 +5831,7 @@ const INITIAL_COLLEGES = [
     "mascot": "Eagles",
     "headCoach": "Zach Samol",
     "coachEmail": "samol@american.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
+    "minTOEFL": 85,
     "annualTuitionUSD": 54800,
     "roomAndBoardUSD": 16900,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -5416,7 +5856,13 @@ const INITIAL_COLLEGES = [
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "siteUrl": "https://aueagles.com/sports/mens-soccer",
-    "localeCode": 11
+    "localeCode": 11,
+    "transferMinGPA": 2.5,
+    "minIELTS": 6.5,
+    "admissionsSource": "https://www.american.edu/admissions/international/instructions.cfm ; https://www.american.edu/admissions/transfer/instructions.cfm",
+    "admissionsYear": "2026-27",
+    "admissionsConfidence": "high",
+    "admissionsNote": "First-year international minimum TOEFL iBT 85, IELTS 6.5. Transfer: competitive applicants have at least 2.5/4.0 GPA (stated expectation, not a hard minimum). Admitted-student average GPA not found in CDS text."
   },
   {
     "id": "lafayettecollege-mens",
@@ -5430,8 +5876,7 @@ const INITIAL_COLLEGES = [
     "mascot": "Leopards",
     "headCoach": "Dennis Bohn",
     "coachEmail": "leopardssoccer@lafayette.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
+    "minTOEFL": 100,
     "annualTuitionUSD": 59800,
     "roomAndBoardUSD": 17400,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -5455,7 +5900,12 @@ const INITIAL_COLLEGES = [
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "assistantCoach": "Gabriel Robinson (Associate Head Coach); Josh Bordwick (Assistant Coach); Ismar Tandir (Assistant Coach)",
     "assistantCoachEmail": "robingab@lafayette.edu,bordwicj@lafayette.edu,tandiri@lafayette.edu",
-    "localeCode": 21
+    "localeCode": 21,
+    "minIELTS": 7,
+    "admissionsSource": "https://admissions.lafayette.edu/international/",
+    "admissionsYear": "2026",
+    "admissionsConfidence": "high",
+    "admissionsNote": "'Typically looks for minimum' TOEFL 100 (new TOEFL 5), IELTS 7, Duolingo 130. No GPA found."
   },
   {
     "id": "lehighuniversity-mens",
@@ -5469,8 +5919,6 @@ const INITIAL_COLLEGES = [
     "mascot": "Mountain Hawks",
     "headCoach": "Dean Koski",
     "coachEmail": "lehighmenssoccer@lehigh.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
     "annualTuitionUSD": 61100,
     "roomAndBoardUSD": 16100,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -5509,8 +5957,6 @@ const INITIAL_COLLEGES = [
     "mascot": "Crusaders",
     "headCoach": "Matt Brown",
     "coachEmail": "crusadersoccer@holycross.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
     "annualTuitionUSD": 58900,
     "roomAndBoardUSD": 16900,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -5546,8 +5992,8 @@ const INITIAL_COLLEGES = [
     "mascot": "Bison",
     "headCoach": "Dave Brandt",
     "coachEmail": "bisonsoccer@bucknell.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
+    "targetGPA": 3.4,
+    "minTOEFL": 100,
     "annualTuitionUSD": 63900,
     "roomAndBoardUSD": 16200,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -5571,7 +6017,14 @@ const INITIAL_COLLEGES = [
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "assistantCoach": "Mark Tun (Assistant Coach); Justin Carey (Assistant Coach)",
     "assistantCoachEmail": "mt041@bucknell.edu,jc112@bucknell.edu",
-    "localeCode": 32
+    "localeCode": 32,
+    "gpaBasis": "transfer",
+    "transferMinGPA": 3,
+    "minIELTS": 7,
+    "admissionsSource": "https://www.bucknell.edu/admissions-aid/apply-bucknell/undergraduate-admission-requirements/information-transfer-applicants ; https://www.bucknell.edu/admissions-aid/apply-bucknell/undergraduate-admission-requirements/admission-requirements-international-students",
+    "admissionsYear": "2026",
+    "admissionsConfidence": "high",
+    "admissionsNote": "Average GPA of accepted transfers 3.4; GPA of at least 3.0 'typically expected'. Min TOEFL 100 if taken before Jan 21 2026; new 1-6 scale min 5. IELTS 7, PTE 68, DET 130."
   },
   {
     "id": "armywestpoint-mens",
@@ -5585,8 +6038,6 @@ const INITIAL_COLLEGES = [
     "mascot": "Black Knights",
     "headCoach": "Brian Plotkin",
     "coachEmail": "armysoccer@westpoint.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
     "annualTuitionUSD": 0,
     "roomAndBoardUSD": 0,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -5620,8 +6071,6 @@ const INITIAL_COLLEGES = [
     "mascot": "Midshipmen",
     "headCoach": "John Hackworth",
     "coachEmail": "jhackwor@usna.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
     "annualTuitionUSD": 0,
     "roomAndBoardUSD": 0,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -5658,7 +6107,7 @@ const INITIAL_COLLEGES = [
     "headCoach": "Paul Doroh",
     "coachEmail": "doroh@oakland.edu",
     "targetGPA": 3.2,
-    "minTOEFL": 75,
+    "minTOEFL": 79,
     "annualTuitionUSD": 26900,
     "roomAndBoardUSD": 12100,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -5681,7 +6130,14 @@ const INITIAL_COLLEGES = [
     "strengthLevel": 1,
     "strengthNote": "平均150位 (2026年 162位 / 2025年 194位 / 2024年 95位)",
     "siteUrl": "https://goldengrizzlies.com/sports/mens-soccer",
-    "localeCode": 21
+    "localeCode": 21,
+    "gpaBasis": "stated",
+    "transferMinGPA": 2.5,
+    "minIELTS": 6,
+    "admissionsSource": "https://www.oakland.edu/futurestudents/apply/freshmen/; https://www.oakland.edu/futurestudents/apply/international/",
+    "admissionsYear": "current",
+    "admissionsConfidence": "medium",
+    "admissionsNote": "Admission generally relies on cumulative HS GPA 3.2+; 2.5-3.2 considered case by case (first-year, not transfer; gpaMin is first-year floor). TOEFL 79 before Jan 2026 (4.0 on new scale); IELTS 6.0."
   },
   {
     "id": "clevelandstate-mens",
@@ -5695,8 +6151,7 @@ const INITIAL_COLLEGES = [
     "mascot": "Vikings",
     "headCoach": "Sinisa Ubiparipovic",
     "coachEmail": "s.ubiparipovic81@csuohio.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
+    "minTOEFL": 78,
     "annualTuitionUSD": 17800,
     "roomAndBoardUSD": 14200,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -5719,7 +6174,12 @@ const INITIAL_COLLEGES = [
     "strengthLevel": 3,
     "strengthNote": "平均100位 (2026年 114位 / 2025年 96位 / 2024年 91位)",
     "siteUrl": "https://csuvikings.com/sports/mens-soccer",
-    "localeCode": 11
+    "localeCode": 11,
+    "minIELTS": 6,
+    "admissionsSource": "https://www.csuohio.edu/international-admissions/undergraduate-admission-requirements",
+    "admissionsYear": "2025-26",
+    "admissionsConfidence": "high",
+    "admissionsNote": "TOEFL iBT 78 (tests before 1/21/2026; new scale 4.0 overall with section minimums), IELTS 6.0. Min cumulative HS GPA 2.3 (first-year, not transfer). No admitted average GPA found."
   },
   {
     "id": "wrightstateuniversit-mens",
@@ -5733,8 +6193,7 @@ const INITIAL_COLLEGES = [
     "mascot": "Raiders",
     "headCoach": "Alex Van der Sluijs",
     "coachEmail": "raiderssoccer@wright.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
+    "minTOEFL": 61,
     "annualTuitionUSD": 20800,
     "roomAndBoardUSD": 11500,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -5754,7 +6213,13 @@ const INITIAL_COLLEGES = [
     "strengthLevel": 1,
     "strengthNote": "平均160位 (2026年 138位 / 2025年 202位 / 2024年 141位)",
     "siteUrl": "https://wsuraiders.com/sports/mens-soccer",
-    "localeCode": 21
+    "localeCode": 21,
+    "transferMinGPA": 2,
+    "minIELTS": 5.5,
+    "admissionsSource": "https://www.wright.edu/admissions/international/undergraduate-admission-requirements",
+    "admissionsYear": "2025-26",
+    "admissionsConfidence": "high",
+    "admissionsNote": "Academic transfers need 2.0 cumulative GPA (4.0 scale). First-year international min 2.5 GPA; TOEFL 61 (3.5 new scale), IELTS 5.5; Engineering TOEFL 71, English major TOEFL 79/IELTS 6.5. No admitted average GPA found."
   },
   {
     "id": "detroitmercy-mens",
@@ -5768,8 +6233,7 @@ const INITIAL_COLLEGES = [
     "mascot": "Titans",
     "headCoach": "Nate Kopunek",
     "coachEmail": "kopunent@udmercy.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
+    "minTOEFL": 81,
     "annualTuitionUSD": 32800,
     "roomAndBoardUSD": 11200,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -5792,7 +6256,12 @@ const INITIAL_COLLEGES = [
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "coachVerified": true,
-    "localeCode": 11
+    "localeCode": 11,
+    "minIELTS": 6.5,
+    "admissionsSource": "https://www.udmercy.edu/admission/international/admission-process.php",
+    "admissionsYear": "current",
+    "admissionsConfidence": "medium",
+    "admissionsNote": "TOEFL 81, IELTS 6.5 (page not undergrad-specific; nursing 83). No GPA stated; transfer GPA varies by program."
   },
   {
     "id": "uw-greenbay-mens",
@@ -5806,8 +6275,7 @@ const INITIAL_COLLEGES = [
     "mascot": "Phoenix",
     "headCoach": "Jeremy Bonomo",
     "coachEmail": "phoenixsoccer@uwgb.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
+    "minTOEFL": 71,
     "annualTuitionUSD": 18200,
     "roomAndBoardUSD": 8900,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -5827,7 +6295,12 @@ const INITIAL_COLLEGES = [
     "strengthLevel": 2,
     "strengthNote": "平均141位 (2026年 173位 / 2025年 136位 / 2024年 114位)",
     "siteUrl": "https://greenbayphoenix.com/sports/mens-soccer",
-    "localeCode": 12
+    "localeCode": 12,
+    "minIELTS": 6,
+    "admissionsSource": "https://www.uwgb.edu/apply/international/",
+    "admissionsYear": "2026",
+    "admissionsConfidence": "high",
+    "admissionsNote": "TOEFL 71 before Jan 21 2026; 4.0 new scale after. GPA not found."
   },
   {
     "id": "uw-milwaukee-mens",
@@ -5841,8 +6314,7 @@ const INITIAL_COLLEGES = [
     "mascot": "Panthers",
     "headCoach": "Kris Kelderman",
     "coachEmail": "panthersoccer@uwm.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
+    "minTOEFL": 74,
     "annualTuitionUSD": 21800,
     "roomAndBoardUSD": 11800,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -5862,7 +6334,12 @@ const INITIAL_COLLEGES = [
     "strengthLevel": 1,
     "strengthNote": "平均152位 (2026年 155位 / 2025年 186位 / 2024年 115位)",
     "siteUrl": "https://mkepanthers.com/sports/mens-soccer",
-    "localeCode": 11
+    "localeCode": 11,
+    "minIELTS": 6,
+    "admissionsSource": "https://uwm.edu/cie/international-admissions/bachelors-application/english-proficiency-requirement/; https://uwm.edu/undergrad-admission/apply/transfer/",
+    "admissionsYear": "2025-26",
+    "admissionsConfidence": "high",
+    "admissionsNote": "TOEFL iBT 74+ full admission (exam before 1/21/2026; 69-73 foundation); new 1-6 scale: 4.0+. IELTS 6.0+. No admitted-student GPA published on pages found; transfer guaranteed admission needs 2.0 GPA (not a stated minimum for all)."
   },
   {
     "id": "northernkentuckynku-mens",
@@ -5876,8 +6353,6 @@ const INITIAL_COLLEGES = [
     "mascot": "Norse",
     "headCoach": "Tom Poitras",
     "coachEmail": "norsesoccer@nku.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
     "annualTuitionUSD": 21200,
     "roomAndBoardUSD": 11400,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -5911,8 +6386,6 @@ const INITIAL_COLLEGES = [
     "mascot": "Mastodons",
     "headCoach": "Stephen Gorton",
     "coachEmail": "mastodonsoccer@pfw.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
     "annualTuitionUSD": 22100,
     "roomAndBoardUSD": 10900,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -5932,7 +6405,12 @@ const INITIAL_COLLEGES = [
     "strengthLevel": 2,
     "strengthNote": "平均136位 (2026年 121位 / 2025年 143位 / 2024年 145位)",
     "siteUrl": "https://gomastodons.com/sports/mens-soccer",
-    "localeCode": 11
+    "localeCode": 11,
+    "transferMinGPA": 2.3,
+    "admissionsSource": "https://www.pfw.edu/admissions-financial-aid/transfer; https://www.pfw.edu/admissions-financial-aid/apply",
+    "admissionsYear": "current",
+    "admissionsConfidence": "high",
+    "admissionsNote": "Transfer requires overall college GPA of at least 2.3 (4.0). Freshman HS GPA 2.3+ to apply (minimum, not average). TOEFL not found."
   },
   {
     "id": "robertmorrisuniversi-mens",
@@ -5946,8 +6424,7 @@ const INITIAL_COLLEGES = [
     "mascot": "Colonials",
     "headCoach": "Jonathan Potter",
     "coachEmail": "colonialssoccer@rmu.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
+    "minTOEFL": 55,
     "annualTuitionUSD": 34900,
     "roomAndBoardUSD": 13800,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -5971,7 +6448,12 @@ const INITIAL_COLLEGES = [
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "assistantCoach": "Abraham Lopez-Mendoza (Associate Head Coach); Michael Francus (Goalkeeper Coach)",
     "assistantCoachEmail": "lopezmendoza@rmu.edu,francus@rmu.edu",
-    "localeCode": 21
+    "localeCode": 21,
+    "minIELTS": 5,
+    "admissionsSource": "https://www.rmu.edu/admissions/international/requirements",
+    "admissionsYear": "2026",
+    "admissionsConfidence": "high",
+    "admissionsNote": "Min TOEFL iBT 55, IELTS 5, DET 90, PTE 42. Transfer page lists program-specific GPAs only (e.g., Education 3.0, Engineering 3.0), no overall minimum."
   },
   {
     "id": "uncgreensborouncg-mens",
@@ -5985,8 +6467,7 @@ const INITIAL_COLLEGES = [
     "mascot": "Spartans",
     "headCoach": "Chris Rich",
     "coachEmail": "uncgsoccer@uncg.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
+    "targetGPA": 3.63,
     "annualTuitionUSD": 23500,
     "roomAndBoardUSD": 11900,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -6008,7 +6489,14 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://uncgspartans.com/sports/mens-soccer",
     "assistantCoach": "Jason O'Keefe (Associate Head Coach); Peter Merritt (Assistant Coach); Manbi Nyepon (Assistant Coach/Goalkeeper Coach)",
     "assistantCoachEmail": "msoccer@uncg.edu",
-    "localeCode": 11
+    "localeCode": 11,
+    "gpaBasis": "freshman-avg",
+    "transferMinGPA": 2,
+    "minIELTS": 6.5,
+    "admissionsSource": "https://admissions.uncg.edu/admissions/first-year-admissions/requirements-for-first-years/; https://admissions.uncg.edu/admissions/international-admissions/international-requirements/; https://admissions.uncg.edu/admissions/transfer-admissions/requirements-for-transfers/",
+    "admissionsYear": "Fall 2024",
+    "admissionsConfidence": "high",
+    "admissionsNote": "Enrolled Fall 2024 first-year average HS GPA 3.63 (weighted). Transfer min 2.0 overall/transferable GPA. IELTS 6.5; TOEFL listed only as 'IBT TOEFL 4' (new 1-6 scale band), no legacy 0-120 value stated, so toefl null."
   },
   {
     "id": "furmanuniversity-mens",
@@ -6022,8 +6510,7 @@ const INITIAL_COLLEGES = [
     "mascot": "Paladins",
     "headCoach": "Brandon Tucker",
     "coachEmail": "Brandon.Tucker@Furman.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
+    "targetGPA": 3.68,
     "annualTuitionUSD": 55800,
     "roomAndBoardUSD": 15400,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -6047,7 +6534,13 @@ const INITIAL_COLLEGES = [
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "coachVerified": true,
     "assistantCoach": "Bret Boulware (Associate Head Coach/Goalkeepers); Camilo Rodriguez (Associate Head Coach); Charlie Arndt (Volunteer Assistant Coach); Dawson Martin (Volunteer Assistant Coach/Director of Operations)",
-    "localeCode": 21
+    "localeCode": 21,
+    "gpaBasis": "freshman-avg",
+    "minIELTS": 7,
+    "admissionsSource": "https://www.furman.edu/admissions-aid/new-student-profile/; https://www.furman.edu/admissions-aid/apply/transfer-students/",
+    "admissionsYear": "2026",
+    "admissionsConfidence": "medium",
+    "admissionsNote": "Unweighted core GPA of first-year class 3.68. IELTS 7.0 listed for international transfer applicants; no TOEFL minimum found."
   },
   {
     "id": "merceruniversity-mens",
@@ -6061,8 +6554,8 @@ const INITIAL_COLLEGES = [
     "mascot": "Bears",
     "headCoach": "Brad Ruzzo",
     "coachEmail": "mercersoccer@mercer.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
+    "targetGPA": 3.99,
+    "minTOEFL": 80,
     "annualTuitionUSD": 41200,
     "roomAndBoardUSD": 14500,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -6084,7 +6577,14 @@ const INITIAL_COLLEGES = [
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "siteUrl": "https://mercerbears.com/sports/mens-soccer",
-    "localeCode": 12
+    "localeCode": 12,
+    "gpaBasis": "freshman-avg",
+    "transferMinGPA": 2.5,
+    "minIELTS": 6.5,
+    "admissionsSource": "https://undergrad.mercer.edu/first-year-admissions/ ; https://undergrad.mercer.edu/transfer-admissions/ ; https://undergrad.mercer.edu/international-admissions/",
+    "admissionsYear": "Fall 2026 incoming class",
+    "admissionsConfidence": "high",
+    "admissionsNote": "Average academic GPA of Fall 2026 incoming class 3.99 (weighting not stated; not a minimum). Transfer minimum 2.5 college GPA. International min TOEFL iBT 80, IELTS 6.5, Duolingo 115."
   },
   {
     "id": "easttennesseestateet-mens",
@@ -6098,8 +6598,7 @@ const INITIAL_COLLEGES = [
     "mascot": "Buccaneers",
     "headCoach": "Allen Vital",
     "coachEmail": "vitala1@etsu.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
+    "minTOEFL": 61,
     "annualTuitionUSD": 28900,
     "roomAndBoardUSD": 10500,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -6120,7 +6619,13 @@ const INITIAL_COLLEGES = [
     "strengthNote": "平均144位 (2026年 123位 / 2025年 203位 / 2024年 106位)",
     "siteUrl": "https://etsubucs.com/sports/mens-soccer",
     "coachVerified": true,
-    "localeCode": 13
+    "localeCode": 13,
+    "transferMinGPA": 2,
+    "minIELTS": 5.5,
+    "admissionsSource": "https://www.etsu.edu/international/english_proficiency/default.php; https://www.etsu.edu/international/apply/undergraduate.php; https://www.etsu.edu/admissions/apply/transfer-student.php",
+    "admissionsYear": "2026",
+    "admissionsConfidence": "high",
+    "admissionsNote": "TOEFL iBT 61 (before Jan 21 2026; new scale 3.5 after), IELTS 5.5. Minimum GPA: freshmen 2.3; transfers sliding 1.4-2.0 (2.0 at 60+ hrs), so gpaMin=2.0 for 60+ hrs. No admit-average GPA found."
   },
   {
     "id": "woffordcollege-mens",
@@ -6134,8 +6639,7 @@ const INITIAL_COLLEGES = [
     "mascot": "Terriers",
     "headCoach": "Ryan Osborne",
     "coachEmail": "osbornera@wofford.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
+    "minTOEFL": 90,
     "annualTuitionUSD": 51900,
     "roomAndBoardUSD": 14900,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -6160,7 +6664,12 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://woffordterriers.com/sports/mens-soccer",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "localeCode": 13
+    "localeCode": 13,
+    "minIELTS": 7,
+    "admissionsSource": "https://www.wofford.edu/admission/apply/international-applicants",
+    "admissionsYear": "2026",
+    "admissionsConfidence": "high",
+    "admissionsNote": "TOEFL min 90, IELTS min 7, Duolingo 115 for non-native speakers. GPA not stated (holistic review); CDS not located. PTK scholarship: competitive transfers 3.5 CC / 3.0 four-year GPA (not admit average)."
   },
   {
     "id": "vmi-mens",
@@ -6174,8 +6683,6 @@ const INITIAL_COLLEGES = [
     "mascot": "Keydets",
     "headCoach": "Nick Regan",
     "coachEmail": "regannj@vmi.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
     "annualTuitionUSD": 41200,
     "roomAndBoardUSD": 12800,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -6212,8 +6719,7 @@ const INITIAL_COLLEGES = [
     "mascot": "Bisons",
     "headCoach": "Charles Morrow",
     "coachEmail": "charles.morrow@lipscomb.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
+    "minTOEFL": 80,
     "annualTuitionUSD": 38900,
     "roomAndBoardUSD": 14800,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -6238,7 +6744,12 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://lipscombsports.com/sports/mens-soccer",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "localeCode": 11
+    "localeCode": 11,
+    "minIELTS": 6.5,
+    "admissionsSource": "https://www.lipscomb.edu/admissions/international-admissions",
+    "admissionsYear": "2026",
+    "admissionsConfidence": "high",
+    "admissionsNote": "TOEFL iBT 80 (550 paper), IELTS 6.5, Duolingo 105. No GPA found on official pages."
   },
   {
     "id": "stetsonuniversity-mens",
@@ -6252,8 +6763,6 @@ const INITIAL_COLLEGES = [
     "mascot": "Hatters",
     "headCoach": "Emmett Rutkowski",
     "coachEmail": "erutkowski@stetson.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
     "annualTuitionUSD": 53900,
     "roomAndBoardUSD": 16200,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -6292,8 +6801,7 @@ const INITIAL_COLLEGES = [
     "mascot": "Eagles",
     "headCoach": "Jesse Cormier",
     "coachEmail": "fgcusoccer@fgcu.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
+    "minTOEFL": 79,
     "annualTuitionUSD": 25200,
     "roomAndBoardUSD": 11800,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -6313,7 +6821,13 @@ const INITIAL_COLLEGES = [
     "strengthLevel": 2,
     "strengthNote": "平均142位 (2026年 140位 / 2025年 95位 / 2024年 192位)",
     "siteUrl": "https://fgcuathletics.com/sports/mens-soccer",
-    "localeCode": 21
+    "localeCode": 21,
+    "transferMinGPA": 2,
+    "minIELTS": 6.5,
+    "admissionsSource": "https://www.fgcu.edu/admissionsandaid/undergraduateadmissions/internationalstudents/ ; https://www.fgcu.edu/admissionsandaid/undergraduateadmissions/transferadmissions",
+    "admissionsYear": "current",
+    "admissionsConfidence": "high",
+    "admissionsNote": "TOEFL iBT min 79, IELTS 6.5, Duolingo 110. Transfer: overall 2.0 GPA (60+ credits) minimum; programs may require more. Admitted average GPA not found."
   },
   {
     "id": "bellarmineuniversity-mens",
@@ -6327,8 +6841,6 @@ const INITIAL_COLLEGES = [
     "mascot": "Knights",
     "headCoach": "Matt Cannady",
     "coachEmail": "mcannady@bellarmine.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
     "annualTuitionUSD": 45800,
     "roomAndBoardUSD": 13500,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -6351,7 +6863,12 @@ const INITIAL_COLLEGES = [
     "financialRisk": 2,
     "financialNote": "運営収支がやや赤字(収入が支出の90%)、純資産が3年で16%減、授業料収入への依存73% / IPEDS 2020-21～2022-23",
     "coachVerified": true,
-    "localeCode": 11
+    "localeCode": 11,
+    "transferMinGPA": 2,
+    "admissionsSource": "https://www.bellarmine.edu/admissions/transfer/index.php",
+    "admissionsYear": "current",
+    "admissionsConfidence": "high",
+    "admissionsNote": "Transfer: 2.0 GPA and 24 credit hours required. TOEFL 80 on international page is for graduate only, so undergrad TOEFL left null."
   },
   {
     "id": "centralarkansasuca-mens",
@@ -6365,8 +6882,7 @@ const INITIAL_COLLEGES = [
     "mascot": "Bears",
     "headCoach": "Frank Kohlenstein",
     "coachEmail": "ucasoccer@uca.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
+    "minTOEFL": 61,
     "annualTuitionUSD": 16800,
     "roomAndBoardUSD": 9500,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -6386,7 +6902,13 @@ const INITIAL_COLLEGES = [
     "strengthLevel": 2,
     "strengthNote": "平均131位 (2026年 113位 / 2025年 147位 / 2024年 132位)",
     "siteUrl": "https://ucasports.com/sports/mens-soccer",
-    "localeCode": 13
+    "localeCode": 13,
+    "transferMinGPA": 2,
+    "minIELTS": 6,
+    "admissionsSource": "https://uca.edu/admissions/transfer/ ; https://uca.edu/ubulletin/general-policies-information/admission-to-the-university/ ; https://uca.edu/admissions/freshman/",
+    "admissionsYear": "2026-27",
+    "admissionsConfidence": "high",
+    "admissionsNote": "Transfer min 2.0 cumulative. Freshman min HS GPA 2.5 (3.0 test-optional) - minimums, not typical admit GPA, so gpa null. TOEFL iBT 61, IELTS 6."
   },
   {
     "id": "jacksonvilleuniversi-mens",
@@ -6400,8 +6922,7 @@ const INITIAL_COLLEGES = [
     "mascot": "Dolphins",
     "headCoach": "Ali Simmons",
     "coachEmail": "dolphinsoccer@ju.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
+    "minTOEFL": 79,
     "annualTuitionUSD": 44800,
     "roomAndBoardUSD": 15900,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -6424,7 +6945,12 @@ const INITIAL_COLLEGES = [
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "siteUrl": "https://judolphins.com/sports/mens-soccer",
     "assistantCoach": "Josh Moreira (Assistant Coach); Ivan Barriga (Assistant Coach); Natxo Faus (Graduate Assistant)",
-    "localeCode": 11
+    "localeCode": 11,
+    "minIELTS": 6.5,
+    "admissionsSource": "https://www.ju.edu/international/undergraduate-international-admissions.php",
+    "admissionsYear": "current",
+    "admissionsConfidence": "high",
+    "admissionsNote": "Competitive minimums: TOEFL iBT 79, IELTS 6.5 (Duolingo 105, PTE 56). GPA not found."
   },
   {
     "id": "northfloridaunf-mens",
@@ -6438,8 +6964,7 @@ const INITIAL_COLLEGES = [
     "mascot": "Ospreys",
     "headCoach": "Derek Marinatos",
     "coachEmail": "ospreyssoccer@unf.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
+    "minTOEFL": 79,
     "annualTuitionUSD": 21800,
     "roomAndBoardUSD": 12100,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -6459,7 +6984,12 @@ const INITIAL_COLLEGES = [
     "strengthLevel": 3,
     "strengthNote": "平均84位 (2026年 54位 / 2025年 46位 / 2024年 152位)",
     "siteUrl": "https://unfospreys.com/sports/mens-soccer",
-    "localeCode": 11
+    "localeCode": 11,
+    "minIELTS": 6.5,
+    "admissionsSource": "https://www.unf.edu/admissions/english-language-proficiency.html",
+    "admissionsYear": "current",
+    "admissionsConfidence": "high",
+    "admissionsNote": "Undergraduate indicators TOEFL 79, IELTS 6.5, Duolingo 110. GPA not found."
   },
   {
     "id": "queensuniversityofch-mens",
@@ -6473,8 +7003,6 @@ const INITIAL_COLLEGES = [
     "mascot": "Royals",
     "headCoach": "Oliver Carias",
     "coachEmail": "royalssoccer@queens.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
     "annualTuitionUSD": 41200,
     "roomAndBoardUSD": 14900,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -6510,8 +7038,7 @@ const INITIAL_COLLEGES = [
     "mascot": "Gaels",
     "headCoach": "James Hamilton",
     "coachEmail": "gaelssoccer@iona.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
+    "minTOEFL": 80,
     "annualTuitionUSD": 44200,
     "roomAndBoardUSD": 17800,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -6535,7 +7062,12 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://ionagaels.com/sports/mens-soccer",
     "assistantCoach": "Adam Whitehead (Associate Head Coach); Zade Haobsh (Assistant Coach)",
     "assistantCoachEmail": "awhitehead@iona.edu,zhaobsh@iona.edu",
-    "localeCode": 21
+    "localeCode": 21,
+    "minIELTS": 6.5,
+    "admissionsSource": "https://www.iona.edu/admissions-financial-aid/international-admissions/how-apply",
+    "admissionsYear": "2026",
+    "admissionsConfidence": "high",
+    "admissionsNote": "TOEFL iBT 80, IELTS 6.5, Duolingo 110. GPA not found."
   },
   {
     "id": "quinnipiacuniversity-mens",
@@ -6549,8 +7081,8 @@ const INITIAL_COLLEGES = [
     "mascot": "Bobcats",
     "headCoach": "Eric Da Costa",
     "coachEmail": "bobcatssoccer@qu.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
+    "targetGPA": 3.68,
+    "minTOEFL": 85,
     "annualTuitionUSD": 53900,
     "roomAndBoardUSD": 16900,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -6574,7 +7106,14 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://gobobcats.com/sports/mens-soccer",
     "assistantCoach": "Matt Jones (Lead Assistant Coach); Sean O'Brien (Assistant Coach); George Kostelis (Assistant Coach)",
     "assistantCoachEmail": "matthew.jones@qu.edu,Sean.O'Brien2@quinnipiac.edu,george.kostelis@quinnipiac.edu",
-    "localeCode": 21
+    "localeCode": 21,
+    "gpaBasis": "freshman-avg",
+    "transferMinGPA": 2.5,
+    "minIELTS": 6.5,
+    "admissionsSource": "https://www.qu.edu/admissions/undergraduate/class-profile/ ; https://www.qu.edu/admissions/undergraduate/apply/international/ ; https://www.qu.edu/admissions/undergraduate/apply/transfer/",
+    "admissionsYear": "Class of 2030 (enrolling first-years)",
+    "admissionsConfidence": "medium",
+    "admissionsNote": "Average GPA 3.68 of enrolling first-year class (class profile; weighted/unweighted not stated). Transfer: minimum GPA of 2.5 expected for most majors (stated expectation). TOEFL iBT 85 (550 pBT), IELTS 6.5, Duolingo 105."
   },
   {
     "id": "rideruniversity-mens",
@@ -6588,8 +7127,6 @@ const INITIAL_COLLEGES = [
     "mascot": "Broncs",
     "headCoach": "Chad Duernberger",
     "coachEmail": "mduernberger@rider.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
     "annualTuitionUSD": 38900,
     "roomAndBoardUSD": 16800,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -6628,8 +7165,7 @@ const INITIAL_COLLEGES = [
     "mascot": "Red Foxes",
     "headCoach": "Matt Viggiano",
     "coachEmail": "redfoxessoccer@marist.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
+    "targetGPA": 3.55,
     "annualTuitionUSD": 45800,
     "roomAndBoardUSD": 17500,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -6653,7 +7189,12 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://goredfoxes.com/sports/mens-soccer",
     "assistantCoach": "Ricky Cusano (Assistant Coach); Rob Esposito (Assistant Coach); Zack Decker (Assistant Coach)",
     "assistantCoachEmail": "richard.cusano@marist.edu,Robert.Esposito@marist.edu",
-    "localeCode": 21
+    "localeCode": 21,
+    "gpaBasis": "stated",
+    "admissionsSource": "https://www.marist.edu/admission/undergraduate/apply",
+    "admissionsYear": "2025-26",
+    "admissionsConfidence": "medium",
+    "admissionsNote": "Marist states middle 50% of accepted students recalculated GPA 3.3-3.8 (91-97%); midpoint used. No TOEFL/IELTS minimum found on official pages; transfer GPA not found."
   },
   {
     "id": "sienacollege-mens",
@@ -6667,8 +7208,7 @@ const INITIAL_COLLEGES = [
     "mascot": "Saints",
     "headCoach": "Graciano Brito",
     "coachEmail": "saintssoccer@siena.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
+    "minTOEFL": 79,
     "annualTuitionUSD": 43500,
     "roomAndBoardUSD": 16900,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -6691,7 +7231,13 @@ const INITIAL_COLLEGES = [
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "siteUrl": "https://sienasaints.com/sports/mens-soccer",
     "assistantCoach": "Jim Clementi (Assistant Coach); Matt Cunningham (Assistant Coach); Ryan Brooks-Newton (Goalkeeper Coach)",
-    "localeCode": 21
+    "localeCode": 21,
+    "transferMinGPA": 2.5,
+    "minIELTS": 6.5,
+    "admissionsSource": "https://www.siena.edu/offices/admissions/international-students/how-to-apply/; https://www.siena.edu/offices/admissions/international-students/frequently-asked-questions/; https://www.siena.edu/offices/admissions/transfer-students/",
+    "admissionsYear": "2025-26",
+    "admissionsConfidence": "high",
+    "admissionsNote": "Transfer min 2.5 GPA stated. TOEFL 79/IELTS 6.5 stated on how-to-apply (Duolingo 115); FAQ lists absolute minimum TOEFL 65/IELTS 5.5 with English assessment on arrival. Admitted-student average GPA not extractable from CDS PDF."
   },
   {
     "id": "fairfielduniversity-mens",
@@ -6705,8 +7251,7 @@ const INITIAL_COLLEGES = [
     "mascot": "Stags",
     "headCoach": "Carl Rees",
     "coachEmail": "stagssoccer@fairfield.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
+    "minTOEFL": 80,
     "annualTuitionUSD": 55800,
     "roomAndBoardUSD": 17500,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -6730,7 +7275,13 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://fairfieldstags.com/sports/mens-soccer",
     "assistantCoach": "Johnny Raj (Associate Head Soccer Coach/Recruiting Coordinator); Malcolm Johnston (Assistant Men's Soccer Coach); Jamie Cleland (Assistant Men's Soccer Coach)",
     "assistantCoachEmail": "jonathan.raj@fairfield.edu,malcolm.johnston@student.fairfield.edu,jcleland@fairfield.edu",
-    "localeCode": 21
+    "localeCode": 21,
+    "transferMinGPA": 2.5,
+    "minIELTS": 6.5,
+    "admissionsSource": "https://www.fairfield.edu/admission-and-aid/apply/international-students/application-requirements/index.html ; https://www.fairfield.edu/admission-and-aid/apply/transfer-students/index.html ; https://www.fairfield.edu/admission-and-aid/apply/first-year-applicants/index.html",
+    "admissionsYear": "2026",
+    "admissionsConfidence": "high",
+    "admissionsNote": "TOEFL iBT 80 for exams before Jan 21 2026 (4.5 on new scale after); IELTS 6.5; Duolingo 115. Transfer min cumulative GPA 2.5 (Arts & Sciences, Engineering, Nursing/public health), 2.8 for Dolan School of Business. First-year: stated competitive applicant has solid A/A- weighted GPA (no numeric). TOEFL 80 is general; Education school requires 84."
   },
   {
     "id": "manhattanuniversity-mens",
@@ -6744,8 +7295,8 @@ const INITIAL_COLLEGES = [
     "mascot": "Jaspers",
     "headCoach": "Tom Giovatto",
     "coachEmail": "tgiovatto01@manhattan.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
+    "targetGPA": 3.59,
+    "minTOEFL": 80,
     "annualTuitionUSD": 48900,
     "roomAndBoardUSD": 18900,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -6770,7 +7321,14 @@ const INITIAL_COLLEGES = [
     "coachVerified": true,
     "assistantCoach": "Jason Orban (Assistant Coach); Fabio Reato (Assistant Coach); Gary Philpott (Assistant Coach)",
     "assistantCoachEmail": "jorban02@manhattan.edu,fr8834@manhattan.edu,gary.philpott@manhattan.edu",
-    "localeCode": 11
+    "localeCode": 11,
+    "gpaBasis": "freshman-avg",
+    "transferMinGPA": 2.5,
+    "minIELTS": 6.5,
+    "admissionsSource": "https://content.manhattan.edu/institutional-research/CDS_2024-2025.pdf; https://manhattan.edu/admissions/transfer; https://manhattan.edu/admissions/international/requirements",
+    "admissionsYear": "2024-25",
+    "admissionsConfidence": "medium",
+    "admissionsNote": "CDS 2024-25 C12 avg HS GPA of enrolled first-years 3.59 (4.0 scale; weighting not stated). Transfer min 2.5 GPA stated. TOEFL iBT 80, IELTS 6.5 (also Duolingo 110)."
   },
   {
     "id": "mountstmarys-mens",
@@ -6784,8 +7342,7 @@ const INITIAL_COLLEGES = [
     "mascot": "Mountaineers",
     "headCoach": "Brett Teach",
     "coachEmail": "mountsoccer@msmary.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
+    "minTOEFL": 80,
     "annualTuitionUSD": 46800,
     "roomAndBoardUSD": 14900,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -6809,7 +7366,12 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://mountathletics.com/sports/mens-soccer",
     "assistantCoach": "Daniel O'Rourke (Associate Head Coach); Marcos Garcia (Assistant Coach); Jereme Raley (Assistant Coach)",
     "assistantCoachEmail": "d.j.orourke@msmary.edu,m.a.garcia@msmary.edu",
-    "localeCode": 42
+    "localeCode": 42,
+    "minIELTS": 6.5,
+    "admissionsSource": "https://msmary.edu/admissions/international-student-admissions/international-undergraduate-student-admissions.html",
+    "admissionsYear": "current",
+    "admissionsConfidence": "high",
+    "admissionsNote": "TOEFL iBT 80, IELTS 6.5. No GPA stated."
   },
   {
     "id": "niagarauniversity-mens",
@@ -6823,8 +7385,8 @@ const INITIAL_COLLEGES = [
     "mascot": "Purple Eagles",
     "headCoach": "Bill Boyle",
     "coachEmail": "wboyle@niagara.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
+    "targetGPA": 3.26,
+    "minTOEFL": 79,
     "annualTuitionUSD": 37900,
     "roomAndBoardUSD": 14500,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -6849,7 +7411,13 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://purpleeagles.com/sports/mens-soccer",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "localeCode": 21
+    "localeCode": 21,
+    "gpaBasis": "transfer",
+    "minIELTS": 6,
+    "admissionsSource": "https://www.niagara.edu/admissions/transfer/; https://www.niagara.edu/admissions/international/",
+    "admissionsYear": "2025-26",
+    "admissionsConfidence": "high",
+    "admissionsNote": "Transfer page lists average transfer GPA 3.26 (listed with a % typo). TOEFL 79/IELTS 6.0 minimum for unconditional acceptance (Duolingo 110)."
   },
   {
     "id": "canisiusuniversity-mens",
@@ -6863,8 +7431,6 @@ const INITIAL_COLLEGES = [
     "mascot": "Golden Griffins",
     "headCoach": "Michael Tanke",
     "coachEmail": "griffinssoccer@canisius.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
     "annualTuitionUSD": 33900,
     "roomAndBoardUSD": 14800,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -6900,8 +7466,7 @@ const INITIAL_COLLEGES = [
     "mascot": "Peacocks",
     "headCoach": "Julian Richens",
     "coachEmail": "jrichens@saintpeters.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
+    "minTOEFL": 79,
     "annualTuitionUSD": 40500,
     "roomAndBoardUSD": 17800,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -6926,7 +7491,11 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://saintpeterspeacocks.com/sports/mens-soccer",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "localeCode": 11
+    "localeCode": 11,
+    "admissionsSource": "https://www.saintpeters.edu/international/apply-to-an-undergraduate-program/",
+    "admissionsYear": "2026",
+    "admissionsConfidence": "high",
+    "admissionsNote": "TOEFL iBT min 79 for exams before 1/21/2026; new-scale min stated as 4 (text truncated). IELTS value not captured. GPA not found."
   },
   {
     "id": "saintfrancisuniversi-mens",
@@ -6940,8 +7509,6 @@ const INITIAL_COLLEGES = [
     "mascot": "Red Wolves",
     "headCoach": "Shelby Edwards",
     "coachEmail": "sedwards@francis.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
     "annualTuitionUSD": 41200,
     "roomAndBoardUSD": 13900,
     "scholarshipMax": "Division III: 運動奨学金なし (学業・ニーズベースのみ) ※2025年入学生は2026-27年度まで運動奨学金が継続",
@@ -6978,8 +7545,6 @@ const INITIAL_COLLEGES = [
     "mascot": "Sharks",
     "headCoach": "Michael Mordocco",
     "coachEmail": "sharkssoccer@liu.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
     "annualTuitionUSD": 41500,
     "roomAndBoardUSD": 16900,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -7017,8 +7582,7 @@ const INITIAL_COLLEGES = [
     "mascot": "Knights",
     "headCoach": "Jaymee Highcock",
     "coachEmail": "j.highcock@fdu.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
+    "minTOEFL": 70,
     "annualTuitionUSD": 38900,
     "roomAndBoardUSD": 15800,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -7041,7 +7605,12 @@ const INITIAL_COLLEGES = [
     "strengthLevel": 3,
     "strengthNote": "平均91位 (2026年 71位 / 2025年 71位 / 2024年 131位)",
     "siteUrl": "https://fduknights.com/sports/mens-soccer",
-    "localeCode": 21
+    "localeCode": 21,
+    "minIELTS": 6,
+    "admissionsSource": "https://www.fdu.edu/admissions/international/english-proficiency/",
+    "admissionsYear": "current (undated)",
+    "admissionsConfidence": "high",
+    "admissionsNote": "Regular (direct) admission: TOEFL iBT 70 (4.5 new scale), IELTS 6.0, Duolingo 100. No admitted GPA found on admissions pages."
   },
   {
     "id": "sacredheartuniversit-mens",
@@ -7055,8 +7624,7 @@ const INITIAL_COLLEGES = [
     "mascot": "Pioneers",
     "headCoach": "Anthony Anzevui",
     "coachEmail": "msoccer@sacredheart.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
+    "targetGPA": 3.6,
     "annualTuitionUSD": 48900,
     "roomAndBoardUSD": 17200,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -7081,7 +7649,12 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://sacredheartpioneers.com/sports/mens-soccer",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "localeCode": 21
+    "localeCode": 21,
+    "gpaBasis": "freshman-avg",
+    "admissionsSource": "https://www.sacredheart.edu/admissions--aid/undergraduate-admissions/freshman-admission/ ; https://www.sacredheart.edu/admissions--aid/international-admissions/undergraduate-international-admissions/application-instructions/",
+    "admissionsYear": "Fall 2026 first-year class",
+    "admissionsConfidence": "medium",
+    "admissionsNote": "Average high school GPA of admitted/enrolled first-year class on 4.0 scale (weighting not stated). International page requires an English proficiency test or waiver but states no minimum score."
   },
   {
     "id": "centralconnecticutst-mens",
@@ -7095,8 +7668,7 @@ const INITIAL_COLLEGES = [
     "mascot": "Blue Devils",
     "headCoach": "David Kelly",
     "coachEmail": "ccsusoccer@ccsu.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
+    "minTOEFL": 79,
     "annualTuitionUSD": 26800,
     "roomAndBoardUSD": 13900,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -7117,7 +7689,12 @@ const INITIAL_COLLEGES = [
     "strengthNote": "平均199位 (2026年 178位 / 2025年 213位 / 2024年 207位)",
     "siteUrl": "https://www.ccsubluedevils.com/sports/msoc/index",
     "coachVerified": true,
-    "localeCode": 21
+    "localeCode": 21,
+    "minIELTS": 6.5,
+    "admissionsSource": "https://www.ccsu.edu/international-admissions/first-year-students ; https://www.ccsu.edu/international-admissions/transfer-students",
+    "admissionsYear": "2026",
+    "admissionsConfidence": "high",
+    "admissionsNote": "TOEFL iBT minimum 79 (4.5 on new scale as of 1/1/26); IELTS 6.5; DET 95; PTE 59. No admitted-student GPA or transfer minimum found on retrievable pages."
   },
   {
     "id": "lemoynecollege-mens",
@@ -7131,8 +7708,7 @@ const INITIAL_COLLEGES = [
     "mascot": "Dolphins",
     "headCoach": "Callum Donnelly",
     "coachEmail": "donncal@lemoyne.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
+    "minTOEFL": 79,
     "annualTuitionUSD": 38900,
     "roomAndBoardUSD": 15200,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -7157,7 +7733,12 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://lemoynedolphins.com/sports/mens-soccer",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "localeCode": 21
+    "localeCode": 21,
+    "minIELTS": 6.5,
+    "admissionsSource": "https://www.lemoyne.edu/admission/international",
+    "admissionsYear": "2026",
+    "admissionsConfidence": "high",
+    "admissionsNote": "TOEFL 79, IELTS 6.5, Duolingo 110. GPA not found."
   },
   {
     "id": "stonehillcollege-mens",
@@ -7171,8 +7752,6 @@ const INITIAL_COLLEGES = [
     "mascot": "Skyhawks",
     "headCoach": "Jim Reddish",
     "coachEmail": "skyhawkssoccer@stonehill.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
     "annualTuitionUSD": 51200,
     "roomAndBoardUSD": 17500,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -7208,8 +7787,6 @@ const INITIAL_COLLEGES = [
     "mascot": "Bison",
     "headCoach": "Phillip Gyau",
     "coachEmail": "phillip.gyau@howard.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
     "annualTuitionUSD": 32800,
     "roomAndBoardUSD": 15900,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -7248,8 +7825,7 @@ const INITIAL_COLLEGES = [
     "mascot": "Lakers",
     "headCoach": "Austin Solomon",
     "coachEmail": "lakerssoccer@mercyhurst.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
+    "minTOEFL": 84,
     "annualTuitionUSD": 42500,
     "roomAndBoardUSD": 14900,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -7273,7 +7849,12 @@ const INITIAL_COLLEGES = [
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "assistantCoach": "Andrew Bennett (Assistant Coach); Ross Stewart (Assistant Coach and Player Development Coordinator); Ethan Kinyo (Goalkeeper Coach); Ethan Aler (Graduate Assistant)",
     "assistantCoachEmail": "abennett@mercyhurst.edu,rstewart@mercyhurst.edu",
-    "localeCode": 13
+    "localeCode": 13,
+    "minIELTS": 5.8,
+    "admissionsSource": "https://www.mercyhurst.edu/admissions/international",
+    "admissionsYear": "2026",
+    "admissionsConfidence": "high",
+    "admissionsNote": "TOEFL min 84 overall (4.0 per section), IELTS 5.8, PTE 53, Duolingo 100. No GPA found."
   },
   {
     "id": "chicagostateuniversi-mens",
@@ -7287,8 +7868,7 @@ const INITIAL_COLLEGES = [
     "mascot": "Cougars",
     "headCoach": "Norris Howze",
     "coachEmail": "cougarssoccer@csu.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
+    "minTOEFL": 68,
     "annualTuitionUSD": 18900,
     "roomAndBoardUSD": 12800,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -7308,7 +7888,12 @@ const INITIAL_COLLEGES = [
     "strengthLevel": 1,
     "strengthNote": "平均208位 (2026年 212位 / 2025年 212位 / 2024年 201位)",
     "siteUrl": "https://www.gocsucougars.com/sports/mens-soccer",
-    "localeCode": 11
+    "localeCode": 11,
+    "transferMinGPA": 2,
+    "minIELTS": 6,
+    "admissionsSource": "https://www.csu.edu/admissions/undergraduate/international_students.htm ; https://www.csu.edu/admissions/undergraduate/transfer_requirements.htm ; https://www.csu.edu/admissions/index.htm",
+    "admissionsYear": "2026",
+    "admissionsNote": "No admitted-student average GPA found. Transfer requires 2.0 cumulative GPA (4.0); freshman direct admission 2.5 unweighted. TOEFL iBT 68, IELTS 6.0 (also ACT 18/SAT 960 accepted), valid within 2 years."
   },
   {
     "id": "siuedwardsvillesiue-mens",
@@ -7322,8 +7907,7 @@ const INITIAL_COLLEGES = [
     "mascot": "Cougars",
     "headCoach": "Cale Wassermann",
     "coachEmail": "siuesoccer@siue.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
+    "minTOEFL": 72,
     "annualTuitionUSD": 13900,
     "roomAndBoardUSD": 10500,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -7343,7 +7927,12 @@ const INITIAL_COLLEGES = [
     "strengthLevel": 2,
     "strengthNote": "平均136位 (2026年 181位 / 2025年 166位 / 2024年 62位)",
     "siteUrl": "https://siuecougars.com/sports/mens-soccer",
-    "localeCode": 21
+    "localeCode": 21,
+    "minIELTS": 6,
+    "admissionsSource": "https://www.siue.edu/admissions/international/how-to-apply/english-proficiency.shtml",
+    "admissionsYear": "2026",
+    "admissionsConfidence": "high",
+    "admissionsNote": "Undergraduate min TOEFL iBT 72, IELTS 6.0 (no component below 5.5), PTE 50, Duolingo 110. No admitted GPA found on pages reached."
   },
   {
     "id": "libertyuniversity-mens",
@@ -7357,8 +7946,7 @@ const INITIAL_COLLEGES = [
     "mascot": "Flames",
     "headCoach": "Kelly Findley",
     "coachEmail": "flamessoccer@liberty.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
+    "minTOEFL": 61,
     "annualTuitionUSD": 24900,
     "roomAndBoardUSD": 12200,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -7382,7 +7970,12 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://libertyflames.com/sports/mens-soccer",
     "assistantCoach": "Carl Reynolds (Associate Head Coach); Alex Krakowiak (Assistant Coach); Dylan Lane (Director of Player Development)",
     "assistantCoachEmail": "lumensoccer@liberty.edu",
-    "localeCode": 13
+    "localeCode": 13,
+    "minIELTS": 6,
+    "admissionsSource": "https://www.liberty.edu/residential/international/undergraduate/; https://www.liberty.edu/residential/undergraduate/",
+    "admissionsYear": "2026",
+    "admissionsConfidence": "high",
+    "admissionsNote": "TOEFL iBT 61 (79 for School of Aeronautics); IELTS 6.0 (6.5 Aeronautics); Duolingo 90. Liberty states no set minimum GPA for undergraduate admission (case-by-case). CDS not located."
   },
   {
     "id": "lindenwooduniversity-mens",
@@ -7396,8 +7989,6 @@ const INITIAL_COLLEGES = [
     "mascot": "Lions",
     "headCoach": "Kris Bertsch",
     "coachEmail": "lionssoccer@lindenwood.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
     "annualTuitionUSD": 19800,
     "roomAndBoardUSD": 10900,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -7433,8 +8024,6 @@ const INITIAL_COLLEGES = [
     "mascot": "Panthers",
     "headCoach": "Ruy Vaz",
     "coachEmail": "rrvazfilho@eiu.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
     "annualTuitionUSD": 15800,
     "roomAndBoardUSD": 10800,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -7471,8 +8060,6 @@ const INITIAL_COLLEGES = [
     "mascot": "Screaming Eagles",
     "headCoach": "Mat Santoro",
     "coachEmail": "usisoccer@usi.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
     "annualTuitionUSD": 21500,
     "roomAndBoardUSD": 10900,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -7492,7 +8079,12 @@ const INITIAL_COLLEGES = [
     "strengthLevel": 1,
     "strengthNote": "平均203位 (2026年 209位 / 2025年 190位 / 2024年 211位)",
     "siteUrl": "https://usiscreamingeagles.com/sports/mens-soccer",
-    "localeCode": 22
+    "localeCode": 22,
+    "transferMinGPA": 2,
+    "admissionsSource": "https://www.usi.edu/admissions/transfer-students",
+    "admissionsYear": "current",
+    "admissionsConfidence": "high",
+    "admissionsNote": "Transfer min cumulative 2.0 on 4.0 scale. TOEFL not found."
   },
   {
     "id": "highpointuniversity-mens",
@@ -7506,8 +8098,6 @@ const INITIAL_COLLEGES = [
     "mascot": "Panthers",
     "headCoach": "Zach Haines",
     "coachEmail": "hpusoccer@highpoint.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
     "annualTuitionUSD": 42900,
     "roomAndBoardUSD": 16900,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -7545,8 +8135,7 @@ const INITIAL_COLLEGES = [
     "mascot": "Eagles",
     "headCoach": "Dale Parker",
     "coachEmail": "parkerdg@winthrop.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
+    "minTOEFL": 68,
     "annualTuitionUSD": 30500,
     "roomAndBoardUSD": 10800,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -7567,7 +8156,12 @@ const INITIAL_COLLEGES = [
     "strengthNote": "平均181位 (2026年 151位 / 2025年 210位 / 2024年 182位)",
     "siteUrl": "https://winthropeagles.com/sports/mens-soccer",
     "coachVerified": true,
-    "localeCode": 13
+    "localeCode": 13,
+    "minIELTS": 6,
+    "admissionsSource": "https://www.winthrop.edu/international/freshmen-students.aspx",
+    "admissionsYear": "2026",
+    "admissionsConfidence": "high",
+    "admissionsNote": "TOEFL iBT 68 (520 paper); IELTS 6.0 with no subscore below 5. Same for transfers. GPA not found on official pages (CDS not located)."
   },
   {
     "id": "gardner-webbuniversi-mens",
@@ -7581,8 +8175,6 @@ const INITIAL_COLLEGES = [
     "mascot": "Runnin' Bulldogs",
     "headCoach": "Jonathan Lagos",
     "coachEmail": "msoccer@gardner-webb.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
     "annualTuitionUSD": 32800,
     "roomAndBoardUSD": 11400,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -7621,8 +8213,7 @@ const INITIAL_COLLEGES = [
     "mascot": "Lancers",
     "headCoach": "Paul Gilbert",
     "coachEmail": "gilbertpe@longwood.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
+    "minTOEFL": 79,
     "annualTuitionUSD": 31200,
     "roomAndBoardUSD": 12500,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -7645,7 +8236,12 @@ const INITIAL_COLLEGES = [
     "strengthLevel": 1,
     "strengthNote": "平均155位 (2026年 96位 / 2025年 188位 / 2024年 180位)",
     "siteUrl": "https://longwoodlancers.com/sports/mens-soccer",
-    "localeCode": 32
+    "localeCode": 32,
+    "minIELTS": 6.5,
+    "admissionsSource": "https://www.longwood.edu/admissions/international-students/",
+    "admissionsYear": "2025-26",
+    "admissionsConfidence": "high",
+    "admissionsNote": "TOEFL min 79/80, IELTS 6.5, Duolingo 115. GPA not found on official pages (CDS not located)."
   },
   {
     "id": "presbyteriancollege-mens",
@@ -7659,8 +8255,6 @@ const INITIAL_COLLEGES = [
     "mascot": "Blue Hose",
     "headCoach": "Nick Finotti",
     "coachEmail": "nafinotti@presby.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
     "annualTuitionUSD": 41500,
     "roomAndBoardUSD": 11900,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -7699,8 +8293,7 @@ const INITIAL_COLLEGES = [
     "mascot": "Bulldogs",
     "headCoach": "Danny Frid",
     "coachEmail": "dfrid@unca.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
+    "minTOEFL": 80,
     "annualTuitionUSD": 23900,
     "roomAndBoardUSD": 11200,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -7723,7 +8316,12 @@ const INITIAL_COLLEGES = [
     "strengthLevel": 2,
     "strengthNote": "平均141位 (2026年 130位 / 2025年 148位 / 2024年 146位)",
     "siteUrl": "https://uncabulldogs.com/sports/mens-soccer",
-    "localeCode": 13
+    "localeCode": 13,
+    "minIELTS": 6.5,
+    "admissionsSource": "https://admissions.unca.edu/apply/international-students; https://admissions.unca.edu/apply/first-year-students; https://admissions.unca.edu/apply/transfer-students",
+    "admissionsYear": "2026",
+    "admissionsConfidence": "high",
+    "admissionsNote": "TOEFL iBT 80 (550 paper) and IELTS 6.5 are minimums considered. First-year min 2.5 weighted HS GPA; transfers typically 2.0+ cumulative (not an explicit minimum). No admitted-student average GPA found (CDS only on Google Drive, text not extractable)."
   },
   {
     "id": "radforduniversity-mens",
@@ -7737,8 +8335,8 @@ const INITIAL_COLLEGES = [
     "mascot": "Highlanders",
     "headCoach": "Andy Cormack",
     "coachEmail": "acormack1@radford.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
+    "targetGPA": 3.52,
+    "minTOEFL": 68,
     "annualTuitionUSD": 25800,
     "roomAndBoardUSD": 11800,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -7761,7 +8359,14 @@ const INITIAL_COLLEGES = [
     "strengthLevel": 1,
     "strengthNote": "平均199位 (2026年 188位 / 2025年 204位 / 2024年 206位)",
     "siteUrl": "https://radfordathletics.com/sports/mens-soccer",
-    "localeCode": 31
+    "localeCode": 31,
+    "gpaBasis": "freshman-avg",
+    "transferMinGPA": 2,
+    "minIELTS": 6,
+    "admissionsSource": "https://www.radford.edu/institutional-research/_documents/cds-2025.pdf ; https://www.radford.edu/admissions/international/application-requirements.html ; https://www.radford.edu/admissions/transfer/index.html",
+    "admissionsYear": "2025-26",
+    "admissionsConfidence": "medium",
+    "admissionsNote": "CDS C12 avg HS GPA 3.52. TOEFL undergrad 68, IELTS undergrad 6.0 (5.5 min reading). gpaMin 2.0 is the cumulative college GPA for Virginia CC associate-degree guaranteed-transfer pathway, not general minimum."
   },
   {
     "id": "uscupstate-mens",
@@ -7775,8 +8380,7 @@ const INITIAL_COLLEGES = [
     "mascot": "Spartans",
     "headCoach": "Scott Halkett",
     "coachEmail": "spartanssoccer@uscupstate.edu",
-    "targetGPA": 3.2,
-    "minTOEFL": 75,
+    "minTOEFL": 61,
     "annualTuitionUSD": 24500,
     "roomAndBoardUSD": 10500,
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
@@ -7796,7 +8400,12 @@ const INITIAL_COLLEGES = [
     "strengthLevel": 1,
     "strengthNote": "平均162位 (2026年 134位 / 2025年 158位 / 2024年 195位)",
     "siteUrl": "https://upstatespartans.com/sports/mens-soccer",
-    "localeCode": 22
+    "localeCode": 22,
+    "minIELTS": 6,
+    "admissionsSource": "https://uscupstate.edu/admissions/international-students/",
+    "admissionsYear": "2026",
+    "admissionsConfidence": "high",
+    "admissionsNote": "TOEFL iBT 61, IELTS 6. No admitted GPA found."
   },
   {
     "id": "sdsu-mens",
@@ -7830,7 +8439,13 @@ const INITIAL_COLLEGES = [
     "strengthLevel": 3,
     "strengthNote": "平均95位 (2026年 129位 / 2025年 99位 / 2024年 57位)",
     "siteUrl": "https://goaztecs.com/sports/mens-soccer",
-    "localeCode": 11
+    "localeCode": 11,
+    "minTOEFL": 80,
+    "minIELTS": 6.5,
+    "admissionsSource": "https://admissions.sdsu.edu/international/first-years ; https://admissions.sdsu.edu/transfers/gpa-requirements",
+    "admissionsYear": "2026-27",
+    "admissionsConfidence": "high",
+    "admissionsNote": "Intl freshman min US-equivalent GPA 3.00. Transfer min GPA varies by major (2.00-3.00+), so gpaMin null. TOEFL iBT 80 (4 on new scale). No typical admit GPA found."
   },
   {
     "id": "franklinpierce-mens",
@@ -7904,7 +8519,13 @@ const INITIAL_COLLEGES = [
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "strengthLevel": 5,
     "strengthNote": "United Soccer Coaches D2ポール 3位 (2026-12-08)",
-    "localeCode": 13
+    "localeCode": 13,
+    "transferMinGPA": 2,
+    "minIELTS": 5.5,
+    "admissionsSource": "https://www.ucwv.edu/admissions/transfer-students/",
+    "admissionsYear": "2025-26",
+    "admissionsConfidence": "medium",
+    "admissionsNote": "Transfer proof of English: TOEFL iBT 68, IELTS 5.5 (transfer pathway; freshman international TOEFL not verified). Transfer min 2.0 GPA (12+ credits). Admit GPA not found."
   },
   {
     "id": "calpolypomona-mens",
@@ -7938,7 +8559,14 @@ const INITIAL_COLLEGES = [
     "assistantCoachEmail": "ehurtado@cpp.edu",
     "coachVerified": true,
     "siteUrl": "https://broncoathletics.com/sports/mens-soccer",
-    "localeCode": 21
+    "localeCode": 21,
+    "minTOEFL": 71,
+    "transferMinGPA": 2,
+    "minIELTS": 6,
+    "admissionsSource": "https://www.cpp.edu/admissions/international/freshmen.shtml; https://www.cpp.edu/admissions/transfer/requirements.shtml; https://www.cpp.edu/admissions/freshmen/requirements.shtml",
+    "admissionsYear": "2026-27",
+    "admissionsConfidence": "high",
+    "admissionsNote": "TOEFL iBT 71 (old scale; new 1-6 scale: 4.0). IELTS 6.0. Transfer min 2.00 GPA in transferable coursework. No admitted-student average GPA published; freshman min A-G GPA 2.5 CA / 3.0 non-CA (floor, not typical)."
   },
   {
     "id": "lynn-mens",
@@ -8549,7 +9177,13 @@ const INITIAL_COLLEGES = [
     "fwStats": "FW 11名 / 全40名 (28%)",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21〜2022-23",
-    "localeCode": 21
+    "localeCode": 21,
+    "minTOEFL": 70,
+    "minIELTS": 6,
+    "admissionsSource": "https://www.caldwell.edu/admissions/international-students/prospective-international-students/international-student-application-requirements-and-deadlines/",
+    "admissionsYear": "2026",
+    "admissionsConfidence": "high",
+    "admissionsNote": "Undergrad minimum TOEFL 70 (or 4 on new scale), IELTS 6.0; graduate requires TOEFL 83/IELTS 6.5; no GPA found"
   },
   {
     "id": "saltlake-mens",
@@ -8657,7 +9291,14 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://lagoldeneagles.com/sports/mens-soccer",
     "strengthLevel": 5,
     "strengthNote": "United Soccer Coaches D2ポール 5位 (2026-12-08)",
-    "localeCode": 11
+    "localeCode": 11,
+    "minTOEFL": 61,
+    "transferMinGPA": 2,
+    "minIELTS": 5.5,
+    "admissionsSource": "https://www.calstatela.edu/admissions/english-language-proficiency; https://www.calstatela.edu/admissions/international-transfer-admission",
+    "admissionsYear": "2026-27",
+    "admissionsConfidence": "high",
+    "admissionsNote": "Undergrad TOEFL iBT 61 (exam before 1/21/2026); new 1-6 scale 3.5. IELTS 5.5. Transfer min 2.0 GPA. Intl freshman min 3.00 GPA last 3 yrs. No admitted-average GPA found."
   },
   {
     "id": "barry-mens",
@@ -8693,7 +9334,15 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://gobarrybucs.com/sports/mens-soccer",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "localeCode": 21
+    "localeCode": 21,
+    "targetGPA": 3.5,
+    "minTOEFL": 61,
+    "gpaBasis": "freshman-avg",
+    "minIELTS": 6,
+    "admissionsSource": "https://www.barry.edu/en/institutional-research/quick-facts/; https://www.barry.edu/en/admissions/undergraduate/international-students/",
+    "admissionsYear": "Fall 2025",
+    "admissionsConfidence": "medium",
+    "admissionsNote": "Entering first-year cohort avg HS GPA 3.50 (middle 50% 3.05-3.92), enrolled not admitted; weighting unknown. Transfer TAG guarantee at 2.8 AA GPA (not a minimum)"
   },
   {
     "id": "midwesternstate-mens",
@@ -8729,7 +9378,13 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://msumustangs.com/sports/mens-soccer",
     "strengthLevel": 5,
     "strengthNote": "United Soccer Coaches D2ポール 9位 (2026-12-08)",
-    "localeCode": 12
+    "localeCode": 12,
+    "minTOEFL": 79,
+    "minIELTS": 6,
+    "admissionsSource": "https://msutexas.edu/global-education/international-students/test-scores.php",
+    "admissionsYear": "2026",
+    "admissionsConfidence": "high",
+    "admissionsNote": "Min TOEFL 79, IELTS 6.0, PTE 53, Duolingo 100. No GPA figures found."
   },
   {
     "id": "csupueblo-mens",
@@ -8765,7 +9420,12 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://gothunderwolves.com/sports/mens-soccer",
     "strengthLevel": 4,
     "strengthNote": "United Soccer Coaches D2ポール 14位 (2026-12-08)",
-    "localeCode": 12
+    "localeCode": 12,
+    "transferMinGPA": 2.3,
+    "admissionsSource": "https://www.csupueblo.edu/admissions/prospective-students/international-students/admissions-requirements.html",
+    "admissionsYear": "2026",
+    "admissionsConfidence": "high",
+    "admissionsNote": "Min 2.3 cumulative transfer GPA (4.0); first-year min 2.3 weighted. TOEFL score requirement not stated numerically"
   },
   {
     "id": "gannon-mens",
@@ -8803,7 +9463,13 @@ const INITIAL_COLLEGES = [
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "strengthLevel": 4,
     "strengthNote": "United Soccer Coaches D2ポール 15位 (2026-12-08)",
-    "localeCode": 13
+    "localeCode": 13,
+    "minTOEFL": 79,
+    "minIELTS": 6,
+    "admissionsSource": "https://www.gannon.edu/admissions/global-admissions-and-outreach/apply-to-gannon/",
+    "admissionsYear": "2025-26",
+    "admissionsConfidence": "high",
+    "admissionsNote": "TOEFL iBT 79 (below requires ESL). GPA requirements vary by program; none found."
   },
   {
     "id": "simonfraser-mens",
@@ -8837,7 +9503,13 @@ const INITIAL_COLLEGES = [
     "campUrl": "https://sfusoccercamps.com/",
     "coachVerified": true,
     "siteUrl": "https://athletics.sfu.ca/sports/mens-soccer",
-    "localeCode": 21
+    "localeCode": 21,
+    "minTOEFL": 88,
+    "transferMinGPA": 2,
+    "admissionsSource": "https://www.sfu.ca/students/admission/admission-requirements/english-language-requirement.html ; https://www.sfu.ca/students/admission/admission-requirements/transfer.html",
+    "admissionsYear": "2025-26",
+    "admissionsConfidence": "high",
+    "admissionsNote": "TOEFL iBT 88 overall, no part below 20 (tests prior to Jan 21 2026; new-scale requirement not captured). Transfer min 2.00 GPA (60%). Admit GPA not published (see Historical Admission Grade Ranges)."
   },
   {
     "id": "lenoirrhyne-mens",
@@ -8943,7 +9615,12 @@ const INITIAL_COLLEGES = [
     "campUrl": "https://fortlewissoccercamps.com/",
     "coachVerified": true,
     "siteUrl": "https://goskyhawks.com/sports/mens-soccer",
-    "localeCode": 32
+    "localeCode": 32,
+    "minIELTS": 5.5,
+    "admissionsSource": "https://www.fortlewis.edu/international",
+    "admissionsYear": "2026",
+    "admissionsConfidence": "high",
+    "admissionsNote": "TOEFL min given only on new 1-6 scale: 3.5; Duolingo 95, PTE 44"
   },
   {
     "id": "csumontereybay-mens",
@@ -8977,7 +9654,14 @@ const INITIAL_COLLEGES = [
     "campUrl": "https://csumbsoccercamps.com/",
     "coachVerified": true,
     "siteUrl": "https://otterathletics.com/sports/mens-soccer",
-    "localeCode": 22
+    "localeCode": 22,
+    "minTOEFL": 61,
+    "transferMinGPA": 2,
+    "minIELTS": 6,
+    "admissionsSource": "https://csumb.edu/admissions-aid/how-to-apply/international/; https://csumb.edu/admissions-aid/how-to-apply/transfer/",
+    "admissionsYear": "2026-27",
+    "admissionsConfidence": "high",
+    "admissionsNote": "Undergrad TOEFL iBT 61 (PBT 500), IELTS 6.0. Transfer min 2.0 GPA. Intl freshman min 2.5 HS GPA. No admitted-average GPA found."
   },
   {
     "id": "chicostate-mens",
@@ -9011,7 +9695,14 @@ const INITIAL_COLLEGES = [
     "campUrl": "https://chicostatesoccercamps.com/",
     "coachVerified": true,
     "siteUrl": "https://chicowildcats.com/sports/mens-soccer",
-    "localeCode": 12
+    "localeCode": 12,
+    "minTOEFL": 61,
+    "transferMinGPA": 2,
+    "minIELTS": 6,
+    "admissionsSource": "https://www.csuchico.edu/admissions/english-proficiency.shtml; https://www.csuchico.edu/admissions/international/requirements.shtml",
+    "admissionsYear": "2026-27",
+    "admissionsConfidence": "high",
+    "admissionsNote": "Undergrad TOEFL iBT 61, IELTS 6.0. Transfer min 2.0 GPA in transferable coursework (overseas transfer 2.40; intl freshman 3.0 GPA). Conditional admission without test available. No admitted-average GPA found."
   },
   {
     "id": "csusb-mens",
@@ -9047,7 +9738,14 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://csusbathletics.com/sports/mens-soccer",
     "strengthLevel": 5,
     "strengthNote": "United Soccer Coaches D2ポール 1位 (2026-12-08)",
-    "localeCode": 12
+    "localeCode": 12,
+    "minTOEFL": 61,
+    "transferMinGPA": 2,
+    "minIELTS": 5.5,
+    "admissionsSource": "https://www.csusb.edu/international-education/international-admissions/future-international-students/english-proficiency; https://www.csusb.edu/join-the-pack/future-students/apply/transfer-admissions-requirements",
+    "admissionsYear": "2026-27",
+    "admissionsConfidence": "high",
+    "admissionsNote": "Undergrad TOEFL iBT 61 (before 1/21/2026); new scale 3.5. IELTS 5.5. Transfer min 2.0 GPA (higher for Pre-Nursing/Social Work). No admitted-average GPA found."
   },
   {
     "id": "pba-mens",
@@ -9119,7 +9817,14 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://floridatechsports.com/sports/mens-soccer",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "localeCode": 13
+    "localeCode": 13,
+    "minTOEFL": 80,
+    "transferMinGPA": 2.5,
+    "minIELTS": 6.5,
+    "admissionsSource": "https://www.fit.edu/admissions/applying/transfer/ ; https://www.fit.edu/admission/applying/international/demonstrating-english-proficiency/",
+    "admissionsYear": "2025-26",
+    "admissionsConfidence": "high",
+    "admissionsNote": "Transfer min cumulative GPA 2.50 (general). TOEFL iBT 80 for tests before 2026-01-01; new 1-6 scale min 4.0 after. English proficiency required for enrollment. No admitted-GPA average found."
   },
   {
     "id": "pointloma-mens",
@@ -9191,7 +9896,14 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://svsucardinals.com/sports/mens-soccer",
     "strengthLevel": 4,
     "strengthNote": "United Soccer Coaches D2ポール 18位 (2026-12-08)",
-    "localeCode": 22
+    "localeCode": 22,
+    "minTOEFL": 61,
+    "transferMinGPA": 2.5,
+    "minIELTS": 5.5,
+    "admissionsSource": "https://www.svsu.edu/officeofinternationalprograms/admissions/transferstudent/",
+    "admissionsYear": "2026",
+    "admissionsConfidence": "high",
+    "admissionsNote": "Transfer min 2.5 GPA (also 2.5 for first-year intl; below may be probationary). TOEFL iBT 61 (sum of highest section scores) per transfer page; first-year page lists new-scale 4.0. IELTS 5.5."
   },
   {
     "id": "uindy-mens",
@@ -9227,7 +9939,12 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://athletics.uindy.edu/sports/mens-soccer",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "localeCode": 11
+    "localeCode": 11,
+    "transferMinGPA": 2,
+    "admissionsSource": "https://uindy.edu/admissions/admissions-transfers",
+    "admissionsYear": "2026",
+    "admissionsConfidence": "high",
+    "admissionsNote": "Transfer: 12+ college credits and 2.0 cumulative GPA for full-time admission. No admitted avg GPA or TOEFL minimum found on official pages."
   },
   {
     "id": "lander-mens",
@@ -9261,7 +9978,14 @@ const INITIAL_COLLEGES = [
     "campUrl": "https://landersoccercamps.com/",
     "coachVerified": true,
     "siteUrl": "https://landerbearcats.com/sports/mens-soccer",
-    "localeCode": 32
+    "localeCode": 32,
+    "minTOEFL": 70,
+    "transferMinGPA": 2,
+    "minIELTS": 6,
+    "admissionsSource": "https://www.lander.edu/admissions/undergraduate/international-students/how-to-apply.html; https://www.lander.edu/admissions/undergraduate/transfer-students.html",
+    "admissionsYear": "2026",
+    "admissionsConfidence": "high",
+    "admissionsNote": "TOEFL min 70 (IELTS 6.0, no subscore <5.0). Transfer min 2.0 cumulative GPA (12+ hrs). No admitted-GPA average found; CDS not located."
   },
   {
     "id": "youngharris-mens",
@@ -9446,7 +10170,13 @@ const INITIAL_COLLEGES = [
     "financialNote": "運営収支が赤字(収入が支出の86%)、純資産が3年で10%減 / IPEDS 2020-21～2022-23",
     "strengthLevel": 4,
     "strengthNote": "United Soccer Coaches D2ポール 16位 (2026-12-08)",
-    "localeCode": 11
+    "localeCode": 11,
+    "transferMinGPA": 2.5,
+    "minIELTS": 6.5,
+    "admissionsSource": "https://spu.edu/undergraduate-admissions/apply/international-students ; https://spu.edu/undergraduate-admissions/apply/transfer-students",
+    "admissionsYear": "2025-26",
+    "admissionsConfidence": "high",
+    "admissionsNote": "Transfer: typically min 2.5 GPA for general admission. TOEFL iBT 79 for tests before 2026; post-Jan-2026 new-scale min 4 (1-6 scale). English waiver for transfer GPA 3.0+. Admit GPA not found."
   },
   {
     "id": "southeastern-mens",
@@ -10318,7 +11048,13 @@ const INITIAL_COLLEGES = [
     "campUrl": "https://www.google.com/search?q=Shawnee+State+University+Soccer+ID+Camp",
     "siteUrl": "https://ssubears.com/sports/mens-soccer",
     "coachVerified": true,
-    "localeCode": 32
+    "localeCode": 32,
+    "minTOEFL": 60,
+    "minIELTS": 6,
+    "admissionsSource": "https://www.shawnee.edu/admissions/international/requirements.html",
+    "admissionsYear": "2025-26",
+    "admissionsConfidence": "high",
+    "admissionsNote": "TOEFL iBT 60 minimum (Nursing needs 84). No GPA found."
   },
   {
     "id": "westmont-mens",
@@ -10350,7 +11086,13 @@ const INITIAL_COLLEGES = [
     "campUrl": "https://www.google.com/search?q=Westmont+College+Soccer+ID+Camp",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "localeCode": 22
+    "localeCode": 22,
+    "minTOEFL": 83,
+    "minIELTS": 6.5,
+    "admissionsSource": "https://www.westmont.edu/admissions/international-students",
+    "admissionsYear": "2026",
+    "admissionsConfidence": "high",
+    "admissionsNote": "TOEFL/IELTS minimums stated; no admitted GPA found"
   },
   {
     "id": "vanguard-mens",
@@ -10454,7 +11196,14 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://saintleolions.com/sports/mens-soccer",
     "financialRisk": 2,
     "financialNote": "純資産が支出の1.2年分と薄い、純資産が3年で14%減、授業料収入への依存74% / IPEDS 2020-21～2022-23",
-    "localeCode": 31
+    "localeCode": 31,
+    "minTOEFL": 71,
+    "transferMinGPA": 2,
+    "minIELTS": 6,
+    "admissionsSource": "https://www.saintleo.edu/admissions/international",
+    "admissionsYear": "2025-26",
+    "admissionsConfidence": "high",
+    "admissionsNote": "Page states undergraduate GPA minimum 2.0/4.0 (holistic review); direct-entry TOEFL iBT 71, IELTS 6.0. No admitted-average GPA found."
   },
   {
     "id": "novasoutheastern-mens",
@@ -10554,7 +11303,13 @@ const INITIAL_COLLEGES = [
     "campUrl": "https://www.google.com/search?q=Eckerd+College+Soccer+ID+Camp",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "localeCode": 11
+    "localeCode": 11,
+    "minTOEFL": 79,
+    "minIELTS": 6.5,
+    "admissionsSource": "https://www.eckerd.edu/admission/international/",
+    "admissionsYear": "2026",
+    "admissionsConfidence": "high",
+    "admissionsNote": "TOEFL iBT 79 or 4.0 on new scale; no GPA found"
   },
   {
     "id": "flagler-mens",
@@ -10622,7 +11377,16 @@ const INITIAL_COLLEGES = [
     "campUrl": "https://www.google.com/search?q=University+of+West+Florida+Soccer+ID+Camp",
     "siteUrl": "https://goargos.com/sports/mens-soccer",
     "coachVerified": true,
-    "localeCode": 41
+    "localeCode": 41,
+    "targetGPA": 3.65,
+    "minTOEFL": 79,
+    "gpaBasis": "freshman-avg",
+    "transferMinGPA": 2,
+    "minIELTS": 6,
+    "admissionsSource": "https://uwf.edu/academic-affairs/departments/institutional-research/uwf-common-data-set/ (CDS_2025_2026.pdf C12) ; https://uwf.edu/admissions/undergraduate/apply/international/requirements/",
+    "admissionsYear": "CDS 2025-26",
+    "admissionsConfidence": "medium",
+    "admissionsNote": "CDS C12 average HS GPA 3.65 of enrolled first-time first-year students (4.0 scale; enrolled not admitted). Transfer min 2.00 college GPA overall and at last institution; international freshman min 2.50 HS GPA. TOEFL 79 for exams before Jan 21 2026 (4.5 on new scale after); IELTS 6.0; UWF holistic review."
   },
   {
     "id": "leeuniversity-mens",
@@ -10654,7 +11418,13 @@ const INITIAL_COLLEGES = [
     "campUrl": "https://www.google.com/search?q=Lee+University+Soccer+ID+Camp",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "localeCode": 13
+    "localeCode": 13,
+    "minTOEFL": 45,
+    "minIELTS": 6,
+    "admissionsSource": "https://www.leeuniversity.edu/wp-content/uploads/FA25_UpdatedInternationalStudentBooklet.pdf",
+    "admissionsYear": "2025",
+    "admissionsConfidence": "high",
+    "admissionsNote": "Intl booklet FA25: TOEFL iBT 45+ (PBT 450), IELTS 6, Duolingo 80. Alternative: SAT/ACT accepted per web page. No admitted-GPA found."
   },
   {
     "id": "unionuniversity-mens",
@@ -10719,7 +11489,16 @@ const INITIAL_COLLEGES = [
     "questionnaireUrl": "https://www.google.com/search?q=Valdosta+State+University+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=Valdosta+State+University+Soccer+ID+Camp",
     "siteUrl": "https://vstateblazers.com/sports/mens-soccer",
-    "localeCode": 13
+    "localeCode": 13,
+    "targetGPA": 3.43,
+    "minTOEFL": 69,
+    "gpaBasis": "freshman-avg",
+    "transferMinGPA": 2,
+    "minIELTS": 6,
+    "admissionsSource": "https://www.valdosta.edu/administration/institutional-research/documents/common-data-set/cds-2024-2025.pdf ; https://www.valdosta.edu/admissions/undergraduate/student-information/international-students.php ; https://www.valdosta.edu/admissions/undergraduate/student-information/transfer-students.php",
+    "admissionsYear": "2024-25",
+    "admissionsConfidence": "medium",
+    "admissionsNote": "CDS Fall 2024 C12 avg HS GPA 3.43. Transfer min 2.0 cumulative. TOEFL iBT 69, IELTS 6.0."
   },
   {
     "id": "columbusstate-mens",
@@ -10749,7 +11528,16 @@ const INITIAL_COLLEGES = [
     "rosterStats": "要確認",
     "questionnaireUrl": "https://www.google.com/search?q=Columbus+State+University+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=Columbus+State+University+Soccer+ID+Camp",
-    "localeCode": 12
+    "localeCode": 12,
+    "targetGPA": 3.18,
+    "minTOEFL": 69,
+    "gpaBasis": "freshman-avg",
+    "transferMinGPA": 2,
+    "minIELTS": 6,
+    "admissionsSource": "https://www.columbusstate.edu/institutional-research/_docs/common-data-set/cds-2024-2025.pdf ; https://www.columbusstate.edu/admissions/international/freshmen.php ; https://www.columbusstate.edu/admissions/international/transfer.php",
+    "admissionsYear": "2024-25",
+    "admissionsConfidence": "medium",
+    "admissionsNote": "CDS C12 avg HS GPA 3.18 (enrolled first-years). Transfer min college GPA 2.0 (intl transfer page); intl freshman min GPA 2.5 w/ evaluation. TOEFL 69 (iBT; Essentials not accepted), IELTS 6.0."
   },
   {
     "id": "northgeorgia-mens",
@@ -10785,7 +11573,16 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://ungathletics.com/sports/mens-soccer",
     "strengthLevel": 4,
     "strengthNote": "United Soccer Coaches D2ポール 24位 (2026-12-08)",
-    "localeCode": 32
+    "localeCode": 32,
+    "targetGPA": 3.4,
+    "minTOEFL": 79,
+    "gpaBasis": "freshman-avg",
+    "transferMinGPA": 2,
+    "minIELTS": 6.5,
+    "admissionsSource": "https://www.ung.edu/institutional-effectiveness-research-administration/_uploads/files/common-data-sets/cds-2024-2025-final.xlsx ; https://ung.edu/undergraduate-admissions/how-to-apply/international-student.php",
+    "admissionsYear": "2024-25",
+    "admissionsConfidence": "medium",
+    "admissionsNote": "CDS C12 avg HS GPA 3.4. Transfer min 2.0. Bachelor pathway TOEFL iBT 79 if taken before 2026 (new scale 4.0); associate pathway 69 (3.5 new); IELTS 6.5 bachelor (6.0 associate)."
   },
   {
     "id": "uscaiken-mens",
@@ -10816,7 +11613,14 @@ const INITIAL_COLLEGES = [
     "questionnaireUrl": "https://www.google.com/search?q=USC+Aiken+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=USC+Aiken+Soccer+ID+Camp",
     "coachVerified": true,
-    "localeCode": 21
+    "localeCode": 21,
+    "minTOEFL": 80,
+    "transferMinGPA": 2,
+    "minIELTS": 6,
+    "admissionsSource": "https://www.usca.edu/admissions/admission-types/international/english-proficiency-requirements/; https://www.usca.edu/admissions/admission-types/transfer/",
+    "admissionsYear": "2026",
+    "admissionsConfidence": "high",
+    "admissionsNote": "TOEFL iBT 80+ regular admission (61-79 provisional); IELTS 6.0 regular (5.5-6.0 provisional). Transfer min 2.0 GPA on 12+ transferable hours. No admitted-GPA average found."
   },
   {
     "id": "francismarion-mens",
@@ -10882,7 +11686,12 @@ const INITIAL_COLLEGES = [
     "rosterStats": "公式ロスター全19名 / 留学生6名 / MF 6名 (Sr・Gr 1名)",
     "questionnaireUrl": "https://www.google.com/search?q=UNC+Pembroke+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=UNC+Pembroke+Soccer+ID+Camp",
-    "localeCode": 32
+    "localeCode": 32,
+    "transferMinGPA": 2,
+    "admissionsSource": "https://www.uncp.edu/admissions/how-to-apply/transfer-students.html ; https://www.uncp.edu/admissions/how-to-apply/international-students.html",
+    "admissionsYear": "2025-26",
+    "admissionsConfidence": "high",
+    "admissionsNote": "Transfer minimum 2.0 cumulative GPA; freshman minimum 2.5 weighted HS GPA; international page lists no TOEFL/IELTS minimum"
   },
   {
     "id": "belmontabbey-mens",
@@ -10986,7 +11795,14 @@ const INITIAL_COLLEGES = [
     "coachVerified": true,
     "strengthLevel": 4,
     "strengthNote": "United Soccer Coaches D2ポール 11位 (2026-12-08)",
-    "localeCode": 21
+    "localeCode": 21,
+    "minTOEFL": 79,
+    "transferMinGPA": 2,
+    "minIELTS": 6,
+    "admissionsSource": "https://www.catawba.edu/international/ ; https://www.catawba.edu/transfer/",
+    "admissionsYear": "2026",
+    "admissionsConfidence": "high",
+    "admissionsNote": "TOEFL iBT 79/IELTS 6.0 listed as English proficiency options; transfer requires cumulative college GPA 2.0+; no admitted GPA found"
   },
   {
     "id": "carsonnewman-mens",
@@ -11019,7 +11835,13 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://www.cn.edu/event/mens-soccer-at-anderson-s-c",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "localeCode": 23
+    "localeCode": 23,
+    "minTOEFL": 74,
+    "minIELTS": 6,
+    "admissionsSource": "https://www.cn.edu/admissions-and-aid/international-students/",
+    "admissionsYear": "2026",
+    "admissionsConfidence": "high",
+    "admissionsNote": "Undergrad min TOEFL iBT 74, IELTS 6.0 (Duolingo 90). Transfer page gives no minimum GPA number. No admitted-GPA average found."
   },
   {
     "id": "marshill-mens",
@@ -11052,7 +11874,12 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://www.mhu.edu/event/mens-soccer-alumni-weekend",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "localeCode": 41
+    "localeCode": 41,
+    "minTOEFL": 61,
+    "admissionsSource": "https://www.mhu.edu/future-students/traditional-undergraduate/international-students/",
+    "admissionsYear": "2026",
+    "admissionsConfidence": "high",
+    "admissionsNote": "Minimum TOEFL stated as 61 internet-based (500 paper, 173 computer); no GPA stated"
   },
   {
     "id": "newberry-mens",
@@ -11153,7 +11980,13 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://lmurailsplitters.com/sports/mens-soccer",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "localeCode": 32
+    "localeCode": 32,
+    "minTOEFL": 61,
+    "minIELTS": 5.5,
+    "admissionsSource": "https://www.lmunet.edu/undergraduate-admissions/international-student-admissions.php",
+    "admissionsYear": "2026",
+    "admissionsConfidence": "high",
+    "admissionsNote": "Min iBT 61, IELTS 5.5 for admission. Transfer page states no minimum GPA (3.0 only for a scholarship). No admitted-GPA average found."
   },
   {
     "id": "lewisuniversity-mens",
@@ -11187,7 +12020,13 @@ const INITIAL_COLLEGES = [
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "coachVerified": true,
-    "localeCode": 21
+    "localeCode": 21,
+    "minTOEFL": 79,
+    "minIELTS": 6.5,
+    "admissionsSource": "https://www.lewisu.edu/admissions/international/english-proficiency-requirements.htm",
+    "admissionsYear": "2025-26",
+    "admissionsConfidence": "high",
+    "admissionsNote": "TOEFL iBT min 79, IELTS min 6.5 (PTE 52, Duolingo 105). No GPA data found."
   },
   {
     "id": "drury-mens",
@@ -11321,7 +12160,13 @@ const INITIAL_COLLEGES = [
     "campUrl": "https://www.google.com/search?q=Truman+State+University+Soccer+ID+Camp",
     "siteUrl": "https://trumanbulldogs.com/sports/mens-soccer",
     "coachVerified": true,
-    "localeCode": 33
+    "localeCode": 33,
+    "minTOEFL": 81,
+    "minIELTS": 6.5,
+    "admissionsSource": "https://international.truman.edu/new-students/requirements/",
+    "admissionsYear": "2026",
+    "admissionsConfidence": "high",
+    "admissionsNote": "Min TOEFL iBT 81 (new scale 4.5); IELTS 6.5 (7.0 nursing). Test-optional if HS GPA 3.0+ (freshman). No admitted avg GPA found."
   },
   {
     "id": "missouriST-mens",
@@ -11352,7 +12197,14 @@ const INITIAL_COLLEGES = [
     "questionnaireUrl": "https://www.google.com/search?q=Missouri+S%26T+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=Missouri+S%26T+Soccer+ID+Camp",
     "coachVerified": true,
-    "localeCode": 33
+    "localeCode": 33,
+    "minTOEFL": 80,
+    "transferMinGPA": 2.5,
+    "minIELTS": 6.5,
+    "admissionsSource": "https://futurestudents.mst.edu/admissions/international/freshmen/",
+    "admissionsYear": "2026",
+    "admissionsConfidence": "high",
+    "admissionsNote": "Full admission TOEFL iBT 80 for tests before 1/1/2026 (new scale 4.5); IELTS 6.5. Transfer min cum GPA 2.5 (futurestudents.mst.edu/admissions/international/transfer/). Freshmen with core GPA below 3.2 may need extra documents."
   },
   {
     "id": "kentuckywesleyan-mens",
@@ -11386,7 +12238,13 @@ const INITIAL_COLLEGES = [
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "coachVerified": true,
-    "localeCode": 13
+    "localeCode": 13,
+    "minTOEFL": 70,
+    "minIELTS": 6,
+    "admissionsSource": "https://kwc.edu/admissions/international/how-to-apply/",
+    "admissionsYear": "2026",
+    "admissionsConfidence": "high",
+    "admissionsNote": "Min TOEFL iBT 70, IELTS 6.0, Duolingo 105. No GPA stated."
   },
   {
     "id": "uwparkside-mens",
@@ -11416,7 +12274,13 @@ const INITIAL_COLLEGES = [
     "rosterStats": "公式ロスター全34名 / 留学生10名 / MF 14名 (Sr・Gr 4名)",
     "questionnaireUrl": "https://www.google.com/search?q=UW-Parkside+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=UW-Parkside+Soccer+ID+Camp",
-    "localeCode": 41
+    "localeCode": 41,
+    "minTOEFL": 71,
+    "minIELTS": 6,
+    "admissionsSource": "https://www.uwp.edu/international/internationaladmissions/",
+    "admissionsYear": "2025-26",
+    "admissionsConfidence": "high",
+    "admissionsNote": "TOEFL iBT 71, IELTS 6.0. Admit GPA not found."
   },
   {
     "id": "illinoisspringfield-mens",
@@ -11446,7 +12310,13 @@ const INITIAL_COLLEGES = [
     "rosterStats": "公式ロスター全30名 / 留学生11名 / MF 9名 (Sr・Gr 6名)",
     "questionnaireUrl": "https://www.google.com/search?q=University+of+Illinois+Springfield+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=University+of+Illinois+Springfield+Soccer+ID+Camp",
-    "localeCode": 12
+    "localeCode": 12,
+    "minTOEFL": 75,
+    "minIELTS": 6,
+    "admissionsSource": "https://www.uis.edu/international-applicants/english-proficiency-requirements",
+    "admissionsYear": "2026",
+    "admissionsConfidence": "high",
+    "admissionsNote": "TOEFL iBT 75 undergrad min (new TOEFL scale 4.0 from Jan 2026); IELTS 6.0. No admitted-GPA found."
   },
   {
     "id": "walsh-mens",
@@ -11480,7 +12350,14 @@ const INITIAL_COLLEGES = [
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "coachVerified": true,
-    "localeCode": 21
+    "localeCode": 21,
+    "minTOEFL": 62,
+    "transferMinGPA": 2,
+    "minIELTS": 5.5,
+    "admissionsSource": "https://www.walsh.edu/international-academic-requirements.html; https://www.walsh.edu/international-freshmen-admissions.html; https://www.walsh.edu/transfer/admissions.html",
+    "admissionsYear": "2025-26",
+    "admissionsConfidence": "high",
+    "admissionsNote": "Transfers with 2.0+ GPA automatically accepted; international freshmen/transfer min 2.0 on 4.0 scale. No typical admitted GPA found."
   },
   {
     "id": "findlay-mens",
@@ -11550,7 +12427,13 @@ const INITIAL_COLLEGES = [
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "coachVerified": true,
-    "localeCode": 13
+    "localeCode": 13,
+    "targetGPA": 2.5,
+    "gpaBasis": "stated",
+    "admissionsSource": "https://www.malone.edu/admissions-and-aid/undergraduate-admissions/",
+    "admissionsYear": "2025-26",
+    "admissionsConfidence": "high",
+    "admissionsNote": "Stated: typically look for GPA 2.5+ and ACT 15+ (first-year); test-optional requires 2.8. International requires TOEFL/IELTS/DET but no minimum published. Transfer min not stated."
   },
   {
     "id": "waynestate-mens",
@@ -11581,7 +12464,14 @@ const INITIAL_COLLEGES = [
     "questionnaireUrl": "https://www.google.com/search?q=Wayne+State+University+(Michigan)+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=Wayne+State+University+(Michigan)+Soccer+ID+Camp",
     "siteUrl": "https://wsuathletics.com/sports/mens-soccer",
-    "localeCode": 11
+    "localeCode": 11,
+    "minTOEFL": 79,
+    "transferMinGPA": 2.5,
+    "minIELTS": 6.5,
+    "admissionsSource": "https://wayne.edu/admissions/international/english-proficiency",
+    "admissionsYear": "2026",
+    "admissionsConfidence": "high",
+    "admissionsNote": "TOEFL iBT 79 for exams before 1/21/2026 (new scale 4.5 after); IELTS 6.5. Transfer min cumulative GPA 2.5 (wayne.edu/admissions/international/deadlines)."
   },
   {
     "id": "northwood-mens",
@@ -11613,7 +12503,13 @@ const INITIAL_COLLEGES = [
     "campUrl": "https://www.google.com/search?q=Northwood+University+Soccer+ID+Camp",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "localeCode": 13
+    "localeCode": 13,
+    "minTOEFL": 61,
+    "minIELTS": 6,
+    "admissionsSource": "https://international.northwood.edu/admissions/english-proficiency-policy/",
+    "admissionsYear": "2026",
+    "admissionsConfidence": "high",
+    "admissionsNote": "Undergrad min TOEFL iBT 61 (new scale 4); IELTS 6.0. Northwood requires min 2.0 GPA for admission (freshman, www.northwood.edu/admissions/). No admitted avg GPA found."
   },
   {
     "id": "adelphi-mens",
@@ -11647,7 +12543,13 @@ const INITIAL_COLLEGES = [
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "coachVerified": true,
-    "localeCode": 21
+    "localeCode": 21,
+    "minTOEFL": 80,
+    "minIELTS": 6.5,
+    "admissionsSource": "https://www.adelphi.edu/admissions/international/english-proficiency-requirements/",
+    "admissionsYear": "2026",
+    "admissionsConfidence": "high",
+    "admissionsNote": "TOEFL iBT 80+, IELTS 6.5+, Duolingo 110+; no admitted GPA found"
   },
   {
     "id": "bentley-mens",
@@ -11681,7 +12583,13 @@ const INITIAL_COLLEGES = [
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "coachVerified": true,
-    "localeCode": 13
+    "localeCode": 13,
+    "minTOEFL": 90,
+    "minIELTS": 7,
+    "admissionsSource": "https://www.bentley.edu/undergraduate/apply/transfer-applicant",
+    "admissionsYear": "2026",
+    "admissionsConfidence": "high",
+    "admissionsNote": "Preferred overall TOEFL iBT 90 (min sub-score 20) for tests before 1/21/26; new scale 4.5. IELTS preferred 7 (sub 6.5). Preferred score, not hard minimum. No admitted GPA found."
   },
   {
     "id": "saintanselm-mens",
@@ -11745,7 +12653,13 @@ const INITIAL_COLLEGES = [
     "campUrl": "https://www.google.com/search?q=Southern+Connecticut+State+University+Soccer+ID+Camp",
     "siteUrl": "https://scsuowls.com/sports/mens-soccer",
     "coachVerified": true,
-    "localeCode": 12
+    "localeCode": 12,
+    "minTOEFL": 72,
+    "minIELTS": 6,
+    "admissionsSource": "https://www.southernct.edu/admissions/international",
+    "admissionsYear": "2026",
+    "admissionsConfidence": "high",
+    "admissionsNote": "TOEFL 72 iBT (pre-2026), new scale 4.0 from 1/1/2026; no admitted GPA found"
   },
   {
     "id": "newhaven-mens",
@@ -11781,7 +12695,13 @@ const INITIAL_COLLEGES = [
     "coachVerified": true,
     "assistantCoach": "Vincenzo Diliberti (Assistant Men's Soccer Coach); Ritesh Mistry (Assistant Men's Soccer Coach); Sandro Branquinho (Graduate Assistant Men's Soccer Coach)",
     "assistantCoachEmail": "vdiliberti@newhaven.edu,rmistry@newhaven.edu",
-    "localeCode": 21
+    "localeCode": 21,
+    "minTOEFL": 75,
+    "minIELTS": 6,
+    "admissionsSource": "https://www.newhaven.edu/admissions/undergraduate/international/admission-requirements/english-language.php",
+    "admissionsYear": "current",
+    "admissionsConfidence": "high",
+    "admissionsNote": "Min TOEFL iBT 75, IELTS 6.0 (also Duolingo 105, PTE 53, SAT ERW 450). Typical admitted GPA not found."
   },
   {
     "id": "assumption-mens",
@@ -11881,7 +12801,13 @@ const INITIAL_COLLEGES = [
     "financialRisk": 2,
     "financialNote": "運営収支が赤字(収入が支出の89%)、純資産が3年で14%減 / IPEDS 2020-21～2022-23",
     "coachVerified": true,
-    "localeCode": 22
+    "localeCode": 22,
+    "minTOEFL": 79,
+    "minIELTS": 6.5,
+    "admissionsSource": "https://www.smcvt.edu/admission-aid/applysmc/languageproficiency/",
+    "admissionsYear": "2025-26",
+    "admissionsConfidence": "high",
+    "admissionsNote": "Duolingo min 110. GPA not found on official pages."
   },
   {
     "id": "nyit-mens",
@@ -11913,7 +12839,13 @@ const INITIAL_COLLEGES = [
     "campUrl": "https://www.google.com/search?q=New+York+Institute+of+Technology+(NYIT)+Soccer+ID+Camp",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "localeCode": 41
+    "localeCode": 41,
+    "minTOEFL": 79,
+    "minIELTS": 6,
+    "admissionsSource": "https://www.nyit.edu/admissions/international/",
+    "admissionsYear": "2025-26",
+    "admissionsConfidence": "high",
+    "admissionsNote": "Page lists TOEFL iBT 79 (old scale) / 4.0 (new scale) for full admission. No GPA found."
   },
   {
     "id": "molloy-mens",
@@ -11947,7 +12879,14 @@ const INITIAL_COLLEGES = [
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "coachVerified": true,
-    "localeCode": 21
+    "localeCode": 21,
+    "targetGPA": 3,
+    "gpaBasis": "stated",
+    "transferMinGPA": 2,
+    "admissionsSource": "https://www.molloy.edu/admissions-aid/first-year-admissions/admissions-criteria.php ; https://www.molloy.edu/admissions-aid/transfer-admissions/index.php",
+    "admissionsYear": "2026",
+    "admissionsConfidence": "high",
+    "admissionsNote": "Stated first-year HS GPA requirement of 3.0 (Molloy-recalculated, 100-pt scale noted); transfer minimum 2.0 cumulative for most majors (gpaMin left null as program-specific); TOEFL not found"
   },
   {
     "id": "westchester-mens",
@@ -11979,7 +12918,13 @@ const INITIAL_COLLEGES = [
     "campUrl": "https://www.google.com/search?q=West+Chester+University+Soccer+ID+Camp",
     "coachVerified": true,
     "siteUrl": "https://wcupagoldenrams.com/sports/mens-soccer",
-    "localeCode": 21
+    "localeCode": 21,
+    "minTOEFL": 80,
+    "minIELTS": 6,
+    "admissionsSource": "https://www.wcupa.edu/_admissions/SCH_ADM/internationalAdmission.aspx",
+    "admissionsYear": "2025-26",
+    "admissionsConfidence": "high",
+    "admissionsNote": "TOEFL iBT 80 min (4.5 on new scale). No GPA found."
   },
   {
     "id": "iup-mens",
@@ -12010,7 +12955,13 @@ const INITIAL_COLLEGES = [
     "questionnaireUrl": "https://www.google.com/search?q=Indiana+University+of+Pennsylvania+(IUP)+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=Indiana+University+of+Pennsylvania+(IUP)+Soccer+ID+Camp",
     "siteUrl": "https://iupathletics.com/sports/mens-soccer",
-    "localeCode": 32
+    "localeCode": 32,
+    "minTOEFL": 61,
+    "minIELTS": 5.5,
+    "admissionsSource": "https://www.iup.edu/admissions/international/undergraduate-student-requirements/index.html",
+    "admissionsYear": "2025-26",
+    "admissionsConfidence": "high",
+    "admissionsNote": "TOEFL iBT 61 min undergrad. No GPA found."
   },
   {
     "id": "eaststroudsburg-mens",
@@ -12042,7 +12993,13 @@ const INITIAL_COLLEGES = [
     "campUrl": "https://www.google.com/search?q=East+Stroudsburg+University+Soccer+ID+Camp",
     "siteUrl": "https://esuwarriors.com/sports/mens-soccer",
     "coachVerified": true,
-    "localeCode": 31
+    "localeCode": 31,
+    "minTOEFL": 79,
+    "minIELTS": 6,
+    "admissionsSource": "https://www.esu.edu/admission-aid/international-admissions/international-undergraduate-admissions.php",
+    "admissionsYear": "2025-26",
+    "admissionsConfidence": "high",
+    "admissionsNote": "TOEFL iBT 79 min. No GPA found."
   },
   {
     "id": "millersville-mens",
@@ -12074,7 +13031,14 @@ const INITIAL_COLLEGES = [
     "campUrl": "https://www.google.com/search?q=Millersville+University+Soccer+ID+Camp",
     "siteUrl": "https://millersvilleathletics.com/sports/mens-soccer",
     "coachVerified": true,
-    "localeCode": 21
+    "localeCode": 21,
+    "minTOEFL": 70,
+    "transferMinGPA": 2,
+    "minIELTS": 6,
+    "admissionsSource": "https://www.millersville.edu/international/prospective-students/english-proficiency.php; https://www.millersville.edu/admissions/undergrad/apply/transfers.php",
+    "admissionsYear": "2025-26",
+    "admissionsConfidence": "high",
+    "admissionsNote": "Transfer: typically need 2.0 min cumulative GPA. TOEFL iBT 70 undergrad; IELTS 6.0 no subscore below 5. No typical admitted GPA found."
   },
   {
     "id": "setonhill-mens",
@@ -12173,7 +13137,14 @@ const INITIAL_COLLEGES = [
     "campUrl": "https://www.google.com/search?q=Wheeling+University+Soccer+ID+Camp",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "localeCode": 13
+    "localeCode": 13,
+    "minTOEFL": 80,
+    "transferMinGPA": 2,
+    "minIELTS": 6,
+    "admissionsSource": "https://wheeling.edu/admissions/international-students/ ; https://wheeling.edu/admissions/transfer-students/",
+    "admissionsYear": "2025-26",
+    "admissionsConfidence": "high",
+    "admissionsNote": "TOEFL iBT 80, IELTS 6.0; intl secondary school GPA 2.75; transfer min 2.0 college GPA. Admit GPA not found."
   },
   {
     "id": "concordwv-mens",
@@ -12205,7 +13176,13 @@ const INITIAL_COLLEGES = [
     "campUrl": "https://www.google.com/search?q=Concord+University+Soccer+ID+Camp",
     "siteUrl": "https://cumountainlions.com/sports/mens-soccer",
     "coachVerified": true,
-    "localeCode": 41
+    "localeCode": 41,
+    "transferMinGPA": 2,
+    "minIELTS": 6,
+    "admissionsSource": "https://www.concord.edu/admissions/international/admission-requirements ; https://www.concord.edu/admissions/transfer-students",
+    "admissionsYear": "2025-26",
+    "admissionsConfidence": "high",
+    "admissionsNote": "TOEFL stated only on new scale: iBT 4.0 composite (sections 3.5). IELTS 6.0. Transfer min 2.0 cumulative college GPA. CDS PDF form fields not extractable."
   },
   {
     "id": "hawaiipacific-mens",
@@ -12305,7 +13282,13 @@ const INITIAL_COLLEGES = [
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "coachVerified": true,
-    "localeCode": 11
+    "localeCode": 11,
+    "minTOEFL": 61,
+    "minIELTS": 6,
+    "admissionsSource": "https://www.fresno.edu/undergraduate/admission/international-students/international-undergraduate-english-proficiency",
+    "admissionsYear": "2026-27",
+    "admissionsConfidence": "high",
+    "admissionsNote": "TOEFL iBT 61 overall (PBT 500; section minimums 13/15/15), IELTS 6.0. No GPA info found on admissions pages."
   },
   {
     "id": "dominicanca-mens",
@@ -12341,7 +13324,13 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://dominicanathletics.com/sports/mens-soccer",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "localeCode": 13
+    "localeCode": 13,
+    "minTOEFL": 80,
+    "minIELTS": 6.5,
+    "admissionsSource": "https://www.dominican.edu/admissions/international-admissions; https://www.dominican.edu/admissions/transfer-admissions/penguin-path",
+    "admissionsYear": "2026-27",
+    "admissionsConfidence": "high",
+    "admissionsNote": "TOEFL iBT 80 (PBT 550), IELTS 6.5. No admitted GPA or general minimum found; Penguin Path guaranteed transfer admission requires 2.5 cumulative GPA (program criterion only)."
   },
   {
     "id": "csudh-mens",
@@ -12375,7 +13364,14 @@ const INITIAL_COLLEGES = [
     "assistantCoach": "Patryk Tenorio",
     "assistantCoachEmail": "ptenorio@csudh.edu",
     "siteUrl": "https://gotoros.com/sports/mens-soccer",
-    "localeCode": 13
+    "localeCode": 13,
+    "minTOEFL": 61,
+    "transferMinGPA": 2,
+    "minIELTS": 5.5,
+    "admissionsSource": "https://www.csudh.edu/future-students/international/english-proficiency; https://www.csudh.edu/future-students/transfer/admitted/admissions-requirements/",
+    "admissionsYear": "2026-27",
+    "admissionsConfidence": "high",
+    "admissionsNote": "Undergrad TOEFL iBT 61, IELTS 5.5 (graduate: 80/6.5). Transfer min 2.00 GPA in transferable units. No admitted-student average GPA found."
   },
   {
     "id": "csueastbay-mens",
@@ -12442,7 +13438,12 @@ const INITIAL_COLLEGES = [
     "assistantCoach": "Matt Aldama",
     "assistantCoachEmail": "maldama@csusm.edu",
     "siteUrl": "https://csusmcougars.com/sports/mens-soccer",
-    "localeCode": 21
+    "localeCode": 21,
+    "transferMinGPA": 2,
+    "admissionsSource": "https://www.csusm.edu/global/admissions/ugadmiss/wanttoapply.html; https://www.csusm.edu/admissions/how-to-apply/transfer/index.html",
+    "admissionsYear": "2026-27",
+    "admissionsConfidence": "medium",
+    "admissionsNote": "Transfer min 2.0 cumulative GPA. Intl freshman requires equivalent of 2.5 GPA. English proficiency page did not display a numeric TOEFL minimum (conditional admission available without a passing score). No admitted-average GPA found."
   },
   {
     "id": "sfstate-mens",
@@ -12472,7 +13473,14 @@ const INITIAL_COLLEGES = [
     "rosterStats": "要確認",
     "questionnaireUrl": "https://www.google.com/search?q=San+Francisco+State+University+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=San+Francisco+State+University+Soccer+ID+Camp",
-    "localeCode": 11
+    "localeCode": 11,
+    "minTOEFL": 61,
+    "transferMinGPA": 2,
+    "minIELTS": 6,
+    "admissionsSource": "https://www.sfsu.edu/departments/undergraduate-admissions-and-recruitment/admission-requirements/international/english-language-proficiency; https://www.sfsu.edu/admission-aid/how-apply/transfer-sfsu; https://www.sfsu.edu/admission-aid/how-apply/international-freshmen",
+    "admissionsYear": "2026-27",
+    "admissionsConfidence": "high",
+    "admissionsNote": "Undergrad TOEFL iBT 61, IELTS 6.0. Transfer min 2.00 GPA in transferable courses; intl freshman (non-US HS) min 2.50. No admitted-average GPA published on these pages."
   },
   {
     "id": "westernwashington-mens",
@@ -12505,7 +13513,12 @@ const INITIAL_COLLEGES = [
     "coachVerified": true,
     "assistantCoach": "Chuck Pitts",
     "assistantCoachEmail": "wwumsoccer@wwu.edu",
-    "localeCode": 13
+    "localeCode": 13,
+    "minIELTS": 6,
+    "admissionsSource": "https://admissions.wwu.edu/international/apply",
+    "admissionsYear": "2025-26",
+    "admissionsConfidence": "high",
+    "admissionsNote": "TOEFL iBT 79 prior to Jan 21 2026; from Jan 21 2026 new scale 4.0 or higher. IELTS 6.0, Duolingo 105. Admit GPA not found."
   },
   {
     "id": "saintmartins-mens",
@@ -12539,7 +13552,13 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://smusaints.com/sports/mens-soccer",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "localeCode": 13
+    "localeCode": 13,
+    "minTOEFL": 71,
+    "minIELTS": 6,
+    "admissionsSource": "https://www.stmartin.edu/admissions-financial-aid/international-students/ell-program",
+    "admissionsYear": "2025-26 (effective spring 2026)",
+    "admissionsConfidence": "high",
+    "admissionsNote": "Full undergraduate admission: TOEFL iBT 71, IELTS 6.0, Duolingo 100. Trustee scholarship transfers need 3.5 (not admit GPA). Admit GPA not found."
   },
   {
     "id": "coloradomesa-mens",
@@ -12571,7 +13590,12 @@ const INITIAL_COLLEGES = [
     "campUrl": "https://www.google.com/search?q=Colorado+Mesa+University+Soccer+ID+Camp",
     "siteUrl": "https://cmumavericks.com/sports/mens-soccer",
     "coachVerified": true,
-    "localeCode": 13
+    "localeCode": 13,
+    "transferMinGPA": 2.4,
+    "admissionsSource": "https://www.coloradomesa.edu/admissions/requirements/transfer/index.html",
+    "admissionsYear": "2026",
+    "admissionsConfidence": "high",
+    "admissionsNote": "Min cumulative transfer GPA 2.40 generally required; no TOEFL minimum found on international page"
   },
   {
     "id": "regis-mens",
@@ -12609,7 +13633,13 @@ const INITIAL_COLLEGES = [
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "strengthLevel": 4,
     "strengthNote": "United Soccer Coaches D2ポール 12位 (2026-12-08)",
-    "localeCode": 11
+    "localeCode": 11,
+    "minTOEFL": 78,
+    "minIELTS": 6,
+    "admissionsSource": "https://www.regis.edu/admissions/international-students/index",
+    "admissionsYear": "2026",
+    "admissionsConfidence": "high",
+    "admissionsNote": "TOEFL iBT 78+, IELTS 6.0+; no GPA found"
   },
   {
     "id": "metrostatedenver-mens",
@@ -12705,7 +13735,14 @@ const INITIAL_COLLEGES = [
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "coachVerified": true,
-    "localeCode": 11
+    "localeCode": 11,
+    "minTOEFL": 79,
+    "transferMinGPA": 2.5,
+    "minIELTS": 6,
+    "admissionsSource": "https://www.stedwards.edu/academics/student-success/international-students/new-returning-international-students; https://www.stedwards.edu/admission/transfer",
+    "admissionsYear": "2026",
+    "admissionsConfidence": "medium",
+    "admissionsNote": "TOEFL 79/IELTS 6.0 from international-student page (context partly dual-degree/exchange; admission page lists TOEFL without a number). Transfer: applicants encouraged to have cumulative college GPA of at least 2.5."
   },
   {
     "id": "stmarystx-mens",
@@ -12737,7 +13774,14 @@ const INITIAL_COLLEGES = [
     "campUrl": "https://www.google.com/search?q=St.+Mary's+University+(Texas)+Soccer+ID+Camp",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "localeCode": 11
+    "localeCode": 11,
+    "minTOEFL": 80,
+    "transferMinGPA": 2.5,
+    "minIELTS": 6,
+    "admissionsSource": "https://www.stmarytx.edu/admission/international-admission/; https://www.stmarytx.edu/admission/transfer/",
+    "admissionsYear": "2026",
+    "admissionsConfidence": "high",
+    "admissionsNote": "TOEFL iBT 80, IELTS 6.0, Duolingo 110+. Transfer: cumulative 2.5 on 4.0 is a good starting point (not hard minimum). No admitted-GPA average found."
   },
   {
     "id": "uttyler-mens",
@@ -12767,7 +13811,14 @@ const INITIAL_COLLEGES = [
     "rosterStats": "公式ロスター全35名 / 留学生13名 / MF 10名 (Sr・Gr 1名) / 出身地不明3名",
     "questionnaireUrl": "https://www.google.com/search?q=UT+Tyler+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=UT+Tyler+Soccer+ID+Camp",
-    "localeCode": 12
+    "localeCode": 12,
+    "minTOEFL": 79,
+    "transferMinGPA": 2,
+    "minIELTS": 6.5,
+    "admissionsSource": "https://www.uttyler.edu/admissions/international/",
+    "admissionsYear": "2025-26",
+    "admissionsConfidence": "high",
+    "admissionsNote": "Transfer min 2.0 cumulative GPA (30+ hrs); freshman min 2.75 GPA if not top quartile. Typical admitted GPA not found."
   },
   {
     "id": "utpb-mens",
@@ -12798,7 +13849,14 @@ const INITIAL_COLLEGES = [
     "questionnaireUrl": "https://www.google.com/search?q=UT+Permian+Basin+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=UT+Permian+Basin+Soccer+ID+Camp",
     "siteUrl": "https://www.utpb.edu/sports/mens-soccer",
-    "localeCode": 12
+    "localeCode": 12,
+    "minTOEFL": 79,
+    "transferMinGPA": 2,
+    "minIELTS": 6.5,
+    "admissionsSource": "https://www.utpb.edu/admissions-aid/apply-to-ut-permian-basin/international-student; https://www.utpb.edu/admissions-aid/apply-to-ut-permian-basin/transfer-student",
+    "admissionsYear": "2026",
+    "admissionsConfidence": "high",
+    "admissionsNote": "TOEFL iBT 79 (pBT 550); IELTS 6.5 with 6.0 each subscore. Transfer min 2.0 GPA. Freshman automatic admission at 3.0 GPA (threshold, not average), so gpa left null."
   },
   {
     "id": "lubbockchristian-mens",
@@ -14567,7 +15625,13 @@ const INITIAL_COLLEGES = [
     "roomAndBoardUSD": 17980,
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "localeCode": 11
+    "localeCode": 11,
+    "minTOEFL": 79,
+    "minIELTS": 6.5,
+    "admissionsSource": "https://www.luc.edu/undergrad/admissions/internationalstudents/ ; https://www.luc.edu/undergrad/admissions/transferstudents/",
+    "admissionsYear": "2026",
+    "admissionsConfidence": "high",
+    "admissionsNote": "TOEFL min 79 (4.5 on new scale for tests after Jan 1 2026), IELTS 6.5, PTE 53, Duolingo 110. No admitted-student GPA found. The 3.0 transfer GPA seen applies only to the Engineering program, so not recorded as gpaMin."
   },
   {
     "id": "northwesternuniversi-mens",
@@ -14637,7 +15701,13 @@ const INITIAL_COLLEGES = [
     "roomAndBoardUSD": 24634,
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "localeCode": 21
+    "localeCode": 21,
+    "minTOEFL": 79,
+    "minIELTS": 6.5,
+    "admissionsSource": "https://www.merrimack.edu/admission/undergraduate/international/application-process/",
+    "admissionsYear": "current",
+    "admissionsConfidence": "high",
+    "admissionsNote": "TOEFL iBT 79 (no subscore under 18); IELTS 6.5. No GPA published."
   },
   {
     "id": "iuindy-mens",
@@ -14670,7 +15740,13 @@ const INITIAL_COLLEGES = [
     "strengthNote": "平均170位 (2026年 184位 / 2025年 168位 / 2024年 158位)",
     "annualTuitionUSD": 36110,
     "roomAndBoardUSD": 14006,
-    "localeCode": 11
+    "localeCode": 11,
+    "targetGPA": 3.53,
+    "gpaBasis": "freshman-avg",
+    "admissionsSource": "https://indianapolis.iu.edu/admissions/class-profile.html",
+    "admissionsYear": "current class profile",
+    "admissionsConfidence": "high",
+    "admissionsNote": "Average HS GPA 3.53, middle 50% 3.22-3.92. TOEFL not found."
   },
   {
     "id": "utahtechuniversity-mens",
@@ -14704,7 +15780,13 @@ const INITIAL_COLLEGES = [
     "annualTuitionUSD": 19628,
     "roomAndBoardUSD": 7750,
     "intlFriendlyRating": "High",
-    "localeCode": 12
+    "localeCode": 12,
+    "minTOEFL": 68,
+    "minIELTS": 6,
+    "admissionsSource": "https://international.utahtech.edu/prospective-faq/; https://admissions.utahtech.edu/first-year-admissions/",
+    "admissionsYear": "2026",
+    "admissionsConfidence": "high",
+    "admissionsNote": "TOEFL iBT overall 68+ with Reading 22+ and Writing 24+ (before Dec 2025); new scale overall 4+ (Reading 4.0+, Writing 4.5+). IELTS 6.0 (R and W 6.0+). Open-enrollment; no GPA stated; only old CDS (to 2017-18) posted."
   },
   {
     "id": "loyolamarymountunive-mens",
@@ -14739,7 +15821,14 @@ const INITIAL_COLLEGES = [
     "roomAndBoardUSD": 23602,
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "localeCode": 11
+    "localeCode": 11,
+    "minTOEFL": 90,
+    "transferMinGPA": 3,
+    "minIELTS": 6.5,
+    "admissionsSource": "https://bulletin.lmu.edu/admission/",
+    "admissionsYear": "2026-27",
+    "admissionsConfidence": "high",
+    "admissionsNote": "Transfer min cumulative 3.00 (may not suffice). TOEFL iBT 90 for tests before 2026-01-21 (4.5 on new scale). Typical admit GPA not found."
   },
   {
     "id": "indianhills-mens",
@@ -15306,7 +16395,14 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://senatornation.com/sports/mens-soccer",
     "strengthLevel": 5,
     "strengthNote": "United Soccer Coaches D2ポール 7位 (2026-12-08)",
-    "localeCode": 33
+    "localeCode": 33,
+    "minTOEFL": 63,
+    "transferMinGPA": 2.5,
+    "minIELTS": 5,
+    "admissionsSource": "https://www.dewv.edu/new-students/international/ ; https://www.dewv.edu/new-students/transfer/",
+    "admissionsYear": "2025-26",
+    "admissionsConfidence": "high",
+    "admissionsNote": "TOEFL iBT min 63 (paper 500), IELTS 5.0. Transfer min 2.5 GPA (12+ credits). Admit GPA not found."
   },
   {
     "id": "emoryhenry-mens",
@@ -15341,7 +16437,15 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://www.gowasps.com/sports/msoc/index",
     "strengthLevel": 5,
     "strengthNote": "United Soccer Coaches D2ポール 8位 (2026-12-08)",
-    "localeCode": 41
+    "localeCode": 41,
+    "targetGPA": 3.3,
+    "minTOEFL": 60,
+    "gpaBasis": "transfer",
+    "minIELTS": 5.5,
+    "admissionsSource": "https://www.ehc.edu/admission/ ; https://www.emoryhenry.edu/admission/how-to-apply/international/",
+    "admissionsYear": "2025-26",
+    "admissionsConfidence": "high",
+    "admissionsNote": "Admission FAQ: average GPA for new students First-Year 3.5, Transfer 3.3 (weighting unstated). TOEFL min 60 (41-59 admitted with ELL support)."
   },
   {
     "id": "treveccanazarene-mens",
@@ -15376,7 +16480,13 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://tnutrojans.com/sports/mens-soccer",
     "strengthLevel": 4,
     "strengthNote": "United Soccer Coaches D2ポール 17位 (2026-12-08)",
-    "localeCode": 11
+    "localeCode": 11,
+    "minTOEFL": 79,
+    "minIELTS": 6.5,
+    "admissionsSource": "https://www.trevecca.edu/admissions/international-students",
+    "admissionsYear": "2026",
+    "admissionsConfidence": "high",
+    "admissionsNote": "Trevecca requires TOEFL 79, IELTS 6.5, Duolingo 110. No GPA figures found."
   },
   {
     "id": "uccs-mens",
@@ -15446,7 +16556,13 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://lmcbobcats.com/sports/mens-soccer",
     "strengthLevel": 4,
     "strengthNote": "United Soccer Coaches D2ポール 23位 (2026-12-08)",
-    "localeCode": 42
+    "localeCode": 42,
+    "minTOEFL": 80,
+    "minIELTS": 6.5,
+    "admissionsSource": "https://www.lmc.edu/admissions/undergraduate/index.htm",
+    "admissionsYear": "2026",
+    "admissionsConfidence": "high",
+    "admissionsNote": "TOEFL iBT 80, IELTS 6.5, Duolingo 110; transfer needs 2.0 GPA at Lees-McRae for graduation only; no admitted GPA found"
   },
   {
     "id": "westernoregon-mens",
@@ -15480,7 +16596,14 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://wouwolves.com/sports/mens-soccer",
     "strengthLevel": 4,
     "strengthNote": "United Soccer Coaches D2ポール 25位 (2026-12-08)",
-    "localeCode": 31
+    "localeCode": 31,
+    "minTOEFL": 60,
+    "transferMinGPA": 2.25,
+    "minIELTS": 5.5,
+    "admissionsSource": "https://wou.edu/international/admission/; https://wou.edu/admissions/transfer/",
+    "admissionsYear": "2026-27",
+    "admissionsConfidence": "high",
+    "admissionsNote": "Min 2.75 unweighted HS GPA (freshman); transfer min 2.25 cumulative (2.0 for Oregon transfer module/associate). TOEFL iBT 60 undergrad (3.5 new scale). No typical admitted GPA found."
   }
 ];
 
@@ -15507,6 +16630,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       22
+    ],
+    "targetGPA": [
+      3.2,
+      null
+    ],
+    "minTOEFL": [
+      75,
+      80
+    ],
+    "transferMinGPA": [
+      null,
+      2.5
+    ],
+    "minIELTS": [
+      null,
+      6.5
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.clemson.edu/admissions/undergraduate-admissions/apply/international.html"
+    ],
+    "admissionsYear": [
+      null,
+      "2026"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "Transfer: cumulative 2.5 minimum, 3.0 preferred. TOEFL iBT 80 (4 on new scale); IELTS 6.5 with 6.0 subscores. No admitted GPA found."
     ]
   },
   "wakeforestuniversity-mens": {
@@ -15549,6 +16704,14 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       11
+    ],
+    "targetGPA": [
+      3.2,
+      null
+    ],
+    "minTOEFL": [
+      75,
+      null
     ]
   },
   "universityofvirginia-mens": {
@@ -15575,6 +16738,14 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       22
+    ],
+    "targetGPA": [
+      3.7,
+      null
+    ],
+    "minTOEFL": [
+      100,
+      null
     ]
   },
   "syracuseuniversity-mens": {
@@ -15617,6 +16788,34 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       12
+    ],
+    "targetGPA": [
+      3.2,
+      null
+    ],
+    "minTOEFL": [
+      75,
+      85
+    ],
+    "minIELTS": [
+      null,
+      6.5
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.syracuse.edu/admissions-aid/apply/international/undergraduate/requirements/"
+    ],
+    "admissionsYear": [
+      null,
+      "2025-26"
+    ],
+    "admissionsConfidence": [
+      null,
+      "medium"
+    ],
+    "admissionsNote": [
+      null,
+      "Page table gives PREFERRED scores by college: TOEFL 85+ (new scale 4.5) / IELTS 6.5+ for most colleges (Arts & Sciences etc.); Whitman/Architecture 90 (5) / 7.0; Newhouse 102 (5) / 7.0. No GPA found."
     ]
   },
   "southernmethodistuni-mens": {
@@ -15663,6 +16862,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       21
+    ],
+    "targetGPA": [
+      3.2,
+      null
+    ],
+    "minTOEFL": [
+      75,
+      90
+    ],
+    "transferMinGPA": [
+      null,
+      2.7
+    ],
+    "minIELTS": [
+      null,
+      6.5
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.smu.edu/admission/apply/international/application-checklist; https://www.smu.edu/admission/apply/transfer"
+    ],
+    "admissionsYear": [
+      null,
+      "2026"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "TOEFL iBT 90 minimum (taken before Jan 2026; new scale 4.5 min, subscores 4+). IELTS 6.5 (6.5 each section). Transfer requirement: 24 transferable credits with 2.7 GPA. CDS not located; no admit-average GPA."
     ]
   },
   "uncchapelhill-mens": {
@@ -15697,6 +16928,14 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       13
+    ],
+    "targetGPA": [
+      3.2,
+      null
+    ],
+    "minTOEFL": [
+      75,
+      null
     ]
   },
   "universityofnotredam-mens": {
@@ -15731,6 +16970,34 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       21
+    ],
+    "targetGPA": [
+      3.2,
+      3.75
+    ],
+    "minTOEFL": [
+      75,
+      null
+    ],
+    "gpaBasis": [
+      null,
+      "transfer"
+    ],
+    "admissionsSource": [
+      null,
+      "https://admissions.nd.edu/information-for/transfer-applicants/"
+    ],
+    "admissionsYear": [
+      null,
+      "recent years"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "Average GPA of admitted transfers 3.75 or higher. No minimum GPA for freshmen. TOEFL minimum not found."
     ]
   },
   "universityofpittsbur-mens": {
@@ -15765,6 +17032,34 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       11
+    ],
+    "targetGPA": [
+      3.2,
+      4.06
+    ],
+    "minTOEFL": [
+      75,
+      null
+    ],
+    "gpaBasis": [
+      null,
+      "freshman-avg"
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.ir.pitt.edu/sites/default/files/2026-12/2025-2026%20Pittsburgh%20Common%20Data%20Set.pdf"
+    ],
+    "admissionsYear": [
+      null,
+      "2025-2026"
+    ],
+    "admissionsConfidence": [
+      null,
+      "medium"
+    ],
+    "admissionsNote": [
+      null,
+      "CDS C12 avg HS GPA of enrolled first-years (weighted, exceeds 4.0). TOEFL/IELTS minimums not found on fetchable official pages (admissions.pitt.edu blocks bots)."
     ]
   },
   "dukeuniversity-mens": {
@@ -15807,6 +17102,30 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       11
+    ],
+    "gpaBasis": [
+      null,
+      "stated"
+    ],
+    "minIELTS": [
+      null,
+      7
+    ],
+    "admissionsSource": [
+      null,
+      "https://admissions.duke.edu/transfer/ ; https://admissions.duke.edu/apply/"
+    ],
+    "admissionsYear": [
+      null,
+      "2025-2026"
+    ],
+    "admissionsConfidence": [
+      null,
+      "medium"
+    ],
+    "admissionsNote": [
+      null,
+      "Transfer: successful applicants typically present college GPA of at least 3.7. TOEFL 100 (tests before Jan 21 2026; 5.0 on new 1-6 scale) is stated as minimum score expected; IELTS 7."
     ]
   },
   "ucberkeleycal-mens": {
@@ -15849,6 +17168,42 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       12
+    ],
+    "targetGPA": [
+      3.2,
+      3.825
+    ],
+    "minTOEFL": [
+      85,
+      80
+    ],
+    "gpaBasis": [
+      null,
+      "transfer"
+    ],
+    "transferMinGPA": [
+      null,
+      3
+    ],
+    "minIELTS": [
+      null,
+      6.5
+    ],
+    "admissionsSource": [
+      null,
+      "https://admissions.berkeley.edu/student-profile/ ; https://admissions.berkeley.edu/apply-to-berkeley/transfer/ ; https://admission.universityofcalifornia.edu/admission-requirements/international-applicants/english-language-proficiency-toefl-ielts.html"
+    ],
+    "admissionsYear": [
+      null,
+      "Fall 2026 admitted class"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "Transfer college GPA middle 50% 3.69-3.96 (midpoint). gpaMin 3.0 = minimum UC-transferable GPA for most majors (some majors 3.5). First-year unweighted 3.90-4.00. TOEFL 80 is UC system-wide (prior to Jan 2026); from Jan 2026 UC lists 4.5 on new TOEFL scale. Not a Berkeley-specific page."
     ]
   },
   "universityoflouisvil-mens": {
@@ -15887,6 +17242,34 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       11
+    ],
+    "targetGPA": [
+      3.2,
+      null
+    ],
+    "minTOEFL": [
+      75,
+      79
+    ],
+    "minIELTS": [
+      null,
+      6.5
+    ],
+    "admissionsSource": [
+      null,
+      "https://louisville.edu/admissions/apply/undergraduate-international-application-requirements"
+    ],
+    "admissionsYear": [
+      null,
+      "current (pre Jan 2026 scale)"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "TOEFL iBT 79 (4.0 on new scale after Jan 2026), IELTS 6.5. GPA not found."
     ]
   },
   "ncstateuniversity-mens": {
@@ -15917,6 +17300,34 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       11
+    ],
+    "targetGPA": [
+      3.2,
+      null
+    ],
+    "minTOEFL": [
+      75,
+      80
+    ],
+    "minIELTS": [
+      null,
+      6.5
+    ],
+    "admissionsSource": [
+      null,
+      "https://admissions.ncsu.edu/apply/international/first-year/"
+    ],
+    "admissionsYear": [
+      null,
+      "2026"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "Full undergraduate admission: TOEFL iBT 80 (min 18 each sub-score) for exams before Jan 21 2026; 4.5 on new scale after. IELTS 6.5 (6.0 each sub-score). No admitted GPA found."
     ]
   },
   "virginiatech-mens": {
@@ -15947,6 +17358,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       13
+    ],
+    "targetGPA": [
+      3.7,
+      3
+    ],
+    "minTOEFL": [
+      100,
+      80
+    ],
+    "gpaBasis": [
+      null,
+      "stated"
+    ],
+    "minIELTS": [
+      null,
+      6.5
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.vt.edu/admissions/international/requirements.html ; https://www.vt.edu/admissions/transfer/requirements.html"
+    ],
+    "admissionsYear": [
+      null,
+      "2026"
+    ],
+    "admissionsConfidence": [
+      null,
+      "medium"
+    ],
+    "admissionsNote": [
+      null,
+      "Transfer: no minimum GPA; most competitive applicants present cumulative 3.0 or higher (stated competitive value, not an admit average). TOEFL 80 (no subsection <16) for exams before Jan 21 2026; 4.5 new scale; IELTS 6.5."
     ]
   },
   "bostoncollege-mens": {
@@ -15997,6 +17440,34 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       13
+    ],
+    "targetGPA": [
+      3.2,
+      null
+    ],
+    "minTOEFL": [
+      75,
+      100
+    ],
+    "minIELTS": [
+      null,
+      7.5
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.bc.edu/admission/apply/international.html"
+    ],
+    "admissionsYear": [
+      null,
+      "current"
+    ],
+    "admissionsConfidence": [
+      null,
+      "medium"
+    ],
+    "admissionsNote": [
+      null,
+      "TOEFL 100 / IELTS 7.5 are RECOMMENDED minimums, not hard requirements. GPA not found."
     ]
   },
   "indianauniversityblo-mens": {
@@ -16027,6 +17498,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       13
+    ],
+    "targetGPA": [
+      3.2,
+      3.87
+    ],
+    "minTOEFL": [
+      75,
+      null
+    ],
+    "gpaBasis": [
+      null,
+      "freshman-avg"
+    ],
+    "transferMinGPA": [
+      null,
+      2.5
+    ],
+    "admissionsSource": [
+      null,
+      "https://bloomington.iu.edu/admissions/class-profile.html; https://bloomington.iu.edu/admissions/apply/transfer/admission-standards.html"
+    ],
+    "admissionsYear": [
+      null,
+      "2026 class profile"
+    ],
+    "admissionsConfidence": [
+      null,
+      "medium"
+    ],
+    "admissionsNote": [
+      null,
+      "Freshman admit GPA middle range 3.74-4.00 (midpoint 3.87), average/median listed 3.99; weighted if reported by school. gpaMin 2.5 = suggested min college GPA for nonresident transfers (2.3 residents), not strictly required. TOEFL not found."
     ]
   },
   "universityofmaryland-mens": {
@@ -16053,6 +17556,34 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       21
+    ],
+    "targetGPA": [
+      3.2,
+      null
+    ],
+    "minTOEFL": [
+      75,
+      95
+    ],
+    "minIELTS": [
+      null,
+      7
+    ],
+    "admissionsSource": [
+      null,
+      "https://admissions.umd.edu/apply/english-language-proficiency; https://admissions.umd.edu/apply/transfer-applicants"
+    ],
+    "admissionsYear": [
+      null,
+      "current"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "TOEFL iBT 95, IELTS 7. No GPA published on transfer page."
     ]
   },
   "universityofwashingt-mens": {
@@ -16099,6 +17630,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       11
+    ],
+    "targetGPA": [
+      3.2,
+      3.56
+    ],
+    "minTOEFL": [
+      75,
+      76
+    ],
+    "gpaBasis": [
+      null,
+      "transfer"
+    ],
+    "minIELTS": [
+      null,
+      6
+    ],
+    "admissionsSource": [
+      null,
+      "https://admit.washington.edu/apply/transfer/by-the-numbers/ ; https://admit.washington.edu/apply/transfer/how-to-apply/english-proficiency/"
+    ],
+    "admissionsYear": [
+      null,
+      "2023-25 3-yr avg"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "Transfer average college GPA middle 50%: 3.26-3.86 (midpoint 3.56). First-year HS GPA middle 50% 3.75-3.98. TOEFL 76 before Jan 21 2026 (4.0 new scale); IELTS 6.0."
     ]
   },
   "ohiostateuniversity-mens": {
@@ -16133,6 +17696,14 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       11
+    ],
+    "targetGPA": [
+      3.2,
+      null
+    ],
+    "minTOEFL": [
+      75,
+      null
     ]
   },
   "pennstateuniversity-mens": {
@@ -16159,6 +17730,34 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       13
+    ],
+    "targetGPA": [
+      3.2,
+      null
+    ],
+    "minTOEFL": [
+      75,
+      80
+    ],
+    "minIELTS": [
+      null,
+      6.5
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.psu.edu/resources/international-students/admission-requirements"
+    ],
+    "admissionsYear": [
+      null,
+      "2026"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "TOEFL iBT 80 (taken before Jan 21 2026); new 1-6 scale min 4.5. IELTS 6.5. No GPA found."
     ]
   },
   "universityofmichigan-mens": {
@@ -16189,6 +17788,14 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       12
+    ],
+    "targetGPA": [
+      3.2,
+      null
+    ],
+    "minTOEFL": [
+      85,
+      null
     ]
   },
   "michiganstateunivers-mens": {
@@ -16227,6 +17834,42 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       13
+    ],
+    "targetGPA": [
+      3.2,
+      3.75
+    ],
+    "minTOEFL": [
+      85,
+      79
+    ],
+    "gpaBasis": [
+      null,
+      "stated"
+    ],
+    "transferMinGPA": [
+      null,
+      2.5
+    ],
+    "minIELTS": [
+      null,
+      6.5
+    ],
+    "admissionsSource": [
+      null,
+      "https://admissions.msu.edu/apply/international/admission-criteria; https://admissions.msu.edu/apply/transfer/admission-criteria; https://admissions.msu.edu/apply/international/language-requirements"
+    ],
+    "admissionsYear": [
+      null,
+      "fall 2026 profile"
+    ],
+    "admissionsConfidence": [
+      null,
+      "medium"
+    ],
+    "admissionsNote": [
+      null,
+      "Midpoint of middle-50% enrolled first-year HS GPA 3.5-4.0 (weighting unknown). Transfer minimum cumulative GPA 2.5. TOEFL 79 regular admission for tests before Jan 21 2026 (4 on new scale); IELTS 6.5."
     ]
   },
   "universityofwisconsi-mens": {
@@ -16265,6 +17908,34 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       11
+    ],
+    "targetGPA": [
+      3.2,
+      null
+    ],
+    "minTOEFL": [
+      75,
+      80
+    ],
+    "minIELTS": [
+      null,
+      6.5
+    ],
+    "admissionsSource": [
+      null,
+      "https://admissions.wisc.edu/international/"
+    ],
+    "admissionsYear": [
+      null,
+      "2026"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "TOEFL 80 for tests on/before 1/20/26; 4.5 new scale after. GPA not found."
     ]
   },
   "rutgersuniversity-mens": {
@@ -16295,6 +17966,34 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       21
+    ],
+    "targetGPA": [
+      3.2,
+      null
+    ],
+    "minTOEFL": [
+      75,
+      79
+    ],
+    "minIELTS": [
+      null,
+      6.5
+    ],
+    "admissionsSource": [
+      null,
+      "https://admissions.rutgers.edu/apply/international-applicants"
+    ],
+    "admissionsYear": [
+      null,
+      "2026"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "TOEFL 79 for exams through 1/21/2026 (New Brunswick, Newark, Camden); new 1-6 scale from 1/22/2026: 4.5 NB, 4.0 Newark/Camden. Nursing/Pharmacy 100. GPA not found."
     ]
   },
   "georgetownuniversity-mens": {
@@ -16337,6 +18036,14 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       11
+    ],
+    "targetGPA": [
+      3.7,
+      null
+    ],
+    "minTOEFL": [
+      100,
+      null
     ]
   },
   "universityofakron-mens": {
@@ -16371,6 +18078,34 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       12
+    ],
+    "targetGPA": [
+      3.2,
+      null
+    ],
+    "minTOEFL": [
+      75,
+      71
+    ],
+    "minIELTS": [
+      null,
+      6
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.uakron.edu/admissions/international"
+    ],
+    "admissionsYear": [
+      null,
+      "2025-26"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "TOEFL iBT 71 (3.5 on new scale for tests after 1/21/2026), IELTS 6.0, Duolingo 95. No GPA data found on official pages."
     ]
   },
   "creightonuniversity-mens": {
@@ -16413,6 +18148,34 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       11
+    ],
+    "targetGPA": [
+      3.2,
+      null
+    ],
+    "minTOEFL": [
+      75,
+      88
+    ],
+    "minIELTS": [
+      null,
+      6.5
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.creighton.edu/admissions/admissions-requirements/international; https://www.creighton.edu/admissions/admissions-requirements/undergrad-transfer"
+    ],
+    "admissionsYear": [
+      null,
+      "current (undated)"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "Creighton states no minimum GPA or test requirements. TOEFL 88+ (no section below 20) / IELTS 6.5 for unconditional admission; bridge admission at TOEFL 68-87. No admitted GPA found (CDS page not located)."
     ]
   },
   "providencecollege-mens": {
@@ -16447,6 +18210,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       12
+    ],
+    "targetGPA": [
+      3.2,
+      null
+    ],
+    "minTOEFL": [
+      75,
+      90
+    ],
+    "transferMinGPA": [
+      null,
+      3
+    ],
+    "minIELTS": [
+      null,
+      7
+    ],
+    "admissionsSource": [
+      null,
+      "https://admission.providence.edu/transfer-information/; https://admission.providence.edu/international-applicants-2/app-requirements/"
+    ],
+    "admissionsYear": [
+      null,
+      "2026"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "Transfer: min cumulative 3.0 to be competitive. TOEFL 90 (exams before Jan 21 2026), 5 on new scale after. DET 120. No admitted GPA found."
     ]
   },
   "stjohnsuniversity-mens": {
@@ -16485,6 +18280,34 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       11
+    ],
+    "targetGPA": [
+      3.2,
+      null
+    ],
+    "minTOEFL": [
+      75,
+      80
+    ],
+    "minIELTS": [
+      null,
+      6.5
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.stjohns.edu/admission/international-admission/undergraduate-application-requirements"
+    ],
+    "admissionsYear": [
+      null,
+      "2025-26"
+    ],
+    "admissionsConfidence": [
+      null,
+      "medium"
+    ],
+    "admissionsNote": [
+      null,
+      "TOEFL iBT 80+/IELTS 6.5+ for Direct Admission; Elite pathway 61-79 / IELTS 6. No admitted GPA found on official pages."
     ]
   },
   "uconnuniversityofcon-mens": {
@@ -16515,6 +18338,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       31
+    ],
+    "targetGPA": [
+      3.2,
+      null
+    ],
+    "minTOEFL": [
+      75,
+      79
+    ],
+    "transferMinGPA": [
+      null,
+      2.7
+    ],
+    "minIELTS": [
+      null,
+      6.5
+    ],
+    "admissionsSource": [
+      null,
+      "https://admissions.uconn.edu/apply/transfer/requirements ; https://admissions.uconn.edu/apply/international/first-year ; https://admissions.uconn.edu/apply/international/transfer"
+    ],
+    "admissionsYear": [
+      null,
+      "2026-27"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "Transfer min cumulative GPA 2.7 (some limited-enrollment programs 3.0+); international transfer w/ US coursework 3.0. TOEFL 79 per official first-year page (UConn Storrs). Typical admitted GPA not found."
     ]
   },
   "butleruniversity-mens": {
@@ -16565,6 +18420,34 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       11
+    ],
+    "targetGPA": [
+      3.2,
+      null
+    ],
+    "minTOEFL": [
+      75,
+      79
+    ],
+    "minIELTS": [
+      null,
+      6
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.butler.edu/admission-aid/international/english-profiency-requirements/"
+    ],
+    "admissionsYear": [
+      null,
+      "current"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "TOEFL iBT 79 / IELTS 6.0. GPA not found."
     ]
   },
   "xavieruniversity-mens": {
@@ -16603,6 +18486,34 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       11
+    ],
+    "targetGPA": [
+      3.2,
+      null
+    ],
+    "minTOEFL": [
+      75,
+      79
+    ],
+    "minIELTS": [
+      null,
+      6.5
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.xavier.edu/international-admission/applications-and-requirements/freshman"
+    ],
+    "admissionsYear": [
+      null,
+      "2026"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "TOEFL 79 for full admission (70 with extra English courses, Fall only); IELTS 6.5 (6.0 with courses). No GPA published; CDS PDFs temporarily removed; holistic review."
     ]
   },
   "setonhalluniversity-mens": {
@@ -16645,6 +18556,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       21
+    ],
+    "targetGPA": [
+      3.2,
+      3.4
+    ],
+    "minTOEFL": [
+      75,
+      79
+    ],
+    "gpaBasis": [
+      null,
+      "stated"
+    ],
+    "minIELTS": [
+      null,
+      6
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.shu.edu/undergraduate-admissions/international-and-esl-applicants.html"
+    ],
+    "admissionsYear": [
+      null,
+      "current"
+    ],
+    "admissionsConfidence": [
+      null,
+      "medium"
+    ],
+    "admissionsNote": [
+      null,
+      "Page says average Seton Hall student has about 3.4 (B+) GPA (weighting not stated). TOEFL 79 iBT / IELTS 6.0 for students submitting in lieu of SAT."
     ]
   },
   "marquetteuniversity-mens": {
@@ -16691,6 +18634,14 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       11
+    ],
+    "targetGPA": [
+      3.2,
+      null
+    ],
+    "minTOEFL": [
+      75,
+      null
     ]
   },
   "villanovauniversity-mens": {
@@ -16733,6 +18684,34 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       21
+    ],
+    "targetGPA": [
+      3.2,
+      3.975
+    ],
+    "minTOEFL": [
+      75,
+      null
+    ],
+    "gpaBasis": [
+      null,
+      "stated"
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.villanova.edu/university/undergraduate-admission/applying-to-villanova/admission-profile.html; https://www.villanova.edu/university/undergraduate-admission/applying-to-villanova/first-year-applicants.html"
+    ],
+    "admissionsYear": [
+      null,
+      "Class of 2030 (fall 2026)"
+    ],
+    "admissionsConfidence": [
+      null,
+      "medium"
+    ],
+    "admissionsNote": [
+      null,
+      "Class profile middle 50% unweighted GPA 3.85-4.10 (midpoint); weighted 4.20-4.55. No TOEFL/IELTS minimum stated."
     ]
   },
   "depauluniversity-mens": {
@@ -16779,6 +18758,14 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       11
+    ],
+    "targetGPA": [
+      3.2,
+      null
+    ],
+    "minTOEFL": [
+      75,
+      null
     ]
   },
   "marshalluniversity-mens": {
@@ -16813,6 +18800,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       13
+    ],
+    "targetGPA": [
+      3.2,
+      null
+    ],
+    "minTOEFL": [
+      75,
+      61
+    ],
+    "transferMinGPA": [
+      null,
+      2
+    ],
+    "minIELTS": [
+      null,
+      6
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.marshall.edu/international-admissions/proof-of-english-proficiency/; https://www.marshall.edu/international-admissions/international-admissions-requirements/"
+    ],
+    "admissionsYear": [
+      null,
+      "2025-26"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "Undergrad TOEFL iBT min 61 (exam before 1/21/2026); exams after 1/20/2026: 4.0 (new scale) or 72 per page. IELTS 6.0. gpaMin 2.0 is stated min GPA on US college transcripts for international applicants. No admitted GPA found."
     ]
   },
   "westvirginiauniversi-mens": {
@@ -16843,6 +18862,14 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       13
+    ],
+    "targetGPA": [
+      3.7,
+      null
+    ],
+    "minTOEFL": [
+      100,
+      null
     ]
   },
   "universityofkentucky-mens": {
@@ -16869,6 +18896,14 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       11
+    ],
+    "targetGPA": [
+      3.2,
+      null
+    ],
+    "minTOEFL": [
+      75,
+      null
     ]
   },
   "ucfunivofcentralflor-mens": {
@@ -16895,6 +18930,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       21
+    ],
+    "targetGPA": [
+      3.2,
+      4.34
+    ],
+    "minTOEFL": [
+      75,
+      80
+    ],
+    "gpaBasis": [
+      null,
+      "freshman-avg"
+    ],
+    "minIELTS": [
+      null,
+      6.5
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.ucf.edu/admissions/undergraduate/freshman/ ; https://www.ucf.edu/admissions/undergraduate/international/ ; https://www.ucf.edu/admissions/undergraduate/transfer/"
+    ],
+    "admissionsYear": [
+      null,
+      "Fall 2026 admitted freshman profile"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "Midpoint of mid-range admitted freshman HS GPA 4.11-4.57 (weighted; UCF adds weight for AP/IB/AICE/DE/honors). No transfer-admit GPA published (transfer requires a competitive college GPA that varies by semester; 2.0 only for good standing). TOEFL iBT 80 (for tests prior to Jan 2026; new TOEFL scale from Jan 2026 not specified), IELTS 6.5."
     ]
   },
   "jamesmadisonuniversi-mens": {
@@ -16929,6 +18996,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       13
+    ],
+    "targetGPA": [
+      3.2,
+      3
+    ],
+    "minTOEFL": [
+      75,
+      81
+    ],
+    "gpaBasis": [
+      null,
+      "stated"
+    ],
+    "minIELTS": [
+      null,
+      6.5
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.jmu.edu/admissions/apply/international/admissions-process.shtml; https://www.jmu.edu/admissions/apply/transfer.shtml"
+    ],
+    "admissionsYear": [
+      null,
+      "2026"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "Transfer: competitive applicants should have at least a 3.0 cumulative GPA (stated competitive threshold, not a hard minimum). TOEFL iBT 81 (or 4.5 on new scale for tests after Jan 21 2026); IELTS 6.5 with 3 subscores 6.5+ and one 6.0+. No admit-average GPA on official pages found."
     ]
   },
   "universityofsouthcar-mens": {
@@ -16955,6 +19054,42 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       12
+    ],
+    "targetGPA": [
+      3.2,
+      4.45
+    ],
+    "minTOEFL": [
+      75,
+      77
+    ],
+    "gpaBasis": [
+      null,
+      "stated"
+    ],
+    "transferMinGPA": [
+      null,
+      2.25
+    ],
+    "minIELTS": [
+      null,
+      6.5
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.sc.edu/about/offices_and_divisions/undergraduate_admissions/apply/for_freshmen/index.php; .../for_international_students/index.php; .../for_transfers/index.php"
+    ],
+    "admissionsYear": [
+      null,
+      "2026"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "Middle 50% freshman HS GPA 4.1-4.8 (weighted; midpoint). Transfer min cumulative 2.25. TOEFL iBT 77 (4.5 on new scale after Jan 21 2026)."
     ]
   },
   "coastalcarolinaunive-mens": {
@@ -16997,6 +19132,42 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       13
+    ],
+    "targetGPA": [
+      3.2,
+      2.9
+    ],
+    "minTOEFL": [
+      75,
+      71
+    ],
+    "gpaBasis": [
+      null,
+      "transfer"
+    ],
+    "transferMinGPA": [
+      null,
+      2
+    ],
+    "minIELTS": [
+      null,
+      6
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.coastal.edu/admissions/transfer/; https://www.coastal.edu/admissions/international/englishproficiencyrequirements/"
+    ],
+    "admissionsYear": [
+      null,
+      "2026"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "Transfer collegiate GPA average 2.9 (as stated on transfer page); min 2.0. TOEFL iBT 71; IELTS 6.0 (no subscore below 5.0)."
     ]
   },
   "olddominionuniversit-mens": {
@@ -17027,6 +19198,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       12
+    ],
+    "targetGPA": [
+      3.2,
+      3.45
+    ],
+    "minTOEFL": [
+      75,
+      79
+    ],
+    "gpaBasis": [
+      null,
+      "freshman-avg"
+    ],
+    "minIELTS": [
+      null,
+      6.5
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.odu.edu/sites/default/files/2025/documents/common-data-set-2024-2025.pdf ; https://www.odu.edu/admission/proficiency"
+    ],
+    "admissionsYear": [
+      null,
+      "2024-25"
+    ],
+    "admissionsConfidence": [
+      null,
+      "medium"
+    ],
+    "admissionsNote": [
+      null,
+      "CDS C12 avg HS GPA 3.45 (2024-25; 2025-26 CDS shows 3.52 per different copy not verified for ODU). TOEFL 79 for exams before Jan 21 2026 (new scale 4.5 after); IELTS 6.5; transfer min GPA not verified."
     ]
   },
   "georgiastateuniversi-mens": {
@@ -17057,6 +19260,14 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       11
+    ],
+    "targetGPA": [
+      3.2,
+      null
+    ],
+    "minTOEFL": [
+      75,
+      null
     ]
   },
   "georgiasouthernunive-mens": {
@@ -17095,6 +19306,30 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       32
+    ],
+    "targetGPA": [
+      3.2,
+      null
+    ],
+    "minTOEFL": [
+      75,
+      69
+    ],
+    "minIELTS": [
+      null,
+      6
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.georgiasouthern.edu/admissions-aid/international/admission-requirements ; https://www.georgiasouthern.edu/admissions-aid/first-year/admission-requirements"
+    ],
+    "admissionsYear": [
+      null,
+      "2026"
+    ],
+    "admissionsNote": [
+      null,
+      "No admitted-student average GPA found on official pages (CDS not located). First-year min HS GPA 2.5 (not a transfer min). TOEFL: page says 3.5 on new scale (69 if taken prior to 2026); IELTS 6.0; Duolingo 115. toefl value is the legacy iBT 69."
     ]
   },
   "fiufloridainternatio-mens": {
@@ -17133,6 +19368,14 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       21
+    ],
+    "targetGPA": [
+      3.2,
+      null
+    ],
+    "minTOEFL": [
+      75,
+      null
     ]
   },
   "unccharlotte-mens": {
@@ -17175,6 +19418,42 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       11
+    ],
+    "targetGPA": [
+      3.2,
+      3.56
+    ],
+    "minTOEFL": [
+      75,
+      70
+    ],
+    "gpaBasis": [
+      null,
+      "freshman-avg"
+    ],
+    "transferMinGPA": [
+      null,
+      2
+    ],
+    "minIELTS": [
+      null,
+      6
+    ],
+    "admissionsSource": [
+      null,
+      "https://ir.charlotte.edu/wp-content/uploads/sites/871/2026/10/CDS-2025-26.pdf; https://admissions.charlotte.edu/apply/international-students/proof-of-english-proficiency/; https://admissions.charlotte.edu/apply/transfer-students/transfer-requirements/"
+    ],
+    "admissionsYear": [
+      null,
+      "2025-26"
+    ],
+    "admissionsConfidence": [
+      null,
+      "medium"
+    ],
+    "admissionsNote": [
+      null,
+      "CDS C12 average HS GPA of first-year students 3.56 (weighted/unweighted not stated). Transfer min 2.0 cumulative college GPA (does not guarantee admission). TOEFL iBT 70+ (min 14 per subscore); IELTS 6.0+."
     ]
   },
   "universityoftulsa-mens": {
@@ -17217,6 +19496,34 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       11
+    ],
+    "targetGPA": [
+      3.2,
+      null
+    ],
+    "minTOEFL": [
+      75,
+      70
+    ],
+    "minIELTS": [
+      null,
+      6
+    ],
+    "admissionsSource": [
+      null,
+      "https://utulsa.edu/admissions/apply/international-students/evidence-of-english-proficiency/"
+    ],
+    "admissionsYear": [
+      null,
+      "2026"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "TOEFL iBT 70, IELTS 6.0 (page does not separate UG/grad). No GPA found."
     ]
   },
   "usfunivofsouthflorid-mens": {
@@ -17251,6 +19558,34 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       11
+    ],
+    "targetGPA": [
+      3.2,
+      4.355
+    ],
+    "minTOEFL": [
+      75,
+      null
+    ],
+    "gpaBasis": [
+      null,
+      "freshman-avg"
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.usf.edu/admissions/international/admission-information/undergraduate/freshmen-academic-requirements.aspx"
+    ],
+    "admissionsYear": [
+      null,
+      "Fall 2026 admitted freshman profile"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "Midpoint of Fall 2026 admitted class average GPA range 4.13-4.58 (USF recalculated, weighted). USF states TOEFL/IELTS/Duolingo are NOT accepted as substitutes; international freshmen must meet SAT/ACT/CLT minimums instead (SAT RW>=490, ACT E>=17 R>=19, CLT V+W>=38). No transfer GPA found."
     ]
   },
   "universityofmemphis-mens": {
@@ -17285,6 +19620,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       11
+    ],
+    "targetGPA": [
+      3.2,
+      null
+    ],
+    "minTOEFL": [
+      75,
+      61
+    ],
+    "transferMinGPA": [
+      null,
+      2
+    ],
+    "minIELTS": [
+      null,
+      6
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.memphis.edu/admissions/basics/int-english.php; https://www.memphis.edu/admissions/basics/transfer_requirements.php; https://www.memphis.edu/admissions/basics/int-requirements.php"
+    ],
+    "admissionsYear": [
+      null,
+      "2026"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "TOEFL iBT 61 (exams before 2026; 4 on new 1-6 scale after 2025), IELTS 6, Duolingo 95. Transfer: cumulative 2.0 typically expected. No admit-average GPA found."
     ]
   },
   "floridaatlanticfau-mens": {
@@ -17319,6 +19686,34 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       13
+    ],
+    "targetGPA": [
+      3.2,
+      null
+    ],
+    "minTOEFL": [
+      75,
+      null
+    ],
+    "minIELTS": [
+      null,
+      6.5
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.fau.edu/admissions/international/how-to-apply/english-proficiency-tests/"
+    ],
+    "admissionsYear": [
+      null,
+      "current"
+    ],
+    "admissionsConfidence": [
+      null,
+      "medium"
+    ],
+    "admissionsNote": [
+      null,
+      "FAU lists TOEFL iBT minimum as \"(4.5)\" (new 1-6 band scale, not a 0-120 total) so no numeric total recorded; IELTS 6.5. Transfer: only program-specific GPAs (Business 2.5). No admitted average found."
     ]
   },
   "templeuniversity-mens": {
@@ -17365,6 +19760,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       11
+    ],
+    "targetGPA": [
+      3.2,
+      3.22
+    ],
+    "minTOEFL": [
+      75,
+      79
+    ],
+    "gpaBasis": [
+      null,
+      "transfer"
+    ],
+    "minIELTS": [
+      null,
+      6
+    ],
+    "admissionsSource": [
+      null,
+      "https://admissions.temple.edu/apply/transfer-students/transfer-student-profile; https://admissions.temple.edu/apply/international-students/first-year-international-students"
+    ],
+    "admissionsYear": [
+      null,
+      "Fall 2025"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "3.22 is average GPA of ENROLLED transfers (not admitted). TOEFL 79 (old scale)/4.0 new scale for University Admission; 74-78 bridge. IELTS 6.0."
     ]
   },
   "uabunivofalabamabirm-mens": {
@@ -17399,6 +19826,34 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       12
+    ],
+    "targetGPA": [
+      3.2,
+      null
+    ],
+    "minTOEFL": [
+      75,
+      77
+    ],
+    "minIELTS": [
+      null,
+      6
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.uab.edu/admissions/apply/international/freshman"
+    ],
+    "admissionsYear": [
+      null,
+      "2026"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "TOEFL iBT 77 (page: \"4.0 new scoring, old scoring 77\"); IELTS 6.0 overall, 5.5 each section. Typical admitted GPA not found on official pages."
     ]
   },
   "princetonuniversity-mens": {
@@ -17433,6 +19888,14 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       13
+    ],
+    "targetGPA": [
+      3.85,
+      null
+    ],
+    "minTOEFL": [
+      100,
+      null
     ]
   },
   "pennuniversityofpenn-mens": {
@@ -17475,6 +19938,14 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       11
+    ],
+    "targetGPA": [
+      3.7,
+      null
+    ],
+    "minTOEFL": [
+      100,
+      null
     ]
   },
   "cornelluniversity-mens": {
@@ -17509,6 +19980,30 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       13
+    ],
+    "targetGPA": [
+      3.7,
+      null
+    ],
+    "minIELTS": [
+      null,
+      7.5
+    ],
+    "admissionsSource": [
+      null,
+      "https://admissions.cornell.edu/policies/standardized-testing-policy"
+    ],
+    "admissionsYear": [
+      null,
+      "2026"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "TOEFL min 100 for exams before Jan 2026; new scale min 5.0 (recommended 5.5). IELTS 7.5 min. GPA not found (CDS fields empty)."
     ]
   },
   "harvarduniversity-mens": {
@@ -17551,6 +20046,34 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       12
+    ],
+    "targetGPA": [
+      3.85,
+      4.21
+    ],
+    "minTOEFL": [
+      100,
+      null
+    ],
+    "gpaBasis": [
+      null,
+      "freshman-avg"
+    ],
+    "admissionsSource": [
+      null,
+      "https://oira.harvard.edu/files/2025/06/HarvardUniversity_CDS_2024-2025.pdf (CDS C12); https://college.harvard.edu/admissions/apply/international-applicants"
+    ],
+    "admissionsYear": [
+      null,
+      "2024-2025"
+    ],
+    "admissionsConfidence": [
+      null,
+      "medium"
+    ],
+    "admissionsNote": [
+      null,
+      "CDS C12 average HS GPA (4.21; likely weighted). Harvard does not require TOEFL/IELTS."
     ]
   },
   "yaleuniversity-mens": {
@@ -17585,6 +20108,14 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       12
+    ],
+    "targetGPA": [
+      3.85,
+      null
+    ],
+    "minTOEFL": [
+      100,
+      null
     ]
   },
   "dartmouthcollege-mens": {
@@ -17619,6 +20150,14 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       33
+    ],
+    "targetGPA": [
+      3.7,
+      null
+    ],
+    "minTOEFL": [
+      100,
+      null
     ]
   },
   "brownuniversity-mens": {
@@ -17653,6 +20192,34 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       12
+    ],
+    "targetGPA": [
+      3.7,
+      null
+    ],
+    "minTOEFL": [
+      100,
+      105
+    ],
+    "minIELTS": [
+      null,
+      8
+    ],
+    "admissionsSource": [
+      null,
+      "https://admission.brown.edu/international/english-proficiency"
+    ],
+    "admissionsYear": [
+      null,
+      "2026"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "TOEFL 105 for tests before Jan 2026 (5.5 on new scale after); IELTS 8.0; \"expected in most cases\". No GPA found."
     ]
   },
   "columbiauniversity-mens": {
@@ -17695,6 +20262,14 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       11
+    ],
+    "targetGPA": [
+      3.7,
+      null
+    ],
+    "minTOEFL": [
+      100,
+      null
     ]
   },
   "ucsantabarbaraucsb-mens": {
@@ -17741,6 +20316,42 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       22
+    ],
+    "targetGPA": [
+      3.2,
+      3.4
+    ],
+    "minTOEFL": [
+      75,
+      80
+    ],
+    "gpaBasis": [
+      null,
+      "stated"
+    ],
+    "transferMinGPA": [
+      null,
+      2.4
+    ],
+    "minIELTS": [
+      null,
+      6.5
+    ],
+    "admissionsSource": [
+      null,
+      "https://admissions.sa.ucsb.edu/transfer-eligibility-selection ; https://admissions.sa.ucsb.edu/international ; https://admission.universityofcalifornia.edu/admission-requirements/international-applicants/english-language-proficiency-toefl-ielts.html"
+    ],
+    "admissionsYear": [
+      null,
+      "2026"
+    ],
+    "admissionsConfidence": [
+      null,
+      "medium"
+    ],
+    "admissionsNote": [
+      null,
+      "UCSB states a selective transfer GPA for most majors is 3.4 and above (stated threshold, not an admit average). gpaMin 2.4 CA residents (2.8 nonresident). TOEFL 80 is UC-system minimum (prior to Jan 2026; 4.5 new scale), not UCSB-specific page."
     ]
   },
   "calpolysanluisobispo-mens": {
@@ -17809,6 +20420,42 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       23
+    ],
+    "targetGPA": [
+      3.2,
+      3.65
+    ],
+    "minTOEFL": [
+      85,
+      80
+    ],
+    "gpaBasis": [
+      null,
+      "transfer"
+    ],
+    "transferMinGPA": [
+      null,
+      2
+    ],
+    "minIELTS": [
+      null,
+      6.5
+    ],
+    "admissionsSource": [
+      null,
+      "https://calpoly.edu/admissions/transfer-student/selection-criteria/transfer-student-profile ; https://calpoly.edu/admissions/international-student/selection-criteria/english-exam-requirements"
+    ],
+    "admissionsYear": [
+      null,
+      "2025 (transfer profile); English reqs 2026"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "Selected transfer target GPA range 3.39-3.91 (2025 preliminary), midpoint 3.65; GPA type not stated. gpaMin 2.00 is the CSU minimum cited by Cal Poly. TOEFL iBT 80 (or 4.5 on new 1-6 scale), IELTS 6.5; Duolingo also accepted."
     ]
   },
   "ucirvine-mens": {
@@ -17851,6 +20498,42 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       11
+    ],
+    "targetGPA": [
+      3.2,
+      3.8
+    ],
+    "minTOEFL": [
+      75,
+      80
+    ],
+    "gpaBasis": [
+      null,
+      "transfer"
+    ],
+    "transferMinGPA": [
+      null,
+      2.4
+    ],
+    "minIELTS": [
+      null,
+      6.5
+    ],
+    "admissionsSource": [
+      null,
+      "https://admissions.uci.edu/discover/why-uci/admitted.php ; https://admissions.uci.edu/apply/transfer-students/index.php ; https://admissions.uci.edu/apply/international-students.php"
+    ],
+    "admissionsYear": [
+      null,
+      "Fall 2025 (data as of Sept 2025)"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "Median GPA of California community college transfer admits 3.8 (median, not midpoint). gpaMin 2.4 UC-transferable for CA residents (2.8 non-residents/4-year transfers). First-year unweighted median 3.95 (middle 50% 3.84-4.00). TOEFL 80 (prior to Jan 2026; 4.5 on new scale from Jan 2026), UC-wide standard."
     ]
   },
   "calstatefullerton-mens": {
@@ -17889,6 +20572,14 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       21
+    ],
+    "targetGPA": [
+      3.2,
+      null
+    ],
+    "minTOEFL": [
+      85,
+      null
     ]
   },
   "ucdavis-mens": {
@@ -17941,6 +20632,42 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       23
+    ],
+    "targetGPA": [
+      3.2,
+      3.68
+    ],
+    "minTOEFL": [
+      75,
+      80
+    ],
+    "gpaBasis": [
+      null,
+      "transfer"
+    ],
+    "transferMinGPA": [
+      null,
+      2.8
+    ],
+    "minIELTS": [
+      null,
+      6.5
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.ucdavis.edu/admissions ; https://admission.universityofcalifornia.edu/admission-requirements/international-applicants/english-language-proficiency-toefl-ielts.html"
+    ],
+    "admissionsYear": [
+      null,
+      "Fall 2026 admitted class"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "Transfer GPA middle 50% 3.46-3.90 (midpoint). gpaMin 2.80 required for admission (UC min 2.4; 2.8 non-residents). First-year unweighted 3.79-4.00. TOEFL 80 is UC system-wide (prior to Jan 2026; new scale 4.5 from Jan 2026)."
     ]
   },
   "calstatenorthridgecs-mens": {
@@ -17991,6 +20718,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       11
+    ],
+    "targetGPA": [
+      3.2,
+      null
+    ],
+    "minTOEFL": [
+      85,
+      61
+    ],
+    "transferMinGPA": [
+      null,
+      2
+    ],
+    "minIELTS": [
+      null,
+      6
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.csun.edu/admissions-financial-aid/how-to-apply/transfer-admissions ; https://www.csun.edu/admissions-financial-aid/how-to-apply/international-students/international-first-time-freshman"
+    ],
+    "admissionsYear": [
+      null,
+      "2026"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "Transfer min college GPA 2.0 (higher for impacted majors). Intl freshman min GPA 3.0. TOEFL iBT 61 (old scale) / 3.5 (new scale). No typical admit GPA found."
     ]
   },
   "ucriverside-mens": {
@@ -18051,6 +20810,34 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       11
+    ],
+    "targetGPA": [
+      3.2,
+      null
+    ],
+    "minTOEFL": [
+      75,
+      80
+    ],
+    "transferMinGPA": [
+      null,
+      2.4
+    ],
+    "minIELTS": [
+      null,
+      6.5
+    ],
+    "admissionsSource": [
+      null,
+      "https://admissions.ucr.edu/transfer ; https://admissions.ucr.edu/international"
+    ],
+    "admissionsYear": [
+      null,
+      "2026"
+    ],
+    "admissionsNote": [
+      null,
+      "No admitted-student GPA found on official admissions pages (profiles.ucr.edu not retrievable). gpaMin 2.4 UC-transferable (2.8 non-resident). TOEFL 80 (prior to Jan 2026; 4.5 on new scale from Jan 2026)."
     ]
   },
   "ucsandiegoucsd-mens": {
@@ -18111,6 +20898,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       11
+    ],
+    "targetGPA": [
+      3.2,
+      3.78
+    ],
+    "minTOEFL": [
+      75,
+      83
+    ],
+    "gpaBasis": [
+      null,
+      "transfer"
+    ],
+    "minIELTS": [
+      null,
+      7
+    ],
+    "admissionsSource": [
+      null,
+      "https://admissions.ucsd.edu/transfer/index.html ; https://admissions.ucsd.edu/international/index.html"
+    ],
+    "admissionsYear": [
+      null,
+      "Fall 2026 transfer profile"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "Transfer GPA middle 50% 3.61-3.95 (midpoint). TOEFL 83 (exams before Jan 2026; 4.5 on new scale) and IELTS 7 from UCSD international transfer English-proficiency section; UC-wide freshman minimum is 80/6.5."
     ]
   },
   "sacramentostate-mens": {
@@ -18165,6 +20984,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       11
+    ],
+    "targetGPA": [
+      3.2,
+      null
+    ],
+    "minTOEFL": [
+      75,
+      64
+    ],
+    "transferMinGPA": [
+      null,
+      2.4
+    ],
+    "minIELTS": [
+      null,
+      6
+    ],
+    "admissionsSource": [
+      null,
+      "http://www.csus.edu/apply/international-admissions/undergraduate.html"
+    ],
+    "admissionsYear": [
+      null,
+      "2026"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "Transfer min post-secondary GPA 2.4 (higher for impacted majors); freshman min HS GPA 3.0. TOEFL iBT 64 (3.5 new scale). No typical admit GPA found."
     ]
   },
   "calstatebakersfield-mens": {
@@ -18215,6 +21066,34 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       11
+    ],
+    "targetGPA": [
+      3.2,
+      null
+    ],
+    "minTOEFL": [
+      85,
+      null
+    ],
+    "transferMinGPA": [
+      null,
+      2.4
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.csub.edu/admissions/transfer/apply.shtml"
+    ],
+    "admissionsYear": [
+      null,
+      "2026"
+    ],
+    "admissionsConfidence": [
+      null,
+      "medium"
+    ],
+    "admissionsNote": [
+      null,
+      "Transfer min college GPA 2.00 for CA residents, 2.40 for non-residents (applies to international). No typical admit GPA or TOEFL/IELTS found on accessible pages."
     ]
   },
   "universityofportland-mens": {
@@ -18261,6 +21140,34 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       11
+    ],
+    "targetGPA": [
+      3.2,
+      null
+    ],
+    "minTOEFL": [
+      75,
+      71
+    ],
+    "minIELTS": [
+      null,
+      6.5
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.up.edu/student-life/international-student-services/prospective-students/english-language-proficiency.html"
+    ],
+    "admissionsYear": [
+      null,
+      "2026"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "TOEFL iBT 71 overall (min 16 reading and writing); IELTS 6.5 overall (min 6.0 reading and writing). No GPA found."
     ]
   },
   "universityofsandiego-mens": {
@@ -18319,6 +21226,34 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       11
+    ],
+    "targetGPA": [
+      3.2,
+      4
+    ],
+    "minTOEFL": [
+      75,
+      null
+    ],
+    "gpaBasis": [
+      null,
+      "stated"
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.sandiego.edu/admission-and-aid/undergraduate/apply/"
+    ],
+    "admissionsYear": [
+      null,
+      "Fall 2026"
+    ],
+    "admissionsConfidence": [
+      null,
+      "medium"
+    ],
+    "admissionsNote": [
+      null,
+      "First-year middle 50% admitted WEIGHTED GPA 3.8-4.2 (midpoint 4.0; weighted so can exceed 4.0); another USD page cites 3.9-4.3. No transfer GPA or TOEFL/IELTS minimum found on retrievable official pages (international tabs not retrievable)."
     ]
   },
   "oregonstateuniversit-mens": {
@@ -18379,6 +21314,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       13
+    ],
+    "targetGPA": [
+      3.2,
+      null
+    ],
+    "minTOEFL": [
+      75,
+      70
+    ],
+    "transferMinGPA": [
+      null,
+      2.25
+    ],
+    "minIELTS": [
+      null,
+      6
+    ],
+    "admissionsSource": [
+      null,
+      "https://admissions.oregonstate.edu/international/programs/undergraduate-degree-programs/first-year-freshman ; https://admissions.oregonstate.edu/international/programs/undergraduate-programs/transfer"
+    ],
+    "admissionsYear": [
+      null,
+      "2026"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "International first-year: TOEFL iBT 70, IELTS 6.0, min 3.0 HS GPA. Transfer: 2.25-2.49 college GPA with college math, 2.50 without (gpaMin=2.25); transfer English req 80 TOEFL / 6.5 IELTS. No admit-average GPA published."
     ]
   },
   "santaclarauniversity-mens": {
@@ -18433,6 +21400,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       12
+    ],
+    "targetGPA": [
+      3.2,
+      3.4
+    ],
+    "minTOEFL": [
+      75,
+      90
+    ],
+    "gpaBasis": [
+      null,
+      "stated"
+    ],
+    "minIELTS": [
+      null,
+      6.5
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.scu.edu/admission/undergraduate/transfer-students/ ; https://www.scu.edu/admission/undergraduate/international-students/undergraduate-english-proficiency/"
+    ],
+    "admissionsYear": [
+      null,
+      "2026"
+    ],
+    "admissionsConfidence": [
+      null,
+      "low"
+    ],
+    "admissionsNote": [
+      null,
+      "GPA 3.4 = midpoint of recommended GPAs listed by school (Arts&Sci 3.3, Business 3.5, Engineering 3.5); not stated whether min or average. TOEFL iBT 90 pre-2026-01-21 (4.5 new scale), IELTS 6.5."
     ]
   },
   "saintmaryscollegeca-mens": {
@@ -18491,6 +21490,14 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       21
+    ],
+    "targetGPA": [
+      3.2,
+      null
+    ],
+    "minTOEFL": [
+      75,
+      null
     ]
   },
   "sanfranciscousf-mens": {
@@ -18549,6 +21556,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       11
+    ],
+    "targetGPA": [
+      3.2,
+      null
+    ],
+    "minTOEFL": [
+      75,
+      65
+    ],
+    "transferMinGPA": [
+      null,
+      2.5
+    ],
+    "minIELTS": [
+      null,
+      6
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.usfca.edu/admission/undergraduate/english-language-proficiency ; https://www.usfca.edu/admission/undergraduate/transfer"
+    ],
+    "admissionsYear": [
+      null,
+      "2026"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "TOEFL iBT 65 minimum (80 preferred), IELTS 6.0 min (6.5 preferred). Transfer min cumulative 2.5 (3.0 engineering, 3.3 nursing). No typical admit GPA found."
     ]
   },
   "gonzagauniversity-mens": {
@@ -18617,6 +21656,14 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       12
+    ],
+    "targetGPA": [
+      3.2,
+      null
+    ],
+    "minTOEFL": [
+      75,
+      null
     ]
   },
   "universityofthepacif-mens": {
@@ -18675,6 +21722,34 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       11
+    ],
+    "targetGPA": [
+      3.2,
+      null
+    ],
+    "minTOEFL": [
+      75,
+      80
+    ],
+    "minIELTS": [
+      null,
+      6.5
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.pacific.edu/admission/undergraduate/english-language-proficiency"
+    ],
+    "admissionsYear": [
+      null,
+      "2026"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "TOEFL 80 (0-120 scale; 4.5 on 1-6 scale), IELTS 6.5, Duolingo 110, PTE 53. No admitted GPA found on official pages."
     ]
   },
   "saintlouisuniversity-mens": {
@@ -18717,6 +21792,34 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       11
+    ],
+    "targetGPA": [
+      3.2,
+      null
+    ],
+    "minTOEFL": [
+      75,
+      80
+    ],
+    "minIELTS": [
+      null,
+      6.5
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.slu.edu/admission/international/english-proficiency.php"
+    ],
+    "admissionsYear": [
+      null,
+      "current"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "Admission English proficiency minimums TOEFL iBT 80, IELTS 6.5 (page notes graduate programs may be higher). No GPA found on pages fetched."
     ]
   },
   "universityofdayton-mens": {
@@ -18755,6 +21858,14 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       12
+    ],
+    "targetGPA": [
+      3.2,
+      null
+    ],
+    "minTOEFL": [
+      75,
+      null
     ]
   },
   "vcu-mens": {
@@ -18793,6 +21904,34 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       12
+    ],
+    "targetGPA": [
+      3.2,
+      null
+    ],
+    "minTOEFL": [
+      75,
+      70
+    ],
+    "minIELTS": [
+      null,
+      6
+    ],
+    "admissionsSource": [
+      null,
+      "https://admissions.vcu.edu/apply-to-vcu/international/undergraduate/ ; https://admissions.vcu.edu/apply-to-vcu/undergraduate/transfer/transfer-requirements/"
+    ],
+    "admissionsYear": [
+      null,
+      "2026"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "TOEFL 70 for exams on/before Jan 20 2026 (4.0 on new scale); IELTS 6.0. Transfer: 'minimum cumulative GPA of 2.5 preferred' (not a hard minimum). No admitted-GPA stat found."
     ]
   },
   "fordhamuniversity-mens": {
@@ -18839,6 +21978,34 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       11
+    ],
+    "targetGPA": [
+      3.2,
+      null
+    ],
+    "minTOEFL": [
+      75,
+      90
+    ],
+    "minIELTS": [
+      null,
+      7
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.fordham.edu/undergraduate-admission/international-students/"
+    ],
+    "admissionsYear": [
+      null,
+      "2026"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "TOEFL 90+ for scores prior to Jan 2026; new scale 4.5+. IELTS 7.0+. GPA not found."
     ]
   },
   "umassamherst-mens": {
@@ -18891,6 +22058,14 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       13
+    ],
+    "targetGPA": [
+      3.2,
+      null
+    ],
+    "minTOEFL": [
+      75,
+      null
     ]
   },
   "davidsoncollege-mens": {
@@ -18937,6 +22112,14 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       21
+    ],
+    "targetGPA": [
+      3.2,
+      null
+    ],
+    "minTOEFL": [
+      75,
+      null
     ]
   },
   "duquesneuniversity-mens": {
@@ -18975,6 +22158,14 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       11
+    ],
+    "targetGPA": [
+      3.2,
+      null
+    ],
+    "minTOEFL": [
+      75,
+      null
     ]
   },
   "georgemasonuniversit-mens": {
@@ -19013,6 +22204,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       21
+    ],
+    "targetGPA": [
+      3.2,
+      null
+    ],
+    "minTOEFL": [
+      75,
+      80
+    ],
+    "transferMinGPA": [
+      null,
+      2.5
+    ],
+    "minIELTS": [
+      null,
+      6.5
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.gmu.edu/international/english-language-requirements; https://www.gmu.edu/transfer/requirements"
+    ],
+    "admissionsYear": [
+      null,
+      "2026"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "TOEFL iBT 80 with 18 per subsection for tests before Jan 21 2026 (new scale 4.5 overall, 4.0 each subsection); IELTS 6.5 with 6.0 each subsection; Duolingo 110. Competitive transfer applicants: min 2.5 cumulative GPA and 24 credits (stated as competitive minimum). CDS page blocked (403); no admit-average GPA."
     ]
   },
   "georgewashingtongw-mens": {
@@ -19063,6 +22286,14 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       11
+    ],
+    "targetGPA": [
+      3.2,
+      null
+    ],
+    "minTOEFL": [
+      75,
+      null
     ]
   },
   "lasalleuniversity-mens": {
@@ -19109,6 +22340,34 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       11
+    ],
+    "targetGPA": [
+      3.2,
+      null
+    ],
+    "minTOEFL": [
+      75,
+      80
+    ],
+    "minIELTS": [
+      null,
+      6
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.lasalle.edu/admissions-and-aid/international/english-language-proficiency/"
+    ],
+    "admissionsYear": [
+      null,
+      "2026"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "TOEFL iBT 80+, IELTS 6.0+, Duolingo 105 for undergrad freshman and transfer. No GPA stated on transfer page."
     ]
   },
   "rhodeislanduri-mens": {
@@ -19139,6 +22398,34 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       21
+    ],
+    "targetGPA": [
+      3.2,
+      3.65
+    ],
+    "minTOEFL": [
+      75,
+      null
+    ],
+    "gpaBasis": [
+      null,
+      "stated"
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.uri.edu/admission/"
+    ],
+    "admissionsYear": [
+      null,
+      "2026"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "Middle 50% GPA for admitted first-years 3.2-4.1 (midpoint; weighted/unweighted not stated). TOEFL/IELTS minimum not found on fetchable page."
     ]
   },
   "saintjosephsuniversi-mens": {
@@ -19189,6 +22476,30 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       11
+    ],
+    "targetGPA": [
+      3.2,
+      null
+    ],
+    "minTOEFL": [
+      75,
+      null
+    ],
+    "minIELTS": [
+      null,
+      6.5
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.sju.edu/admission/undergraduate/international; https://www.sju.edu/admission/transfer"
+    ],
+    "admissionsYear": [
+      null,
+      "2026"
+    ],
+    "admissionsNote": [
+      null,
+      "No GPA published (transfer page states no minimum/average; no CDS found). TOEFL listed only as new 1-6 scale: 4 iBT with consistent subsection scores. IELTS 6.5."
     ]
   },
   "stbonaventureunivers-mens": {
@@ -19235,6 +22546,34 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       33
+    ],
+    "targetGPA": [
+      3.2,
+      null
+    ],
+    "minTOEFL": [
+      75,
+      80
+    ],
+    "minIELTS": [
+      null,
+      6
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.sbu.edu/admissions/international-students; https://www.sbu.edu/admissions/transfer-admissions"
+    ],
+    "admissionsYear": [
+      null,
+      "2025-26"
+    ],
+    "admissionsConfidence": [
+      null,
+      "medium"
+    ],
+    "admissionsNote": [
+      null,
+      "TOEFL 80 and IELTS 6 are listed as RECOMMENDED scores (Duolingo min 105). Transfer page: majority of transfer applicants have cumulative GPA 2.5 or better (not a stated minimum). No admitted average GPA found."
     ]
   },
   "hofstrauniversity-mens": {
@@ -19285,6 +22624,14 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       21
+    ],
+    "targetGPA": [
+      3.2,
+      null
+    ],
+    "minTOEFL": [
+      75,
+      null
     ]
   },
   "uncwilmingtonuncw-mens": {
@@ -19315,6 +22662,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       12
+    ],
+    "targetGPA": [
+      3.2,
+      4.115
+    ],
+    "minTOEFL": [
+      75,
+      71
+    ],
+    "gpaBasis": [
+      null,
+      "stated"
+    ],
+    "minIELTS": [
+      null,
+      6
+    ],
+    "admissionsSource": [
+      null,
+      "https://uncw.edu/admissions/undergraduate/first-year/requirements/index.html; https://uncw.edu/admissions/undergraduate/transfer/requirements.html; https://uncw.edu/seahawk-life/support-success/international/students-scholars/prospective-students/international.html"
+    ],
+    "admissionsYear": [
+      null,
+      "current (undated)"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "Middle 50% weighted GPA of admitted seniors 3.80-4.43 (midpoint 4.115, weighted; exceeds 4.0). Transfer: cumulative 2.4 college GPA is a recommendation, not stated minimum. TOEFL iBT min 71 (new-scale 4.0); IELTS 6.0."
     ]
   },
   "elonuniversity-mens": {
@@ -19353,6 +22732,14 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       22
+    ],
+    "targetGPA": [
+      3.2,
+      null
+    ],
+    "minTOEFL": [
+      75,
+      null
     ]
   },
   "drexeluniversity-mens": {
@@ -19403,6 +22790,14 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       11
+    ],
+    "targetGPA": [
+      3.2,
+      null
+    ],
+    "minTOEFL": [
+      75,
+      null
     ]
   },
   "campbelluniversity-mens": {
@@ -19449,6 +22844,34 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       31
+    ],
+    "targetGPA": [
+      3.2,
+      null
+    ],
+    "minTOEFL": [
+      75,
+      61
+    ],
+    "minIELTS": [
+      null,
+      5.5
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.campbell.edu/admissions/international/"
+    ],
+    "admissionsYear": [
+      null,
+      "current"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "TOEFL iBT 61 minimum; IELTS 5.5 accepted instead. No GPA found."
     ]
   },
   "universityofdelaware-mens": {
@@ -19505,6 +22928,34 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       21
+    ],
+    "targetGPA": [
+      3.2,
+      null
+    ],
+    "minTOEFL": [
+      75,
+      79
+    ],
+    "minIELTS": [
+      null,
+      6.5
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.udel.edu/apply/undergraduate-admissions/apply-to-ud/international-admissions/"
+    ],
+    "admissionsYear": [
+      null,
+      "2026-27"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "Direct-admission TOEFL iBT 79 for tests before 21 Jan 2026 (new 1-6 scale: 4); IELTS 6.5; Duolingo 110. Transfer GPA requirements vary by major (2.5-3.0+); no overall admitted GPA found (CDS not retrievable)."
     ]
   },
   "william&mary-mens": {
@@ -19535,6 +22986,14 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       23
+    ],
+    "targetGPA": [
+      3.2,
+      null
+    ],
+    "minTOEFL": [
+      75,
+      null
     ]
   },
   "collegeofcharleston-mens": {
@@ -19565,6 +23024,14 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       12
+    ],
+    "targetGPA": [
+      3.2,
+      null
+    ],
+    "minTOEFL": [
+      75,
+      null
     ]
   },
   "monmouthuniversity-mens": {
@@ -19603,6 +23070,34 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       21
+    ],
+    "targetGPA": [
+      3.2,
+      null
+    ],
+    "minTOEFL": [
+      75,
+      79
+    ],
+    "minIELTS": [
+      null,
+      6
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.monmouth.edu/international-students/admissions/"
+    ],
+    "admissionsYear": [
+      null,
+      "current (undated)"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "Internet-based TOEFL 79 (550 paper); IELTS 6.0. No GPA figures found on admissions pages; CDS not located."
     ]
   },
   "stonybrookuniversity-mens": {
@@ -19633,6 +23128,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       21
+    ],
+    "targetGPA": [
+      3.2,
+      2.8
+    ],
+    "minTOEFL": [
+      75,
+      80
+    ],
+    "gpaBasis": [
+      null,
+      "stated"
+    ],
+    "minIELTS": [
+      null,
+      6.5
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.stonybrook.edu/undergraduate-admissions/apply/transfer.php; https://www.stonybrook.edu/undergraduate-admissions/first-year/international.html; https://www.stonybrook.edu/irpe/_media/Common_data_sets/CDS_2025-2026.xlsx"
+    ],
+    "admissionsYear": [
+      null,
+      "2025-26"
+    ],
+    "admissionsConfidence": [
+      null,
+      "medium"
+    ],
+    "admissionsNote": [
+      null,
+      "Transfer page: admitted transfers typically have 24+ credits with cumulative GPA 2.8 or higher (stated typical, not a formal minimum). TOEFL iBT 80 (tests before 1/21/2026; new scale 4), IELTS 6.5, Duolingo 105. CDS C12 first-year avg HS GPA is 94.48 on a 100-point scale, not 4.0, so not used."
     ]
   },
   "northeasternuniversi-mens": {
@@ -19683,6 +23210,34 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       11
+    ],
+    "targetGPA": [
+      3.2,
+      3.3
+    ],
+    "minTOEFL": [
+      75,
+      null
+    ],
+    "gpaBasis": [
+      null,
+      "stated"
+    ],
+    "admissionsSource": [
+      null,
+      "https://admissions.northeastern.edu/transfer/; https://admissions.northeastern.edu/international/"
+    ],
+    "admissionsYear": [
+      null,
+      "current"
+    ],
+    "admissionsConfidence": [
+      null,
+      "low"
+    ],
+    "admissionsNote": [
+      null,
+      "Transfer page: most successful transfer applicants have cumulative GPA 3.3+ (benchmark, not average). No TOEFL minimum; admitted middle-50% TOEFL 102-110, IELTS 7.5-8.0 (not a cutoff)."
     ]
   },
   "newhampshireunh-mens": {
@@ -19713,6 +23268,34 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       31
+    ],
+    "targetGPA": [
+      3.2,
+      null
+    ],
+    "minTOEFL": [
+      75,
+      87
+    ],
+    "minIELTS": [
+      null,
+      6.5
+    ],
+    "admissionsSource": [
+      null,
+      "https://admissions.unh.edu/apply/international-students; https://admissions.unh.edu/apply/transfer-students; https://www.unh.edu/institutional-research/data-reports/common-data-set"
+    ],
+    "admissionsYear": [
+      null,
+      "2025-26"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "TOEFL iBT min 87 (taken before Jan 2026; 4.5 on new scale); IELTS 6.5. Transfer GPA is college-specific (e.g. most admitted COLA transfers 2.80+); no overall admitted GPA. CDS 2025-26 C12 average not extractable."
     ]
   },
   "vermontuvm-mens": {
@@ -19743,6 +23326,42 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       13
+    ],
+    "targetGPA": [
+      3.2,
+      3
+    ],
+    "minTOEFL": [
+      75,
+      80
+    ],
+    "gpaBasis": [
+      null,
+      "stated"
+    ],
+    "transferMinGPA": [
+      null,
+      3
+    ],
+    "minIELTS": [
+      null,
+      6.5
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.uvm.edu/admissions/undergraduate/transfer-students-how-apply ; https://www.uvm.edu/admissions/undergraduate/international-students-how-apply"
+    ],
+    "admissionsYear": [
+      null,
+      "2026"
+    ],
+    "admissionsConfidence": [
+      null,
+      "medium"
+    ],
+    "admissionsNote": [
+      null,
+      "Transfer: 'minimum requirements... cumulative GPA of at least 3.0 in college coursework; most successful applicants exceed'. TOEFL 80 (4.5 new scale); IELTS 6.5."
     ]
   },
   "umbc-mens": {
@@ -19773,6 +23392,34 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       21
+    ],
+    "targetGPA": [
+      3.2,
+      null
+    ],
+    "minTOEFL": [
+      75,
+      80
+    ],
+    "minIELTS": [
+      null,
+      6.5
+    ],
+    "admissionsSource": [
+      null,
+      "https://umbc.edu/admissions/undergraduate/international/first-year-international/"
+    ],
+    "admissionsYear": [
+      null,
+      "current"
+    ],
+    "admissionsConfidence": [
+      null,
+      "medium"
+    ],
+    "admissionsNote": [
+      null,
+      "Recommended levels: TOEFL iBT 80 (before Jan 21 2026; 4.5 on new scale), IELTS 6.5; exceptions possible. No GPA stated."
     ]
   },
   "bryantuniversity-mens": {
@@ -19811,6 +23458,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       21
+    ],
+    "targetGPA": [
+      3.2,
+      3.6
+    ],
+    "minTOEFL": [
+      75,
+      80
+    ],
+    "gpaBasis": [
+      null,
+      "stated"
+    ],
+    "minIELTS": [
+      null,
+      6.5
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.bryant.edu/undergraduate/undergraduate-admission/admitted-class-profile; https://www.bryant.edu/undergraduate/undergraduate-admission/applying-bryant/international-students"
+    ],
+    "admissionsYear": [
+      null,
+      "Fall 2026"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "GPA 3.60 on 4.0 is guideline for admitted first-years (weighted/unweighted not stated). TOEFL 80 for tests before Jan 21 2027; 4.0 on new scale after."
     ]
   },
   "njit-mens": {
@@ -19841,6 +23520,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       11
+    ],
+    "targetGPA": [
+      3.2,
+      null
+    ],
+    "minTOEFL": [
+      75,
+      79
+    ],
+    "transferMinGPA": [
+      null,
+      2
+    ],
+    "minIELTS": [
+      null,
+      6
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.njit.edu/admissions/how-apply-international-students; https://www.njit.edu/admissions/transfer-faqs"
+    ],
+    "admissionsYear": [
+      null,
+      "current (undated)"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "TOEFL 79, IELTS 6.0 for international applicants. Transfers below 2.0 cumulative GPA not admitted (gpaMin 2.0). First-year: top 25% of class or about 3.0 GPA equivalent (a general expectation, not an admitted average, so gpa left null)."
     ]
   },
   "binghamtonuniversity-mens": {
@@ -19883,6 +23594,34 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       22
+    ],
+    "targetGPA": [
+      3.2,
+      3
+    ],
+    "minTOEFL": [
+      75,
+      null
+    ],
+    "gpaBasis": [
+      null,
+      "stated"
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.binghamton.edu/admissions/undergraduate/apply/transfer/index.html; https://www.binghamton.edu/admissions/undergraduate/apply/international/first-year.html"
+    ],
+    "admissionsYear": [
+      null,
+      "2026"
+    ],
+    "admissionsConfidence": [
+      null,
+      "medium"
+    ],
+    "admissionsNote": [
+      null,
+      "Transfer: previous successful Harpur applicants had GPA 3.0 or higher (SOM 3.4; Watson 3.0-3.2 preferred). No stated TOEFL minimum; mid-50% TOEFL 80-95 (new scale 4.0-5.0), IELTS 6.5-7.0."
     ]
   },
   "ualbany-mens": {
@@ -19921,6 +23660,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       12
+    ],
+    "targetGPA": [
+      3.2,
+      null
+    ],
+    "minTOEFL": [
+      75,
+      70
+    ],
+    "transferMinGPA": [
+      null,
+      2.5
+    ],
+    "minIELTS": [
+      null,
+      6
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.albany.edu/international-admissions/apply-international-undergraduate-student; https://www.albany.edu/admissions/how-apply-transfer-student"
+    ],
+    "admissionsYear": [
+      null,
+      "2025-26"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "Transfer admission criteria: 2.5 GPA for most programs (3.0 for Accounting, Business Admin, Education etc.; 3.2 Financial Market Regulation). TOEFL iBT 70 (4 on new scale), IELTS 6.0. No average admitted GPA published on those pages."
     ]
   },
   "umasslowell-mens": {
@@ -19959,6 +23730,14 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       21
+    ],
+    "targetGPA": [
+      3.2,
+      null
+    ],
+    "minTOEFL": [
+      75,
+      null
     ]
   },
   "westernmichigan-mens": {
@@ -19997,6 +23776,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       13
+    ],
+    "targetGPA": [
+      3.2,
+      null
+    ],
+    "minTOEFL": [
+      85,
+      71
+    ],
+    "transferMinGPA": [
+      null,
+      2
+    ],
+    "minIELTS": [
+      null,
+      6
+    ],
+    "admissionsSource": [
+      null,
+      "https://wmich.edu/international/english-proficiency ; https://wmich.edu/transfer/criteria"
+    ],
+    "admissionsYear": [
+      null,
+      "2026"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "gpaMin = minimum cumulative 2.00 for transfer consideration. TOEFL 71 is undergrad most-programs minimum (91 for Aviation Flight Science). No typical admitted GPA found."
     ]
   },
   "missouristate-mens": {
@@ -20053,6 +23864,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       12
+    ],
+    "targetGPA": [
+      3.2,
+      null
+    ],
+    "minTOEFL": [
+      75,
+      61
+    ],
+    "transferMinGPA": [
+      null,
+      2.5
+    ],
+    "minIELTS": [
+      null,
+      5.5
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.missouristate.edu/InternationalServices/IntlFreshApp.htm ; https://www.missouristate.edu/InternationalServices/IntlTransferApp.htm"
+    ],
+    "admissionsYear": [
+      null,
+      "current"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "International applicants (freshman and transfer): minimum GPA 2.5/4.0; standard admission TOEFL iBT 61, IELTS 5.5. No typical admitted GPA found."
     ]
   },
   "uicunivofillinoischi-mens": {
@@ -20091,6 +23934,34 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       11
+    ],
+    "targetGPA": [
+      3.2,
+      null
+    ],
+    "minTOEFL": [
+      75,
+      80
+    ],
+    "minIELTS": [
+      null,
+      6.5
+    ],
+    "admissionsSource": [
+      null,
+      "https://admissions.uic.edu/international/"
+    ],
+    "admissionsYear": [
+      null,
+      "current"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "TOEFL iBT 80 / IELTS 6.5 minimums. GPA not found."
     ]
   },
   "bowlinggreenbgsu-mens": {
@@ -20121,6 +23992,34 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       31
+    ],
+    "targetGPA": [
+      3.2,
+      null
+    ],
+    "minTOEFL": [
+      75,
+      71
+    ],
+    "minIELTS": [
+      null,
+      6
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.bgsu.edu/admissions/international/undergraduate/admission-requirements.html"
+    ],
+    "admissionsYear": [
+      null,
+      "2025-26"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "TOEFL iBT 71 for tests 2025 and before (new scale 4 for 2026+), IELTS 6.0, Duolingo 100. Min cumulative HS GPA for international first-year applicants 2.5 (not a transfer min). No admitted average GPA found."
     ]
   },
   "drakeuniversity-mens": {
@@ -20159,6 +24058,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       12
+    ],
+    "targetGPA": [
+      3.2,
+      3.68
+    ],
+    "minTOEFL": [
+      75,
+      71
+    ],
+    "gpaBasis": [
+      null,
+      "freshman-avg"
+    ],
+    "minIELTS": [
+      null,
+      6
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.drake.edu/about/at-a-glance/class-profile ; https://www.drake.edu/admission-aid/international-students"
+    ],
+    "admissionsYear": [
+      null,
+      "current class profile (year not stated on page)"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "Average HS GPA 3.68 (4.0 scale) of entering first-year class; weighting not stated. No transfer GPA published. TOEFL iBT min 4.0 on new scale (71 on old scale); IELTS 6.0; Duolingo 105."
     ]
   },
   "universityofevansvil-mens": {
@@ -20205,6 +24136,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       12
+    ],
+    "targetGPA": [
+      3.2,
+      null
+    ],
+    "minTOEFL": [
+      75,
+      85
+    ],
+    "transferMinGPA": [
+      null,
+      2.5
+    ],
+    "minIELTS": [
+      null,
+      6.5
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.evansville.edu/intladmission/admission-requirements.cfm; https://www.evansville.edu/transfer/admission-requirements.cfm"
+    ],
+    "admissionsYear": [
+      null,
+      "pre Jan 2026 tests"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "Undergrad TOEFL iBT min 85 (old scale; 4.5 on new scale from Jan 21 2026), IELTS 6.5. Transfer min cumulative GPA 2.5. (TOEFL 90 on same page is graduate.) Admit GPA not found."
     ]
   },
   "belmontuniversity-mens": {
@@ -20251,6 +24214,34 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       11
+    ],
+    "targetGPA": [
+      3.2,
+      null
+    ],
+    "minTOEFL": [
+      75,
+      80
+    ],
+    "minIELTS": [
+      null,
+      6.5
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.belmont.edu/admissions/international/apply.html; https://www.belmont.edu/admissions/transfer/apply.html"
+    ],
+    "admissionsYear": [
+      null,
+      "2026"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "TOEFL 80 (or 4 on new 1-6 scale), IELTS 6.5, Duolingo 115 (first-year); transfer page lists Duolingo 105. GPA not found (CDS page 403)."
     ]
   },
   "bradleyuniversity-mens": {
@@ -20301,6 +24292,30 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       12
+    ],
+    "targetGPA": [
+      3.2,
+      null
+    ],
+    "minTOEFL": [
+      75,
+      79
+    ],
+    "minIELTS": [
+      null,
+      6.5
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.bradley.edu/admissions/first-year/ ; https://www.bradley.edu/admissions/transfer/"
+    ],
+    "admissionsYear": [
+      null,
+      "2026"
+    ],
+    "admissionsNote": [
+      null,
+      "No GPA stated on first-year or transfer pages (transfer requires good standing only); CDS not located. TOEFL iBT 79 for exams before Jan 21 2026 (4.5 on new scale after); IELTS 6.5; Duolingo 115."
     ]
   },
   "northernillinoisniu-mens": {
@@ -20349,6 +24364,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       23
+    ],
+    "targetGPA": [
+      3.2,
+      null
+    ],
+    "minTOEFL": [
+      75,
+      71
+    ],
+    "transferMinGPA": [
+      null,
+      2
+    ],
+    "minIELTS": [
+      null,
+      6
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.niu.edu/international-admissions/admissions/freshman/index.shtml ; https://www.niu.edu/admissions/apply/requirements/index.shtml ; https://www.niu.edu/admissions/path/first-year/index.shtml"
+    ],
+    "admissionsYear": [
+      null,
+      "2026"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "No admitted-class average GPA found. Transfer min 2.00 cumulative GPA; freshman guaranteed admission at 3.00 HS GPA. TOEFL iBT 71 (3.5 on new scale for tests after Jan 21 2026), IELTS 6.0, PTE 48, Duolingo 105."
     ]
   },
   "seattleuniversity-mens": {
@@ -20417,6 +24464,34 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       11
+    ],
+    "targetGPA": [
+      3.2,
+      null
+    ],
+    "minTOEFL": [
+      75,
+      68
+    ],
+    "minIELTS": [
+      null,
+      6
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.seattleu.edu/admissions-aid/international-admissions/international-undergraduate/"
+    ],
+    "admissionsYear": [
+      null,
+      "2026"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "TOEFL 68 minimum (admitted with ELCB bridge program; 86 to be exempt); new scale 4.0/4.5. IELTS 6.0 (6.5 exempt). GPA not found."
     ]
   },
   "grandcanyongcu-mens": {
@@ -20461,6 +24536,34 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       11
+    ],
+    "targetGPA": [
+      3.2,
+      null
+    ],
+    "minTOEFL": [
+      75,
+      null
+    ],
+    "transferMinGPA": [
+      null,
+      2.25
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.gcu.edu/admissions ; https://www.gcu.edu/admissions/undergraduate ; https://www.gcu.edu/why-gcu/international-students"
+    ],
+    "admissionsYear": [
+      null,
+      "2026-27"
+    ],
+    "admissionsConfidence": [
+      null,
+      "medium"
+    ],
+    "admissionsNote": [
+      null,
+      "Transfer min 2.25 GPA + 25 credits. Freshman min unweighted 2.8 (or 2.5 with test). No TOEFL/IELTS stated on international page (mentions Berlitz/Duolingo only)."
     ]
   },
   "californiabaptistcbu-mens": {
@@ -20537,6 +24640,34 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       11
+    ],
+    "targetGPA": [
+      3.2,
+      null
+    ],
+    "minTOEFL": [
+      85,
+      72
+    ],
+    "minIELTS": [
+      null,
+      5.5
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.calbaptist.edu/admissions-aid/international/how-to-apply/international-undergraduate-applicants.php"
+    ],
+    "admissionsYear": [
+      null,
+      "2026"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "TOEFL iBT 72, IELTS 5.5 (no band below 4.5). Typical admit GPA not found."
     ]
   },
   "sanjosestatesjsu-mens": {
@@ -20593,6 +24724,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       11
+    ],
+    "targetGPA": [
+      3.2,
+      null
+    ],
+    "minTOEFL": [
+      75,
+      61
+    ],
+    "transferMinGPA": [
+      null,
+      2
+    ],
+    "minIELTS": [
+      null,
+      6
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.sjsu.edu/admissions/international-freshman/admission-requirements/english-proficiency.php ; https://www.sjsu.edu/admissions/transfer/admission-requirements/csu-eligibility/index.php"
+    ],
+    "admissionsYear": [
+      null,
+      "2026"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "TOEFL iBT 61 (old scale; 3.5 new) non-engineering; engineering 80. Transfer min 2.00 (CSU eligibility). No typical admit GPA found."
     ]
   },
   "unlv-mens": {
@@ -20641,6 +24804,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       12
+    ],
+    "targetGPA": [
+      3.2,
+      null
+    ],
+    "minTOEFL": [
+      75,
+      72
+    ],
+    "transferMinGPA": [
+      null,
+      2.5
+    ],
+    "minIELTS": [
+      null,
+      6
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.unlv.edu/admissions/international/undergraduate/english-proficiency; https://www.unlv.edu/admissions/transfer; https://www.unlv.edu/admissions/freshman"
+    ],
+    "admissionsYear": [
+      null,
+      "2026"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "Transfer min 2.5 GPA in transferable coursework; freshman min 3.0 core GPA (minimum, not typical). TOEFL 72 legacy scale (new scale 4.0 from Jan 2026); IELTS 6.0 overall."
     ]
   },
   "airforceacademy-mens": {
@@ -20689,6 +24884,14 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       41
+    ],
+    "targetGPA": [
+      3.2,
+      null
+    ],
+    "minTOEFL": [
+      75,
+      null
     ]
   },
   "utahvalleyuvu-mens": {
@@ -20749,6 +24952,34 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       13
+    ],
+    "targetGPA": [
+      3.2,
+      null
+    ],
+    "minTOEFL": [
+      75,
+      66
+    ],
+    "minIELTS": [
+      null,
+      6
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.uvu.edu/admissions/faq/"
+    ],
+    "admissionsYear": [
+      null,
+      "2026"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "TOEFL iBT 66 (or 3.5 on new scale), IELTS 6.0, Duolingo 100. Open-enrollment; no GPA stated; CDS not located."
     ]
   },
   "utrgv-mens": {
@@ -20797,6 +25028,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       12
+    ],
+    "targetGPA": [
+      3.2,
+      null
+    ],
+    "minTOEFL": [
+      75,
+      61
+    ],
+    "transferMinGPA": [
+      null,
+      2
+    ],
+    "minIELTS": [
+      null,
+      6
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.utrgv.edu/admissions/international/undergraduate-international-admissions/index.htm; https://www.utrgv.edu/admissions/transfer/index.htm"
+    ],
+    "admissionsYear": [
+      null,
+      "2026"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "Undergrad TOEFL iBT 61 (4 on new scale for tests on/after Jan 21 2026), IELTS 6, Duolingo 95, PTE 45. Transfer minimum cumulative GPA 2.0 (0-23 hours also need freshman requirements). No admit-average GPA found."
     ]
   },
   "incarnateworduiw-mens": {
@@ -20861,6 +25124,42 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       11
+    ],
+    "targetGPA": [
+      3.2,
+      3.54
+    ],
+    "minTOEFL": [
+      75,
+      79
+    ],
+    "gpaBasis": [
+      null,
+      "freshman-avg"
+    ],
+    "transferMinGPA": [
+      null,
+      2.5
+    ],
+    "minIELTS": [
+      null,
+      6.5
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.uiw.edu/ir/_docs/cds-24-25.pdf; https://www.uiw.edu/admissions/internationaladmissions/english_proficiency.html; https://www.uiw.edu/admissions/transfer-admissions/index.html"
+    ],
+    "admissionsYear": [
+      null,
+      "2024-2025"
+    ],
+    "admissionsConfidence": [
+      null,
+      "medium"
+    ],
+    "admissionsNote": [
+      null,
+      "CDS 2024-25 C12: average HS GPA of enrolled first-time first-year students 3.54 (enrolled, not admitted; weighting unspecified). Min 2.5 GPA for unconditional admission (transfer and freshman). TOEFL iBT 79 undergrad, IELTS 6.5, Duolingo 110."
     ]
   },
   "houstonchristian-mens": {
@@ -20917,6 +25216,42 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       11
+    ],
+    "targetGPA": [
+      3.2,
+      3
+    ],
+    "minTOEFL": [
+      75,
+      80
+    ],
+    "gpaBasis": [
+      null,
+      "stated"
+    ],
+    "transferMinGPA": [
+      null,
+      2
+    ],
+    "minIELTS": [
+      null,
+      6.5
+    ],
+    "admissionsSource": [
+      null,
+      "https://hc.edu/admissions/freshman/; https://hc.edu/admissions/transfer/; https://hc.edu/admissions/international/english-proficiency/"
+    ],
+    "admissionsYear": [
+      null,
+      "2026"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "Freshman: generally seeks 3.0+ unweighted GPA, top half of class (stated, not admit average). Transfer min 2.0 cumulative (nursing 3.0). TOEFL iBT 80 for exams before Jan 21 2026; 4.0 on new scale after. IELTS 6.5."
     ]
   },
   "universityofdenver-mens": {
@@ -20969,6 +25304,42 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       11
+    ],
+    "targetGPA": [
+      3.2,
+      3.79
+    ],
+    "minTOEFL": [
+      75,
+      80
+    ],
+    "gpaBasis": [
+      null,
+      "freshman-avg"
+    ],
+    "transferMinGPA": [
+      null,
+      3
+    ],
+    "minIELTS": [
+      null,
+      6.5
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.du.edu/admission-aid/undergraduate/first-year-applicants/admission-standards ; https://www.du.edu/admission-aid/undergraduate/transfer-applicants/admission-standards ; https://www.du.edu/admission-aid/undergraduate/international-applicants/english-proficiency-requirements"
+    ],
+    "admissionsYear": [
+      null,
+      "Fall 2025"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "Average GPA of accepted first-years Fall 2025 3.79 weighted (middle 50% 3.58-4.0 weighted, 3.4-3.9 unweighted). Transfer: GPA around 3.0 or better is usual expectation (stated, not hard minimum; gpaMin 3.0 approximate). TOEFL 80 for exams before Jan 21 2026 (section min 18); 4 on new scale after. IELTS 6.5 (no band below 5.5)."
     ]
   },
   "oralrobertsoru-mens": {
@@ -21007,6 +25378,34 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       11
+    ],
+    "targetGPA": [
+      3.2,
+      null
+    ],
+    "minTOEFL": [
+      75,
+      61
+    ],
+    "minIELTS": [
+      null,
+      6
+    ],
+    "admissionsSource": [
+      null,
+      "https://oru.edu/admissions/complete-enrollment/application-checklist/international-application-steps.php"
+    ],
+    "admissionsYear": [
+      null,
+      "2026"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "Min TOEFL iBT 61, IELTS 6.0. No GPA found."
     ]
   },
   "omahanebraskaomaha-mens": {
@@ -21037,6 +25436,34 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       11
+    ],
+    "targetGPA": [
+      3.2,
+      null
+    ],
+    "minTOEFL": [
+      75,
+      61
+    ],
+    "minIELTS": [
+      null,
+      6
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.unomaha.edu/admissions/undergraduate/international-students/english-proficiency.php"
+    ],
+    "admissionsYear": [
+      null,
+      "current (2026)"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "Undergraduate general admission: TOEFL iBT 61 (80 for Engineering, 100 for English major); IELTS 6.0. Transfer GPA requirement is program-specific and no number found; no admitted GPA found."
     ]
   },
   "kansascityumkc-mens": {
@@ -21067,6 +25494,14 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       11
+    ],
+    "targetGPA": [
+      3.2,
+      null
+    ],
+    "minTOEFL": [
+      75,
+      null
     ]
   },
   "stthomasminnesota-mens": {
@@ -21105,6 +25540,34 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       11
+    ],
+    "targetGPA": [
+      3.2,
+      null
+    ],
+    "minTOEFL": [
+      75,
+      79
+    ],
+    "minIELTS": [
+      null,
+      6
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.stthomas.edu/admissions/international/undergraduate/english-proficiency/index.html"
+    ],
+    "admissionsYear": [
+      null,
+      "2026"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "TOEFL 79 / IELTS 6.0 for direct admission. No admitted GPA found (3.7 appears only as GHR scholarship eligibility)."
     ]
   },
   "westernillinoiswiu-mens": {
@@ -21165,6 +25628,34 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       33
+    ],
+    "targetGPA": [
+      3.2,
+      null
+    ],
+    "minTOEFL": [
+      75,
+      null
+    ],
+    "transferMinGPA": [
+      null,
+      2
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.wiu.edu/student_services/undergraduate_admissions/prospective/; https://www.wiu.edu/admissions/transfer/"
+    ],
+    "admissionsYear": [
+      null,
+      "current"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "Transfer min 2.0 cumulative GPA after 24 semester hours. Freshman auto-admit standard 2.75 (4.0 scale) is a threshold, not an admit average, so gpa left null. International TOEFL page not found."
     ]
   },
   "bostonuniversitybu-mens": {
@@ -21203,6 +25694,34 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       11
+    ],
+    "targetGPA": [
+      3.2,
+      3.7
+    ],
+    "minTOEFL": [
+      75,
+      null
+    ],
+    "gpaBasis": [
+      null,
+      "transfer"
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.bu.edu/admissions/apply/transfer/; https://www.bu.edu/admissions/why-bu/class-profile/"
+    ],
+    "admissionsYear": [
+      null,
+      "Fall 2025"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "Average college GPA of transfer applicants 3.7 (Fall 2025 profile). Freshman mid-50% GPA 3.7-4.0. TOEFL: no stated minimum, most competitive 90-100 so left null."
     ]
   },
   "loyolauniversitymary-mens": {
@@ -21241,6 +25760,34 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       11
+    ],
+    "targetGPA": [
+      3.2,
+      null
+    ],
+    "minTOEFL": [
+      75,
+      80
+    ],
+    "minIELTS": [
+      null,
+      6.5
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.loyola.edu/admission/undergraduate/application-process/international/first-year/"
+    ],
+    "admissionsYear": [
+      null,
+      "2026"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "TOEFL iBT 80+ (4.5+ on new scale from Jan 21 2026); IELTS 6.5+. No GPA found."
     ]
   },
   "colgateuniversity-mens": {
@@ -21287,6 +25834,34 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       42
+    ],
+    "targetGPA": [
+      3.2,
+      null
+    ],
+    "minTOEFL": [
+      75,
+      null
+    ],
+    "minIELTS": [
+      null,
+      7
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.colgate.edu/admission-financial-aid/apply/transfer-students"
+    ],
+    "admissionsYear": [
+      null,
+      "2026"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "Only new-scale TOEFL stated: iBT 4.5 minimum. IELTS 7, Duolingo 130. GPA not found."
     ]
   },
   "americanuniversity-mens": {
@@ -21333,6 +25908,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       11
+    ],
+    "targetGPA": [
+      3.2,
+      null
+    ],
+    "minTOEFL": [
+      75,
+      85
+    ],
+    "transferMinGPA": [
+      null,
+      2.5
+    ],
+    "minIELTS": [
+      null,
+      6.5
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.american.edu/admissions/international/instructions.cfm ; https://www.american.edu/admissions/transfer/instructions.cfm"
+    ],
+    "admissionsYear": [
+      null,
+      "2026-27"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "First-year international minimum TOEFL iBT 85, IELTS 6.5. Transfer: competitive applicants have at least 2.5/4.0 GPA (stated expectation, not a hard minimum). Admitted-student average GPA not found in CDS text."
     ]
   },
   "lafayettecollege-mens": {
@@ -21371,6 +25978,34 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       21
+    ],
+    "targetGPA": [
+      3.2,
+      null
+    ],
+    "minTOEFL": [
+      75,
+      100
+    ],
+    "minIELTS": [
+      null,
+      7
+    ],
+    "admissionsSource": [
+      null,
+      "https://admissions.lafayette.edu/international/"
+    ],
+    "admissionsYear": [
+      null,
+      "2026"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "'Typically looks for minimum' TOEFL 100 (new TOEFL 5), IELTS 7, Duolingo 130. No GPA found."
     ]
   },
   "lehighuniversity-mens": {
@@ -21417,6 +26052,14 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       13
+    ],
+    "targetGPA": [
+      3.2,
+      null
+    ],
+    "minTOEFL": [
+      75,
+      null
     ]
   },
   "collegeoftheholycros-mens": {
@@ -21455,6 +26098,14 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       12
+    ],
+    "targetGPA": [
+      3.2,
+      null
+    ],
+    "minTOEFL": [
+      75,
+      null
     ]
   },
   "bucknelluniversity-mens": {
@@ -21493,6 +26144,42 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       32
+    ],
+    "targetGPA": [
+      3.2,
+      3.4
+    ],
+    "minTOEFL": [
+      75,
+      100
+    ],
+    "gpaBasis": [
+      null,
+      "transfer"
+    ],
+    "transferMinGPA": [
+      null,
+      3
+    ],
+    "minIELTS": [
+      null,
+      7
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.bucknell.edu/admissions-aid/apply-bucknell/undergraduate-admission-requirements/information-transfer-applicants ; https://www.bucknell.edu/admissions-aid/apply-bucknell/undergraduate-admission-requirements/admission-requirements-international-students"
+    ],
+    "admissionsYear": [
+      null,
+      "2026"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "Average GPA of accepted transfers 3.4; GPA of at least 3.0 'typically expected'. Min TOEFL 100 if taken before Jan 21 2026; new 1-6 scale min 5. IELTS 7, PTE 68, DET 130."
     ]
   },
   "armywestpoint-mens": {
@@ -21523,6 +26210,14 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       31
+    ],
+    "targetGPA": [
+      3.2,
+      null
+    ],
+    "minTOEFL": [
+      75,
+      null
     ]
   },
   "navyusnavalacademy-mens": {
@@ -21561,6 +26256,14 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       21
+    ],
+    "targetGPA": [
+      3.2,
+      null
+    ],
+    "minTOEFL": [
+      75,
+      null
     ]
   },
   "oaklanduniversity-mens": {
@@ -21603,6 +26306,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       21
+    ],
+    "minTOEFL": [
+      75,
+      79
+    ],
+    "gpaBasis": [
+      null,
+      "stated"
+    ],
+    "transferMinGPA": [
+      null,
+      2.5
+    ],
+    "minIELTS": [
+      null,
+      6
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.oakland.edu/futurestudents/apply/freshmen/; https://www.oakland.edu/futurestudents/apply/international/"
+    ],
+    "admissionsYear": [
+      null,
+      "current"
+    ],
+    "admissionsConfidence": [
+      null,
+      "medium"
+    ],
+    "admissionsNote": [
+      null,
+      "Admission generally relies on cumulative HS GPA 3.2+; 2.5-3.2 considered case by case (first-year, not transfer; gpaMin is first-year floor). TOEFL 79 before Jan 2026 (4.0 on new scale); IELTS 6.0."
     ]
   },
   "clevelandstate-mens": {
@@ -21645,6 +26380,34 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       11
+    ],
+    "targetGPA": [
+      3.2,
+      null
+    ],
+    "minTOEFL": [
+      75,
+      78
+    ],
+    "minIELTS": [
+      null,
+      6
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.csuohio.edu/international-admissions/undergraduate-admission-requirements"
+    ],
+    "admissionsYear": [
+      null,
+      "2025-26"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "TOEFL iBT 78 (tests before 1/21/2026; new scale 4.0 overall with section minimums), IELTS 6.0. Min cumulative HS GPA 2.3 (first-year, not transfer). No admitted average GPA found."
     ]
   },
   "wrightstateuniversit-mens": {
@@ -21675,6 +26438,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       21
+    ],
+    "targetGPA": [
+      3.2,
+      null
+    ],
+    "minTOEFL": [
+      75,
+      61
+    ],
+    "transferMinGPA": [
+      null,
+      2
+    ],
+    "minIELTS": [
+      null,
+      5.5
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.wright.edu/admissions/international/undergraduate-admission-requirements"
+    ],
+    "admissionsYear": [
+      null,
+      "2025-26"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "Academic transfers need 2.0 cumulative GPA (4.0 scale). First-year international min 2.5 GPA; TOEFL 61 (3.5 new scale), IELTS 5.5; Engineering TOEFL 71, English major TOEFL 79/IELTS 6.5. No admitted average GPA found."
     ]
   },
   "detroitmercy-mens": {
@@ -21721,6 +26516,34 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       11
+    ],
+    "targetGPA": [
+      3.2,
+      null
+    ],
+    "minTOEFL": [
+      75,
+      81
+    ],
+    "minIELTS": [
+      null,
+      6.5
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.udmercy.edu/admission/international/admission-process.php"
+    ],
+    "admissionsYear": [
+      null,
+      "current"
+    ],
+    "admissionsConfidence": [
+      null,
+      "medium"
+    ],
+    "admissionsNote": [
+      null,
+      "TOEFL 81, IELTS 6.5 (page not undergrad-specific; nursing 83). No GPA stated; transfer GPA varies by program."
     ]
   },
   "uw-greenbay-mens": {
@@ -21751,6 +26574,34 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       12
+    ],
+    "targetGPA": [
+      3.2,
+      null
+    ],
+    "minTOEFL": [
+      75,
+      71
+    ],
+    "minIELTS": [
+      null,
+      6
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.uwgb.edu/apply/international/"
+    ],
+    "admissionsYear": [
+      null,
+      "2026"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "TOEFL 71 before Jan 21 2026; 4.0 new scale after. GPA not found."
     ]
   },
   "uw-milwaukee-mens": {
@@ -21781,6 +26632,34 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       11
+    ],
+    "targetGPA": [
+      3.2,
+      null
+    ],
+    "minTOEFL": [
+      75,
+      74
+    ],
+    "minIELTS": [
+      null,
+      6
+    ],
+    "admissionsSource": [
+      null,
+      "https://uwm.edu/cie/international-admissions/bachelors-application/english-proficiency-requirement/; https://uwm.edu/undergrad-admission/apply/transfer/"
+    ],
+    "admissionsYear": [
+      null,
+      "2025-26"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "TOEFL iBT 74+ full admission (exam before 1/21/2026; 69-73 foundation); new 1-6 scale: 4.0+. IELTS 6.0+. No admitted-student GPA published on pages found; transfer guaranteed admission needs 2.0 GPA (not a stated minimum for all)."
     ]
   },
   "northernkentuckynku-mens": {
@@ -21811,6 +26690,14 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       21
+    ],
+    "targetGPA": [
+      3.2,
+      null
+    ],
+    "minTOEFL": [
+      75,
+      null
     ]
   },
   "purduefortwaynepfw-mens": {
@@ -21841,6 +26728,34 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       11
+    ],
+    "targetGPA": [
+      3.2,
+      null
+    ],
+    "minTOEFL": [
+      75,
+      null
+    ],
+    "transferMinGPA": [
+      null,
+      2.3
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.pfw.edu/admissions-financial-aid/transfer; https://www.pfw.edu/admissions-financial-aid/apply"
+    ],
+    "admissionsYear": [
+      null,
+      "current"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "Transfer requires overall college GPA of at least 2.3 (4.0). Freshman HS GPA 2.3+ to apply (minimum, not average). TOEFL not found."
     ]
   },
   "robertmorrisuniversi-mens": {
@@ -21879,6 +26794,34 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       21
+    ],
+    "targetGPA": [
+      3.2,
+      null
+    ],
+    "minTOEFL": [
+      75,
+      55
+    ],
+    "minIELTS": [
+      null,
+      5
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.rmu.edu/admissions/international/requirements"
+    ],
+    "admissionsYear": [
+      null,
+      "2026"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "Min TOEFL iBT 55, IELTS 5, DET 90, PTE 42. Transfer page lists program-specific GPAs only (e.g., Education 3.0, Engineering 3.0), no overall minimum."
     ]
   },
   "uncgreensborouncg-mens": {
@@ -21909,6 +26852,42 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       11
+    ],
+    "targetGPA": [
+      3.2,
+      3.63
+    ],
+    "minTOEFL": [
+      75,
+      null
+    ],
+    "gpaBasis": [
+      null,
+      "freshman-avg"
+    ],
+    "transferMinGPA": [
+      null,
+      2
+    ],
+    "minIELTS": [
+      null,
+      6.5
+    ],
+    "admissionsSource": [
+      null,
+      "https://admissions.uncg.edu/admissions/first-year-admissions/requirements-for-first-years/; https://admissions.uncg.edu/admissions/international-admissions/international-requirements/; https://admissions.uncg.edu/admissions/transfer-admissions/requirements-for-transfers/"
+    ],
+    "admissionsYear": [
+      null,
+      "Fall 2024"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "Enrolled Fall 2024 first-year average HS GPA 3.63 (weighted). Transfer min 2.0 overall/transferable GPA. IELTS 6.5; TOEFL listed only as 'IBT TOEFL 4' (new 1-6 scale band), no legacy 0-120 value stated, so toefl null."
     ]
   },
   "furmanuniversity-mens": {
@@ -21959,6 +26938,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       21
+    ],
+    "targetGPA": [
+      3.2,
+      3.68
+    ],
+    "minTOEFL": [
+      75,
+      null
+    ],
+    "gpaBasis": [
+      null,
+      "freshman-avg"
+    ],
+    "minIELTS": [
+      null,
+      7
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.furman.edu/admissions-aid/new-student-profile/; https://www.furman.edu/admissions-aid/apply/transfer-students/"
+    ],
+    "admissionsYear": [
+      null,
+      "2026"
+    ],
+    "admissionsConfidence": [
+      null,
+      "medium"
+    ],
+    "admissionsNote": [
+      null,
+      "Unweighted core GPA of first-year class 3.68. IELTS 7.0 listed for international transfer applicants; no TOEFL minimum found."
     ]
   },
   "merceruniversity-mens": {
@@ -21997,6 +27008,42 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       12
+    ],
+    "targetGPA": [
+      3.2,
+      3.99
+    ],
+    "minTOEFL": [
+      75,
+      80
+    ],
+    "gpaBasis": [
+      null,
+      "freshman-avg"
+    ],
+    "transferMinGPA": [
+      null,
+      2.5
+    ],
+    "minIELTS": [
+      null,
+      6.5
+    ],
+    "admissionsSource": [
+      null,
+      "https://undergrad.mercer.edu/first-year-admissions/ ; https://undergrad.mercer.edu/transfer-admissions/ ; https://undergrad.mercer.edu/international-admissions/"
+    ],
+    "admissionsYear": [
+      null,
+      "Fall 2026 incoming class"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "Average academic GPA of Fall 2026 incoming class 3.99 (weighting not stated; not a minimum). Transfer minimum 2.5 college GPA. International min TOEFL iBT 80, IELTS 6.5, Duolingo 115."
     ]
   },
   "easttennesseestateet-mens": {
@@ -22039,6 +27086,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       13
+    ],
+    "targetGPA": [
+      3.2,
+      null
+    ],
+    "minTOEFL": [
+      75,
+      61
+    ],
+    "transferMinGPA": [
+      null,
+      2
+    ],
+    "minIELTS": [
+      null,
+      5.5
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.etsu.edu/international/english_proficiency/default.php; https://www.etsu.edu/international/apply/undergraduate.php; https://www.etsu.edu/admissions/apply/transfer-student.php"
+    ],
+    "admissionsYear": [
+      null,
+      "2026"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "TOEFL iBT 61 (before Jan 21 2026; new scale 3.5 after), IELTS 5.5. Minimum GPA: freshmen 2.3; transfers sliding 1.4-2.0 (2.0 at 60+ hrs), so gpaMin=2.0 for 60+ hrs. No admit-average GPA found."
     ]
   },
   "woffordcollege-mens": {
@@ -22089,6 +27168,34 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       13
+    ],
+    "targetGPA": [
+      3.2,
+      null
+    ],
+    "minTOEFL": [
+      75,
+      90
+    ],
+    "minIELTS": [
+      null,
+      7
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.wofford.edu/admission/apply/international-applicants"
+    ],
+    "admissionsYear": [
+      null,
+      "2026"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "TOEFL min 90, IELTS min 7, Duolingo 115 for non-native speakers. GPA not stated (holistic review); CDS not located. PTK scholarship: competitive transfers 3.5 CC / 3.0 four-year GPA (not admit average)."
     ]
   },
   "vmi-mens": {
@@ -22127,6 +27234,14 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       32
+    ],
+    "targetGPA": [
+      3.2,
+      null
+    ],
+    "minTOEFL": [
+      75,
+      null
     ]
   },
   "lipscombuniversity-mens": {
@@ -22173,6 +27288,34 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       11
+    ],
+    "targetGPA": [
+      3.2,
+      null
+    ],
+    "minTOEFL": [
+      75,
+      80
+    ],
+    "minIELTS": [
+      null,
+      6.5
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.lipscomb.edu/admissions/international-admissions"
+    ],
+    "admissionsYear": [
+      null,
+      "2026"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "TOEFL iBT 80 (550 paper), IELTS 6.5, Duolingo 105. No GPA found on official pages."
     ]
   },
   "stetsonuniversity-mens": {
@@ -22219,6 +27362,14 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       13
+    ],
+    "targetGPA": [
+      3.2,
+      null
+    ],
+    "minTOEFL": [
+      75,
+      null
     ]
   },
   "fgcufloridagulfcoast-mens": {
@@ -22249,6 +27400,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       21
+    ],
+    "targetGPA": [
+      3.2,
+      null
+    ],
+    "minTOEFL": [
+      75,
+      79
+    ],
+    "transferMinGPA": [
+      null,
+      2
+    ],
+    "minIELTS": [
+      null,
+      6.5
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.fgcu.edu/admissionsandaid/undergraduateadmissions/internationalstudents/ ; https://www.fgcu.edu/admissionsandaid/undergraduateadmissions/transferadmissions"
+    ],
+    "admissionsYear": [
+      null,
+      "current"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "TOEFL iBT min 79, IELTS 6.5, Duolingo 110. Transfer: overall 2.0 GPA (60+ credits) minimum; programs may require more. Admitted average GPA not found."
     ]
   },
   "bellarmineuniversity-mens": {
@@ -22299,6 +27482,34 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       11
+    ],
+    "targetGPA": [
+      3.2,
+      null
+    ],
+    "minTOEFL": [
+      75,
+      null
+    ],
+    "transferMinGPA": [
+      null,
+      2
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.bellarmine.edu/admissions/transfer/index.php"
+    ],
+    "admissionsYear": [
+      null,
+      "current"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "Transfer: 2.0 GPA and 24 credit hours required. TOEFL 80 on international page is for graduate only, so undergrad TOEFL left null."
     ]
   },
   "centralarkansasuca-mens": {
@@ -22329,6 +27540,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       13
+    ],
+    "targetGPA": [
+      3.2,
+      null
+    ],
+    "minTOEFL": [
+      75,
+      61
+    ],
+    "transferMinGPA": [
+      null,
+      2
+    ],
+    "minIELTS": [
+      null,
+      6
+    ],
+    "admissionsSource": [
+      null,
+      "https://uca.edu/admissions/transfer/ ; https://uca.edu/ubulletin/general-policies-information/admission-to-the-university/ ; https://uca.edu/admissions/freshman/"
+    ],
+    "admissionsYear": [
+      null,
+      "2026-27"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "Transfer min 2.0 cumulative. Freshman min HS GPA 2.5 (3.0 test-optional) - minimums, not typical admit GPA, so gpa null. TOEFL iBT 61, IELTS 6."
     ]
   },
   "jacksonvilleuniversi-mens": {
@@ -22367,6 +27610,34 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       11
+    ],
+    "targetGPA": [
+      3.2,
+      null
+    ],
+    "minTOEFL": [
+      75,
+      79
+    ],
+    "minIELTS": [
+      null,
+      6.5
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.ju.edu/international/undergraduate-international-admissions.php"
+    ],
+    "admissionsYear": [
+      null,
+      "current"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "Competitive minimums: TOEFL iBT 79, IELTS 6.5 (Duolingo 105, PTE 56). GPA not found."
     ]
   },
   "northfloridaunf-mens": {
@@ -22397,6 +27668,34 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       11
+    ],
+    "targetGPA": [
+      3.2,
+      null
+    ],
+    "minTOEFL": [
+      75,
+      79
+    ],
+    "minIELTS": [
+      null,
+      6.5
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.unf.edu/admissions/english-language-proficiency.html"
+    ],
+    "admissionsYear": [
+      null,
+      "current"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "Undergraduate indicators TOEFL 79, IELTS 6.5, Duolingo 110. GPA not found."
     ]
   },
   "queensuniversityofch-mens": {
@@ -22435,6 +27734,14 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       11
+    ],
+    "targetGPA": [
+      3.2,
+      null
+    ],
+    "minTOEFL": [
+      75,
+      null
     ]
   },
   "ionauniversity-mens": {
@@ -22491,6 +27798,34 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       21
+    ],
+    "targetGPA": [
+      3.2,
+      null
+    ],
+    "minTOEFL": [
+      75,
+      80
+    ],
+    "minIELTS": [
+      null,
+      6.5
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.iona.edu/admissions-financial-aid/international-admissions/how-apply"
+    ],
+    "admissionsYear": [
+      null,
+      "2026"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "TOEFL iBT 80, IELTS 6.5, Duolingo 110. GPA not found."
     ]
   },
   "quinnipiacuniversity-mens": {
@@ -22547,6 +27882,42 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       21
+    ],
+    "targetGPA": [
+      3.2,
+      3.68
+    ],
+    "minTOEFL": [
+      75,
+      85
+    ],
+    "gpaBasis": [
+      null,
+      "freshman-avg"
+    ],
+    "transferMinGPA": [
+      null,
+      2.5
+    ],
+    "minIELTS": [
+      null,
+      6.5
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.qu.edu/admissions/undergraduate/class-profile/ ; https://www.qu.edu/admissions/undergraduate/apply/international/ ; https://www.qu.edu/admissions/undergraduate/apply/transfer/"
+    ],
+    "admissionsYear": [
+      null,
+      "Class of 2030 (enrolling first-years)"
+    ],
+    "admissionsConfidence": [
+      null,
+      "medium"
+    ],
+    "admissionsNote": [
+      null,
+      "Average GPA 3.68 of enrolling first-year class (class profile; weighted/unweighted not stated). Transfer: minimum GPA of 2.5 expected for most majors (stated expectation). TOEFL iBT 85 (550 pBT), IELTS 6.5, Duolingo 105."
     ]
   },
   "rideruniversity-mens": {
@@ -22615,6 +27986,14 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       21
+    ],
+    "targetGPA": [
+      3.2,
+      null
+    ],
+    "minTOEFL": [
+      75,
+      null
     ]
   },
   "maristcollege-mens": {
@@ -22671,6 +28050,34 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       21
+    ],
+    "targetGPA": [
+      3.2,
+      3.55
+    ],
+    "minTOEFL": [
+      75,
+      null
+    ],
+    "gpaBasis": [
+      null,
+      "stated"
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.marist.edu/admission/undergraduate/apply"
+    ],
+    "admissionsYear": [
+      null,
+      "2025-26"
+    ],
+    "admissionsConfidence": [
+      null,
+      "medium"
+    ],
+    "admissionsNote": [
+      null,
+      "Marist states middle 50% of accepted students recalculated GPA 3.3-3.8 (91-97%); midpoint used. No TOEFL/IELTS minimum found on official pages; transfer GPA not found."
     ]
   },
   "sienacollege-mens": {
@@ -22727,6 +28134,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       21
+    ],
+    "targetGPA": [
+      3.2,
+      null
+    ],
+    "minTOEFL": [
+      75,
+      79
+    ],
+    "transferMinGPA": [
+      null,
+      2.5
+    ],
+    "minIELTS": [
+      null,
+      6.5
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.siena.edu/offices/admissions/international-students/how-to-apply/; https://www.siena.edu/offices/admissions/international-students/frequently-asked-questions/; https://www.siena.edu/offices/admissions/transfer-students/"
+    ],
+    "admissionsYear": [
+      null,
+      "2025-26"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "Transfer min 2.5 GPA stated. TOEFL 79/IELTS 6.5 stated on how-to-apply (Duolingo 115); FAQ lists absolute minimum TOEFL 65/IELTS 5.5 with English assessment on arrival. Admitted-student average GPA not extractable from CDS PDF."
     ]
   },
   "fairfielduniversity-mens": {
@@ -22783,6 +28222,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       21
+    ],
+    "targetGPA": [
+      3.2,
+      null
+    ],
+    "minTOEFL": [
+      75,
+      80
+    ],
+    "transferMinGPA": [
+      null,
+      2.5
+    ],
+    "minIELTS": [
+      null,
+      6.5
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.fairfield.edu/admission-and-aid/apply/international-students/application-requirements/index.html ; https://www.fairfield.edu/admission-and-aid/apply/transfer-students/index.html ; https://www.fairfield.edu/admission-and-aid/apply/first-year-applicants/index.html"
+    ],
+    "admissionsYear": [
+      null,
+      "2026"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "TOEFL iBT 80 for exams before Jan 21 2026 (4.5 on new scale after); IELTS 6.5; Duolingo 115. Transfer min cumulative GPA 2.5 (Arts & Sciences, Engineering, Nursing/public health), 2.8 for Dolan School of Business. First-year: stated competitive applicant has solid A/A- weighted GPA (no numeric). TOEFL 80 is general; Education school requires 84."
     ]
   },
   "manhattanuniversity-mens": {
@@ -22851,6 +28322,42 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       11
+    ],
+    "targetGPA": [
+      3.2,
+      3.59
+    ],
+    "minTOEFL": [
+      75,
+      80
+    ],
+    "gpaBasis": [
+      null,
+      "freshman-avg"
+    ],
+    "transferMinGPA": [
+      null,
+      2.5
+    ],
+    "minIELTS": [
+      null,
+      6.5
+    ],
+    "admissionsSource": [
+      null,
+      "https://content.manhattan.edu/institutional-research/CDS_2024-2025.pdf; https://manhattan.edu/admissions/transfer; https://manhattan.edu/admissions/international/requirements"
+    ],
+    "admissionsYear": [
+      null,
+      "2024-25"
+    ],
+    "admissionsConfidence": [
+      null,
+      "medium"
+    ],
+    "admissionsNote": [
+      null,
+      "CDS 2024-25 C12 avg HS GPA of enrolled first-years 3.59 (4.0 scale; weighting not stated). Transfer min 2.5 GPA stated. TOEFL iBT 80, IELTS 6.5 (also Duolingo 110)."
     ]
   },
   "mountstmarys-mens": {
@@ -22907,6 +28414,34 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       42
+    ],
+    "targetGPA": [
+      3.2,
+      null
+    ],
+    "minTOEFL": [
+      75,
+      80
+    ],
+    "minIELTS": [
+      null,
+      6.5
+    ],
+    "admissionsSource": [
+      null,
+      "https://msmary.edu/admissions/international-student-admissions/international-undergraduate-student-admissions.html"
+    ],
+    "admissionsYear": [
+      null,
+      "current"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "TOEFL iBT 80, IELTS 6.5. No GPA stated."
     ]
   },
   "niagarauniversity-mens": {
@@ -22971,6 +28506,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       21
+    ],
+    "targetGPA": [
+      3.2,
+      3.26
+    ],
+    "minTOEFL": [
+      75,
+      79
+    ],
+    "gpaBasis": [
+      null,
+      "transfer"
+    ],
+    "minIELTS": [
+      null,
+      6
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.niagara.edu/admissions/transfer/; https://www.niagara.edu/admissions/international/"
+    ],
+    "admissionsYear": [
+      null,
+      "2025-26"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "Transfer page lists average transfer GPA 3.26 (listed with a % typo). TOEFL 79/IELTS 6.0 minimum for unconditional acceptance (Duolingo 110)."
     ]
   },
   "canisiusuniversity-mens": {
@@ -23027,6 +28594,14 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       11
+    ],
+    "targetGPA": [
+      3.2,
+      null
+    ],
+    "minTOEFL": [
+      75,
+      null
     ]
   },
   "saintpetersuniversit-mens": {
@@ -23091,6 +28666,30 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       11
+    ],
+    "targetGPA": [
+      3.2,
+      null
+    ],
+    "minTOEFL": [
+      75,
+      79
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.saintpeters.edu/international/apply-to-an-undergraduate-program/"
+    ],
+    "admissionsYear": [
+      null,
+      "2026"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "TOEFL iBT min 79 for exams before 1/21/2026; new-scale min stated as 4 (text truncated). IELTS value not captured. GPA not found."
     ]
   },
   "saintfrancisuniversi-mens": {
@@ -23183,6 +28782,14 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       42
+    ],
+    "targetGPA": [
+      3.2,
+      null
+    ],
+    "minTOEFL": [
+      75,
+      null
     ]
   },
   "liulongislandunivers-mens": {
@@ -23221,6 +28828,14 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       11
+    ],
+    "targetGPA": [
+      3.2,
+      null
+    ],
+    "minTOEFL": [
+      75,
+      null
     ]
   },
   "fairleighdickinsonfd-mens": {
@@ -23263,6 +28878,34 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       21
+    ],
+    "targetGPA": [
+      3.2,
+      null
+    ],
+    "minTOEFL": [
+      75,
+      70
+    ],
+    "minIELTS": [
+      null,
+      6
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.fdu.edu/admissions/international/english-proficiency/"
+    ],
+    "admissionsYear": [
+      null,
+      "current (undated)"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "Regular (direct) admission: TOEFL iBT 70 (4.5 new scale), IELTS 6.0, Duolingo 100. No admitted GPA found on admissions pages."
     ]
   },
   "sacredheartuniversit-mens": {
@@ -23331,6 +28974,34 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       21
+    ],
+    "targetGPA": [
+      3.2,
+      3.6
+    ],
+    "minTOEFL": [
+      75,
+      null
+    ],
+    "gpaBasis": [
+      null,
+      "freshman-avg"
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.sacredheart.edu/admissions--aid/undergraduate-admissions/freshman-admission/ ; https://www.sacredheart.edu/admissions--aid/international-admissions/undergraduate-international-admissions/application-instructions/"
+    ],
+    "admissionsYear": [
+      null,
+      "Fall 2026 first-year class"
+    ],
+    "admissionsConfidence": [
+      null,
+      "medium"
+    ],
+    "admissionsNote": [
+      null,
+      "Average high school GPA of admitted/enrolled first-year class on 4.0 scale (weighting not stated). International page requires an English proficiency test or waiver but states no minimum score."
     ]
   },
   "centralconnecticutst-mens": {
@@ -23365,6 +29036,34 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       21
+    ],
+    "targetGPA": [
+      3.2,
+      null
+    ],
+    "minTOEFL": [
+      75,
+      79
+    ],
+    "minIELTS": [
+      null,
+      6.5
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.ccsu.edu/international-admissions/first-year-students ; https://www.ccsu.edu/international-admissions/transfer-students"
+    ],
+    "admissionsYear": [
+      null,
+      "2026"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "TOEFL iBT minimum 79 (4.5 on new scale as of 1/1/26); IELTS 6.5; DET 95; PTE 59. No admitted-student GPA or transfer minimum found on retrievable pages."
     ]
   },
   "lemoynecollege-mens": {
@@ -23411,6 +29110,34 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       21
+    ],
+    "targetGPA": [
+      3.2,
+      null
+    ],
+    "minTOEFL": [
+      75,
+      79
+    ],
+    "minIELTS": [
+      null,
+      6.5
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.lemoyne.edu/admission/international"
+    ],
+    "admissionsYear": [
+      null,
+      "2026"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "TOEFL 79, IELTS 6.5, Duolingo 110. GPA not found."
     ]
   },
   "stonehillcollege-mens": {
@@ -23449,6 +29176,14 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       21
+    ],
+    "targetGPA": [
+      3.2,
+      null
+    ],
+    "minTOEFL": [
+      75,
+      null
     ]
   },
   "howarduniversity-mens": {
@@ -23495,6 +29230,14 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       11
+    ],
+    "targetGPA": [
+      3.2,
+      null
+    ],
+    "minTOEFL": [
+      75,
+      null
     ]
   },
   "mercyhurstuniversity-mens": {
@@ -23537,6 +29280,34 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       13
+    ],
+    "targetGPA": [
+      3.2,
+      null
+    ],
+    "minTOEFL": [
+      75,
+      84
+    ],
+    "minIELTS": [
+      null,
+      5.8
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.mercyhurst.edu/admissions/international"
+    ],
+    "admissionsYear": [
+      null,
+      "2026"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "TOEFL min 84 overall (4.0 per section), IELTS 5.8, PTE 53, Duolingo 100. No GPA found."
     ]
   },
   "chicagostateuniversi-mens": {
@@ -23567,6 +29338,34 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       11
+    ],
+    "targetGPA": [
+      3.2,
+      null
+    ],
+    "minTOEFL": [
+      75,
+      68
+    ],
+    "transferMinGPA": [
+      null,
+      2
+    ],
+    "minIELTS": [
+      null,
+      6
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.csu.edu/admissions/undergraduate/international_students.htm ; https://www.csu.edu/admissions/undergraduate/transfer_requirements.htm ; https://www.csu.edu/admissions/index.htm"
+    ],
+    "admissionsYear": [
+      null,
+      "2026"
+    ],
+    "admissionsNote": [
+      null,
+      "No admitted-student average GPA found. Transfer requires 2.0 cumulative GPA (4.0); freshman direct admission 2.5 unweighted. TOEFL iBT 68, IELTS 6.0 (also ACT 18/SAT 960 accepted), valid within 2 years."
     ]
   },
   "siuedwardsvillesiue-mens": {
@@ -23597,6 +29396,34 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       21
+    ],
+    "targetGPA": [
+      3.2,
+      null
+    ],
+    "minTOEFL": [
+      75,
+      72
+    ],
+    "minIELTS": [
+      null,
+      6
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.siue.edu/admissions/international/how-to-apply/english-proficiency.shtml"
+    ],
+    "admissionsYear": [
+      null,
+      "2026"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "Undergraduate min TOEFL iBT 72, IELTS 6.0 (no component below 5.5), PTE 50, Duolingo 110. No admitted GPA found on pages reached."
     ]
   },
   "libertyuniversity-mens": {
@@ -23653,6 +29480,34 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       13
+    ],
+    "targetGPA": [
+      3.2,
+      null
+    ],
+    "minTOEFL": [
+      75,
+      61
+    ],
+    "minIELTS": [
+      null,
+      6
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.liberty.edu/residential/international/undergraduate/; https://www.liberty.edu/residential/undergraduate/"
+    ],
+    "admissionsYear": [
+      null,
+      "2026"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "TOEFL iBT 61 (79 for School of Aeronautics); IELTS 6.0 (6.5 Aeronautics); Duolingo 90. Liberty states no set minimum GPA for undergraduate admission (case-by-case). CDS not located."
     ]
   },
   "lindenwooduniversity-mens": {
@@ -23691,6 +29546,14 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       13
+    ],
+    "targetGPA": [
+      3.2,
+      null
+    ],
+    "minTOEFL": [
+      75,
+      null
     ]
   },
   "easternillinoisunive-mens": {
@@ -23733,6 +29596,14 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       33
+    ],
+    "targetGPA": [
+      3.2,
+      null
+    ],
+    "minTOEFL": [
+      75,
+      null
     ]
   },
   "southernindianausi-mens": {
@@ -23763,6 +29634,34 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       22
+    ],
+    "targetGPA": [
+      3.2,
+      null
+    ],
+    "minTOEFL": [
+      75,
+      null
+    ],
+    "transferMinGPA": [
+      null,
+      2
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.usi.edu/admissions/transfer-students"
+    ],
+    "admissionsYear": [
+      null,
+      "current"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "Transfer min cumulative 2.0 on 4.0 scale. TOEFL not found."
     ]
   },
   "highpointuniversity-mens": {
@@ -23801,6 +29700,14 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       12
+    ],
+    "targetGPA": [
+      3.2,
+      null
+    ],
+    "minTOEFL": [
+      75,
+      null
     ]
   },
   "winthropuniversity-mens": {
@@ -23843,6 +29750,34 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       13
+    ],
+    "targetGPA": [
+      3.2,
+      null
+    ],
+    "minTOEFL": [
+      75,
+      68
+    ],
+    "minIELTS": [
+      null,
+      6
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.winthrop.edu/international/freshmen-students.aspx"
+    ],
+    "admissionsYear": [
+      null,
+      "2026"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "TOEFL iBT 68 (520 paper); IELTS 6.0 with no subscore below 5. Same for transfers. GPA not found on official pages (CDS not located)."
     ]
   },
   "gardner-webbuniversi-mens": {
@@ -23893,6 +29828,14 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       42
+    ],
+    "targetGPA": [
+      3.2,
+      null
+    ],
+    "minTOEFL": [
+      75,
+      null
     ]
   },
   "longwooduniversity-mens": {
@@ -23931,6 +29874,34 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       32
+    ],
+    "targetGPA": [
+      3.2,
+      null
+    ],
+    "minTOEFL": [
+      75,
+      79
+    ],
+    "minIELTS": [
+      null,
+      6.5
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.longwood.edu/admissions/international-students/"
+    ],
+    "admissionsYear": [
+      null,
+      "2025-26"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "TOEFL min 79/80, IELTS 6.5, Duolingo 115. GPA not found on official pages (CDS not located)."
     ]
   },
   "presbyteriancollege-mens": {
@@ -23977,6 +29948,14 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       32
+    ],
+    "targetGPA": [
+      3.2,
+      null
+    ],
+    "minTOEFL": [
+      75,
+      null
     ]
   },
   "uncasheville-mens": {
@@ -24019,6 +29998,34 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       13
+    ],
+    "targetGPA": [
+      3.2,
+      null
+    ],
+    "minTOEFL": [
+      75,
+      80
+    ],
+    "minIELTS": [
+      null,
+      6.5
+    ],
+    "admissionsSource": [
+      null,
+      "https://admissions.unca.edu/apply/international-students; https://admissions.unca.edu/apply/first-year-students; https://admissions.unca.edu/apply/transfer-students"
+    ],
+    "admissionsYear": [
+      null,
+      "2026"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "TOEFL iBT 80 (550 paper) and IELTS 6.5 are minimums considered. First-year min 2.5 weighted HS GPA; transfers typically 2.0+ cumulative (not an explicit minimum). No admitted-student average GPA found (CDS only on Google Drive, text not extractable)."
     ]
   },
   "radforduniversity-mens": {
@@ -24061,6 +30068,42 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       31
+    ],
+    "targetGPA": [
+      3.2,
+      3.52
+    ],
+    "minTOEFL": [
+      75,
+      68
+    ],
+    "gpaBasis": [
+      null,
+      "freshman-avg"
+    ],
+    "transferMinGPA": [
+      null,
+      2
+    ],
+    "minIELTS": [
+      null,
+      6
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.radford.edu/institutional-research/_documents/cds-2025.pdf ; https://www.radford.edu/admissions/international/application-requirements.html ; https://www.radford.edu/admissions/transfer/index.html"
+    ],
+    "admissionsYear": [
+      null,
+      "2025-26"
+    ],
+    "admissionsConfidence": [
+      null,
+      "medium"
+    ],
+    "admissionsNote": [
+      null,
+      "CDS C12 avg HS GPA 3.52. TOEFL undergrad 68, IELTS undergrad 6.0 (5.5 min reading). gpaMin 2.0 is the cumulative college GPA for Virginia CC associate-degree guaranteed-transfer pathway, not general minimum."
     ]
   },
   "uscupstate-mens": {
@@ -24091,6 +30134,34 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       22
+    ],
+    "targetGPA": [
+      3.2,
+      null
+    ],
+    "minTOEFL": [
+      75,
+      61
+    ],
+    "minIELTS": [
+      null,
+      6
+    ],
+    "admissionsSource": [
+      null,
+      "https://uscupstate.edu/admissions/international-students/"
+    ],
+    "admissionsYear": [
+      null,
+      "2026"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "TOEFL iBT 61, IELTS 6. No admitted GPA found."
     ]
   },
   "sdsu-mens": {
@@ -24137,6 +30208,30 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       11
+    ],
+    "minTOEFL": [
+      null,
+      80
+    ],
+    "minIELTS": [
+      null,
+      6.5
+    ],
+    "admissionsSource": [
+      null,
+      "https://admissions.sdsu.edu/international/first-years ; https://admissions.sdsu.edu/transfers/gpa-requirements"
+    ],
+    "admissionsYear": [
+      null,
+      "2026-27"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "Intl freshman min US-equivalent GPA 3.00. Transfer min GPA varies by major (2.00-3.00+), so gpaMin null. TOEFL iBT 80 (4 on new scale). No typical admit GPA found."
     ]
   },
   "franklinpierce-mens": {
@@ -24241,6 +30336,30 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       13
+    ],
+    "transferMinGPA": [
+      null,
+      2
+    ],
+    "minIELTS": [
+      null,
+      5.5
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.ucwv.edu/admissions/transfer-students/"
+    ],
+    "admissionsYear": [
+      null,
+      "2025-26"
+    ],
+    "admissionsConfidence": [
+      null,
+      "medium"
+    ],
+    "admissionsNote": [
+      null,
+      "Transfer proof of English: TOEFL iBT 68, IELTS 5.5 (transfer pathway; freshman international TOEFL not verified). Transfer min 2.0 GPA (12+ credits). Admit GPA not found."
     ]
   },
   "lynn-mens": {
@@ -26140,6 +32259,30 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       32
+    ],
+    "minTOEFL": [
+      null,
+      60
+    ],
+    "minIELTS": [
+      null,
+      6
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.shawnee.edu/admissions/international/requirements.html"
+    ],
+    "admissionsYear": [
+      null,
+      "2025-26"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "TOEFL iBT 60 minimum (Nursing needs 84). No GPA found."
     ]
   },
   "westmont-mens": {
@@ -26196,6 +32339,30 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       22
+    ],
+    "minTOEFL": [
+      null,
+      83
+    ],
+    "minIELTS": [
+      null,
+      6.5
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.westmont.edu/admissions/international-students"
+    ],
+    "admissionsYear": [
+      null,
+      "2026"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "TOEFL/IELTS minimums stated; no admitted GPA found"
     ]
   },
   "vanguard-mens": {
@@ -26368,6 +32535,34 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       31
+    ],
+    "minTOEFL": [
+      null,
+      71
+    ],
+    "transferMinGPA": [
+      null,
+      2
+    ],
+    "minIELTS": [
+      null,
+      6
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.saintleo.edu/admissions/international"
+    ],
+    "admissionsYear": [
+      null,
+      "2025-26"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "Page states undergraduate GPA minimum 2.0/4.0 (holistic review); direct-entry TOEFL iBT 71, IELTS 6.0. No admitted-average GPA found."
     ]
   },
   "novasoutheastern-mens": {
@@ -26474,6 +32669,30 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       11
+    ],
+    "minTOEFL": [
+      null,
+      79
+    ],
+    "minIELTS": [
+      null,
+      6.5
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.eckerd.edu/admission/international/"
+    ],
+    "admissionsYear": [
+      null,
+      "2026"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "TOEFL iBT 79 or 4.0 on new scale; no GPA found"
     ]
   },
   "flagler-mens": {
@@ -26598,6 +32817,42 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       41
+    ],
+    "targetGPA": [
+      null,
+      3.65
+    ],
+    "minTOEFL": [
+      null,
+      79
+    ],
+    "gpaBasis": [
+      null,
+      "freshman-avg"
+    ],
+    "transferMinGPA": [
+      null,
+      2
+    ],
+    "minIELTS": [
+      null,
+      6
+    ],
+    "admissionsSource": [
+      null,
+      "https://uwf.edu/academic-affairs/departments/institutional-research/uwf-common-data-set/ (CDS_2025_2026.pdf C12) ; https://uwf.edu/admissions/undergraduate/apply/international/requirements/"
+    ],
+    "admissionsYear": [
+      null,
+      "CDS 2025-26"
+    ],
+    "admissionsConfidence": [
+      null,
+      "medium"
+    ],
+    "admissionsNote": [
+      null,
+      "CDS C12 average HS GPA 3.65 of enrolled first-time first-year students (4.0 scale; enrolled not admitted). Transfer min 2.00 college GPA overall and at last institution; international freshman min 2.50 HS GPA. TOEFL 79 for exams before Jan 21 2026 (4.5 on new scale after); IELTS 6.0; UWF holistic review."
     ]
   },
   "leeuniversity-mens": {
@@ -26616,6 +32871,30 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       13
+    ],
+    "minTOEFL": [
+      null,
+      45
+    ],
+    "minIELTS": [
+      null,
+      6
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.leeuniversity.edu/wp-content/uploads/FA25_UpdatedInternationalStudentBooklet.pdf"
+    ],
+    "admissionsYear": [
+      null,
+      "2025"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "Intl booklet FA25: TOEFL iBT 45+ (PBT 450), IELTS 6, Duolingo 80. Alternative: SAT/ACT accepted per web page. No admitted-GPA found."
     ]
   },
   "unionuniversity-mens": {
@@ -26664,6 +32943,42 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       13
+    ],
+    "targetGPA": [
+      null,
+      3.43
+    ],
+    "minTOEFL": [
+      null,
+      69
+    ],
+    "gpaBasis": [
+      null,
+      "freshman-avg"
+    ],
+    "transferMinGPA": [
+      null,
+      2
+    ],
+    "minIELTS": [
+      null,
+      6
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.valdosta.edu/administration/institutional-research/documents/common-data-set/cds-2024-2025.pdf ; https://www.valdosta.edu/admissions/undergraduate/student-information/international-students.php ; https://www.valdosta.edu/admissions/undergraduate/student-information/transfer-students.php"
+    ],
+    "admissionsYear": [
+      null,
+      "2024-25"
+    ],
+    "admissionsConfidence": [
+      null,
+      "medium"
+    ],
+    "admissionsNote": [
+      null,
+      "CDS Fall 2024 C12 avg HS GPA 3.43. Transfer min 2.0 cumulative. TOEFL iBT 69, IELTS 6.0."
     ]
   },
   "columbusstate-mens": {
@@ -26674,6 +32989,42 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       12
+    ],
+    "targetGPA": [
+      null,
+      3.18
+    ],
+    "minTOEFL": [
+      null,
+      69
+    ],
+    "gpaBasis": [
+      null,
+      "freshman-avg"
+    ],
+    "transferMinGPA": [
+      null,
+      2
+    ],
+    "minIELTS": [
+      null,
+      6
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.columbusstate.edu/institutional-research/_docs/common-data-set/cds-2024-2025.pdf ; https://www.columbusstate.edu/admissions/international/freshmen.php ; https://www.columbusstate.edu/admissions/international/transfer.php"
+    ],
+    "admissionsYear": [
+      null,
+      "2024-25"
+    ],
+    "admissionsConfidence": [
+      null,
+      "medium"
+    ],
+    "admissionsNote": [
+      null,
+      "CDS C12 avg HS GPA 3.18 (enrolled first-years). Transfer min college GPA 2.0 (intl transfer page); intl freshman min GPA 2.5 w/ evaluation. TOEFL 69 (iBT; Essentials not accepted), IELTS 6.0."
     ]
   },
   "northgeorgia-mens": {
@@ -26720,6 +33071,42 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       32
+    ],
+    "targetGPA": [
+      null,
+      3.4
+    ],
+    "minTOEFL": [
+      null,
+      79
+    ],
+    "gpaBasis": [
+      null,
+      "freshman-avg"
+    ],
+    "transferMinGPA": [
+      null,
+      2
+    ],
+    "minIELTS": [
+      null,
+      6.5
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.ung.edu/institutional-effectiveness-research-administration/_uploads/files/common-data-sets/cds-2024-2025-final.xlsx ; https://ung.edu/undergraduate-admissions/how-to-apply/international-student.php"
+    ],
+    "admissionsYear": [
+      null,
+      "2024-25"
+    ],
+    "admissionsConfidence": [
+      null,
+      "medium"
+    ],
+    "admissionsNote": [
+      null,
+      "CDS C12 avg HS GPA 3.4. Transfer min 2.0. Bachelor pathway TOEFL iBT 79 if taken before 2026 (new scale 4.0); associate pathway 69 (3.5 new); IELTS 6.5 bachelor (6.0 associate)."
     ]
   },
   "uscaiken-mens": {
@@ -26750,6 +33137,34 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       21
+    ],
+    "minTOEFL": [
+      null,
+      80
+    ],
+    "transferMinGPA": [
+      null,
+      2
+    ],
+    "minIELTS": [
+      null,
+      6
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.usca.edu/admissions/admission-types/international/english-proficiency-requirements/; https://www.usca.edu/admissions/admission-types/transfer/"
+    ],
+    "admissionsYear": [
+      null,
+      "2026"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "TOEFL iBT 80+ regular admission (61-79 provisional); IELTS 6.0 regular (5.5-6.0 provisional). Transfer min 2.0 GPA on 12+ transferable hours. No admitted-GPA average found."
     ]
   },
   "francismarion-mens": {
@@ -26832,6 +33247,26 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       32
+    ],
+    "transferMinGPA": [
+      null,
+      2
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.uncp.edu/admissions/how-to-apply/transfer-students.html ; https://www.uncp.edu/admissions/how-to-apply/international-students.html"
+    ],
+    "admissionsYear": [
+      null,
+      "2025-26"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "Transfer minimum 2.0 cumulative GPA; freshman minimum 2.5 weighted HS GPA; international page lists no TOEFL/IELTS minimum"
     ]
   },
   "belmontabbey-mens": {
@@ -26954,6 +33389,34 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       21
+    ],
+    "minTOEFL": [
+      null,
+      79
+    ],
+    "transferMinGPA": [
+      null,
+      2
+    ],
+    "minIELTS": [
+      null,
+      6
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.catawba.edu/international/ ; https://www.catawba.edu/transfer/"
+    ],
+    "admissionsYear": [
+      null,
+      "2026"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "TOEFL iBT 79/IELTS 6.0 listed as English proficiency options; transfer requires cumulative college GPA 2.0+; no admitted GPA found"
     ]
   },
   "carsonnewman-mens": {
@@ -26972,6 +33435,30 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       23
+    ],
+    "minTOEFL": [
+      null,
+      74
+    ],
+    "minIELTS": [
+      null,
+      6
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.cn.edu/admissions-and-aid/international-students/"
+    ],
+    "admissionsYear": [
+      null,
+      "2026"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "Undergrad min TOEFL iBT 74, IELTS 6.0 (Duolingo 90). Transfer page gives no minimum GPA number. No admitted-GPA average found."
     ]
   },
   "marshill-mens": {
@@ -26990,6 +33477,26 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       41
+    ],
+    "minTOEFL": [
+      null,
+      61
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.mhu.edu/future-students/traditional-undergraduate/international-students/"
+    ],
+    "admissionsYear": [
+      null,
+      "2026"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "Minimum TOEFL stated as 61 internet-based (500 paper, 173 computer); no GPA stated"
     ]
   },
   "newberry-mens": {
@@ -27080,6 +33587,30 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       32
+    ],
+    "minTOEFL": [
+      null,
+      61
+    ],
+    "minIELTS": [
+      null,
+      5.5
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.lmunet.edu/undergraduate-admissions/international-student-admissions.php"
+    ],
+    "admissionsYear": [
+      null,
+      "2026"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "Min iBT 61, IELTS 5.5 for admission. Transfer page states no minimum GPA (3.0 only for a scholarship). No admitted-GPA average found."
     ]
   },
   "lewisuniversity-mens": {
@@ -27118,6 +33649,30 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       21
+    ],
+    "minTOEFL": [
+      null,
+      79
+    ],
+    "minIELTS": [
+      null,
+      6.5
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.lewisu.edu/admissions/international/english-proficiency-requirements.htm"
+    ],
+    "admissionsYear": [
+      null,
+      "2025-26"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "TOEFL iBT min 79, IELTS min 6.5 (PTE 52, Duolingo 105). No GPA data found."
     ]
   },
   "drury-mens": {
@@ -27262,6 +33817,30 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       33
+    ],
+    "minTOEFL": [
+      null,
+      81
+    ],
+    "minIELTS": [
+      null,
+      6.5
+    ],
+    "admissionsSource": [
+      null,
+      "https://international.truman.edu/new-students/requirements/"
+    ],
+    "admissionsYear": [
+      null,
+      "2026"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "Min TOEFL iBT 81 (new scale 4.5); IELTS 6.5 (7.0 nursing). Test-optional if HS GPA 3.0+ (freshman). No admitted avg GPA found."
     ]
   },
   "missouriST-mens": {
@@ -27292,6 +33871,34 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       33
+    ],
+    "minTOEFL": [
+      null,
+      80
+    ],
+    "transferMinGPA": [
+      null,
+      2.5
+    ],
+    "minIELTS": [
+      null,
+      6.5
+    ],
+    "admissionsSource": [
+      null,
+      "https://futurestudents.mst.edu/admissions/international/freshmen/"
+    ],
+    "admissionsYear": [
+      null,
+      "2026"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "Full admission TOEFL iBT 80 for tests before 1/1/2026 (new scale 4.5); IELTS 6.5. Transfer min cum GPA 2.5 (futurestudents.mst.edu/admissions/international/transfer/). Freshmen with core GPA below 3.2 may need extra documents."
     ]
   },
   "kentuckywesleyan-mens": {
@@ -27352,6 +33959,30 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       13
+    ],
+    "minTOEFL": [
+      null,
+      70
+    ],
+    "minIELTS": [
+      null,
+      6
+    ],
+    "admissionsSource": [
+      null,
+      "https://kwc.edu/admissions/international/how-to-apply/"
+    ],
+    "admissionsYear": [
+      null,
+      "2026"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "Min TOEFL iBT 70, IELTS 6.0, Duolingo 105. No GPA stated."
     ]
   },
   "uwparkside-mens": {
@@ -27392,6 +34023,30 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       41
+    ],
+    "minTOEFL": [
+      null,
+      71
+    ],
+    "minIELTS": [
+      null,
+      6
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.uwp.edu/international/internationaladmissions/"
+    ],
+    "admissionsYear": [
+      null,
+      "2025-26"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "TOEFL iBT 71, IELTS 6.0. Admit GPA not found."
     ]
   },
   "illinoisspringfield-mens": {
@@ -27410,6 +34065,30 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       12
+    ],
+    "minTOEFL": [
+      null,
+      75
+    ],
+    "minIELTS": [
+      null,
+      6
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.uis.edu/international-applicants/english-proficiency-requirements"
+    ],
+    "admissionsYear": [
+      null,
+      "2026"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "TOEFL iBT 75 undergrad min (new TOEFL scale 4.0 from Jan 2026); IELTS 6.0. No admitted-GPA found."
     ]
   },
   "walsh-mens": {
@@ -27448,6 +34127,34 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       21
+    ],
+    "minTOEFL": [
+      null,
+      62
+    ],
+    "transferMinGPA": [
+      null,
+      2
+    ],
+    "minIELTS": [
+      null,
+      5.5
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.walsh.edu/international-academic-requirements.html; https://www.walsh.edu/international-freshmen-admissions.html; https://www.walsh.edu/transfer/admissions.html"
+    ],
+    "admissionsYear": [
+      null,
+      "2025-26"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "Transfers with 2.0+ GPA automatically accepted; international freshmen/transfer min 2.0 on 4.0 scale. No typical admitted GPA found."
     ]
   },
   "findlay-mens": {
@@ -27532,6 +34239,30 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       13
+    ],
+    "targetGPA": [
+      null,
+      2.5
+    ],
+    "gpaBasis": [
+      null,
+      "stated"
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.malone.edu/admissions-and-aid/undergraduate-admissions/"
+    ],
+    "admissionsYear": [
+      null,
+      "2025-26"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "Stated: typically look for GPA 2.5+ and ACT 15+ (first-year); test-optional requires 2.8. International requires TOEFL/IELTS/DET but no minimum published. Transfer min not stated."
     ]
   },
   "waynestate-mens": {
@@ -27542,6 +34273,34 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       11
+    ],
+    "minTOEFL": [
+      null,
+      79
+    ],
+    "transferMinGPA": [
+      null,
+      2.5
+    ],
+    "minIELTS": [
+      null,
+      6.5
+    ],
+    "admissionsSource": [
+      null,
+      "https://wayne.edu/admissions/international/english-proficiency"
+    ],
+    "admissionsYear": [
+      null,
+      "2026"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "TOEFL iBT 79 for exams before 1/21/2026 (new scale 4.5 after); IELTS 6.5. Transfer min cumulative GPA 2.5 (wayne.edu/admissions/international/deadlines)."
     ]
   },
   "northwood-mens": {
@@ -27582,6 +34341,30 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       13
+    ],
+    "minTOEFL": [
+      null,
+      61
+    ],
+    "minIELTS": [
+      null,
+      6
+    ],
+    "admissionsSource": [
+      null,
+      "https://international.northwood.edu/admissions/english-proficiency-policy/"
+    ],
+    "admissionsYear": [
+      null,
+      "2026"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "Undergrad min TOEFL iBT 61 (new scale 4); IELTS 6.0. Northwood requires min 2.0 GPA for admission (freshman, www.northwood.edu/admissions/). No admitted avg GPA found."
     ]
   },
   "adelphi-mens": {
@@ -27620,6 +34403,30 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       21
+    ],
+    "minTOEFL": [
+      null,
+      80
+    ],
+    "minIELTS": [
+      null,
+      6.5
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.adelphi.edu/admissions/international/english-proficiency-requirements/"
+    ],
+    "admissionsYear": [
+      null,
+      "2026"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "TOEFL iBT 80+, IELTS 6.5+, Duolingo 110+; no admitted GPA found"
     ]
   },
   "bentley-mens": {
@@ -27658,6 +34465,30 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       13
+    ],
+    "minTOEFL": [
+      null,
+      90
+    ],
+    "minIELTS": [
+      null,
+      7
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.bentley.edu/undergraduate/apply/transfer-applicant"
+    ],
+    "admissionsYear": [
+      null,
+      "2026"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "Preferred overall TOEFL iBT 90 (min sub-score 20) for tests before 1/21/26; new scale 4.5. IELTS preferred 7 (sub 6.5). Preferred score, not hard minimum. No admitted GPA found."
     ]
   },
   "saintanselm-mens": {
@@ -27710,6 +34541,30 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       12
+    ],
+    "minTOEFL": [
+      null,
+      72
+    ],
+    "minIELTS": [
+      null,
+      6
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.southernct.edu/admissions/international"
+    ],
+    "admissionsYear": [
+      null,
+      "2026"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "TOEFL 72 iBT (pre-2026), new scale 4.0 from 1/1/2026; no admitted GPA found"
     ]
   },
   "newhaven-mens": {
@@ -27786,6 +34641,30 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       21
+    ],
+    "minTOEFL": [
+      null,
+      75
+    ],
+    "minIELTS": [
+      null,
+      6
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.newhaven.edu/admissions/undergraduate/international/admission-requirements/english-language.php"
+    ],
+    "admissionsYear": [
+      null,
+      "current"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "Min TOEFL iBT 75, IELTS 6.0 (also Duolingo 105, PTE 53, SAT ERW 450). Typical admitted GPA not found."
     ]
   },
   "assumption-mens": {
@@ -27888,6 +34767,30 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       22
+    ],
+    "minTOEFL": [
+      null,
+      79
+    ],
+    "minIELTS": [
+      null,
+      6.5
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.smcvt.edu/admission-aid/applysmc/languageproficiency/"
+    ],
+    "admissionsYear": [
+      null,
+      "2025-26"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "Duolingo min 110. GPA not found on official pages."
     ]
   },
   "nyit-mens": {
@@ -27906,6 +34809,30 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       41
+    ],
+    "minTOEFL": [
+      null,
+      79
+    ],
+    "minIELTS": [
+      null,
+      6
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.nyit.edu/admissions/international/"
+    ],
+    "admissionsYear": [
+      null,
+      "2025-26"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "Page lists TOEFL iBT 79 (old scale) / 4.0 (new scale) for full admission. No GPA found."
     ]
   },
   "molloy-mens": {
@@ -27944,6 +34871,34 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       21
+    ],
+    "targetGPA": [
+      null,
+      3
+    ],
+    "gpaBasis": [
+      null,
+      "stated"
+    ],
+    "transferMinGPA": [
+      null,
+      2
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.molloy.edu/admissions-aid/first-year-admissions/admissions-criteria.php ; https://www.molloy.edu/admissions-aid/transfer-admissions/index.php"
+    ],
+    "admissionsYear": [
+      null,
+      "2026"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "Stated first-year HS GPA requirement of 3.0 (Molloy-recalculated, 100-pt scale noted); transfer minimum 2.0 cumulative for most majors (gpaMin left null as program-specific); TOEFL not found"
     ]
   },
   "westchester-mens": {
@@ -27974,6 +34929,30 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       21
+    ],
+    "minTOEFL": [
+      null,
+      80
+    ],
+    "minIELTS": [
+      null,
+      6
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.wcupa.edu/_admissions/SCH_ADM/internationalAdmission.aspx"
+    ],
+    "admissionsYear": [
+      null,
+      "2025-26"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "TOEFL iBT 80 min (4.5 on new scale). No GPA found."
     ]
   },
   "iup-mens": {
@@ -27984,6 +34963,30 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       32
+    ],
+    "minTOEFL": [
+      null,
+      61
+    ],
+    "minIELTS": [
+      null,
+      5.5
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.iup.edu/admissions/international/undergraduate-student-requirements/index.html"
+    ],
+    "admissionsYear": [
+      null,
+      "2025-26"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "TOEFL iBT 61 min undergrad. No GPA found."
     ]
   },
   "eaststroudsburg-mens": {
@@ -28014,6 +35017,30 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       31
+    ],
+    "minTOEFL": [
+      null,
+      79
+    ],
+    "minIELTS": [
+      null,
+      6
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.esu.edu/admission-aid/international-admissions/international-undergraduate-admissions.php"
+    ],
+    "admissionsYear": [
+      null,
+      "2025-26"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "TOEFL iBT 79 min. No GPA found."
     ]
   },
   "millersville-mens": {
@@ -28044,6 +35071,34 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       21
+    ],
+    "minTOEFL": [
+      null,
+      70
+    ],
+    "transferMinGPA": [
+      null,
+      2
+    ],
+    "minIELTS": [
+      null,
+      6
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.millersville.edu/international/prospective-students/english-proficiency.php; https://www.millersville.edu/admissions/undergrad/apply/transfers.php"
+    ],
+    "admissionsYear": [
+      null,
+      "2025-26"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "Transfer: typically need 2.0 min cumulative GPA. TOEFL iBT 70 undergrad; IELTS 6.0 no subscore below 5. No typical admitted GPA found."
     ]
   },
   "setonhill-mens": {
@@ -28114,6 +35169,34 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       13
+    ],
+    "minTOEFL": [
+      null,
+      80
+    ],
+    "transferMinGPA": [
+      null,
+      2
+    ],
+    "minIELTS": [
+      null,
+      6
+    ],
+    "admissionsSource": [
+      null,
+      "https://wheeling.edu/admissions/international-students/ ; https://wheeling.edu/admissions/transfer-students/"
+    ],
+    "admissionsYear": [
+      null,
+      "2025-26"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "TOEFL iBT 80, IELTS 6.0; intl secondary school GPA 2.75; transfer min 2.0 college GPA. Admit GPA not found."
     ]
   },
   "concordwv-mens": {
@@ -28144,6 +35227,30 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       41
+    ],
+    "transferMinGPA": [
+      null,
+      2
+    ],
+    "minIELTS": [
+      null,
+      6
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.concord.edu/admissions/international/admission-requirements ; https://www.concord.edu/admissions/transfer-students"
+    ],
+    "admissionsYear": [
+      null,
+      "2025-26"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "TOEFL stated only on new scale: iBT 4.0 composite (sections 3.5). IELTS 6.0. Transfer min 2.0 cumulative college GPA. CDS PDF form fields not extractable."
     ]
   },
   "hawaiipacific-mens": {
@@ -28260,6 +35367,30 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       11
+    ],
+    "minTOEFL": [
+      null,
+      61
+    ],
+    "minIELTS": [
+      null,
+      6
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.fresno.edu/undergraduate/admission/international-students/international-undergraduate-english-proficiency"
+    ],
+    "admissionsYear": [
+      null,
+      "2026-27"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "TOEFL iBT 61 overall (PBT 500; section minimums 13/15/15), IELTS 6.0. No GPA info found on admissions pages."
     ]
   },
   "dominicanca-mens": {
@@ -28318,6 +35449,30 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       13
+    ],
+    "minTOEFL": [
+      null,
+      80
+    ],
+    "minIELTS": [
+      null,
+      6.5
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.dominican.edu/admissions/international-admissions; https://www.dominican.edu/admissions/transfer-admissions/penguin-path"
+    ],
+    "admissionsYear": [
+      null,
+      "2026-27"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "TOEFL iBT 80 (PBT 550), IELTS 6.5. No admitted GPA or general minimum found; Penguin Path guaranteed transfer admission requires 2.5 cumulative GPA (program criterion only)."
     ]
   },
   "csudh-mens": {
@@ -28364,6 +35519,34 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       13
+    ],
+    "minTOEFL": [
+      null,
+      61
+    ],
+    "transferMinGPA": [
+      null,
+      2
+    ],
+    "minIELTS": [
+      null,
+      5.5
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.csudh.edu/future-students/international/english-proficiency; https://www.csudh.edu/future-students/transfer/admitted/admissions-requirements/"
+    ],
+    "admissionsYear": [
+      null,
+      "2026-27"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "Undergrad TOEFL iBT 61, IELTS 5.5 (graduate: 80/6.5). Transfer min 2.00 GPA in transferable units. No admitted-student average GPA found."
     ]
   },
   "csueastbay-mens": {
@@ -28464,6 +35647,26 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       21
+    ],
+    "transferMinGPA": [
+      null,
+      2
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.csusm.edu/global/admissions/ugadmiss/wanttoapply.html; https://www.csusm.edu/admissions/how-to-apply/transfer/index.html"
+    ],
+    "admissionsYear": [
+      null,
+      "2026-27"
+    ],
+    "admissionsConfidence": [
+      null,
+      "medium"
+    ],
+    "admissionsNote": [
+      null,
+      "Transfer min 2.0 cumulative GPA. Intl freshman requires equivalent of 2.5 GPA. English proficiency page did not display a numeric TOEFL minimum (conditional admission available without a passing score). No admitted-average GPA found."
     ]
   },
   "sfstate-mens": {
@@ -28474,6 +35677,34 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       11
+    ],
+    "minTOEFL": [
+      null,
+      61
+    ],
+    "transferMinGPA": [
+      null,
+      2
+    ],
+    "minIELTS": [
+      null,
+      6
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.sfsu.edu/departments/undergraduate-admissions-and-recruitment/admission-requirements/international/english-language-proficiency; https://www.sfsu.edu/admission-aid/how-apply/transfer-sfsu; https://www.sfsu.edu/admission-aid/how-apply/international-freshmen"
+    ],
+    "admissionsYear": [
+      null,
+      "2026-27"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "Undergrad TOEFL iBT 61, IELTS 6.0. Transfer min 2.00 GPA in transferable courses; intl freshman (non-US HS) min 2.50. No admitted-average GPA published on these pages."
     ]
   },
   "westernwashington-mens": {
@@ -28524,6 +35755,26 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       13
+    ],
+    "minIELTS": [
+      null,
+      6
+    ],
+    "admissionsSource": [
+      null,
+      "https://admissions.wwu.edu/international/apply"
+    ],
+    "admissionsYear": [
+      null,
+      "2025-26"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "TOEFL iBT 79 prior to Jan 21 2026; from Jan 21 2026 new scale 4.0 or higher. IELTS 6.0, Duolingo 105. Admit GPA not found."
     ]
   },
   "saintmartins-mens": {
@@ -28574,6 +35825,30 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       13
+    ],
+    "minTOEFL": [
+      null,
+      71
+    ],
+    "minIELTS": [
+      null,
+      6
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.stmartin.edu/admissions-financial-aid/international-students/ell-program"
+    ],
+    "admissionsYear": [
+      null,
+      "2025-26 (effective spring 2026)"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "Full undergraduate admission: TOEFL iBT 71, IELTS 6.0, Duolingo 100. Trustee scholarship transfers need 3.5 (not admit GPA). Admit GPA not found."
     ]
   },
   "coloradomesa-mens": {
@@ -28604,6 +35879,26 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       13
+    ],
+    "transferMinGPA": [
+      null,
+      2.4
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.coloradomesa.edu/admissions/requirements/transfer/index.html"
+    ],
+    "admissionsYear": [
+      null,
+      "2026"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "Min cumulative transfer GPA 2.40 generally required; no TOEFL minimum found on international page"
     ]
   },
   "regis-mens": {
@@ -28654,6 +35949,30 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       11
+    ],
+    "minTOEFL": [
+      null,
+      78
+    ],
+    "minIELTS": [
+      null,
+      6
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.regis.edu/admissions/international-students/index"
+    ],
+    "admissionsYear": [
+      null,
+      "2026"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "TOEFL iBT 78+, IELTS 6.0+; no GPA found"
     ]
   },
   "metrostatedenver-mens": {
@@ -28728,6 +36047,34 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       11
+    ],
+    "minTOEFL": [
+      null,
+      79
+    ],
+    "transferMinGPA": [
+      null,
+      2.5
+    ],
+    "minIELTS": [
+      null,
+      6
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.stedwards.edu/academics/student-success/international-students/new-returning-international-students; https://www.stedwards.edu/admission/transfer"
+    ],
+    "admissionsYear": [
+      null,
+      "2026"
+    ],
+    "admissionsConfidence": [
+      null,
+      "medium"
+    ],
+    "admissionsNote": [
+      null,
+      "TOEFL 79/IELTS 6.0 from international-student page (context partly dual-degree/exchange; admission page lists TOEFL without a number). Transfer: applicants encouraged to have cumulative college GPA of at least 2.5."
     ]
   },
   "stmarystx-mens": {
@@ -28746,6 +36093,34 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       11
+    ],
+    "minTOEFL": [
+      null,
+      80
+    ],
+    "transferMinGPA": [
+      null,
+      2.5
+    ],
+    "minIELTS": [
+      null,
+      6
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.stmarytx.edu/admission/international-admission/; https://www.stmarytx.edu/admission/transfer/"
+    ],
+    "admissionsYear": [
+      null,
+      "2026"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "TOEFL iBT 80, IELTS 6.0, Duolingo 110+. Transfer: cumulative 2.5 on 4.0 is a good starting point (not hard minimum). No admitted-GPA average found."
     ]
   },
   "uttyler-mens": {
@@ -28764,6 +36139,34 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       12
+    ],
+    "minTOEFL": [
+      null,
+      79
+    ],
+    "transferMinGPA": [
+      null,
+      2
+    ],
+    "minIELTS": [
+      null,
+      6.5
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.uttyler.edu/admissions/international/"
+    ],
+    "admissionsYear": [
+      null,
+      "2025-26"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "Transfer min 2.0 cumulative GPA (30+ hrs); freshman min 2.75 GPA if not top quartile. Typical admitted GPA not found."
     ]
   },
   "utpb-mens": {
@@ -28774,6 +36177,34 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       12
+    ],
+    "minTOEFL": [
+      null,
+      79
+    ],
+    "transferMinGPA": [
+      null,
+      2
+    ],
+    "minIELTS": [
+      null,
+      6.5
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.utpb.edu/admissions-aid/apply-to-ut-permian-basin/international-student; https://www.utpb.edu/admissions-aid/apply-to-ut-permian-basin/transfer-student"
+    ],
+    "admissionsYear": [
+      null,
+      "2026"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "TOEFL iBT 79 (pBT 550); IELTS 6.5 with 6.0 each subscore. Transfer min 2.0 GPA. Freshman automatic admission at 3.0 GPA (threshold, not average), so gpa left null."
     ]
   },
   "lubbockchristian-mens": {
@@ -28850,6 +36281,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       21
+    ],
+    "targetGPA": [
+      null,
+      3.5
+    ],
+    "minTOEFL": [
+      null,
+      61
+    ],
+    "gpaBasis": [
+      null,
+      "freshman-avg"
+    ],
+    "minIELTS": [
+      null,
+      6
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.barry.edu/en/institutional-research/quick-facts/; https://www.barry.edu/en/admissions/undergraduate/international-students/"
+    ],
+    "admissionsYear": [
+      null,
+      "Fall 2025"
+    ],
+    "admissionsConfidence": [
+      null,
+      "medium"
+    ],
+    "admissionsNote": [
+      null,
+      "Entering first-year cohort avg HS GPA 3.50 (middle 50% 3.05-3.92), enrolled not admitted; weighting unknown. Transfer TAG guarantee at 2.8 AA GPA (not a minimum)"
     ]
   },
   "calpolypomona-mens": {
@@ -28888,6 +36351,34 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       21
+    ],
+    "minTOEFL": [
+      null,
+      71
+    ],
+    "transferMinGPA": [
+      null,
+      2
+    ],
+    "minIELTS": [
+      null,
+      6
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.cpp.edu/admissions/international/freshmen.shtml; https://www.cpp.edu/admissions/transfer/requirements.shtml; https://www.cpp.edu/admissions/freshmen/requirements.shtml"
+    ],
+    "admissionsYear": [
+      null,
+      "2026-27"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "TOEFL iBT 71 (old scale; new 1-6 scale: 4.0). IELTS 6.0. Transfer min 2.00 GPA in transferable coursework. No admitted-student average GPA published; freshman min A-G GPA 2.5 CA / 3.0 non-CA (floor, not typical)."
     ]
   },
   "chicostate-mens": {
@@ -28926,6 +36417,34 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       12
+    ],
+    "minTOEFL": [
+      null,
+      61
+    ],
+    "transferMinGPA": [
+      null,
+      2
+    ],
+    "minIELTS": [
+      null,
+      6
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.csuchico.edu/admissions/english-proficiency.shtml; https://www.csuchico.edu/admissions/international/requirements.shtml"
+    ],
+    "admissionsYear": [
+      null,
+      "2026-27"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "Undergrad TOEFL iBT 61, IELTS 6.0. Transfer min 2.0 GPA in transferable coursework (overseas transfer 2.40; intl freshman 3.0 GPA). Conditional admission without test available. No admitted-average GPA found."
     ]
   },
   "csumontereybay-mens": {
@@ -28960,6 +36479,34 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       22
+    ],
+    "minTOEFL": [
+      null,
+      61
+    ],
+    "transferMinGPA": [
+      null,
+      2
+    ],
+    "minIELTS": [
+      null,
+      6
+    ],
+    "admissionsSource": [
+      null,
+      "https://csumb.edu/admissions-aid/how-to-apply/international/; https://csumb.edu/admissions-aid/how-to-apply/transfer/"
+    ],
+    "admissionsYear": [
+      null,
+      "2026-27"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "Undergrad TOEFL iBT 61 (PBT 500), IELTS 6.0. Transfer min 2.0 GPA. Intl freshman min 2.5 HS GPA. No admitted-average GPA found."
     ]
   },
   "csupueblo-mens": {
@@ -28998,6 +36545,26 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       12
+    ],
+    "transferMinGPA": [
+      null,
+      2.3
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.csupueblo.edu/admissions/prospective-students/international-students/admissions-requirements.html"
+    ],
+    "admissionsYear": [
+      null,
+      "2026"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "Min 2.3 cumulative transfer GPA (4.0); first-year min 2.3 weighted. TOEFL score requirement not stated numerically"
     ]
   },
   "csusb-mens": {
@@ -29044,6 +36611,34 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       12
+    ],
+    "minTOEFL": [
+      null,
+      61
+    ],
+    "transferMinGPA": [
+      null,
+      2
+    ],
+    "minIELTS": [
+      null,
+      5.5
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.csusb.edu/international-education/international-admissions/future-international-students/english-proficiency; https://www.csusb.edu/join-the-pack/future-students/apply/transfer-admissions-requirements"
+    ],
+    "admissionsYear": [
+      null,
+      "2026-27"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "Undergrad TOEFL iBT 61 (before 1/21/2026); new scale 3.5. IELTS 5.5. Transfer min 2.0 GPA (higher for Pre-Nursing/Social Work). No admitted-average GPA found."
     ]
   },
   "floridatech-mens": {
@@ -29082,6 +36677,34 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       13
+    ],
+    "minTOEFL": [
+      null,
+      80
+    ],
+    "transferMinGPA": [
+      null,
+      2.5
+    ],
+    "minIELTS": [
+      null,
+      6.5
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.fit.edu/admissions/applying/transfer/ ; https://www.fit.edu/admission/applying/international/demonstrating-english-proficiency/"
+    ],
+    "admissionsYear": [
+      null,
+      "2025-26"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "Transfer min cumulative GPA 2.50 (general). TOEFL iBT 80 for tests before 2026-01-01; new 1-6 scale min 4.0 after. English proficiency required for enrollment. No admitted-GPA average found."
     ]
   },
   "fortlewis-mens": {
@@ -29108,6 +36731,26 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       32
+    ],
+    "minIELTS": [
+      null,
+      5.5
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.fortlewis.edu/international"
+    ],
+    "admissionsYear": [
+      null,
+      "2026"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "TOEFL min given only on new 1-6 scale: 3.5; Duolingo 95, PTE 44"
     ]
   },
   "gannon-mens": {
@@ -29146,6 +36789,30 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       13
+    ],
+    "minTOEFL": [
+      null,
+      79
+    ],
+    "minIELTS": [
+      null,
+      6
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.gannon.edu/admissions/global-admissions-and-outreach/apply-to-gannon/"
+    ],
+    "admissionsYear": [
+      null,
+      "2025-26"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "TOEFL iBT 79 (below requires ESL). GPA requirements vary by program; none found."
     ]
   },
   "lander-mens": {
@@ -29176,6 +36843,34 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       32
+    ],
+    "minTOEFL": [
+      null,
+      70
+    ],
+    "transferMinGPA": [
+      null,
+      2
+    ],
+    "minIELTS": [
+      null,
+      6
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.lander.edu/admissions/undergraduate/international-students/how-to-apply.html; https://www.lander.edu/admissions/undergraduate/transfer-students.html"
+    ],
+    "admissionsYear": [
+      null,
+      "2026"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "TOEFL min 70 (IELTS 6.0, no subscore <5.0). Transfer min 2.0 cumulative GPA (12+ hrs). No admitted-GPA average found; CDS not located."
     ]
   },
   "lenoirrhyne-mens": {
@@ -29358,6 +37053,34 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       22
+    ],
+    "minTOEFL": [
+      null,
+      61
+    ],
+    "transferMinGPA": [
+      null,
+      2.5
+    ],
+    "minIELTS": [
+      null,
+      5.5
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.svsu.edu/officeofinternationalprograms/admissions/transferstudent/"
+    ],
+    "admissionsYear": [
+      null,
+      "2026"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "Transfer min 2.5 GPA (also 2.5 for first-year intl; below may be probationary). TOEFL iBT 61 (sum of highest section scores) per transfer page; first-year page lists new-scale 4.0. IELTS 5.5."
     ]
   },
   "simonfraser-mens": {
@@ -29392,6 +37115,30 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       21
+    ],
+    "minTOEFL": [
+      null,
+      88
+    ],
+    "transferMinGPA": [
+      null,
+      2
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.sfu.ca/students/admission/admission-requirements/english-language-requirement.html ; https://www.sfu.ca/students/admission/admission-requirements/transfer.html"
+    ],
+    "admissionsYear": [
+      null,
+      "2025-26"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "TOEFL iBT 88 overall, no part below 20 (tests prior to Jan 21 2026; new-scale requirement not captured). Transfer min 2.00 GPA (60%). Admit GPA not published (see Historical Admission Grade Ranges)."
     ]
   },
   "snhu-mens": {
@@ -29490,6 +37237,26 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       11
+    ],
+    "transferMinGPA": [
+      null,
+      2
+    ],
+    "admissionsSource": [
+      null,
+      "https://uindy.edu/admissions/admissions-transfers"
+    ],
+    "admissionsYear": [
+      null,
+      "2026"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "Transfer: 12+ college credits and 2.0 cumulative GPA for full-time admission. No admitted avg GPA or TOEFL minimum found on official pages."
     ]
   },
   "wingate-mens": {
@@ -29584,6 +37351,30 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       12
+    ],
+    "minTOEFL": [
+      null,
+      79
+    ],
+    "minIELTS": [
+      null,
+      6
+    ],
+    "admissionsSource": [
+      null,
+      "https://msutexas.edu/global-education/international-students/test-scores.php"
+    ],
+    "admissionsYear": [
+      null,
+      "2026"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "Min TOEFL 79, IELTS 6.0, PTE 53, Duolingo 100. No GPA figures found."
     ]
   },
   "seattlepacific-mens": {
@@ -29638,6 +37429,30 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       11
+    ],
+    "transferMinGPA": [
+      null,
+      2.5
+    ],
+    "minIELTS": [
+      null,
+      6.5
+    ],
+    "admissionsSource": [
+      null,
+      "https://spu.edu/undergraduate-admissions/apply/international-students ; https://spu.edu/undergraduate-admissions/apply/transfer-students"
+    ],
+    "admissionsYear": [
+      null,
+      "2025-26"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "Transfer: typically min 2.5 GPA for general admission. TOEFL iBT 79 for tests before 2026; post-Jan-2026 new-scale min 4 (1-6 scale). English waiver for transfer GPA 3.0+. Admit GPA not found."
     ]
   },
   "calstatela-mens": {
@@ -29676,6 +37491,34 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       11
+    ],
+    "minTOEFL": [
+      null,
+      61
+    ],
+    "transferMinGPA": [
+      null,
+      2
+    ],
+    "minIELTS": [
+      null,
+      5.5
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.calstatela.edu/admissions/english-language-proficiency; https://www.calstatela.edu/admissions/international-transfer-admission"
+    ],
+    "admissionsYear": [
+      null,
+      "2026-27"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "Undergrad TOEFL iBT 61 (exam before 1/21/2026); new 1-6 scale 3.5. IELTS 5.5. Transfer min 2.0 GPA. Intl freshman min 3.00 GPA last 3 yrs. No admitted-average GPA found."
     ]
   },
   "pointloma-mens": {
@@ -29752,6 +37595,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       11
+    ],
+    "targetGPA": [
+      3.2,
+      3.885
+    ],
+    "minTOEFL": [
+      85,
+      80
+    ],
+    "gpaBasis": [
+      null,
+      "transfer"
+    ],
+    "minIELTS": [
+      null,
+      6.5
+    ],
+    "admissionsSource": [
+      null,
+      "https://admission.ucla.edu/apply/transfer/transfer-profile ; https://admission.ucla.edu/apply/international-applicants ; https://admission.universityofcalifornia.edu/admission-requirements/international-applicants/english-language-proficiency-toefl-ielts.html"
+    ],
+    "admissionsYear": [
+      null,
+      "Fall 2025 admits"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "Transfer GPA median 3.91, middle 50% 3.77-4.00 (midpoint used). UCLA page lists UC-transferable GPA 3.2+ in transfer requirements list (not clearly a stated minimum; gpaMin left null). TOEFL 80 = UC system minimum; UCLA recommends competitive TOEFL above 100 (old scale) / 5.0 on revised scale, IELTS 7.5."
     ]
   },
   "stanforduniversity-mens": {
@@ -29786,6 +37661,14 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       21
+    ],
+    "targetGPA": [
+      3.85,
+      null
+    ],
+    "minTOEFL": [
+      100,
+      null
     ]
   },
   "tampa-mens": {
@@ -31147,6 +39030,30 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       11
+    ],
+    "minTOEFL": [
+      null,
+      79
+    ],
+    "minIELTS": [
+      null,
+      6.5
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.luc.edu/undergrad/admissions/internationalstudents/ ; https://www.luc.edu/undergrad/admissions/transferstudents/"
+    ],
+    "admissionsYear": [
+      null,
+      "2026"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "TOEFL min 79 (4.5 on new scale for tests after Jan 1 2026), IELTS 6.5, PTE 53, Duolingo 110. No admitted-student GPA found. The 3.0 transfer GPA seen applies only to the Engineering program, so not recorded as gpaMin."
     ]
   },
   "northwesternuniversi-mens": {
@@ -31223,6 +39130,30 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       21
+    ],
+    "minTOEFL": [
+      null,
+      79
+    ],
+    "minIELTS": [
+      null,
+      6.5
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.merrimack.edu/admission/undergraduate/international/application-process/"
+    ],
+    "admissionsYear": [
+      null,
+      "current"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "TOEFL iBT 79 (no subscore under 18); IELTS 6.5. No GPA published."
     ]
   },
   "iuindy-mens": {
@@ -31253,6 +39184,30 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       11
+    ],
+    "targetGPA": [
+      null,
+      3.53
+    ],
+    "gpaBasis": [
+      null,
+      "freshman-avg"
+    ],
+    "admissionsSource": [
+      null,
+      "https://indianapolis.iu.edu/admissions/class-profile.html"
+    ],
+    "admissionsYear": [
+      null,
+      "current class profile"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "Average HS GPA 3.53, middle 50% 3.22-3.92. TOEFL not found."
     ]
   },
   "loyolamarymountunive-mens": {
@@ -31291,6 +39246,34 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       11
+    ],
+    "minTOEFL": [
+      null,
+      90
+    ],
+    "transferMinGPA": [
+      null,
+      3
+    ],
+    "minIELTS": [
+      null,
+      6.5
+    ],
+    "admissionsSource": [
+      null,
+      "https://bulletin.lmu.edu/admission/"
+    ],
+    "admissionsYear": [
+      null,
+      "2026-27"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "Transfer min cumulative 3.00 (may not suffice). TOEFL iBT 90 for tests before 2026-01-21 (4.5 on new scale). Typical admit GPA not found."
     ]
   },
   "lsualexandria-mens": {
@@ -31355,6 +39338,30 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       21
+    ],
+    "minTOEFL": [
+      null,
+      70
+    ],
+    "minIELTS": [
+      null,
+      6
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.caldwell.edu/admissions/international-students/prospective-international-students/international-student-application-requirements-and-deadlines/"
+    ],
+    "admissionsYear": [
+      null,
+      "2026"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "Undergrad minimum TOEFL 70 (or 4 on new scale), IELTS 6.0; graduate requires TOEFL 83/IELTS 6.5; no GPA found"
     ]
   },
   "daltonstate-mens": {
@@ -31379,6 +39386,30 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       12
+    ],
+    "minTOEFL": [
+      null,
+      68
+    ],
+    "minIELTS": [
+      null,
+      6
+    ],
+    "admissionsSource": [
+      null,
+      "https://international.utahtech.edu/prospective-faq/; https://admissions.utahtech.edu/first-year-admissions/"
+    ],
+    "admissionsYear": [
+      null,
+      "2026"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "TOEFL iBT overall 68+ with Reading 22+ and Writing 24+ (before Dec 2025); new scale overall 4+ (Reading 4.0+, Writing 4.5+). IELTS 6.0 (R and W 6.0+). Open-enrollment; no GPA stated; only old CDS (to 2017-18) posted."
     ]
   },
   "montgomery-mens": {
@@ -31451,18 +39482,102 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       33
+    ],
+    "minTOEFL": [
+      null,
+      63
+    ],
+    "transferMinGPA": [
+      null,
+      2.5
+    ],
+    "minIELTS": [
+      null,
+      5
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.dewv.edu/new-students/international/ ; https://www.dewv.edu/new-students/transfer/"
+    ],
+    "admissionsYear": [
+      null,
+      "2025-26"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "TOEFL iBT min 63 (paper 500), IELTS 5.0. Transfer min 2.5 GPA (12+ credits). Admit GPA not found."
     ]
   },
   "emoryhenry-mens": {
     "localeCode": [
       null,
       41
+    ],
+    "targetGPA": [
+      null,
+      3.3
+    ],
+    "minTOEFL": [
+      null,
+      60
+    ],
+    "gpaBasis": [
+      null,
+      "transfer"
+    ],
+    "minIELTS": [
+      null,
+      5.5
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.ehc.edu/admission/ ; https://www.emoryhenry.edu/admission/how-to-apply/international/"
+    ],
+    "admissionsYear": [
+      null,
+      "2025-26"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "Admission FAQ: average GPA for new students First-Year 3.5, Transfer 3.3 (weighting unstated). TOEFL min 60 (41-59 admitted with ELL support)."
     ]
   },
   "treveccanazarene-mens": {
     "localeCode": [
       null,
       11
+    ],
+    "minTOEFL": [
+      null,
+      79
+    ],
+    "minIELTS": [
+      null,
+      6.5
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.trevecca.edu/admissions/international-students"
+    ],
+    "admissionsYear": [
+      null,
+      "2026"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "Trevecca requires TOEFL 79, IELTS 6.5, Duolingo 110. No GPA figures found."
     ]
   },
   "uccs-mens": {
@@ -31475,12 +39590,64 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       42
+    ],
+    "minTOEFL": [
+      null,
+      80
+    ],
+    "minIELTS": [
+      null,
+      6.5
+    ],
+    "admissionsSource": [
+      null,
+      "https://www.lmc.edu/admissions/undergraduate/index.htm"
+    ],
+    "admissionsYear": [
+      null,
+      "2026"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "TOEFL iBT 80, IELTS 6.5, Duolingo 110; transfer needs 2.0 GPA at Lees-McRae for graduation only; no admitted GPA found"
     ]
   },
   "westernoregon-mens": {
     "localeCode": [
       null,
       31
+    ],
+    "minTOEFL": [
+      null,
+      60
+    ],
+    "transferMinGPA": [
+      null,
+      2.25
+    ],
+    "minIELTS": [
+      null,
+      5.5
+    ],
+    "admissionsSource": [
+      null,
+      "https://wou.edu/international/admission/; https://wou.edu/admissions/transfer/"
+    ],
+    "admissionsYear": [
+      null,
+      "2026-27"
+    ],
+    "admissionsConfidence": [
+      null,
+      "high"
+    ],
+    "admissionsNote": [
+      null,
+      "Min 2.75 unweighted HS GPA (freshman); transfer min 2.25 cumulative (2.0 for Oregon transfer module/associate). TOEFL iBT 60 undergrad (3.5 new scale). No typical admitted GPA found."
     ]
   }
 };

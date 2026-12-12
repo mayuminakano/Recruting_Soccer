@@ -76,6 +76,9 @@ function mfInfo(col) {
 // MF spots to fill. Read from rosterStats ("... MF 10名 (Sr・Gr 5名)"). Thresholds follow the spread of the D2 data
 // (73 verified teams: median 3, top 25% 4+, top 10% 6+); a team's MF share is also shown so the figure is not misread.
 // level: 3 = 大チャンス (Sr・Gr MF 6+), 2 = チャンス (4-5), 1 = やや可能性 (3), 0 = 少ない. null = roster not verified.
+// Basis of col.targetGPA (admitted students' GPA), recorded when the admissions data was researched
+const GPA_BASIS_LABEL = { transfer: "編入合格者の平均", "freshman-avg": "1年生入学者の平均", stated: "学校が書く目安" };
+
 // Campus setting: NCES/IPEDS "locale" code stored as col.localeCode (11-13 city, 21-23 suburb, 31-33 town, 41-43 rural).
 // Shown as 都心 / 郊外 / 田舎 / ド田舎. null = not classified.
 const SETTING_INFO = {
@@ -1768,7 +1771,7 @@ function renderExplorer() {
             </div>
             <div>
               <span class="text-slate-500 block">Target GPA / TOEFL</span>
-              <span class="font-semibold text-slate-200">GPA ${esc(col.targetGPA || '-')} | TOEFL ${esc(col.minTOEFL || '-')}</span>
+              <span class="font-semibold text-slate-200" ${col.admissionsNote ? `title="${esc(col.admissionsNote)}"` : ""}>GPA ${Number.isFinite(col.targetGPA) ? esc(col.targetGPA) : '<span class="text-slate-500 font-normal">未確認</span>'}${Number.isFinite(col.transferMinGPA) ? ` <span class="text-slate-400 font-normal">(編入最低 ${esc(col.transferMinGPA)})</span>` : ""} | TOEFL ${Number.isFinite(col.minTOEFL) ? esc(col.minTOEFL) : '<span class="text-slate-500 font-normal">未確認</span>'}</span>
             </div>
             <div>
               <span class="text-slate-500 block">留学生受入度</span>
@@ -1995,8 +1998,9 @@ function openCompareModal() {
     { label: "学費・寮費の年度", text: c => costYearInfo(c).label },
     { label: "情報の確認日", text: c => { const f = freshnessInfo(c); return `${f.dateText}（${f.label}${f.own ? "" : "・データ作成時点"}）`; } },
     { label: "奨学金枠", text: c => c.scholarshipMax || "-" },
-    { label: "目安GPA", text: c => (c.targetGPA ?? "-"), val: c => num(c.targetGPA), best: "min" },
-    { label: "最低TOEFL", text: c => (c.minTOEFL ?? "-"), val: c => num(c.minTOEFL), best: "min" },
+    { label: "合格者の目安GPA", text: c => (c.targetGPA ?? "未確認"), val: c => num(c.targetGPA), best: "min" },
+    { label: "編入の最低GPA", text: c => (c.transferMinGPA ?? "未確認"), val: c => num(c.transferMinGPA), best: "min" },
+    { label: "最低TOEFL", text: c => (c.minTOEFL ?? "未確認"), val: c => num(c.minTOEFL), best: "min" },
     { label: "留学生受入度", text: c => `${c.intlFriendlyRating || "-"} (${c.intlRosterPct || "-"})` },
     { label: "留学生比率 (ロスター)", text: c => { const p = intlPct(c); return p === null ? "要確認" : p + "%"; }, val: intlPct, best: "max" },
     { label: "日本人選手", text: c => c.japanesePlayers || c.japaneseRosterInfo || "-" },
@@ -2088,8 +2092,11 @@ function openCollegeDetailModal(collegeId) {
         </div>
         <div class="p-3 bg-slate-800 rounded-xl border border-slate-700 space-y-1">
           <span class="text-xs font-bold text-slate-400 uppercase">Academic & Admission</span>
-          <p class="text-xs text-slate-300">• Target GPA: <strong class="text-white">${esc(col.targetGPA || '3.2')}</strong></p>
-          <p class="text-xs text-slate-300">• Min TOEFL: <strong class="text-white">${esc(col.minTOEFL || '80')}</strong></p>
+          <p class="text-xs text-slate-300">• 合格者の目安GPA: <strong class="text-white">${Number.isFinite(col.targetGPA) ? esc(col.targetGPA) : '<span class="text-slate-500">未確認</span>'}</strong>${col.gpaBasis ? ` <span class="text-slate-400">(${esc(GPA_BASIS_LABEL[col.gpaBasis] || col.gpaBasis)})</span>` : ""}</p>
+          <p class="text-xs text-slate-300">• 編入の最低GPA: <strong class="text-white">${Number.isFinite(col.transferMinGPA) ? esc(col.transferMinGPA) : '<span class="text-slate-500">未確認</span>'}</strong></p>
+          <p class="text-xs text-slate-300">• 最低TOEFL (iBT): <strong class="text-white">${Number.isFinite(col.minTOEFL) ? esc(col.minTOEFL) : '<span class="text-slate-500">未確認</span>'}</strong>${Number.isFinite(col.minIELTS) ? ` <span class="text-slate-400">/ IELTS ${esc(col.minIELTS)}</span>` : ""}</p>
+          ${col.admissionsNote ? `<p class="text-[11px] text-slate-400 leading-relaxed">${esc(col.admissionsNote)}</p>` : ""}
+          ${col.admissionsSource ? `<p class="text-[11px] text-slate-500 break-all">出典 (${esc(col.admissionsYear || "年度不明")}${col.admissionsConfidence ? " / 信頼度 " + esc(col.admissionsConfidence) : ""}): ${/^https?:\/\//.test(col.admissionsSource) ? `<a href="${esc(col.admissionsSource.split(/[\s,;]+/)[0])}" target="_blank" rel="noopener noreferrer" class="text-sky-400 hover:underline">${esc(col.admissionsSource.split(/[\s,;]+/)[0])}</a>` : esc(col.admissionsSource)}</p>` : `<p class="text-[11px] text-slate-500">GPA・TOEFL は公式サイトで確認できた学校のみ記載しています。「未確認」は各校サイトで確認してください。</p>`}
           <p class="text-xs text-slate-300">• Room & Board: <strong class="text-white">${col.roomAndBoardUSD ? "$" + col.roomAndBoardUSD.toLocaleString() : "要確認"}</strong></p>
         </div>
       </div>
@@ -2209,12 +2216,12 @@ function openCollegeDetailModal(collegeId) {
           <input type="number" id="editcol-room" value="${col.roomAndBoardUSD || 0}" class="w-full bg-slate-800 border border-slate-700 rounded-lg p-2 text-white">
         </div>
         <div>
-          <label class="font-bold text-slate-300 block mb-1">目標GPA基準</label>
-          <input type="number" step="0.1" id="editcol-targetGPA" value="${col.targetGPA || 3.0}" class="w-full bg-slate-800 border border-slate-700 rounded-lg p-2 text-white">
+          <label class="font-bold text-slate-300 block mb-1">合格者の目安GPA (空欄 = 未確認)</label>
+          <input type="number" step="0.01" id="editcol-targetGPA" value="${Number.isFinite(col.targetGPA) ? col.targetGPA : ""}" class="w-full bg-slate-800 border border-slate-700 rounded-lg p-2 text-white">
         </div>
         <div>
-          <label class="font-bold text-slate-300 block mb-1">必要TOEFLスコア</label>
-          <input type="number" id="editcol-minTOEFL" value="${col.minTOEFL || 75}" class="w-full bg-slate-800 border border-slate-700 rounded-lg p-2 text-white">
+          <label class="font-bold text-slate-300 block mb-1">必要TOEFLスコア (空欄 = 未確認)</label>
+          <input type="number" id="editcol-minTOEFL" value="${Number.isFinite(col.minTOEFL) ? col.minTOEFL : ""}" class="w-full bg-slate-800 border border-slate-700 rounded-lg p-2 text-white">
         </div>
         <div>
           <label class="font-bold text-slate-300 block mb-1">留学生受入度 (Rating)</label>
@@ -2308,8 +2315,11 @@ function saveCollegeEdit(collegeId) {
   const coachEmail = getVal("editcol-coachEmail");
   const annualTuitionUSD = Number(getVal("editcol-tuition")) || state.colleges[colIndex].annualTuitionUSD;
   const roomAndBoardUSD = Number(getVal("editcol-room")) || state.colleges[colIndex].roomAndBoardUSD;
-  const targetGPA = Number(getVal("editcol-targetGPA")) || state.colleges[colIndex].targetGPA;
-  const minTOEFL = Number(getVal("editcol-minTOEFL")) || state.colleges[colIndex].minTOEFL;
+  // Blank = not verified (undefined, so the field is left out); a typed number replaces the stored value
+  const gpaText = String(getVal("editcol-targetGPA") || "").trim();
+  const toeflText = String(getVal("editcol-minTOEFL") || "").trim();
+  const targetGPA = gpaText !== "" && Number.isFinite(Number(gpaText)) ? Number(gpaText) : undefined;
+  const minTOEFL = toeflText !== "" && Number.isFinite(Number(toeflText)) ? Number(toeflText) : undefined;
   const intlFriendlyRating = getVal("editcol-intlRating") || state.colleges[colIndex].intlFriendlyRating;
   const intlRosterPct = getVal("editcol-intlPct") || state.colleges[colIndex].intlRosterPct;
   const scholarshipMax = getVal("editcol-scholarshipMax") || state.colleges[colIndex].scholarshipMax;
@@ -2376,8 +2386,6 @@ function saveNewCollege() {
     coachEmail: document.getElementById("newcol-email").value.trim(),
     annualTuitionUSD: document.getElementById("newcol-tuition").value.trim() === "" ? 25000 : Number(document.getElementById("newcol-tuition").value),
     roomAndBoardUSD: 12000,
-    targetGPA: 3.0,
-    minTOEFL: 70,
     scholarshipMax: "Custom Program",
     intlFriendlyRating: "High",
     intlRosterPct: "30%",
