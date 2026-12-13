@@ -45,7 +45,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.clemson.edu/admissions/undergraduate-admissions/apply/international.html",
     "admissionsYear": "2026",
     "admissionsConfidence": "high",
-    "admissionsNote": "Transfer: cumulative 2.5 minimum, 3.0 preferred. TOEFL iBT 80 (4 on new scale); IELTS 6.5 with 6.0 subscores. No admitted GPA found."
+    "admissionsNote": "Transfer: cumulative 2.5 minimum, 3.0 preferred. TOEFL iBT 80 (4 on new scale); IELTS 6.5 with 6.0 subscores. No admitted GPA found.",
+    "enrollmentTotal": 28747,
+    "enrollmentUndergrad": 22875,
+    "intlStudentPct": 6,
+    "intlUndergradPct": 1,
+    "ipedsTuitionInState": 15554,
+    "ipedsTuitionOutState": 39498,
+    "ipedsName": "Clemson University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "wakeforestuniversity-mens",
@@ -84,7 +92,15 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://godeacs.com/sports/mens-soccer",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "localeCode": 11
+    "localeCode": 11,
+    "enrollmentTotal": 9121,
+    "enrollmentUndergrad": 5471,
+    "intlStudentPct": 8,
+    "intlUndergradPct": 8,
+    "ipedsTuitionInState": 64758,
+    "ipedsTuitionOutState": 64758,
+    "ipedsName": "Wake Forest University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "universityofvirginia-mens",
@@ -120,7 +136,15 @@ const INITIAL_COLLEGES = [
     "strengthLevel": 5,
     "strengthNote": "平均23位 (2026年 51位 / 2025年 5位 / 2024年 14位)",
     "siteUrl": "https://virginiasports.com/sports/msoc",
-    "localeCode": 22
+    "localeCode": 22,
+    "enrollmentTotal": 25924,
+    "enrollmentUndergrad": 17612,
+    "intlStudentPct": 9,
+    "intlUndergradPct": 5,
+    "ipedsTuitionInState": 20986,
+    "ipedsTuitionOutState": 58014,
+    "ipedsName": "University of Virginia-Main Campus",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "stanforduniversity-mens",
@@ -158,7 +182,15 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://gostanford.com/sports/mens-soccer",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "localeCode": 21
+    "localeCode": 21,
+    "enrollmentTotal": 18446,
+    "enrollmentUndergrad": 8054,
+    "intlStudentPct": 25,
+    "intlUndergradPct": 11,
+    "ipedsTuitionInState": 62484,
+    "ipedsTuitionOutState": 62484,
+    "ipedsName": "Stanford University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "syracuseuniversity-mens",
@@ -203,7 +235,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.syracuse.edu/admissions-aid/apply/international/undergraduate/requirements/",
     "admissionsYear": "2025-26",
     "admissionsConfidence": "medium",
-    "admissionsNote": "Page table gives PREFERRED scores by college: TOEFL 85+ (new scale 4.5) / IELTS 6.5+ for most colleges (Arts & Sciences etc.); Whitman/Architecture 90 (5) / 7.0; Newhouse 102 (5) / 7.0. No GPA found."
+    "admissionsNote": "Page table gives PREFERRED scores by college: TOEFL 85+ (new scale 4.5) / IELTS 6.5+ for most colleges (Arts & Sciences etc.); Whitman/Architecture 90 (5) / 7.0; Newhouse 102 (5) / 7.0. No GPA found.",
+    "enrollmentTotal": 22948,
+    "enrollmentUndergrad": 15739,
+    "intlStudentPct": 18,
+    "intlUndergradPct": 11,
+    "ipedsTuitionInState": 63061,
+    "ipedsTuitionOutState": 63061,
+    "ipedsName": "Syracuse University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "southernmethodistuni-mens",
@@ -248,7 +288,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.smu.edu/admission/apply/international/application-checklist; https://www.smu.edu/admission/apply/transfer",
     "admissionsYear": "2026",
     "admissionsConfidence": "high",
-    "admissionsNote": "TOEFL iBT 90 minimum (taken before Jan 2026; new scale 4.5 min, subscores 4+). IELTS 6.5 (6.5 each section). Transfer requirement: 24 transferable credits with 2.7 GPA. CDS not located; no admit-average GPA."
+    "admissionsNote": "TOEFL iBT 90 minimum (taken before Jan 2026; new scale 4.5 min, subscores 4+). IELTS 6.5 (6.5 each section). Transfer requirement: 24 transferable credits with 2.7 GPA. CDS not located; no admit-average GPA.",
+    "enrollmentTotal": 11842,
+    "enrollmentUndergrad": 7115,
+    "intlStudentPct": 9,
+    "intlUndergradPct": 4,
+    "ipedsTuitionInState": 64460,
+    "ipedsTuitionOutState": 64460,
+    "ipedsName": "Southern Methodist University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "uncchapelhill-mens",
@@ -285,7 +333,15 @@ const INITIAL_COLLEGES = [
     "strengthLevel": 5,
     "strengthNote": "平均18位 (2026年 7位 / 2025年 25位 / 2024年 22位)",
     "siteUrl": "https://goheels.com/sports/mens-soccer",
-    "localeCode": 13
+    "localeCode": 13,
+    "enrollmentTotal": 32234,
+    "enrollmentUndergrad": 20681,
+    "intlStudentPct": 8,
+    "intlUndergradPct": 5,
+    "ipedsTuitionInState": 8989,
+    "ipedsTuitionOutState": 39330,
+    "ipedsName": "University of North Carolina at Chapel Hill",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "universityofnotredam-mens",
@@ -327,7 +383,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://admissions.nd.edu/information-for/transfer-applicants/",
     "admissionsYear": "recent years",
     "admissionsConfidence": "high",
-    "admissionsNote": "Average GPA of admitted transfers 3.75 or higher. No minimum GPA for freshmen. TOEFL minimum not found."
+    "admissionsNote": "Average GPA of admitted transfers 3.75 or higher. No minimum GPA for freshmen. TOEFL minimum not found.",
+    "enrollmentTotal": 13174,
+    "enrollmentUndergrad": 8968,
+    "intlStudentPct": 14,
+    "intlUndergradPct": 7,
+    "ipedsTuitionInState": 62693,
+    "ipedsTuitionOutState": 62693,
+    "ipedsName": "University of Notre Dame",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "universityofpittsbur-mens",
@@ -370,7 +434,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.ir.pitt.edu/sites/default/files/2026-12/2025-2026%20Pittsburgh%20Common%20Data%20Set.pdf",
     "admissionsYear": "2025-2026",
     "admissionsConfidence": "medium",
-    "admissionsNote": "CDS C12 avg HS GPA of enrolled first-years (weighted, exceeds 4.0). TOEFL/IELTS minimums not found on fetchable official pages (admissions.pitt.edu blocks bots)."
+    "admissionsNote": "CDS C12 avg HS GPA of enrolled first-years (weighted, exceeds 4.0). TOEFL/IELTS minimums not found on fetchable official pages (admissions.pitt.edu blocks bots).",
+    "enrollmentTotal": 34525,
+    "enrollmentUndergrad": 25171,
+    "intlStudentPct": 9,
+    "intlUndergradPct": 4,
+    "ipedsTuitionInState": 21524,
+    "ipedsTuitionOutState": 39890,
+    "ipedsName": "University of Pittsburgh-Pittsburgh Campus",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "dukeuniversity-mens",
@@ -417,7 +489,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://admissions.duke.edu/transfer/ ; https://admissions.duke.edu/apply/",
     "admissionsYear": "2025-2026",
     "admissionsConfidence": "medium",
-    "admissionsNote": "Transfer: successful applicants typically present college GPA of at least 3.7. TOEFL 100 (tests before Jan 21 2026; 5.0 on new 1-6 scale) is stated as minimum score expected; IELTS 7."
+    "admissionsNote": "Transfer: successful applicants typically present college GPA of at least 3.7. TOEFL 100 (tests before Jan 21 2026; 5.0 on new 1-6 scale) is stated as minimum score expected; IELTS 7.",
+    "enrollmentTotal": 17112,
+    "enrollmentUndergrad": 6488,
+    "intlStudentPct": 25,
+    "intlUndergradPct": 10,
+    "ipedsTuitionInState": 65805,
+    "ipedsTuitionOutState": 65805,
+    "ipedsName": "Duke University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "ucberkeleycal-mens",
@@ -461,7 +541,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://admissions.berkeley.edu/student-profile/ ; https://admissions.berkeley.edu/apply-to-berkeley/transfer/ ; https://admission.universityofcalifornia.edu/admission-requirements/international-applicants/english-language-proficiency-toefl-ielts.html",
     "admissionsYear": "Fall 2026 admitted class",
     "admissionsConfidence": "high",
-    "admissionsNote": "Transfer college GPA middle 50% 3.69-3.96 (midpoint). gpaMin 3.0 = minimum UC-transferable GPA for most majors (some majors 3.5). First-year unweighted 3.90-4.00. TOEFL 80 is UC system-wide (prior to Jan 2026); from Jan 2026 UC lists 4.5 on new TOEFL scale. Not a Berkeley-specific page."
+    "admissionsNote": "Transfer college GPA middle 50% 3.69-3.96 (midpoint). gpaMin 3.0 = minimum UC-transferable GPA for most majors (some majors 3.5). First-year unweighted 3.90-4.00. TOEFL 80 is UC system-wide (prior to Jan 2026); from Jan 2026 UC lists 4.5 on new TOEFL scale. Not a Berkeley-specific page.",
+    "enrollmentTotal": 45699,
+    "enrollmentUndergrad": 33078,
+    "intlStudentPct": 17,
+    "intlUndergradPct": 11,
+    "ipedsTuitionInState": 14850,
+    "ipedsTuitionOutState": 45627,
+    "ipedsName": "University of California-Berkeley",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "universityoflouisvil-mens",
@@ -503,7 +591,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://louisville.edu/admissions/apply/undergraduate-international-application-requirements",
     "admissionsYear": "current (pre Jan 2026 scale)",
     "admissionsConfidence": "high",
-    "admissionsNote": "TOEFL iBT 79 (4.0 on new scale after Jan 2026), IELTS 6.5. GPA not found."
+    "admissionsNote": "TOEFL iBT 79 (4.0 on new scale after Jan 2026), IELTS 6.5. GPA not found.",
+    "enrollmentTotal": 22139,
+    "enrollmentUndergrad": 16194,
+    "intlStudentPct": 4,
+    "intlUndergradPct": 1,
+    "ipedsTuitionInState": 12828,
+    "ipedsTuitionOutState": 29174,
+    "ipedsName": "University of Louisville",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "ncstateuniversity-mens",
@@ -542,7 +638,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://admissions.ncsu.edu/apply/international/first-year/",
     "admissionsYear": "2026",
     "admissionsConfidence": "high",
-    "admissionsNote": "Full undergraduate admission: TOEFL iBT 80 (min 18 each sub-score) for exams before Jan 21 2026; 4.5 on new scale after. IELTS 6.5 (6.0 each sub-score). No admitted GPA found."
+    "admissionsNote": "Full undergraduate admission: TOEFL iBT 80 (min 18 each sub-score) for exams before Jan 21 2026; 4.5 on new scale after. IELTS 6.5 (6.0 each sub-score). No admitted GPA found.",
+    "enrollmentTotal": 37323,
+    "enrollmentUndergrad": 27323,
+    "intlStudentPct": 10,
+    "intlUndergradPct": 3,
+    "ipedsTuitionInState": 8895,
+    "ipedsTuitionOutState": 31767,
+    "ipedsName": "North Carolina State University at Raleigh",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "virginiatech-mens",
@@ -583,7 +687,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.vt.edu/admissions/international/requirements.html ; https://www.vt.edu/admissions/transfer/requirements.html",
     "admissionsYear": "2026",
     "admissionsConfidence": "medium",
-    "admissionsNote": "Transfer: no minimum GPA; most competitive applicants present cumulative 3.0 or higher (stated competitive value, not an admit average). TOEFL 80 (no subsection <16) for exams before Jan 21 2026; 4.5 new scale; IELTS 6.5."
+    "admissionsNote": "Transfer: no minimum GPA; most competitive applicants present cumulative 3.0 or higher (stated competitive value, not an admit average). TOEFL 80 (no subsection <16) for exams before Jan 21 2026; 4.5 new scale; IELTS 6.5.",
+    "enrollmentTotal": 38294,
+    "enrollmentUndergrad": 30504,
+    "intlStudentPct": 10,
+    "intlUndergradPct": 5,
+    "ipedsTuitionInState": 15478,
+    "ipedsTuitionOutState": 36694,
+    "ipedsName": "Virginia Polytechnic Institute and State University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "bostoncollege-mens",
@@ -626,7 +738,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.bc.edu/admission/apply/international.html",
     "admissionsYear": "current",
     "admissionsConfidence": "medium",
-    "admissionsNote": "TOEFL 100 / IELTS 7.5 are RECOMMENDED minimums, not hard requirements. GPA not found."
+    "admissionsNote": "TOEFL 100 / IELTS 7.5 are RECOMMENDED minimums, not hard requirements. GPA not found.",
+    "enrollmentTotal": 15280,
+    "enrollmentUndergrad": 10083,
+    "intlStudentPct": 12,
+    "intlUndergradPct": 8,
+    "ipedsTuitionInState": 67680,
+    "ipedsTuitionOutState": 67680,
+    "ipedsName": "Boston College",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "indianauniversityblo-mens",
@@ -670,7 +790,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://bloomington.iu.edu/admissions/class-profile.html; https://bloomington.iu.edu/admissions/apply/transfer/admission-standards.html",
     "admissionsYear": "2026 class profile",
     "admissionsConfidence": "medium",
-    "admissionsNote": "Freshman admit GPA middle range 3.74-4.00 (midpoint 3.87), average/median listed 3.99; weighted if reported by school. gpaMin 2.5 = suggested min college GPA for nonresident transfers (2.3 residents), not strictly required. TOEFL not found."
+    "admissionsNote": "Freshman admit GPA middle range 3.74-4.00 (midpoint 3.87), average/median listed 3.99; weighted if reported by school. gpaMin 2.5 = suggested min college GPA for nonresident transfers (2.3 residents), not strictly required. TOEFL not found.",
+    "enrollmentTotal": 47527,
+    "enrollmentUndergrad": 36833,
+    "intlStudentPct": 11,
+    "intlUndergradPct": 5,
+    "ipedsTuitionInState": 11790,
+    "ipedsTuitionOutState": 40482,
+    "ipedsName": "Indiana University-Bloomington",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "universityofmaryland-mens",
@@ -710,7 +838,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://admissions.umd.edu/apply/english-language-proficiency; https://admissions.umd.edu/apply/transfer-applicants",
     "admissionsYear": "current",
     "admissionsConfidence": "high",
-    "admissionsNote": "TOEFL iBT 95, IELTS 7. No GPA published on transfer page."
+    "admissionsNote": "TOEFL iBT 95, IELTS 7. No GPA published on transfer page.",
+    "enrollmentTotal": 40813,
+    "enrollmentUndergrad": 30608,
+    "intlStudentPct": 12,
+    "intlUndergradPct": 4,
+    "ipedsTuitionInState": 11505,
+    "ipedsTuitionOutState": 40306,
+    "ipedsName": "University of Maryland-College Park",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "ucla-mens",
@@ -754,7 +890,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://admission.ucla.edu/apply/transfer/transfer-profile ; https://admission.ucla.edu/apply/international-applicants ; https://admission.universityofcalifornia.edu/admission-requirements/international-applicants/english-language-proficiency-toefl-ielts.html",
     "admissionsYear": "Fall 2025 admits",
     "admissionsConfidence": "high",
-    "admissionsNote": "Transfer GPA median 3.91, middle 50% 3.77-4.00 (midpoint used). UCLA page lists UC-transferable GPA 3.2+ in transfer requirements list (not clearly a stated minimum; gpaMin left null). TOEFL 80 = UC system minimum; UCLA recommends competitive TOEFL above 100 (old scale) / 5.0 on revised scale, IELTS 7.5."
+    "admissionsNote": "Transfer GPA median 3.91, middle 50% 3.77-4.00 (midpoint used). UCLA page lists UC-transferable GPA 3.2+ in transfer requirements list (not clearly a stated minimum; gpaMin left null). TOEFL 80 = UC system minimum; UCLA recommends competitive TOEFL above 100 (old scale) / 5.0 on revised scale, IELTS 7.5.",
+    "enrollmentTotal": 46678,
+    "enrollmentUndergrad": 33040,
+    "intlStudentPct": 14,
+    "intlUndergradPct": 8,
+    "ipedsTuitionInState": 13747,
+    "ipedsTuitionOutState": 44524,
+    "ipedsName": "University of California-Los Angeles",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "universityofwashingt-mens",
@@ -798,7 +942,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://admit.washington.edu/apply/transfer/by-the-numbers/ ; https://admit.washington.edu/apply/transfer/how-to-apply/english-proficiency/",
     "admissionsYear": "2023-25 3-yr avg",
     "admissionsConfidence": "high",
-    "admissionsNote": "Transfer average college GPA middle 50%: 3.26-3.86 (midpoint 3.56). First-year HS GPA middle 50% 3.75-3.98. TOEFL 76 before Jan 21 2026 (4.0 new scale); IELTS 6.0."
+    "admissionsNote": "Transfer average college GPA middle 50%: 3.26-3.86 (midpoint 3.56). First-year HS GPA middle 50% 3.75-3.98. TOEFL 76 before Jan 21 2026 (4.0 new scale); IELTS 6.0.",
+    "enrollmentTotal": 55620,
+    "enrollmentUndergrad": 39515,
+    "intlStudentPct": 15,
+    "intlUndergradPct": 11,
+    "ipedsTuitionInState": 12643,
+    "ipedsTuitionOutState": 41997,
+    "ipedsName": "University of Washington-Seattle Campus",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "ohiostateuniversity-mens",
@@ -835,7 +987,15 @@ const INITIAL_COLLEGES = [
     "strengthLevel": 4,
     "strengthNote": "平均48位 (2026年 45位 / 2025年 98位 / 2024年 1位)",
     "siteUrl": "https://ohiostatebuckeyes.com/sports/mens-soccer",
-    "localeCode": 11
+    "localeCode": 11,
+    "enrollmentTotal": 60046,
+    "enrollmentUndergrad": 45728,
+    "intlStudentPct": 10,
+    "intlUndergradPct": 7,
+    "ipedsTuitionInState": 12859,
+    "ipedsTuitionOutState": 38365,
+    "ipedsName": "Ohio State University-Main Campus",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "pennstateuniversity-mens",
@@ -877,7 +1037,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.psu.edu/resources/international-students/admission-requirements",
     "admissionsYear": "2026",
     "admissionsConfidence": "high",
-    "admissionsNote": "TOEFL iBT 80 (taken before Jan 21 2026); new 1-6 scale min 4.5. IELTS 6.5. No GPA found."
+    "admissionsNote": "TOEFL iBT 80 (taken before Jan 21 2026); new 1-6 scale min 4.5. IELTS 6.5. No GPA found.",
+    "enrollmentTotal": 50399,
+    "enrollmentUndergrad": 42223,
+    "intlStudentPct": 15,
+    "intlUndergradPct": 10,
+    "ipedsTuitionInState": 20234,
+    "ipedsTuitionOutState": 40188,
+    "ipedsName": "Pennsylvania State University-Main Campus",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "universityofmichigan-mens",
@@ -914,7 +1082,15 @@ const INITIAL_COLLEGES = [
     "strengthLevel": 4,
     "strengthNote": "平均50位 (2026年 88位 / 2025年 31位 / 2024年 31位)",
     "siteUrl": "https://maizepages.umich.edu/sports/mens-soccer",
-    "localeCode": 12
+    "localeCode": 12,
+    "enrollmentTotal": 52065,
+    "enrollmentUndergrad": 33730,
+    "intlStudentPct": 17,
+    "intlUndergradPct": 8,
+    "ipedsTuitionInState": 17228,
+    "ipedsTuitionOutState": 58072,
+    "ipedsName": "University of Michigan-Ann Arbor",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "michiganstateunivers-mens",
@@ -959,7 +1135,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://admissions.msu.edu/apply/international/admission-criteria; https://admissions.msu.edu/apply/transfer/admission-criteria; https://admissions.msu.edu/apply/international/language-requirements",
     "admissionsYear": "fall 2026 profile",
     "admissionsConfidence": "medium",
-    "admissionsNote": "Midpoint of middle-50% enrolled first-year HS GPA 3.5-4.0 (weighting unknown). Transfer minimum cumulative GPA 2.5. TOEFL 79 regular admission for tests before Jan 21 2026 (4 on new scale); IELTS 6.5."
+    "admissionsNote": "Midpoint of middle-50% enrolled first-year HS GPA 3.5-4.0 (weighting unknown). Transfer minimum cumulative GPA 2.5. TOEFL 79 regular admission for tests before Jan 21 2026 (4 on new scale); IELTS 6.5.",
+    "enrollmentTotal": 51316,
+    "enrollmentUndergrad": 40483,
+    "intlStudentPct": 9,
+    "intlUndergradPct": 6,
+    "ipedsTuitionInState": 15988,
+    "ipedsTuitionOutState": 43372,
+    "ipedsName": "Michigan State University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "universityofwisconsi-mens",
@@ -999,7 +1183,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://admissions.wisc.edu/international/",
     "admissionsYear": "2026",
     "admissionsConfidence": "high",
-    "admissionsNote": "TOEFL 80 for tests on/before 1/20/26; 4.5 new scale after. GPA not found."
+    "admissionsNote": "TOEFL 80 for tests on/before 1/20/26; 4.5 new scale after. GPA not found.",
+    "enrollmentTotal": 49605,
+    "enrollmentUndergrad": 36797,
+    "intlStudentPct": 15,
+    "intlUndergradPct": 11,
+    "ipedsTuitionInState": 11205,
+    "ipedsTuitionOutState": 40603,
+    "ipedsName": "University of Wisconsin-Madison",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "rutgersuniversity-mens",
@@ -1040,7 +1232,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://admissions.rutgers.edu/apply/international-applicants",
     "admissionsYear": "2026",
     "admissionsConfidence": "high",
-    "admissionsNote": "TOEFL 79 for exams through 1/21/2026 (New Brunswick, Newark, Camden); new 1-6 scale from 1/22/2026: 4.5 NB, 4.0 Newark/Camden. Nursing/Pharmacy 100. GPA not found."
+    "admissionsNote": "TOEFL 79 for exams through 1/21/2026 (New Brunswick, Newark, Camden); new 1-6 scale from 1/22/2026: 4.5 NB, 4.0 Newark/Camden. Nursing/Pharmacy 100. GPA not found.",
+    "enrollmentTotal": 50617,
+    "enrollmentUndergrad": 36588,
+    "intlStudentPct": 10,
+    "intlUndergradPct": 7,
+    "ipedsTuitionInState": 17239,
+    "ipedsTuitionOutState": 36001,
+    "ipedsName": "Rutgers University-New Brunswick",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "georgetownuniversity-mens",
@@ -1079,7 +1279,15 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://thehoya.com/sports/mens-soccer",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "localeCode": 11
+    "localeCode": 11,
+    "enrollmentTotal": 20392,
+    "enrollmentUndergrad": 7968,
+    "intlStudentPct": 17,
+    "intlUndergradPct": 14,
+    "ipedsTuitionInState": 65081,
+    "ipedsTuitionOutState": 65081,
+    "ipedsName": "Georgetown University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "universityofakron-mens",
@@ -1122,7 +1330,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.uakron.edu/admissions/international",
     "admissionsYear": "2025-26",
     "admissionsConfidence": "high",
-    "admissionsNote": "TOEFL iBT 71 (3.5 on new scale for tests after 1/21/2026), IELTS 6.0, Duolingo 95. No GPA data found on official pages."
+    "admissionsNote": "TOEFL iBT 71 (3.5 on new scale for tests after 1/21/2026), IELTS 6.0, Duolingo 95. No GPA data found on official pages.",
+    "enrollmentTotal": 13518,
+    "enrollmentUndergrad": 11452,
+    "intlStudentPct": 4,
+    "intlUndergradPct": 2,
+    "ipedsTuitionInState": 12799,
+    "ipedsTuitionOutState": 17239,
+    "ipedsName": "University of Akron Main Campus",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "creightonuniversity-mens",
@@ -1167,7 +1383,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.creighton.edu/admissions/admissions-requirements/international; https://www.creighton.edu/admissions/admissions-requirements/undergrad-transfer",
     "admissionsYear": "current (undated)",
     "admissionsConfidence": "high",
-    "admissionsNote": "Creighton states no minimum GPA or test requirements. TOEFL 88+ (no section below 20) / IELTS 6.5 for unconditional admission; bridge admission at TOEFL 68-87. No admitted GPA found (CDS page not located)."
+    "admissionsNote": "Creighton states no minimum GPA or test requirements. TOEFL 88+ (no section below 20) / IELTS 6.5 for unconditional admission; bridge admission at TOEFL 68-87. No admitted GPA found (CDS page not located).",
+    "enrollmentTotal": 8255,
+    "enrollmentUndergrad": 4262,
+    "intlStudentPct": 2,
+    "intlUndergradPct": 2,
+    "ipedsTuitionInState": 47000,
+    "ipedsTuitionOutState": 47000,
+    "ipedsName": "Creighton University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "providencecollege-mens",
@@ -1212,7 +1436,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://admission.providence.edu/transfer-information/; https://admission.providence.edu/international-applicants-2/app-requirements/",
     "admissionsYear": "2026",
     "admissionsConfidence": "high",
-    "admissionsNote": "Transfer: min cumulative 3.0 to be competitive. TOEFL 90 (exams before Jan 21 2026), 5 on new scale after. DET 120. No admitted GPA found."
+    "admissionsNote": "Transfer: min cumulative 3.0 to be competitive. TOEFL 90 (exams before Jan 21 2026), 5 on new scale after. DET 120. No admitted GPA found.",
+    "enrollmentTotal": 4635,
+    "enrollmentUndergrad": 4191,
+    "intlStudentPct": 2,
+    "intlUndergradPct": 2,
+    "ipedsTuitionInState": 60848,
+    "ipedsTuitionOutState": 60848,
+    "ipedsName": "Providence College",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "stjohnsuniversity-mens",
@@ -1253,7 +1485,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.stjohns.edu/admission/international-admission/undergraduate-application-requirements",
     "admissionsYear": "2025-26",
     "admissionsConfidence": "medium",
-    "admissionsNote": "TOEFL iBT 80+/IELTS 6.5+ for Direct Admission; Elite pathway 61-79 / IELTS 6. No admitted GPA found on official pages."
+    "admissionsNote": "TOEFL iBT 80+/IELTS 6.5+ for Direct Admission; Elite pathway 61-79 / IELTS 6. No admitted GPA found on official pages.",
+    "enrollmentTotal": 19691,
+    "enrollmentUndergrad": 15699,
+    "intlStudentPct": 3,
+    "intlUndergradPct": 2,
+    "ipedsTuitionInState": 50110,
+    "ipedsTuitionOutState": 50110,
+    "ipedsName": "St. John's University-New York",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "uconnuniversityofcon-mens",
@@ -1296,7 +1536,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://admissions.uconn.edu/apply/transfer/requirements ; https://admissions.uconn.edu/apply/international/first-year ; https://admissions.uconn.edu/apply/international/transfer",
     "admissionsYear": "2026-27",
     "admissionsConfidence": "high",
-    "admissionsNote": "Transfer min cumulative GPA 2.7 (some limited-enrollment programs 3.0+); international transfer w/ US coursework 3.0. TOEFL 79 per official first-year page (UConn Storrs). Typical admitted GPA not found."
+    "admissionsNote": "Transfer min cumulative GPA 2.7 (some limited-enrollment programs 3.0+); international transfer w/ US coursework 3.0. TOEFL 79 per official first-year page (UConn Storrs). Typical admitted GPA not found.",
+    "enrollmentTotal": 27364,
+    "enrollmentUndergrad": 19388,
+    "intlStudentPct": 12,
+    "intlUndergradPct": 8,
+    "ipedsTuitionInState": 20366,
+    "ipedsTuitionOutState": 43034,
+    "ipedsName": "University of Connecticut",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "butleruniversity-mens",
@@ -1338,7 +1586,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.butler.edu/admission-aid/international/english-profiency-requirements/",
     "admissionsYear": "current",
     "admissionsConfidence": "high",
-    "admissionsNote": "TOEFL iBT 79 / IELTS 6.0. GPA not found."
+    "admissionsNote": "TOEFL iBT 79 / IELTS 6.0. GPA not found.",
+    "enrollmentTotal": 5763,
+    "enrollmentUndergrad": 4519,
+    "intlStudentPct": 1,
+    "intlUndergradPct": 1,
+    "ipedsTuitionInState": 45980,
+    "ipedsTuitionOutState": 45980,
+    "ipedsName": "Butler University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "xavieruniversity-mens",
@@ -1379,7 +1635,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.xavier.edu/international-admission/applications-and-requirements/freshman",
     "admissionsYear": "2026",
     "admissionsConfidence": "high",
-    "admissionsNote": "TOEFL 79 for full admission (70 with extra English courses, Fall only); IELTS 6.5 (6.0 with courses). No GPA published; CDS PDFs temporarily removed; holistic review."
+    "admissionsNote": "TOEFL 79 for full admission (70 with extra English courses, Fall only); IELTS 6.5 (6.0 with courses). No GPA published; CDS PDFs temporarily removed; holistic review.",
+    "enrollmentTotal": 6000,
+    "enrollmentUndergrad": 4748,
+    "intlStudentPct": 2,
+    "intlUndergradPct": 1,
+    "ipedsTuitionInState": 48125,
+    "ipedsTuitionOutState": 48125,
+    "ipedsName": "Xavier University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "setonhalluniversity-mens",
@@ -1425,7 +1689,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.shu.edu/undergraduate-admissions/international-and-esl-applicants.html",
     "admissionsYear": "current",
     "admissionsConfidence": "medium",
-    "admissionsNote": "Page says average Seton Hall student has about 3.4 (B+) GPA (weighting not stated). TOEFL 79 iBT / IELTS 6.0 for students submitting in lieu of SAT."
+    "admissionsNote": "Page says average Seton Hall student has about 3.4 (B+) GPA (weighting not stated). TOEFL 79 iBT / IELTS 6.0 for students submitting in lieu of SAT.",
+    "enrollmentTotal": 9494,
+    "enrollmentUndergrad": 6061,
+    "intlStudentPct": 2,
+    "intlUndergradPct": 2,
+    "ipedsTuitionInState": 51370,
+    "ipedsTuitionOutState": 51370,
+    "ipedsName": "Seton Hall University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "marquetteuniversity-mens",
@@ -1461,7 +1733,15 @@ const INITIAL_COLLEGES = [
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "coachVerified": true,
-    "localeCode": 11
+    "localeCode": 11,
+    "enrollmentTotal": 11373,
+    "enrollmentUndergrad": 7652,
+    "intlStudentPct": 5,
+    "intlUndergradPct": 4,
+    "ipedsTuitionInState": 48700,
+    "ipedsTuitionOutState": 48700,
+    "ipedsName": "Marquette University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "villanovauniversity-mens",
@@ -1505,7 +1785,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.villanova.edu/university/undergraduate-admission/applying-to-villanova/admission-profile.html; https://www.villanova.edu/university/undergraduate-admission/applying-to-villanova/first-year-applicants.html",
     "admissionsYear": "Class of 2030 (fall 2026)",
     "admissionsConfidence": "medium",
-    "admissionsNote": "Class profile middle 50% unweighted GPA 3.85-4.10 (midpoint); weighted 4.20-4.55. No TOEFL/IELTS minimum stated."
+    "admissionsNote": "Class profile middle 50% unweighted GPA 3.85-4.10 (midpoint); weighted 4.20-4.55. No TOEFL/IELTS minimum stated.",
+    "enrollmentTotal": 10111,
+    "enrollmentUndergrad": 7063,
+    "intlStudentPct": 4,
+    "intlUndergradPct": 2,
+    "ipedsTuitionInState": 64701,
+    "ipedsTuitionOutState": 64701,
+    "ipedsName": "Villanova University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "depauluniversity-mens",
@@ -1543,7 +1831,15 @@ const INITIAL_COLLEGES = [
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "siteUrl": "https://depaulbluedemons.com/sports/mens-soccer",
-    "localeCode": 11
+    "localeCode": 11,
+    "enrollmentTotal": 21348,
+    "enrollmentUndergrad": 14374,
+    "intlStudentPct": 11,
+    "intlUndergradPct": 4,
+    "ipedsTuitionInState": 44460,
+    "ipedsTuitionOutState": 44460,
+    "ipedsName": "DePaul University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "marshalluniversity-mens",
@@ -1587,7 +1883,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.marshall.edu/international-admissions/proof-of-english-proficiency/; https://www.marshall.edu/international-admissions/international-admissions-requirements/",
     "admissionsYear": "2025-26",
     "admissionsConfidence": "high",
-    "admissionsNote": "Undergrad TOEFL iBT min 61 (exam before 1/21/2026); exams after 1/20/2026: 4.0 (new scale) or 72 per page. IELTS 6.0. gpaMin 2.0 is stated min GPA on US college transcripts for international applicants. No admitted GPA found."
+    "admissionsNote": "Undergrad TOEFL iBT min 61 (exam before 1/21/2026); exams after 1/20/2026: 4.0 (new scale) or 72 per page. IELTS 6.0. gpaMin 2.0 is stated min GPA on US college transcripts for international applicants. No admitted GPA found.",
+    "enrollmentTotal": 11027,
+    "enrollmentUndergrad": 8235,
+    "intlStudentPct": 1,
+    "intlUndergradPct": 1,
+    "ipedsTuitionInState": 8942,
+    "ipedsTuitionOutState": 20294,
+    "ipedsName": "Marshall University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "westvirginiauniversi-mens",
@@ -1624,7 +1928,15 @@ const INITIAL_COLLEGES = [
     "strengthLevel": 5,
     "strengthNote": "平均17位 (2026年 10位 / 2025年 24位 / 2024年 16位)",
     "siteUrl": "https://wvusports.com/sports/mens-soccer",
-    "localeCode": 13
+    "localeCode": 13,
+    "enrollmentTotal": 24200,
+    "enrollmentUndergrad": 18615,
+    "intlStudentPct": 5,
+    "intlUndergradPct": 2,
+    "ipedsTuitionInState": 9648,
+    "ipedsTuitionOutState": 27360,
+    "ipedsName": "West Virginia University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "universityofkentucky-mens",
@@ -1658,7 +1970,15 @@ const INITIAL_COLLEGES = [
     "strengthLevel": 3,
     "strengthNote": "平均75位 (2026年 115位 / 2025年 40位 / 2024年 69位)",
     "siteUrl": "https://ukathletics.com/sports/msoc",
-    "localeCode": 11
+    "localeCode": 11,
+    "enrollmentTotal": 32703,
+    "enrollmentUndergrad": 23930,
+    "intlStudentPct": 4,
+    "intlUndergradPct": 2,
+    "ipedsTuitionInState": 13212,
+    "ipedsTuitionOutState": 33406,
+    "ipedsName": "University of Kentucky",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "ucfunivofcentralflor-mens",
@@ -1702,7 +2022,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.ucf.edu/admissions/undergraduate/freshman/ ; https://www.ucf.edu/admissions/undergraduate/international/ ; https://www.ucf.edu/admissions/undergraduate/transfer/",
     "admissionsYear": "Fall 2026 admitted freshman profile",
     "admissionsConfidence": "high",
-    "admissionsNote": "Midpoint of mid-range admitted freshman HS GPA 4.11-4.57 (weighted; UCF adds weight for AP/IB/AICE/DE/honors). No transfer-admit GPA published (transfer requires a competitive college GPA that varies by semester; 2.0 only for good standing). TOEFL iBT 80 (for tests prior to Jan 2026; new TOEFL scale from Jan 2026 not specified), IELTS 6.5."
+    "admissionsNote": "Midpoint of mid-range admitted freshman HS GPA 4.11-4.57 (weighted; UCF adds weight for AP/IB/AICE/DE/honors). No transfer-admit GPA published (transfer requires a competitive college GPA that varies by semester; 2.0 only for good standing). TOEFL iBT 80 (for tests prior to Jan 2026; new TOEFL scale from Jan 2026 not specified), IELTS 6.5.",
+    "enrollmentTotal": 69233,
+    "enrollmentUndergrad": 59470,
+    "intlStudentPct": 5,
+    "intlUndergradPct": 3,
+    "ipedsTuitionInState": 6368,
+    "ipedsTuitionOutState": 22467,
+    "ipedsName": "University of Central Florida",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "jamesmadisonuniversi-mens",
@@ -1747,7 +2075,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.jmu.edu/admissions/apply/international/admissions-process.shtml; https://www.jmu.edu/admissions/apply/transfer.shtml",
     "admissionsYear": "2026",
     "admissionsConfidence": "high",
-    "admissionsNote": "Transfer: competitive applicants should have at least a 3.0 cumulative GPA (stated competitive threshold, not a hard minimum). TOEFL iBT 81 (or 4.5 on new scale for tests after Jan 21 2026); IELTS 6.5 with 3 subscores 6.5+ and one 6.0+. No admit-average GPA on official pages found."
+    "admissionsNote": "Transfer: competitive applicants should have at least a 3.0 cumulative GPA (stated competitive threshold, not a hard minimum). TOEFL iBT 81 (or 4.5 on new scale for tests after Jan 21 2026); IELTS 6.5 with 3 subscores 6.5+ and one 6.0+. No admit-average GPA on official pages found.",
+    "enrollmentTotal": 22758,
+    "enrollmentUndergrad": 21006,
+    "intlStudentPct": 1,
+    "intlUndergradPct": 1,
+    "ipedsTuitionInState": 13576,
+    "ipedsTuitionOutState": 30790,
+    "ipedsName": "James Madison University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "universityofsouthcar-mens",
@@ -1791,7 +2127,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.sc.edu/about/offices_and_divisions/undergraduate_admissions/apply/for_freshmen/index.php; .../for_international_students/index.php; .../for_transfers/index.php",
     "admissionsYear": "2026",
     "admissionsConfidence": "high",
-    "admissionsNote": "Middle 50% freshman HS GPA 4.1-4.8 (weighted; midpoint). Transfer min cumulative 2.25. TOEFL iBT 77 (4.5 on new scale after Jan 21 2026)."
+    "admissionsNote": "Middle 50% freshman HS GPA 4.1-4.8 (weighted; midpoint). Transfer min cumulative 2.25. TOEFL iBT 77 (4.5 on new scale after Jan 21 2026).",
+    "enrollmentTotal": 36579,
+    "enrollmentUndergrad": 28470,
+    "intlStudentPct": 5,
+    "intlUndergradPct": 2,
+    "ipedsTuitionInState": 12688,
+    "ipedsTuitionOutState": 34934,
+    "ipedsName": "University of South Carolina-Columbia",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "coastalcarolinaunive-mens",
@@ -1836,7 +2180,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.coastal.edu/admissions/transfer/; https://www.coastal.edu/admissions/international/englishproficiencyrequirements/",
     "admissionsYear": "2026",
     "admissionsConfidence": "high",
-    "admissionsNote": "Transfer collegiate GPA average 2.9 (as stated on transfer page); min 2.0. TOEFL iBT 71; IELTS 6.0 (no subscore below 5.0)."
+    "admissionsNote": "Transfer collegiate GPA average 2.9 (as stated on transfer page); min 2.0. TOEFL iBT 71; IELTS 6.0 (no subscore below 5.0).",
+    "enrollmentTotal": 10829,
+    "enrollmentUndergrad": 10306,
+    "intlStudentPct": 1,
+    "intlUndergradPct": 1,
+    "ipedsTuitionInState": 11640,
+    "ipedsTuitionOutState": 29628,
+    "ipedsName": "Coastal Carolina University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "olddominionuniversit-mens",
@@ -1877,7 +2229,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.odu.edu/sites/default/files/2025/documents/common-data-set-2024-2025.pdf ; https://www.odu.edu/admission/proficiency",
     "admissionsYear": "2024-25",
     "admissionsConfidence": "medium",
-    "admissionsNote": "CDS C12 avg HS GPA 3.45 (2024-25; 2025-26 CDS shows 3.52 per different copy not verified for ODU). TOEFL 79 for exams before Jan 21 2026 (new scale 4.5 after); IELTS 6.5; transfer min GPA not verified."
+    "admissionsNote": "CDS C12 avg HS GPA 3.45 (2024-25; 2025-26 CDS shows 3.52 per different copy not verified for ODU). TOEFL 79 for exams before Jan 21 2026 (new scale 4.5 after); IELTS 6.5; transfer min GPA not verified.",
+    "enrollmentTotal": 22541,
+    "enrollmentUndergrad": 17736,
+    "intlStudentPct": 3,
+    "intlUndergradPct": 1,
+    "ipedsTuitionInState": 12262,
+    "ipedsTuitionOutState": 32662,
+    "ipedsName": "Old Dominion University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "georgiastateuniversi-mens",
@@ -1910,7 +2270,15 @@ const INITIAL_COLLEGES = [
     "strengthLevel": 1,
     "strengthNote": "平均153位 (2026年 132位 / 2025年 170位 / 2024年 156位)",
     "siteUrl": "https://georgiastatesports.com/sports/mens-soccer",
-    "localeCode": 11
+    "localeCode": 11,
+    "enrollmentTotal": 34974,
+    "enrollmentUndergrad": 27588,
+    "intlStudentPct": 8,
+    "intlUndergradPct": 4,
+    "ipedsTuitionInState": 8478,
+    "ipedsTuitionOutState": 23709,
+    "ipedsName": "Georgia State University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "georgiasouthernunive-mens",
@@ -1951,7 +2319,15 @@ const INITIAL_COLLEGES = [
     "minIELTS": 6,
     "admissionsSource": "https://www.georgiasouthern.edu/admissions-aid/international/admission-requirements ; https://www.georgiasouthern.edu/admissions-aid/first-year/admission-requirements",
     "admissionsYear": "2026",
-    "admissionsNote": "No admitted-student average GPA found on official pages (CDS not located). First-year min HS GPA 2.5 (not a transfer min). TOEFL: page says 3.5 on new scale (69 if taken prior to 2026); IELTS 6.0; Duolingo 115. toefl value is the legacy iBT 69."
+    "admissionsNote": "No admitted-student average GPA found on official pages (CDS not located). First-year min HS GPA 2.5 (not a transfer min). TOEFL: page says 3.5 on new scale (69 if taken prior to 2026); IELTS 6.0; Duolingo 115. toefl value is the legacy iBT 69.",
+    "enrollmentTotal": 26041,
+    "enrollmentUndergrad": 22295,
+    "intlStudentPct": 2,
+    "intlUndergradPct": 1,
+    "ipedsTuitionInState": 5905,
+    "ipedsTuitionOutState": 16959,
+    "ipedsName": "Georgia Southern University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "fiufloridainternatio-mens",
@@ -1987,7 +2363,15 @@ const INITIAL_COLLEGES = [
     "strengthLevel": 4,
     "strengthNote": "平均66位 (2026年 64位 / 2025年 70位 / 2024年 64位)",
     "siteUrl": "https://fiusports.com/sports/mens-soccer",
-    "localeCode": 21
+    "localeCode": 21,
+    "enrollmentTotal": 53953,
+    "enrollmentUndergrad": 44363,
+    "intlStudentPct": 9,
+    "intlUndergradPct": 7,
+    "ipedsTuitionInState": 6565,
+    "ipedsTuitionOutState": 18963,
+    "ipedsName": "Florida International University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "unccharlotte-mens",
@@ -2032,7 +2416,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://ir.charlotte.edu/wp-content/uploads/sites/871/2026/10/CDS-2025-26.pdf; https://admissions.charlotte.edu/apply/international-students/proof-of-english-proficiency/; https://admissions.charlotte.edu/apply/transfer-students/transfer-requirements/",
     "admissionsYear": "2025-26",
     "admissionsConfidence": "medium",
-    "admissionsNote": "CDS C12 average HS GPA of first-year students 3.56 (weighted/unweighted not stated). Transfer min 2.0 cumulative college GPA (does not guarantee admission). TOEFL iBT 70+ (min 14 per subscore); IELTS 6.0+."
+    "admissionsNote": "CDS C12 average HS GPA of first-year students 3.56 (weighted/unweighted not stated). Transfer min 2.0 cumulative college GPA (does not guarantee admission). TOEFL iBT 70+ (min 14 per subscore); IELTS 6.0+.",
+    "enrollmentTotal": 30298,
+    "enrollmentUndergrad": 23981,
+    "intlStudentPct": 8,
+    "intlUndergradPct": 2,
+    "ipedsTuitionInState": 7214,
+    "ipedsTuitionOutState": 21876,
+    "ipedsName": "University of North Carolina at Charlotte",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "universityoftulsa-mens",
@@ -2073,7 +2465,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://utulsa.edu/admissions/apply/international-students/evidence-of-english-proficiency/",
     "admissionsYear": "2026",
     "admissionsConfidence": "high",
-    "admissionsNote": "TOEFL iBT 70, IELTS 6.0 (page does not separate UG/grad). No GPA found."
+    "admissionsNote": "TOEFL iBT 70, IELTS 6.0 (page does not separate UG/grad). No GPA found.",
+    "enrollmentTotal": 3559,
+    "enrollmentUndergrad": 2485,
+    "intlStudentPct": 10,
+    "intlUndergradPct": 5,
+    "ipedsTuitionInState": 48602,
+    "ipedsTuitionOutState": 48602,
+    "ipedsName": "University of Tulsa",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "usfunivofsouthflorid-mens",
@@ -2114,7 +2514,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.usf.edu/admissions/international/admission-information/undergraduate/freshmen-academic-requirements.aspx",
     "admissionsYear": "Fall 2026 admitted freshman profile",
     "admissionsConfidence": "high",
-    "admissionsNote": "Midpoint of Fall 2026 admitted class average GPA range 4.13-4.58 (USF recalculated, weighted). USF states TOEFL/IELTS/Duolingo are NOT accepted as substitutes; international freshmen must meet SAT/ACT/CLT minimums instead (SAT RW>=490, ACT E>=17 R>=19, CLT V+W>=38). No transfer GPA found."
+    "admissionsNote": "Midpoint of Fall 2026 admitted class average GPA range 4.13-4.58 (USF recalculated, weighted). USF states TOEFL/IELTS/Duolingo are NOT accepted as substitutes; international freshmen must meet SAT/ACT/CLT minimums instead (SAT RW>=490, ACT E>=17 R>=19, CLT V+W>=38). No transfer GPA found.",
+    "enrollmentTotal": 48572,
+    "enrollmentUndergrad": 37269,
+    "intlStudentPct": 12,
+    "intlUndergradPct": 8,
+    "ipedsTuitionInState": 6410,
+    "ipedsTuitionOutState": 17324,
+    "ipedsName": "University of South Florida",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "universityofmemphis-mens",
@@ -2154,7 +2562,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.memphis.edu/admissions/basics/int-english.php; https://www.memphis.edu/admissions/basics/transfer_requirements.php; https://www.memphis.edu/admissions/basics/int-requirements.php",
     "admissionsYear": "2026",
     "admissionsConfidence": "high",
-    "admissionsNote": "TOEFL iBT 61 (exams before 2026; 4 on new 1-6 scale after 2025), IELTS 6, Duolingo 95. Transfer: cumulative 2.0 typically expected. No admit-average GPA found."
+    "admissionsNote": "TOEFL iBT 61 (exams before 2026; 4 on new 1-6 scale after 2025), IELTS 6, Duolingo 95. Transfer: cumulative 2.0 typically expected. No admit-average GPA found.",
+    "enrollmentTotal": 21736,
+    "enrollmentUndergrad": 16771,
+    "intlStudentPct": 8,
+    "intlUndergradPct": 1,
+    "ipedsTuitionInState": 10344,
+    "ipedsTuitionOutState": 14784,
+    "ipedsName": "University of Memphis",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "floridaatlanticfau-mens",
@@ -2192,7 +2608,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.fau.edu/admissions/international/how-to-apply/english-proficiency-tests/",
     "admissionsYear": "current",
     "admissionsConfidence": "medium",
-    "admissionsNote": "FAU lists TOEFL iBT minimum as \"(4.5)\" (new 1-6 band scale, not a 0-120 total) so no numeric total recorded; IELTS 6.5. Transfer: only program-specific GPAs (Business 2.5). No admitted average found."
+    "admissionsNote": "FAU lists TOEFL iBT minimum as \"(4.5)\" (new 1-6 band scale, not a 0-120 total) so no numeric total recorded; IELTS 6.5. Transfer: only program-specific GPAs (Business 2.5). No admitted average found.",
+    "enrollmentTotal": 30790,
+    "enrollmentUndergrad": 24614,
+    "intlStudentPct": 7,
+    "intlUndergradPct": 3,
+    "ipedsTuitionInState": 4879,
+    "ipedsTuitionOutState": 17324,
+    "ipedsName": "Florida Atlantic University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "templeuniversity-mens",
@@ -2236,7 +2660,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://admissions.temple.edu/apply/transfer-students/transfer-student-profile; https://admissions.temple.edu/apply/international-students/first-year-international-students",
     "admissionsYear": "Fall 2025",
     "admissionsConfidence": "high",
-    "admissionsNote": "3.22 is average GPA of ENROLLED transfers (not admitted). TOEFL 79 (old scale)/4.0 new scale for University Admission; 74-78 bridge. IELTS 6.0."
+    "admissionsNote": "3.22 is average GPA of ENROLLED transfers (not admitted). TOEFL 79 (old scale)/4.0 new scale for University Admission; 74-78 bridge. IELTS 6.0.",
+    "enrollmentTotal": 30205,
+    "enrollmentUndergrad": 21720,
+    "intlStudentPct": 6,
+    "intlUndergradPct": 4,
+    "ipedsTuitionInState": 22082,
+    "ipedsTuitionOutState": 37462,
+    "ipedsName": "Temple University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "uabunivofalabamabirm-mens",
@@ -2275,7 +2707,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.uab.edu/admissions/apply/international/freshman",
     "admissionsYear": "2026",
     "admissionsConfidence": "high",
-    "admissionsNote": "TOEFL iBT 77 (page: \"4.0 new scoring, old scoring 77\"); IELTS 6.0 overall, 5.5 each section. Typical admitted GPA not found on official pages."
+    "admissionsNote": "TOEFL iBT 77 (page: \"4.0 new scoring, old scoring 77\"); IELTS 6.0 overall, 5.5 each section. Typical admitted GPA not found on official pages.",
+    "enrollmentTotal": 21160,
+    "enrollmentUndergrad": 12382,
+    "intlStudentPct": 8,
+    "intlUndergradPct": 2,
+    "ipedsTuitionInState": 8832,
+    "ipedsTuitionOutState": 21864,
+    "ipedsName": "University of Alabama at Birmingham",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "princetonuniversity-mens",
@@ -2313,7 +2753,15 @@ const INITIAL_COLLEGES = [
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "assistantCoach": "Steve Totten (Associate Head Coach); Sam Maira (Assistant Coach); Tom Moffat (Assistant Coach)",
     "assistantCoachEmail": "stotten@princeton.edu,smaira@princeton.edu",
-    "localeCode": 13
+    "localeCode": 13,
+    "enrollmentTotal": 8922,
+    "enrollmentUndergrad": 5671,
+    "intlStudentPct": 24,
+    "intlUndergradPct": 12,
+    "ipedsTuitionInState": 59710,
+    "ipedsTuitionOutState": 59710,
+    "ipedsName": "Princeton University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "pennuniversityofpenn-mens",
@@ -2350,7 +2798,15 @@ const INITIAL_COLLEGES = [
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "siteUrl": "https://pennathletics.com/sports/mens-soccer",
-    "localeCode": 11
+    "localeCode": 11,
+    "enrollmentTotal": 28711,
+    "enrollmentUndergrad": 11611,
+    "intlStudentPct": 24,
+    "intlUndergradPct": 14,
+    "ipedsTuitionInState": 66104,
+    "ipedsTuitionOutState": 66104,
+    "ipedsName": "University of Pennsylvania",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "cornelluniversity-mens",
@@ -2394,7 +2850,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://admissions.cornell.edu/policies/standardized-testing-policy",
     "admissionsYear": "2026",
     "admissionsConfidence": "high",
-    "admissionsNote": "TOEFL min 100 for exams before Jan 2026; new scale min 5.0 (recommended 5.5). IELTS 7.5 min. GPA not found (CDS fields empty)."
+    "admissionsNote": "TOEFL min 100 for exams before Jan 2026; new scale min 5.0 (recommended 5.5). IELTS 7.5 min. GPA not found (CDS fields empty).",
+    "enrollmentTotal": 26264,
+    "enrollmentUndergrad": 16051,
+    "intlStudentPct": 26,
+    "intlUndergradPct": 10,
+    "ipedsTuitionInState": 66014,
+    "ipedsTuitionOutState": 66014,
+    "ipedsName": "Cornell University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "harvarduniversity-mens",
@@ -2438,7 +2902,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://oira.harvard.edu/files/2025/06/HarvardUniversity_CDS_2024-2025.pdf (CDS C12); https://college.harvard.edu/admissions/apply/international-applicants",
     "admissionsYear": "2024-2025",
     "admissionsConfidence": "medium",
-    "admissionsNote": "CDS C12 average HS GPA (4.21; likely weighted). Harvard does not require TOEFL/IELTS."
+    "admissionsNote": "CDS C12 average HS GPA (4.21; likely weighted). Harvard does not require TOEFL/IELTS.",
+    "enrollmentTotal": 30386,
+    "enrollmentUndergrad": 9095,
+    "intlStudentPct": 26,
+    "intlUndergradPct": 14,
+    "ipedsTuitionInState": 59076,
+    "ipedsTuitionOutState": 59076,
+    "ipedsName": "Harvard University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "yaleuniversity-mens",
@@ -2475,7 +2947,15 @@ const INITIAL_COLLEGES = [
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "siteUrl": "https://yalebulldogs.com/sports/mens-soccer",
     "assistantCoach": "Michael Mordocco (Assistant Coach); Tyler Sheikh (Assistant Coach); Sean Kelly (Assistant Coach)",
-    "localeCode": 12
+    "localeCode": 12,
+    "enrollmentTotal": 15081,
+    "enrollmentUndergrad": 6818,
+    "intlStudentPct": 24,
+    "intlUndergradPct": 11,
+    "ipedsTuitionInState": 64700,
+    "ipedsTuitionOutState": 64700,
+    "ipedsName": "Yale University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "dartmouthcollege-mens",
@@ -2513,7 +2993,15 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://dartmouthsports.com/sports/mens-soccer",
     "assistantCoach": "Ross Macklin (Assistant Coach); Liam Abdalla (Assistant Coach)",
     "assistantCoachEmail": "Ross.D.Macklin@dartmouth.edu,Liam.C.Abdalla@dartmouth.edu",
-    "localeCode": 33
+    "localeCode": 33,
+    "enrollmentTotal": 6746,
+    "enrollmentUndergrad": 4447,
+    "intlStudentPct": 21,
+    "intlUndergradPct": 14,
+    "ipedsTuitionInState": 65739,
+    "ipedsTuitionOutState": 65739,
+    "ipedsName": "Dartmouth College",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "brownuniversity-mens",
@@ -2555,7 +3043,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://admission.brown.edu/international/english-proficiency",
     "admissionsYear": "2026",
     "admissionsConfidence": "high",
-    "admissionsNote": "TOEFL 105 for tests before Jan 2026 (5.5 on new scale after); IELTS 8.0; \"expected in most cases\". No GPA found."
+    "admissionsNote": "TOEFL 105 for tests before Jan 2026 (5.5 on new scale after); IELTS 8.0; \"expected in most cases\". No GPA found.",
+    "enrollmentTotal": 11516,
+    "enrollmentUndergrad": 7741,
+    "intlStudentPct": 20,
+    "intlUndergradPct": 13,
+    "ipedsTuitionInState": 68230,
+    "ipedsTuitionOutState": 68230,
+    "ipedsName": "Brown University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "columbiauniversity-mens",
@@ -2593,7 +3089,15 @@ const INITIAL_COLLEGES = [
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "coachVerified": true,
     "assistantCoach": "Kevin Valdovinos (Assistant Coach); Tobias Esche (Assistant Coach)",
-    "localeCode": 11
+    "localeCode": 11,
+    "enrollmentTotal": 35279,
+    "enrollmentUndergrad": 9111,
+    "intlStudentPct": 39,
+    "intlUndergradPct": 19,
+    "ipedsTuitionInState": 69045,
+    "ipedsTuitionOutState": 69045,
+    "ipedsName": "Columbia University in the City of New York",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "ucsantabarbaraucsb-mens",
@@ -2639,7 +3143,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://admissions.sa.ucsb.edu/transfer-eligibility-selection ; https://admissions.sa.ucsb.edu/international ; https://admission.universityofcalifornia.edu/admission-requirements/international-applicants/english-language-proficiency-toefl-ielts.html",
     "admissionsYear": "2026",
     "admissionsConfidence": "medium",
-    "admissionsNote": "UCSB states a selective transfer GPA for most majors is 3.4 and above (stated threshold, not an admit average). gpaMin 2.4 CA residents (2.8 nonresident). TOEFL 80 is UC-system minimum (prior to Jan 2026; 4.5 new scale), not UCSB-specific page."
+    "admissionsNote": "UCSB states a selective transfer GPA for most majors is 3.4 and above (stated threshold, not an admit average). gpaMin 2.4 CA residents (2.8 nonresident). TOEFL 80 is UC-system minimum (prior to Jan 2026; 4.5 new scale), not UCSB-specific page.",
+    "enrollmentTotal": 26068,
+    "enrollmentUndergrad": 23232,
+    "intlStudentPct": 12,
+    "intlUndergradPct": 10,
+    "ipedsTuitionInState": 14965,
+    "ipedsTuitionOutState": 45742,
+    "ipedsName": "University of California-Santa Barbara",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "calpolysanluisobispo-mens",
@@ -2684,7 +3196,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://calpoly.edu/admissions/transfer-student/selection-criteria/transfer-student-profile ; https://calpoly.edu/admissions/international-student/selection-criteria/english-exam-requirements",
     "admissionsYear": "2025 (transfer profile); English reqs 2026",
     "admissionsConfidence": "high",
-    "admissionsNote": "Selected transfer target GPA range 3.39-3.91 (2025 preliminary), midpoint 3.65; GPA type not stated. gpaMin 2.00 is the CSU minimum cited by Cal Poly. TOEFL iBT 80 (or 4.5 on new 1-6 scale), IELTS 6.5; Duolingo also accepted."
+    "admissionsNote": "Selected transfer target GPA range 3.39-3.91 (2025 preliminary), midpoint 3.65; GPA type not stated. gpaMin 2.00 is the CSU minimum cited by Cal Poly. TOEFL iBT 80 (or 4.5 on new 1-6 scale), IELTS 6.5; Duolingo also accepted.",
+    "enrollmentTotal": 22485,
+    "enrollmentUndergrad": 21559,
+    "intlStudentPct": 1,
+    "intlUndergradPct": 1,
+    "ipedsTuitionInState": 11075,
+    "ipedsTuitionOutState": 30995,
+    "ipedsName": "California Polytechnic State University-San Luis Obispo",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "ucirvine-mens",
@@ -2729,7 +3249,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://admissions.uci.edu/discover/why-uci/admitted.php ; https://admissions.uci.edu/apply/transfer-students/index.php ; https://admissions.uci.edu/apply/international-students.php",
     "admissionsYear": "Fall 2025 (data as of Sept 2025)",
     "admissionsConfidence": "high",
-    "admissionsNote": "Median GPA of California community college transfer admits 3.8 (median, not midpoint). gpaMin 2.4 UC-transferable for CA residents (2.8 non-residents/4-year transfers). First-year unweighted median 3.95 (middle 50% 3.84-4.00). TOEFL 80 (prior to Jan 2026; 4.5 on new scale from Jan 2026), UC-wide standard."
+    "admissionsNote": "Median GPA of California community college transfer admits 3.8 (median, not midpoint). gpaMin 2.4 UC-transferable for CA residents (2.8 non-residents/4-year transfers). First-year unweighted median 3.95 (middle 50% 3.84-4.00). TOEFL 80 (prior to Jan 2026; 4.5 on new scale from Jan 2026), UC-wide standard.",
+    "enrollmentTotal": 36582,
+    "enrollmentUndergrad": 29503,
+    "intlStudentPct": 16,
+    "intlUndergradPct": 12,
+    "ipedsTuitionInState": 14237,
+    "ipedsTuitionOutState": 45014,
+    "ipedsName": "University of California-Irvine",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "calstatefullerton-mens",
@@ -2765,7 +3293,15 @@ const INITIAL_COLLEGES = [
     "strengthLevel": 2,
     "strengthNote": "平均112位 (2026年 128位 / 2025年 118位 / 2024年 90位)",
     "siteUrl": "https://fullertontitans.com/sports/mens-soccer",
-    "localeCode": 21
+    "localeCode": 21,
+    "enrollmentTotal": 41962,
+    "enrollmentUndergrad": 37125,
+    "intlStudentPct": 3,
+    "intlUndergradPct": 1,
+    "ipedsTuitionInState": 7073,
+    "ipedsTuitionOutState": 18953,
+    "ipedsName": "California State University-Fullerton",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "ucdavis-mens",
@@ -2810,7 +3346,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.ucdavis.edu/admissions ; https://admission.universityofcalifornia.edu/admission-requirements/international-applicants/english-language-proficiency-toefl-ielts.html",
     "admissionsYear": "Fall 2026 admitted class",
     "admissionsConfidence": "high",
-    "admissionsNote": "Transfer GPA middle 50% 3.46-3.90 (midpoint). gpaMin 2.80 required for admission (UC min 2.4; 2.8 non-residents). First-year unweighted 3.79-4.00. TOEFL 80 is UC system-wide (prior to Jan 2026; new scale 4.5 from Jan 2026)."
+    "admissionsNote": "Transfer GPA middle 50% 3.46-3.90 (midpoint). gpaMin 2.80 required for admission (UC min 2.4; 2.8 non-residents). First-year unweighted 3.79-4.00. TOEFL 80 is UC system-wide (prior to Jan 2026; new scale 4.5 from Jan 2026).",
+    "enrollmentTotal": 39707,
+    "enrollmentUndergrad": 31797,
+    "intlStudentPct": 15,
+    "intlUndergradPct": 13,
+    "ipedsTuitionInState": 15247,
+    "ipedsTuitionOutState": 46024,
+    "ipedsName": "University of California-Davis",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "calstatenorthridgecs-mens",
@@ -2853,7 +3397,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.csun.edu/admissions-financial-aid/how-to-apply/transfer-admissions ; https://www.csun.edu/admissions-financial-aid/how-to-apply/international-students/international-first-time-freshman",
     "admissionsYear": "2026",
     "admissionsConfidence": "high",
-    "admissionsNote": "Transfer min college GPA 2.0 (higher for impacted majors). Intl freshman min GPA 3.0. TOEFL iBT 61 (old scale) / 3.5 (new scale). No typical admit GPA found."
+    "admissionsNote": "Transfer min college GPA 2.0 (higher for impacted majors). Intl freshman min GPA 3.0. TOEFL iBT 61 (old scale) / 3.5 (new scale). No typical admit GPA found.",
+    "enrollmentTotal": 37760,
+    "enrollmentUndergrad": 32429,
+    "intlStudentPct": 5,
+    "intlUndergradPct": 3,
+    "ipedsTuitionInState": 7095,
+    "ipedsTuitionOutState": 18975,
+    "ipedsName": "California State University-Northridge",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "ucriverside-mens",
@@ -2895,7 +3447,15 @@ const INITIAL_COLLEGES = [
     "minIELTS": 6.5,
     "admissionsSource": "https://admissions.ucr.edu/transfer ; https://admissions.ucr.edu/international",
     "admissionsYear": "2026",
-    "admissionsNote": "No admitted-student GPA found on official admissions pages (profiles.ucr.edu not retrievable). gpaMin 2.4 UC-transferable (2.8 non-resident). TOEFL 80 (prior to Jan 2026; 4.5 on new scale from Jan 2026)."
+    "admissionsNote": "No admitted-student GPA found on official admissions pages (profiles.ucr.edu not retrievable). gpaMin 2.4 UC-transferable (2.8 non-resident). TOEFL 80 (prior to Jan 2026; 4.5 on new scale from Jan 2026).",
+    "enrollmentTotal": 26426,
+    "enrollmentUndergrad": 22646,
+    "intlStudentPct": 9,
+    "intlUndergradPct": 4,
+    "ipedsTuitionInState": 14170,
+    "ipedsTuitionOutState": 44947,
+    "ipedsName": "University of California-Riverside",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "ucsandiegoucsd-mens",
@@ -2939,7 +3499,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://admissions.ucsd.edu/transfer/index.html ; https://admissions.ucsd.edu/international/index.html",
     "admissionsYear": "Fall 2026 transfer profile",
     "admissionsConfidence": "high",
-    "admissionsNote": "Transfer GPA middle 50% 3.61-3.95 (midpoint). TOEFL 83 (exams before Jan 2026; 4.5 on new scale) and IELTS 7 from UCSD international transfer English-proficiency section; UC-wide freshman minimum is 80/6.5."
+    "admissionsNote": "Transfer GPA middle 50% 3.61-3.95 (midpoint). TOEFL 83 (exams before Jan 2026; 4.5 on new scale) and IELTS 7 from UCSD international transfer English-proficiency section; UC-wide freshman minimum is 80/6.5.",
+    "enrollmentTotal": 42376,
+    "enrollmentUndergrad": 33792,
+    "intlStudentPct": 18,
+    "intlUndergradPct": 12,
+    "ipedsTuitionInState": 15265,
+    "ipedsTuitionOutState": 46042,
+    "ipedsName": "University of California-San Diego",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "sacramentostate-mens",
@@ -2982,7 +3550,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "http://www.csus.edu/apply/international-admissions/undergraduate.html",
     "admissionsYear": "2026",
     "admissionsConfidence": "high",
-    "admissionsNote": "Transfer min post-secondary GPA 2.4 (higher for impacted majors); freshman min HS GPA 3.0. TOEFL iBT 64 (3.5 new scale). No typical admit GPA found."
+    "admissionsNote": "Transfer min post-secondary GPA 2.4 (higher for impacted majors); freshman min HS GPA 3.0. TOEFL iBT 64 (3.5 new scale). No typical admit GPA found.",
+    "enrollmentTotal": 31172,
+    "enrollmentUndergrad": 28268,
+    "intlStudentPct": 2,
+    "intlUndergradPct": 2,
+    "ipedsTuitionInState": 7602,
+    "ipedsTuitionOutState": 19482,
+    "ipedsName": "California State University-Sacramento",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "calstatebakersfield-mens",
@@ -3023,7 +3599,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.csub.edu/admissions/transfer/apply.shtml",
     "admissionsYear": "2026",
     "admissionsConfidence": "medium",
-    "admissionsNote": "Transfer min college GPA 2.00 for CA residents, 2.40 for non-residents (applies to international). No typical admit GPA or TOEFL/IELTS found on accessible pages."
+    "admissionsNote": "Transfer min college GPA 2.00 for CA residents, 2.40 for non-residents (applies to international). No typical admit GPA or TOEFL/IELTS found on accessible pages.",
+    "enrollmentTotal": 9787,
+    "enrollmentUndergrad": 8336,
+    "intlStudentPct": 1,
+    "intlUndergradPct": 1,
+    "ipedsTuitionInState": 7696,
+    "ipedsTuitionOutState": 19576,
+    "ipedsName": "California State University-Bakersfield",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "universityofportland-mens",
@@ -3067,7 +3651,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.up.edu/student-life/international-student-services/prospective-students/english-language-proficiency.html",
     "admissionsYear": "2026",
     "admissionsConfidence": "high",
-    "admissionsNote": "TOEFL iBT 71 overall (min 16 reading and writing); IELTS 6.5 overall (min 6.0 reading and writing). No GPA found."
+    "admissionsNote": "TOEFL iBT 71 overall (min 16 reading and writing); IELTS 6.5 overall (min 6.0 reading and writing). No GPA found.",
+    "enrollmentTotal": 3457,
+    "enrollmentUndergrad": 3136,
+    "intlStudentPct": 5,
+    "intlUndergradPct": 3,
+    "ipedsTuitionInState": 54900,
+    "ipedsTuitionOutState": 54900,
+    "ipedsName": "University of Portland",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "universityofsandiego-mens",
@@ -3111,7 +3703,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.sandiego.edu/admission-and-aid/undergraduate/apply/",
     "admissionsYear": "Fall 2026",
     "admissionsConfidence": "medium",
-    "admissionsNote": "First-year middle 50% admitted WEIGHTED GPA 3.8-4.2 (midpoint 4.0; weighted so can exceed 4.0); another USD page cites 3.9-4.3. No transfer GPA or TOEFL/IELTS minimum found on retrievable official pages (international tabs not retrievable)."
+    "admissionsNote": "First-year middle 50% admitted WEIGHTED GPA 3.8-4.2 (midpoint 4.0; weighted so can exceed 4.0); another USD page cites 3.9-4.3. No transfer GPA or TOEFL/IELTS minimum found on retrievable official pages (international tabs not retrievable).",
+    "enrollmentTotal": 9110,
+    "enrollmentUndergrad": 5726,
+    "intlStudentPct": 6,
+    "intlUndergradPct": 7,
+    "ipedsTuitionInState": 56444,
+    "ipedsTuitionOutState": 56444,
+    "ipedsName": "University of San Diego",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "oregonstateuniversit-mens",
@@ -3153,7 +3753,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://admissions.oregonstate.edu/international/programs/undergraduate-degree-programs/first-year-freshman ; https://admissions.oregonstate.edu/international/programs/undergraduate-programs/transfer",
     "admissionsYear": "2026",
     "admissionsConfidence": "high",
-    "admissionsNote": "International first-year: TOEFL iBT 70, IELTS 6.0, min 3.0 HS GPA. Transfer: 2.25-2.49 college GPA with college math, 2.50 without (gpaMin=2.25); transfer English req 80 TOEFL / 6.5 IELTS. No admit-average GPA published."
+    "admissionsNote": "International first-year: TOEFL iBT 70, IELTS 6.0, min 3.0 HS GPA. Transfer: 2.25-2.49 college GPA with college math, 2.50 without (gpaMin=2.25); transfer English req 80 TOEFL / 6.5 IELTS. No admit-average GPA published.",
+    "enrollmentTotal": 35622,
+    "enrollmentUndergrad": 30021,
+    "intlStudentPct": 6,
+    "intlUndergradPct": 3,
+    "ipedsTuitionInState": 13494,
+    "ipedsTuitionOutState": 35664,
+    "ipedsName": "Oregon State University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "santaclarauniversity-mens",
@@ -3199,7 +3807,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.scu.edu/admission/undergraduate/transfer-students/ ; https://www.scu.edu/admission/undergraduate/international-students/undergraduate-english-proficiency/",
     "admissionsYear": "2026",
     "admissionsConfidence": "low",
-    "admissionsNote": "GPA 3.4 = midpoint of recommended GPAs listed by school (Arts&Sci 3.3, Business 3.5, Engineering 3.5); not stated whether min or average. TOEFL iBT 90 pre-2026-01-21 (4.5 new scale), IELTS 6.5."
+    "admissionsNote": "GPA 3.4 = midpoint of recommended GPAs listed by school (Arts&Sci 3.3, Business 3.5, Engineering 3.5); not stated whether min or average. TOEFL iBT 90 pre-2026-01-21 (4.5 new scale), IELTS 6.5.",
+    "enrollmentTotal": 9340,
+    "enrollmentUndergrad": 6249,
+    "intlStudentPct": 16,
+    "intlUndergradPct": 8,
+    "ipedsTuitionInState": 59241,
+    "ipedsTuitionOutState": 59241,
+    "ipedsName": "Santa Clara University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "saintmaryscollegeca-mens",
@@ -3237,7 +3853,15 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://smcgaels.com/sports/mens-soccer",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "localeCode": 21
+    "localeCode": 21,
+    "enrollmentTotal": 2775,
+    "enrollmentUndergrad": 2044,
+    "intlStudentPct": 3,
+    "intlUndergradPct": 3,
+    "ipedsTuitionInState": 56134,
+    "ipedsTuitionOutState": 56134,
+    "ipedsName": "Saint Mary's College of California",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "sanfranciscousf-mens",
@@ -3282,7 +3906,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.usfca.edu/admission/undergraduate/english-language-proficiency ; https://www.usfca.edu/admission/undergraduate/transfer",
     "admissionsYear": "2026",
     "admissionsConfidence": "high",
-    "admissionsNote": "TOEFL iBT 65 minimum (80 preferred), IELTS 6.0 min (6.5 preferred). Transfer min cumulative 2.5 (3.0 engineering, 3.3 nursing). No typical admit GPA found."
+    "admissionsNote": "TOEFL iBT 65 minimum (80 preferred), IELTS 6.0 min (6.5 preferred). Transfer min cumulative 2.5 (3.0 engineering, 3.3 nursing). No typical admit GPA found.",
+    "enrollmentTotal": 9212,
+    "enrollmentUndergrad": 5729,
+    "intlStudentPct": 12,
+    "intlUndergradPct": 10,
+    "ipedsTuitionInState": 58222,
+    "ipedsTuitionOutState": 58222,
+    "ipedsName": "University of San Francisco",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "gonzagauniversity-mens",
@@ -3320,7 +3952,15 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://gozags.com/sports/mens-soccer",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "localeCode": 12
+    "localeCode": 12,
+    "enrollmentTotal": 7306,
+    "enrollmentUndergrad": 5163,
+    "intlStudentPct": 6,
+    "intlUndergradPct": 5,
+    "ipedsTuitionInState": 53500,
+    "ipedsTuitionOutState": 53500,
+    "ipedsName": "Gonzaga University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "universityofthepacif-mens",
@@ -3364,7 +4004,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.pacific.edu/admission/undergraduate/english-language-proficiency",
     "admissionsYear": "2026",
     "admissionsConfidence": "high",
-    "admissionsNote": "TOEFL 80 (0-120 scale; 4.5 on 1-6 scale), IELTS 6.5, Duolingo 110, PTE 53. No admitted GPA found on official pages."
+    "admissionsNote": "TOEFL 80 (0-120 scale; 4.5 on 1-6 scale), IELTS 6.5, Duolingo 110, PTE 53. No admitted GPA found on official pages.",
+    "enrollmentTotal": 6755,
+    "enrollmentUndergrad": 3297,
+    "intlStudentPct": 13,
+    "intlUndergradPct": 8,
+    "ipedsTuitionInState": 55340,
+    "ipedsTuitionOutState": 55340,
+    "ipedsName": "University of the Pacific",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "saintlouisuniversity-mens",
@@ -3409,7 +4057,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.slu.edu/admission/international/english-proficiency.php",
     "admissionsYear": "current",
     "admissionsConfidence": "high",
-    "admissionsNote": "Admission English proficiency minimums TOEFL iBT 80, IELTS 6.5 (page notes graduate programs may be higher). No GPA found on pages fetched."
+    "admissionsNote": "Admission English proficiency minimums TOEFL iBT 80, IELTS 6.5 (page notes graduate programs may be higher). No GPA found on pages fetched.",
+    "enrollmentTotal": 17202,
+    "enrollmentUndergrad": 10519,
+    "intlStudentPct": 18,
+    "intlUndergradPct": 3,
+    "ipedsTuitionInState": 53244,
+    "ipedsTuitionOutState": 53244,
+    "ipedsName": "Saint Louis University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "universityofdayton-mens",
@@ -3446,7 +4102,15 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://daytonflyers.com/sports/mens-soccer",
     "assistantCoach": "Alex Ranalli (Associate Head Coach); Dillon Nino (Assistant Coach); Freddy Rogers (Graduate Assistant)",
     "assistantCoachEmail": "aranalli1@udayton.edu,ninod1@udayton.edu,rogersf1@udayton.edu",
-    "localeCode": 12
+    "localeCode": 12,
+    "enrollmentTotal": 11304,
+    "enrollmentUndergrad": 8176,
+    "intlStudentPct": 12,
+    "intlUndergradPct": 3,
+    "ipedsTuitionInState": 47600,
+    "ipedsTuitionOutState": 47600,
+    "ipedsName": "University of Dayton",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "vcu-mens",
@@ -3488,7 +4152,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://admissions.vcu.edu/apply-to-vcu/international/undergraduate/ ; https://admissions.vcu.edu/apply-to-vcu/undergraduate/transfer/transfer-requirements/",
     "admissionsYear": "2026",
     "admissionsConfidence": "high",
-    "admissionsNote": "TOEFL 70 for exams on/before Jan 20 2026 (4.0 on new scale); IELTS 6.0. Transfer: 'minimum cumulative GPA of 2.5 preferred' (not a hard minimum). No admitted-GPA stat found."
+    "admissionsNote": "TOEFL 70 for exams on/before Jan 20 2026 (4.0 on new scale); IELTS 6.0. Transfer: 'minimum cumulative GPA of 2.5 preferred' (not a hard minimum). No admitted-GPA stat found.",
+    "enrollmentTotal": 28238,
+    "enrollmentUndergrad": 21205,
+    "intlStudentPct": 4,
+    "intlUndergradPct": 2,
+    "ipedsTuitionInState": 16458,
+    "ipedsTuitionOutState": 39042,
+    "ipedsName": "Virginia Commonwealth University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "fordhamuniversity-mens",
@@ -3532,7 +4204,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.fordham.edu/undergraduate-admission/international-students/",
     "admissionsYear": "2026",
     "admissionsConfidence": "high",
-    "admissionsNote": "TOEFL 90+ for scores prior to Jan 2026; new scale 4.5+. IELTS 7.0+. GPA not found."
+    "admissionsNote": "TOEFL 90+ for scores prior to Jan 2026; new scale 4.5+. IELTS 7.0+. GPA not found.",
+    "enrollmentTotal": 16153,
+    "enrollmentUndergrad": 10307,
+    "intlStudentPct": 11,
+    "intlUndergradPct": 7,
+    "ipedsTuitionInState": 61992,
+    "ipedsTuitionOutState": 61992,
+    "ipedsName": "Fordham University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "umassamherst-mens",
@@ -3566,7 +4246,15 @@ const INITIAL_COLLEGES = [
     "strengthLevel": 4,
     "strengthNote": "平均62位 (2026年 84位 / 2025年 80位 / 2024年 23位)",
     "siteUrl": "https://umassathletics.com/sports/mens-soccer",
-    "localeCode": 13
+    "localeCode": 13,
+    "enrollmentTotal": 31810,
+    "enrollmentUndergrad": 23936,
+    "intlStudentPct": 14,
+    "intlUndergradPct": 8,
+    "ipedsTuitionInState": 17357,
+    "ipedsTuitionOutState": 39293,
+    "ipedsName": "University of Massachusetts-Amherst",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "davidsoncollege-mens",
@@ -3602,7 +4290,15 @@ const INITIAL_COLLEGES = [
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "coachVerified": true,
-    "localeCode": 21
+    "localeCode": 21,
+    "enrollmentTotal": 1904,
+    "enrollmentUndergrad": 1904,
+    "intlStudentPct": 10,
+    "intlUndergradPct": 10,
+    "ipedsTuitionInState": 60300,
+    "ipedsTuitionOutState": 60300,
+    "ipedsName": "Davidson College",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "duquesneuniversity-mens",
@@ -3639,7 +4335,15 @@ const INITIAL_COLLEGES = [
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "assistantCoach": "Alex Suprise (Assistant Coach); Rodrigo Albayeros (Assistant Coach); Eric Cotton (Assistant Coach (Goalkeepers))",
     "assistantCoachEmail": "suprisea@duq.edu,albayerosj@duq.edu,cottone1@duq.edu",
-    "localeCode": 11
+    "localeCode": 11,
+    "enrollmentTotal": 8137,
+    "enrollmentUndergrad": 5226,
+    "intlStudentPct": 6,
+    "intlUndergradPct": 3,
+    "ipedsTuitionInState": 47146,
+    "ipedsTuitionOutState": 47146,
+    "ipedsName": "Duquesne University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "georgemasonuniversit-mens",
@@ -3680,7 +4384,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.gmu.edu/international/english-language-requirements; https://www.gmu.edu/transfer/requirements",
     "admissionsYear": "2026",
     "admissionsConfidence": "high",
-    "admissionsNote": "TOEFL iBT 80 with 18 per subsection for tests before Jan 21 2026 (new scale 4.5 overall, 4.0 each subsection); IELTS 6.5 with 6.0 each subsection; Duolingo 110. Competitive transfer applicants: min 2.5 cumulative GPA and 24 credits (stated as competitive minimum). CDS page blocked (403); no admit-average GPA."
+    "admissionsNote": "TOEFL iBT 80 with 18 per subsection for tests before Jan 21 2026 (new scale 4.5 overall, 4.0 each subsection); IELTS 6.5 with 6.0 each subsection; Duolingo 110. Competitive transfer applicants: min 2.5 cumulative GPA and 24 credits (stated as competitive minimum). CDS page blocked (403); no admit-average GPA.",
+    "enrollmentTotal": 39527,
+    "enrollmentUndergrad": 27666,
+    "intlStudentPct": 11,
+    "intlUndergradPct": 5,
+    "ipedsTuitionInState": 13815,
+    "ipedsTuitionOutState": 39397,
+    "ipedsName": "George Mason University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "georgewashingtongw-mens",
@@ -3718,7 +4430,15 @@ const INITIAL_COLLEGES = [
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "siteUrl": "https://gwsports.com/sports/mens-soccer",
-    "localeCode": 11
+    "localeCode": 11,
+    "enrollmentTotal": 25568,
+    "enrollmentUndergrad": 11387,
+    "intlStudentPct": 14,
+    "intlUndergradPct": 8,
+    "ipedsTuitionInState": 64990,
+    "ipedsTuitionOutState": 64990,
+    "ipedsName": "George Washington University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "lasalleuniversity-mens",
@@ -3762,7 +4482,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.lasalle.edu/admissions-and-aid/international/english-language-proficiency/",
     "admissionsYear": "2026",
     "admissionsConfidence": "high",
-    "admissionsNote": "TOEFL iBT 80+, IELTS 6.0+, Duolingo 105 for undergrad freshman and transfer. No GPA stated on transfer page."
+    "admissionsNote": "TOEFL iBT 80+, IELTS 6.0+, Duolingo 105 for undergrad freshman and transfer. No GPA stated on transfer page.",
+    "enrollmentTotal": 3554,
+    "enrollmentUndergrad": 2426,
+    "intlStudentPct": 4,
+    "intlUndergradPct": 5,
+    "ipedsTuitionInState": 35570,
+    "ipedsTuitionOutState": 35570,
+    "ipedsName": "La Salle University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "rhodeislanduri-mens",
@@ -3801,7 +4529,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.uri.edu/admission/",
     "admissionsYear": "2026",
     "admissionsConfidence": "high",
-    "admissionsNote": "Middle 50% GPA for admitted first-years 3.2-4.1 (midpoint; weighted/unweighted not stated). TOEFL/IELTS minimum not found on fetchable page."
+    "admissionsNote": "Middle 50% GPA for admitted first-years 3.2-4.1 (midpoint; weighted/unweighted not stated). TOEFL/IELTS minimum not found on fetchable page.",
+    "enrollmentTotal": 17351,
+    "enrollmentUndergrad": 14670,
+    "intlStudentPct": 3,
+    "intlUndergradPct": 1,
+    "ipedsTuitionInState": 16408,
+    "ipedsTuitionOutState": 35804,
+    "ipedsName": "University of Rhode Island",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "saintjosephsuniversi-mens",
@@ -3842,7 +4578,15 @@ const INITIAL_COLLEGES = [
     "minIELTS": 6.5,
     "admissionsSource": "https://www.sju.edu/admission/undergraduate/international; https://www.sju.edu/admission/transfer",
     "admissionsYear": "2026",
-    "admissionsNote": "No GPA published (transfer page states no minimum/average; no CDS found). TOEFL listed only as new 1-6 scale: 4 iBT with consistent subsection scores. IELTS 6.5."
+    "admissionsNote": "No GPA published (transfer page states no minimum/average; no CDS found). TOEFL listed only as new 1-6 scale: 4 iBT with consistent subsection scores. IELTS 6.5.",
+    "enrollmentTotal": 7201,
+    "enrollmentUndergrad": 4828,
+    "intlStudentPct": 4,
+    "intlUndergradPct": 2,
+    "ipedsTuitionInState": 51340,
+    "ipedsTuitionOutState": 51340,
+    "ipedsName": "Saint Joseph's University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "stbonaventureunivers-mens",
@@ -3886,7 +4630,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.sbu.edu/admissions/international-students; https://www.sbu.edu/admissions/transfer-admissions",
     "admissionsYear": "2025-26",
     "admissionsConfidence": "medium",
-    "admissionsNote": "TOEFL 80 and IELTS 6 are listed as RECOMMENDED scores (Duolingo min 105). Transfer page: majority of transfer applicants have cumulative GPA 2.5 or better (not a stated minimum). No admitted average GPA found."
+    "admissionsNote": "TOEFL 80 and IELTS 6 are listed as RECOMMENDED scores (Duolingo min 105). Transfer page: majority of transfer applicants have cumulative GPA 2.5 or better (not a stated minimum). No admitted average GPA found.",
+    "enrollmentTotal": 2603,
+    "enrollmentUndergrad": 1914,
+    "intlStudentPct": 4,
+    "intlUndergradPct": 5,
+    "ipedsTuitionInState": 40150,
+    "ipedsTuitionOutState": 40150,
+    "ipedsName": "St Bonaventure University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "hofstrauniversity-mens",
@@ -3924,7 +4676,15 @@ const INITIAL_COLLEGES = [
     "coachVerified": true,
     "assistantCoach": "Shaun Foster (Associate Head Coach); Tom Bowen (Assistant Coach); Dennis Mejia (Volunteer Assistant Coach Trainee)",
     "assistantCoachEmail": "shaun.d.foster@hofstra.edu,thomas.bowen@hofstra.edu,dennis.e.mejia@hofstra.edu",
-    "localeCode": 21
+    "localeCode": 21,
+    "enrollmentTotal": 10393,
+    "enrollmentUndergrad": 6224,
+    "intlStudentPct": 6,
+    "intlUndergradPct": 4,
+    "ipedsTuitionInState": 55450,
+    "ipedsTuitionOutState": 55450,
+    "ipedsName": "Hofstra University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "uncwilmingtonuncw-mens",
@@ -3965,7 +4725,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://uncw.edu/admissions/undergraduate/first-year/requirements/index.html; https://uncw.edu/admissions/undergraduate/transfer/requirements.html; https://uncw.edu/seahawk-life/support-success/international/students-scholars/prospective-students/international.html",
     "admissionsYear": "current (undated)",
     "admissionsConfidence": "high",
-    "admissionsNote": "Middle 50% weighted GPA of admitted seniors 3.80-4.43 (midpoint 4.115, weighted; exceeds 4.0). Transfer: cumulative 2.4 college GPA is a recommendation, not stated minimum. TOEFL iBT min 71 (new-scale 4.0); IELTS 6.0."
+    "admissionsNote": "Middle 50% weighted GPA of admitted seniors 3.80-4.43 (midpoint 4.115, weighted; exceeds 4.0). Transfer: cumulative 2.4 college GPA is a recommendation, not stated minimum. TOEFL iBT min 71 (new-scale 4.0); IELTS 6.0.",
+    "enrollmentTotal": 17987,
+    "enrollmentUndergrad": 14494,
+    "intlStudentPct": 2,
+    "intlUndergradPct": 2,
+    "ipedsTuitionInState": 7317,
+    "ipedsTuitionOutState": 22985,
+    "ipedsName": "University of North Carolina Wilmington",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "elonuniversity-mens",
@@ -4002,7 +4770,15 @@ const INITIAL_COLLEGES = [
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "assistantCoach": "Jay O'Donnell (Associate Head Coach); Calum Erlenborn (Assistant Men's Soccer Coach); Roman Stanula (Assistant Goalkeepers Coach)",
     "assistantCoachEmail": "jodonnell14@elon.edu,cerlenborn@elon.edu",
-    "localeCode": 22
+    "localeCode": 22,
+    "enrollmentTotal": 7207,
+    "enrollmentUndergrad": 6402,
+    "intlStudentPct": 2,
+    "intlUndergradPct": 2,
+    "ipedsTuitionInState": 44536,
+    "ipedsTuitionOutState": 44536,
+    "ipedsName": "Elon University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "drexeluniversity-mens",
@@ -4040,7 +4816,15 @@ const INITIAL_COLLEGES = [
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "siteUrl": "https://drexeldragons.com/sports/mens-soccer",
-    "localeCode": 11
+    "localeCode": 11,
+    "enrollmentTotal": 21703,
+    "enrollmentUndergrad": 13589,
+    "intlStudentPct": 11,
+    "intlUndergradPct": 9,
+    "ipedsTuitionInState": 60663,
+    "ipedsTuitionOutState": 60663,
+    "ipedsName": "Drexel University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "campbelluniversity-mens",
@@ -4082,7 +4866,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.campbell.edu/admissions/international/",
     "admissionsYear": "current",
     "admissionsConfidence": "high",
-    "admissionsNote": "TOEFL iBT 61 minimum; IELTS 5.5 accepted instead. No GPA found."
+    "admissionsNote": "TOEFL iBT 61 minimum; IELTS 5.5 accepted instead. No GPA found.",
+    "enrollmentTotal": 5115,
+    "enrollmentUndergrad": 2813,
+    "intlStudentPct": 2,
+    "intlUndergradPct": 2,
+    "ipedsTuitionInState": 40410,
+    "ipedsTuitionOutState": 40410,
+    "ipedsName": "Campbell University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "universityofdelaware-mens",
@@ -4123,7 +4915,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.udel.edu/apply/undergraduate-admissions/apply-to-ud/international-admissions/",
     "admissionsYear": "2026-27",
     "admissionsConfidence": "high",
-    "admissionsNote": "Direct-admission TOEFL iBT 79 for tests before 21 Jan 2026 (new 1-6 scale: 4); IELTS 6.5; Duolingo 110. Transfer GPA requirements vary by major (2.5-3.0+); no overall admitted GPA found (CDS not retrievable)."
+    "admissionsNote": "Direct-admission TOEFL iBT 79 for tests before 21 Jan 2026 (new 1-6 scale: 4); IELTS 6.5; Duolingo 110. Transfer GPA requirements vary by major (2.5-3.0+); no overall admitted GPA found (CDS not retrievable).",
+    "enrollmentTotal": 24221,
+    "enrollmentUndergrad": 19772,
+    "intlStudentPct": 12,
+    "intlUndergradPct": 6,
+    "ipedsTuitionInState": 16080,
+    "ipedsTuitionOutState": 39720,
+    "ipedsName": "University of Delaware",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "william&mary-mens",
@@ -4158,7 +4958,15 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://tribeathletics.com/sports/mens-soccer",
     "assistantCoach": "Kyle Symczak (Assistant Coach); Tyler Doll (Assistant Coach); Jeff Dominguez (Assistant Coach)",
     "assistantCoachEmail": "ksymczak@wm.edu,tjdoll@wm.edu",
-    "localeCode": 23
+    "localeCode": 23,
+    "enrollmentTotal": 9762,
+    "enrollmentUndergrad": 6963,
+    "intlStudentPct": 6,
+    "intlUndergradPct": 4,
+    "ipedsTuitionInState": 25040,
+    "ipedsTuitionOutState": 49412,
+    "ipedsName": "William & Mary",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "collegeofcharleston-mens",
@@ -4191,7 +4999,15 @@ const INITIAL_COLLEGES = [
     "strengthLevel": 4,
     "strengthNote": "平均69位 (2026年 35位 / 2025年 106位 / 2024年 66位)",
     "siteUrl": "https://cofcsports.com/sports/mens-soccer",
-    "localeCode": 12
+    "localeCode": 12,
+    "enrollmentTotal": 11729,
+    "enrollmentUndergrad": 10660,
+    "intlStudentPct": 1,
+    "intlUndergradPct": 1,
+    "ipedsTuitionInState": 12978,
+    "ipedsTuitionOutState": 36858,
+    "ipedsName": "College of Charleston",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "monmouthuniversity-mens",
@@ -4233,7 +5049,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.monmouth.edu/international-students/admissions/",
     "admissionsYear": "current (undated)",
     "admissionsConfidence": "high",
-    "admissionsNote": "Internet-based TOEFL 79 (550 paper); IELTS 6.0. No GPA figures found on admissions pages; CDS not located."
+    "admissionsNote": "Internet-based TOEFL 79 (550 paper); IELTS 6.0. No GPA figures found on admissions pages; CDS not located.",
+    "enrollmentTotal": 4981,
+    "enrollmentUndergrad": 3842,
+    "intlStudentPct": 2,
+    "intlUndergradPct": 2,
+    "ipedsTuitionInState": 44850,
+    "ipedsTuitionOutState": 44850,
+    "ipedsName": "Monmouth University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "stonybrookuniversity-mens",
@@ -4276,7 +5100,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.stonybrook.edu/undergraduate-admissions/apply/transfer.php; https://www.stonybrook.edu/undergraduate-admissions/first-year/international.html; https://www.stonybrook.edu/irpe/_media/Common_data_sets/CDS_2025-2026.xlsx",
     "admissionsYear": "2025-26",
     "admissionsConfidence": "medium",
-    "admissionsNote": "Transfer page: admitted transfers typically have 24+ credits with cumulative GPA 2.8 or higher (stated typical, not a formal minimum). TOEFL iBT 80 (tests before 1/21/2026; new scale 4), IELTS 6.5, Duolingo 105. CDS C12 first-year avg HS GPA is 94.48 on a 100-point scale, not 4.0, so not used."
+    "admissionsNote": "Transfer page: admitted transfers typically have 24+ credits with cumulative GPA 2.8 or higher (stated typical, not a formal minimum). TOEFL iBT 80 (tests before 1/21/2026; new scale 4), IELTS 6.5, Duolingo 105. CDS C12 first-year avg HS GPA is 94.48 on a 100-point scale, not 4.0, so not used.",
+    "enrollmentTotal": 25865,
+    "enrollmentUndergrad": 17549,
+    "intlStudentPct": 13,
+    "intlUndergradPct": 9,
+    "ipedsTuitionInState": 10560,
+    "ipedsTuitionOutState": 30350,
+    "ipedsName": "Stony Brook University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "northeasternuniversi-mens",
@@ -4318,7 +5150,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://admissions.northeastern.edu/transfer/; https://admissions.northeastern.edu/international/",
     "admissionsYear": "current",
     "admissionsConfidence": "low",
-    "admissionsNote": "Transfer page: most successful transfer applicants have cumulative GPA 3.3+ (benchmark, not average). No TOEFL minimum; admitted middle-50% TOEFL 102-110, IELTS 7.5-8.0 (not a cutoff)."
+    "admissionsNote": "Transfer page: most successful transfer applicants have cumulative GPA 3.3+ (benchmark, not average). No TOEFL minimum; admitted middle-50% TOEFL 102-110, IELTS 7.5-8.0 (not a cutoff).",
+    "enrollmentTotal": 31159,
+    "enrollmentUndergrad": 15891,
+    "intlStudentPct": 39,
+    "intlUndergradPct": 15,
+    "ipedsTuitionInState": 63141,
+    "ipedsTuitionOutState": 63141,
+    "ipedsName": "Northeastern University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "newhampshireunh-mens",
@@ -4359,7 +5199,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://admissions.unh.edu/apply/international-students; https://admissions.unh.edu/apply/transfer-students; https://www.unh.edu/institutional-research/data-reports/common-data-set",
     "admissionsYear": "2025-26",
     "admissionsConfidence": "high",
-    "admissionsNote": "TOEFL iBT min 87 (taken before Jan 2026; 4.5 on new scale); IELTS 6.5. Transfer GPA is college-specific (e.g. most admitted COLA transfers 2.80+); no overall admitted GPA. CDS 2025-26 C12 average not extractable."
+    "admissionsNote": "TOEFL iBT min 87 (taken before Jan 2026; 4.5 on new scale); IELTS 6.5. Transfer GPA is college-specific (e.g. most admitted COLA transfers 2.80+); no overall admitted GPA. CDS 2025-26 C12 average not extractable.",
+    "enrollmentTotal": 13626,
+    "enrollmentUndergrad": 11376,
+    "intlStudentPct": 3,
+    "intlUndergradPct": 1,
+    "ipedsTuitionInState": 19112,
+    "ipedsTuitionOutState": 38882,
+    "ipedsName": "University of New Hampshire-Main Campus",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "vermontuvm-mens",
@@ -4403,7 +5251,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.uvm.edu/admissions/undergraduate/transfer-students-how-apply ; https://www.uvm.edu/admissions/undergraduate/international-students-how-apply",
     "admissionsYear": "2026",
     "admissionsConfidence": "medium",
-    "admissionsNote": "Transfer: 'minimum requirements... cumulative GPA of at least 3.0 in college coursework; most successful applicants exceed'. TOEFL 80 (4.5 new scale); IELTS 6.5."
+    "admissionsNote": "Transfer: 'minimum requirements... cumulative GPA of at least 3.0 in college coursework; most successful applicants exceed'. TOEFL 80 (4.5 new scale); IELTS 6.5.",
+    "enrollmentTotal": 14320,
+    "enrollmentUndergrad": 12168,
+    "intlStudentPct": 3,
+    "intlUndergradPct": 1,
+    "ipedsTuitionInState": 18890,
+    "ipedsTuitionOutState": 43890,
+    "ipedsName": "University of Vermont",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "umbc-mens",
@@ -4444,7 +5300,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://umbc.edu/admissions/undergraduate/international/first-year-international/",
     "admissionsYear": "current",
     "admissionsConfidence": "medium",
-    "admissionsNote": "Recommended levels: TOEFL iBT 80 (before Jan 21 2026; 4.5 on new scale), IELTS 6.5; exceptions possible. No GPA stated."
+    "admissionsNote": "Recommended levels: TOEFL iBT 80 (before Jan 21 2026; 4.5 on new scale), IELTS 6.5; exceptions possible. No GPA stated.",
+    "enrollmentTotal": 14148,
+    "enrollmentUndergrad": 10490,
+    "intlStudentPct": 18,
+    "intlUndergradPct": 5,
+    "ipedsTuitionInState": 12952,
+    "ipedsTuitionOutState": 30308,
+    "ipedsName": "University of Maryland-Baltimore County",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "bryantuniversity-mens",
@@ -4489,7 +5353,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.bryant.edu/undergraduate/undergraduate-admission/admitted-class-profile; https://www.bryant.edu/undergraduate/undergraduate-admission/applying-bryant/international-students",
     "admissionsYear": "Fall 2026",
     "admissionsConfidence": "high",
-    "admissionsNote": "GPA 3.60 on 4.0 is guideline for admitted first-years (weighted/unweighted not stated). TOEFL 80 for tests before Jan 21 2027; 4.0 on new scale after."
+    "admissionsNote": "GPA 3.60 on 4.0 is guideline for admitted first-years (weighted/unweighted not stated). TOEFL 80 for tests before Jan 21 2027; 4.0 on new scale after.",
+    "enrollmentTotal": 3592,
+    "enrollmentUndergrad": 3240,
+    "intlStudentPct": 6,
+    "intlUndergradPct": 5,
+    "ipedsTuitionInState": 51169,
+    "ipedsTuitionOutState": 51169,
+    "ipedsName": "Bryant University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "njit-mens",
@@ -4531,7 +5403,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.njit.edu/admissions/how-apply-international-students; https://www.njit.edu/admissions/transfer-faqs",
     "admissionsYear": "current (undated)",
     "admissionsConfidence": "high",
-    "admissionsNote": "TOEFL 79, IELTS 6.0 for international applicants. Transfers below 2.0 cumulative GPA not admitted (gpaMin 2.0). First-year: top 25% of class or about 3.0 GPA equivalent (a general expectation, not an admitted average, so gpa left null)."
+    "admissionsNote": "TOEFL 79, IELTS 6.0 for international applicants. Transfers below 2.0 cumulative GPA not admitted (gpaMin 2.0). First-year: top 25% of class or about 3.0 GPA equivalent (a general expectation, not an admitted average, so gpa left null).",
+    "enrollmentTotal": 13007,
+    "enrollmentUndergrad": 9523,
+    "intlStudentPct": 20,
+    "intlUndergradPct": 5,
+    "ipedsTuitionInState": 19022,
+    "ipedsTuitionOutState": 35934,
+    "ipedsName": "New Jersey Institute of Technology",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "binghamtonuniversity-mens",
@@ -4573,7 +5453,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.binghamton.edu/admissions/undergraduate/apply/transfer/index.html; https://www.binghamton.edu/admissions/undergraduate/apply/international/first-year.html",
     "admissionsYear": "2026",
     "admissionsConfidence": "medium",
-    "admissionsNote": "Transfer: previous successful Harpur applicants had GPA 3.0 or higher (SOM 3.4; Watson 3.0-3.2 preferred). No stated TOEFL minimum; mid-50% TOEFL 80-95 (new scale 4.0-5.0), IELTS 6.5-7.0."
+    "admissionsNote": "Transfer: previous successful Harpur applicants had GPA 3.0 or higher (SOM 3.4; Watson 3.0-3.2 preferred). No stated TOEFL minimum; mid-50% TOEFL 80-95 (new scale 4.0-5.0), IELTS 6.5-7.0.",
+    "enrollmentTotal": 18456,
+    "enrollmentUndergrad": 14409,
+    "intlStudentPct": 12,
+    "intlUndergradPct": 4,
+    "ipedsTuitionInState": 10363,
+    "ipedsTuitionOutState": 29453,
+    "ipedsName": "Binghamton University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "ualbany-mens",
@@ -4616,7 +5504,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.albany.edu/international-admissions/apply-international-undergraduate-student; https://www.albany.edu/admissions/how-apply-transfer-student",
     "admissionsYear": "2025-26",
     "admissionsConfidence": "high",
-    "admissionsNote": "Transfer admission criteria: 2.5 GPA for most programs (3.0 for Accounting, Business Admin, Education etc.; 3.2 Financial Market Regulation). TOEFL iBT 70 (4 on new scale), IELTS 6.0. No average admitted GPA published on those pages."
+    "admissionsNote": "Transfer admission criteria: 2.5 GPA for most programs (3.0 for Accounting, Business Admin, Education etc.; 3.2 Financial Market Regulation). TOEFL iBT 70 (4 on new scale), IELTS 6.0. No average admitted GPA published on those pages.",
+    "enrollmentTotal": 16880,
+    "enrollmentUndergrad": 12190,
+    "intlStudentPct": 10,
+    "intlUndergradPct": 3,
+    "ipedsTuitionInState": 10408,
+    "ipedsTuitionOutState": 28998,
+    "ipedsName": "University at Albany",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "umasslowell-mens",
@@ -4652,7 +5548,15 @@ const INITIAL_COLLEGES = [
     "strengthLevel": 2,
     "strengthNote": "平均124位 (2026年 143位 / 2025年 108位 / 2024年 122位)",
     "siteUrl": "https://goriverhawks.com/sports/mens-soccer",
-    "localeCode": 21
+    "localeCode": 21,
+    "enrollmentTotal": 16770,
+    "enrollmentUndergrad": 12128,
+    "intlStudentPct": 7,
+    "intlUndergradPct": 2,
+    "ipedsTuitionInState": 16570,
+    "ipedsTuitionOutState": 35396,
+    "ipedsName": "University of Massachusetts-Lowell",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "westernmichigan-mens",
@@ -4695,7 +5599,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://wmich.edu/international/english-proficiency ; https://wmich.edu/transfer/criteria",
     "admissionsYear": "2026",
     "admissionsConfidence": "high",
-    "admissionsNote": "gpaMin = minimum cumulative 2.00 for transfer consideration. TOEFL 71 is undergrad most-programs minimum (91 for Aviation Flight Science). No typical admitted GPA found."
+    "admissionsNote": "gpaMin = minimum cumulative 2.00 for transfer consideration. TOEFL 71 is undergrad most-programs minimum (91 for Aviation Flight Science). No typical admitted GPA found.",
+    "enrollmentTotal": 16693,
+    "enrollmentUndergrad": 13026,
+    "intlStudentPct": 8,
+    "intlUndergradPct": 5,
+    "ipedsTuitionInState": 15298,
+    "ipedsTuitionOutState": 19098,
+    "ipedsName": "Western Michigan University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "missouristate-mens",
@@ -4738,7 +5650,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.missouristate.edu/InternationalServices/IntlFreshApp.htm ; https://www.missouristate.edu/InternationalServices/IntlTransferApp.htm",
     "admissionsYear": "current",
     "admissionsConfidence": "high",
-    "admissionsNote": "International applicants (freshman and transfer): minimum GPA 2.5/4.0; standard admission TOEFL iBT 61, IELTS 5.5. No typical admitted GPA found."
+    "admissionsNote": "International applicants (freshman and transfer): minimum GPA 2.5/4.0; standard admission TOEFL iBT 61, IELTS 5.5. No typical admitted GPA found.",
+    "enrollmentTotal": 23418,
+    "enrollmentUndergrad": 19259,
+    "intlStudentPct": 5,
+    "intlUndergradPct": 2,
+    "ipedsTuitionInState": 9024,
+    "ipedsTuitionOutState": 17928,
+    "ipedsName": "Missouri State University-Springfield",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "uicunivofillinoischi-mens",
@@ -4780,7 +5700,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://admissions.uic.edu/international/",
     "admissionsYear": "current",
     "admissionsConfidence": "high",
-    "admissionsNote": "TOEFL iBT 80 / IELTS 6.5 minimums. GPA not found."
+    "admissionsNote": "TOEFL iBT 80 / IELTS 6.5 minimums. GPA not found.",
+    "enrollmentTotal": 33522,
+    "enrollmentUndergrad": 22107,
+    "intlStudentPct": 13,
+    "intlUndergradPct": 8,
+    "ipedsTuitionInState": 14338,
+    "ipedsTuitionOutState": 29360,
+    "ipedsName": "University of Illinois Chicago",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "bowlinggreenbgsu-mens",
@@ -4819,7 +5747,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.bgsu.edu/admissions/international/undergraduate/admission-requirements.html",
     "admissionsYear": "2025-26",
     "admissionsConfidence": "high",
-    "admissionsNote": "TOEFL iBT 71 for tests 2025 and before (new scale 4 for 2026+), IELTS 6.0, Duolingo 100. Min cumulative HS GPA for international first-year applicants 2.5 (not a transfer min). No admitted average GPA found."
+    "admissionsNote": "TOEFL iBT 71 for tests 2025 and before (new scale 4 for 2026+), IELTS 6.0, Duolingo 100. Min cumulative HS GPA for international first-year applicants 2.5 (not a transfer min). No admitted average GPA found.",
+    "enrollmentTotal": 17027,
+    "enrollmentUndergrad": 14014,
+    "intlStudentPct": 5,
+    "intlUndergradPct": 3,
+    "ipedsTuitionInState": 14081,
+    "ipedsTuitionOutState": 22070,
+    "ipedsName": "Bowling Green State University-Main Campus",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "drakeuniversity-mens",
@@ -4862,7 +5798,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.drake.edu/about/at-a-glance/class-profile ; https://www.drake.edu/admission-aid/international-students",
     "admissionsYear": "current class profile (year not stated on page)",
     "admissionsConfidence": "high",
-    "admissionsNote": "Average HS GPA 3.68 (4.0 scale) of entering first-year class; weighting not stated. No transfer GPA published. TOEFL iBT min 4.0 on new scale (71 on old scale); IELTS 6.0; Duolingo 105."
+    "admissionsNote": "Average HS GPA 3.68 (4.0 scale) of entering first-year class; weighting not stated. No transfer GPA published. TOEFL iBT min 4.0 on new scale (71 on old scale); IELTS 6.0; Duolingo 105.",
+    "enrollmentTotal": 4504,
+    "enrollmentUndergrad": 2702,
+    "intlStudentPct": 3,
+    "intlUndergradPct": 4,
+    "ipedsTuitionInState": 49944,
+    "ipedsTuitionOutState": 49944,
+    "ipedsName": "Drake University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "universityofevansvil-mens",
@@ -4907,7 +5851,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.evansville.edu/intladmission/admission-requirements.cfm; https://www.evansville.edu/transfer/admission-requirements.cfm",
     "admissionsYear": "pre Jan 2026 tests",
     "admissionsConfidence": "high",
-    "admissionsNote": "Undergrad TOEFL iBT min 85 (old scale; 4.5 on new scale from Jan 21 2026), IELTS 6.5. Transfer min cumulative GPA 2.5. (TOEFL 90 on same page is graduate.) Admit GPA not found."
+    "admissionsNote": "Undergrad TOEFL iBT min 85 (old scale; 4.5 on new scale from Jan 21 2026), IELTS 6.5. Transfer min cumulative GPA 2.5. (TOEFL 90 on same page is graduate.) Admit GPA not found.",
+    "enrollmentTotal": 2109,
+    "enrollmentUndergrad": 1741,
+    "intlStudentPct": 6,
+    "intlUndergradPct": 7,
+    "ipedsTuitionInState": 42676,
+    "ipedsTuitionOutState": 42676,
+    "ipedsName": "University of Evansville",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "belmontuniversity-mens",
@@ -4951,7 +5903,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.belmont.edu/admissions/international/apply.html; https://www.belmont.edu/admissions/transfer/apply.html",
     "admissionsYear": "2026",
     "admissionsConfidence": "high",
-    "admissionsNote": "TOEFL 80 (or 4 on new 1-6 scale), IELTS 6.5, Duolingo 115 (first-year); transfer page lists Duolingo 105. GPA not found (CDS page 403)."
+    "admissionsNote": "TOEFL 80 (or 4 on new 1-6 scale), IELTS 6.5, Duolingo 115 (first-year); transfer page lists Duolingo 105. GPA not found (CDS page 403).",
+    "enrollmentTotal": 8862,
+    "enrollmentUndergrad": 7330,
+    "intlStudentPct": 1,
+    "intlUndergradPct": 1,
+    "ipedsTuitionInState": 41320,
+    "ipedsTuitionOutState": 41320,
+    "ipedsName": "Belmont University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "bradleyuniversity-mens",
@@ -4992,7 +5952,15 @@ const INITIAL_COLLEGES = [
     "minIELTS": 6.5,
     "admissionsSource": "https://www.bradley.edu/admissions/first-year/ ; https://www.bradley.edu/admissions/transfer/",
     "admissionsYear": "2026",
-    "admissionsNote": "No GPA stated on first-year or transfer pages (transfer requires good standing only); CDS not located. TOEFL iBT 79 for exams before Jan 21 2026 (4.5 on new scale after); IELTS 6.5; Duolingo 115."
+    "admissionsNote": "No GPA stated on first-year or transfer pages (transfer requires good standing only); CDS not located. TOEFL iBT 79 for exams before Jan 21 2026 (4.5 on new scale after); IELTS 6.5; Duolingo 115.",
+    "enrollmentTotal": 5217,
+    "enrollmentUndergrad": 3883,
+    "intlStudentPct": 9,
+    "intlUndergradPct": 2,
+    "ipedsTuitionInState": 39680,
+    "ipedsTuitionOutState": 39680,
+    "ipedsName": "Bradley University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "northernillinoisniu-mens",
@@ -5032,7 +6000,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.niu.edu/international-admissions/admissions/freshman/index.shtml ; https://www.niu.edu/admissions/apply/requirements/index.shtml ; https://www.niu.edu/admissions/path/first-year/index.shtml",
     "admissionsYear": "2026",
     "admissionsConfidence": "high",
-    "admissionsNote": "No admitted-class average GPA found. Transfer min 2.00 cumulative GPA; freshman guaranteed admission at 3.00 HS GPA. TOEFL iBT 71 (3.5 on new scale for tests after Jan 21 2026), IELTS 6.0, PTE 48, Duolingo 105."
+    "admissionsNote": "No admitted-class average GPA found. Transfer min 2.00 cumulative GPA; freshman guaranteed admission at 3.00 HS GPA. TOEFL iBT 71 (3.5 on new scale for tests after Jan 21 2026), IELTS 6.0, PTE 48, Duolingo 105.",
+    "enrollmentTotal": 15504,
+    "enrollmentUndergrad": 11358,
+    "intlStudentPct": 7,
+    "intlUndergradPct": 1,
+    "ipedsTuitionInState": 12700,
+    "ipedsTuitionOutState": 12700,
+    "ipedsName": "Northern Illinois University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "seattleuniversity-mens",
@@ -5075,7 +6051,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.seattleu.edu/admissions-aid/international-admissions/international-undergraduate/",
     "admissionsYear": "2026",
     "admissionsConfidence": "high",
-    "admissionsNote": "TOEFL 68 minimum (admitted with ELCB bridge program; 86 to be exempt); new scale 4.0/4.5. IELTS 6.0 (6.5 exempt). GPA not found."
+    "admissionsNote": "TOEFL 68 minimum (admitted with ELCB bridge program; 86 to be exempt); new scale 4.0/4.5. IELTS 6.0 (6.5 exempt). GPA not found.",
+    "enrollmentTotal": 7182,
+    "enrollmentUndergrad": 4137,
+    "intlStudentPct": 12,
+    "intlUndergradPct": 8,
+    "ipedsTuitionInState": 54285,
+    "ipedsTuitionOutState": 54285,
+    "ipedsName": "Seattle University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "grandcanyongcu-mens",
@@ -5114,7 +6098,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.gcu.edu/admissions ; https://www.gcu.edu/admissions/undergraduate ; https://www.gcu.edu/why-gcu/international-students",
     "admissionsYear": "2026-27",
     "admissionsConfidence": "medium",
-    "admissionsNote": "Transfer min 2.25 GPA + 25 credits. Freshman min unweighted 2.8 (or 2.5 with test). No TOEFL/IELTS stated on international page (mentions Berlitz/Duolingo only)."
+    "admissionsNote": "Transfer min 2.25 GPA + 25 credits. Freshman min unweighted 2.8 (or 2.5 with test). No TOEFL/IELTS stated on international page (mentions Berlitz/Duolingo only).",
+    "enrollmentTotal": 107563,
+    "enrollmentUndergrad": 70929,
+    "intlStudentPct": 1,
+    "intlUndergradPct": 1,
+    "ipedsTuitionInState": 17450,
+    "ipedsTuitionOutState": 17450,
+    "ipedsName": "Grand Canyon University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "californiabaptistcbu-mens",
@@ -5158,7 +6150,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.calbaptist.edu/admissions-aid/international/how-to-apply/international-undergraduate-applicants.php",
     "admissionsYear": "2026",
     "admissionsConfidence": "high",
-    "admissionsNote": "TOEFL iBT 72, IELTS 5.5 (no band below 4.5). Typical admit GPA not found."
+    "admissionsNote": "TOEFL iBT 72, IELTS 5.5 (no band below 4.5). Typical admit GPA not found.",
+    "enrollmentTotal": 11407,
+    "enrollmentUndergrad": 8110,
+    "intlStudentPct": 3,
+    "intlUndergradPct": 2,
+    "ipedsTuitionInState": 39720,
+    "ipedsTuitionOutState": 39720,
+    "ipedsName": "California Baptist University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "sanjosestatesjsu-mens",
@@ -5201,7 +6201,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.sjsu.edu/admissions/international-freshman/admission-requirements/english-proficiency.php ; https://www.sjsu.edu/admissions/transfer/admission-requirements/csu-eligibility/index.php",
     "admissionsYear": "2026",
     "admissionsConfidence": "high",
-    "admissionsNote": "TOEFL iBT 61 (old scale; 3.5 new) non-engineering; engineering 80. Transfer min 2.00 (CSU eligibility). No typical admit GPA found."
+    "admissionsNote": "TOEFL iBT 61 (old scale; 3.5 new) non-engineering; engineering 80. Transfer min 2.00 (CSU eligibility). No typical admit GPA found.",
+    "enrollmentTotal": 36062,
+    "enrollmentUndergrad": 27111,
+    "intlStudentPct": 8,
+    "intlUndergradPct": 4,
+    "ipedsTuitionInState": 7992,
+    "ipedsTuitionOutState": 19872,
+    "ipedsName": "San Jose State University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "unlv-mens",
@@ -5243,7 +6251,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.unlv.edu/admissions/international/undergraduate/english-proficiency; https://www.unlv.edu/admissions/transfer; https://www.unlv.edu/admissions/freshman",
     "admissionsYear": "2026",
     "admissionsConfidence": "high",
-    "admissionsNote": "Transfer min 2.5 GPA in transferable coursework; freshman min 3.0 core GPA (minimum, not typical). TOEFL 72 legacy scale (new scale 4.0 from Jan 2026); IELTS 6.0 overall."
+    "admissionsNote": "Transfer min 2.5 GPA in transferable coursework; freshman min 3.0 core GPA (minimum, not typical). TOEFL 72 legacy scale (new scale 4.0 from Jan 2026); IELTS 6.0 overall.",
+    "enrollmentTotal": 31094,
+    "enrollmentUndergrad": 25794,
+    "intlStudentPct": 3,
+    "intlUndergradPct": 2,
+    "ipedsTuitionInState": 9142,
+    "ipedsTuitionOutState": 26098,
+    "ipedsName": "University of Nevada-Las Vegas",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "airforceacademy-mens",
@@ -5276,7 +6292,13 @@ const INITIAL_COLLEGES = [
     "strengthLevel": 1,
     "strengthNote": "平均202位 (2026年 195位 / 2025年 206位 / 2024年 205位)",
     "siteUrl": "https://goairforcefalcons.com/sports/mens-soccer",
-    "localeCode": 41
+    "localeCode": 41,
+    "enrollmentTotal": 4124,
+    "enrollmentUndergrad": 4124,
+    "intlStudentPct": 1,
+    "intlUndergradPct": 1,
+    "ipedsName": "United States Air Force Academy",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "utahvalleyuvu-mens",
@@ -5318,7 +6340,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.uvu.edu/admissions/faq/",
     "admissionsYear": "2026",
     "admissionsConfidence": "high",
-    "admissionsNote": "TOEFL iBT 66 (or 3.5 on new scale), IELTS 6.0, Duolingo 100. Open-enrollment; no GPA stated; CDS not located."
+    "admissionsNote": "TOEFL iBT 66 (or 3.5 on new scale), IELTS 6.0, Duolingo 100. Open-enrollment; no GPA stated; CDS not located.",
+    "enrollmentTotal": 44651,
+    "enrollmentUndergrad": 43794,
+    "intlStudentPct": 1,
+    "intlUndergradPct": 1,
+    "ipedsTuitionInState": 6270,
+    "ipedsTuitionOutState": 17830,
+    "ipedsName": "Utah Valley University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "utrgv-mens",
@@ -5358,7 +6388,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.utrgv.edu/admissions/international/undergraduate-international-admissions/index.htm; https://www.utrgv.edu/admissions/transfer/index.htm",
     "admissionsYear": "2026",
     "admissionsConfidence": "high",
-    "admissionsNote": "Undergrad TOEFL iBT 61 (4 on new scale for tests on/after Jan 21 2026), IELTS 6, Duolingo 95, PTE 45. Transfer minimum cumulative GPA 2.0 (0-23 hours also need freshman requirements). No admit-average GPA found."
+    "admissionsNote": "Undergrad TOEFL iBT 61 (4 on new scale for tests on/after Jan 21 2026), IELTS 6, Duolingo 95, PTE 45. Transfer minimum cumulative GPA 2.0 (0-23 hours also need freshman requirements). No admit-average GPA found.",
+    "enrollmentTotal": 31931,
+    "enrollmentUndergrad": 27040,
+    "intlStudentPct": 2,
+    "intlUndergradPct": 2,
+    "ipedsTuitionInState": 9859,
+    "ipedsTuitionOutState": 19939,
+    "ipedsName": "The University of Texas Rio Grande Valley",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "incarnateworduiw-mens",
@@ -5405,7 +6443,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.uiw.edu/ir/_docs/cds-24-25.pdf; https://www.uiw.edu/admissions/internationaladmissions/english_proficiency.html; https://www.uiw.edu/admissions/transfer-admissions/index.html",
     "admissionsYear": "2024-2025",
     "admissionsConfidence": "medium",
-    "admissionsNote": "CDS 2024-25 C12: average HS GPA of enrolled first-time first-year students 3.54 (enrolled, not admitted; weighting unspecified). Min 2.5 GPA for unconditional admission (transfer and freshman). TOEFL iBT 79 undergrad, IELTS 6.5, Duolingo 110."
+    "admissionsNote": "CDS 2024-25 C12: average HS GPA of enrolled first-time first-year students 3.54 (enrolled, not admitted; weighting unspecified). Min 2.5 GPA for unconditional admission (transfer and freshman). TOEFL iBT 79 undergrad, IELTS 6.5, Duolingo 110.",
+    "enrollmentTotal": 7251,
+    "enrollmentUndergrad": 4726,
+    "intlStudentPct": 5,
+    "intlUndergradPct": 4,
+    "ipedsTuitionInState": 35660,
+    "ipedsTuitionOutState": 35660,
+    "ipedsName": "University of the Incarnate Word",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "houstonchristian-mens",
@@ -5449,7 +6495,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://hc.edu/admissions/freshman/; https://hc.edu/admissions/transfer/; https://hc.edu/admissions/international/english-proficiency/",
     "admissionsYear": "2026",
     "admissionsConfidence": "high",
-    "admissionsNote": "Freshman: generally seeks 3.0+ unweighted GPA, top half of class (stated, not admit average). Transfer min 2.0 cumulative (nursing 3.0). TOEFL iBT 80 for exams before Jan 21 2026; 4.0 on new scale after. IELTS 6.5."
+    "admissionsNote": "Freshman: generally seeks 3.0+ unweighted GPA, top half of class (stated, not admit average). Transfer min 2.0 cumulative (nursing 3.0). TOEFL iBT 80 for exams before Jan 21 2026; 4.0 on new scale after. IELTS 6.5.",
+    "enrollmentTotal": 4189,
+    "enrollmentUndergrad": 2787,
+    "intlStudentPct": 5,
+    "intlUndergradPct": 3,
+    "ipedsTuitionInState": 38100,
+    "ipedsTuitionOutState": 38100,
+    "ipedsName": "Houston Christian University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "universityofdenver-mens",
@@ -5496,7 +6550,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.du.edu/admission-aid/undergraduate/first-year-applicants/admission-standards ; https://www.du.edu/admission-aid/undergraduate/transfer-applicants/admission-standards ; https://www.du.edu/admission-aid/undergraduate/international-applicants/english-proficiency-requirements",
     "admissionsYear": "Fall 2025",
     "admissionsConfidence": "high",
-    "admissionsNote": "Average GPA of accepted first-years Fall 2025 3.79 weighted (middle 50% 3.58-4.0 weighted, 3.4-3.9 unweighted). Transfer: GPA around 3.0 or better is usual expectation (stated, not hard minimum; gpaMin 3.0 approximate). TOEFL 80 for exams before Jan 21 2026 (section min 18); 4 on new scale after. IELTS 6.5 (no band below 5.5)."
+    "admissionsNote": "Average GPA of accepted first-years Fall 2025 3.79 weighted (middle 50% 3.58-4.0 weighted, 3.4-3.9 unweighted). Transfer: GPA around 3.0 or better is usual expectation (stated, not hard minimum; gpaMin 3.0 approximate). TOEFL 80 for exams before Jan 21 2026 (section min 18); 4 on new scale after. IELTS 6.5 (no band below 5.5).",
+    "enrollmentTotal": 13387,
+    "enrollmentUndergrad": 6415,
+    "intlStudentPct": 6,
+    "intlUndergradPct": 3,
+    "ipedsTuitionInState": 59340,
+    "ipedsTuitionOutState": 59340,
+    "ipedsName": "University of Denver",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "oralrobertsoru-mens",
@@ -5537,7 +6599,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://oru.edu/admissions/complete-enrollment/application-checklist/international-application-steps.php",
     "admissionsYear": "2026",
     "admissionsConfidence": "high",
-    "admissionsNote": "Min TOEFL iBT 61, IELTS 6.0. No GPA found."
+    "admissionsNote": "Min TOEFL iBT 61, IELTS 6.0. No GPA found.",
+    "enrollmentTotal": 5365,
+    "enrollmentUndergrad": 4565,
+    "intlStudentPct": 18,
+    "intlUndergradPct": 16,
+    "ipedsTuitionInState": 34100,
+    "ipedsTuitionOutState": 34100,
+    "ipedsName": "Oral Roberts University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "omahanebraskaomaha-mens",
@@ -5576,7 +6646,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.unomaha.edu/admissions/undergraduate/international-students/english-proficiency.php",
     "admissionsYear": "current (2026)",
     "admissionsConfidence": "high",
-    "admissionsNote": "Undergraduate general admission: TOEFL iBT 61 (80 for Engineering, 100 for English major); IELTS 6.0. Transfer GPA requirement is program-specific and no number found; no admitted GPA found."
+    "admissionsNote": "Undergraduate general admission: TOEFL iBT 61 (80 for Engineering, 100 for English major); IELTS 6.0. Transfer GPA requirement is program-specific and no number found; no admitted GPA found.",
+    "enrollmentTotal": 15015,
+    "enrollmentUndergrad": 11859,
+    "intlStudentPct": 5,
+    "intlUndergradPct": 3,
+    "ipedsTuitionInState": 8370,
+    "ipedsTuitionOutState": 22358,
+    "ipedsName": "University of Nebraska at Omaha",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "kansascityumkc-mens",
@@ -5609,7 +6687,15 @@ const INITIAL_COLLEGES = [
     "strengthLevel": 5,
     "strengthNote": "平均20位 (2026年 13位 / 2025年 23位 / 2024年 24位)",
     "siteUrl": "https://kcroos.com/sports/mens-soccer",
-    "localeCode": 11
+    "localeCode": 11,
+    "enrollmentTotal": 15277,
+    "enrollmentUndergrad": 10149,
+    "intlStudentPct": 11,
+    "intlUndergradPct": 3,
+    "ipedsTuitionInState": 11988,
+    "ipedsTuitionOutState": 28788,
+    "ipedsName": "University of Missouri-Kansas City",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "stthomasminnesota-mens",
@@ -5650,7 +6736,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.stthomas.edu/admissions/international/undergraduate/english-proficiency/index.html",
     "admissionsYear": "2026",
     "admissionsConfidence": "high",
-    "admissionsNote": "TOEFL 79 / IELTS 6.0 for direct admission. No admitted GPA found (3.7 appears only as GHR scholarship eligibility)."
+    "admissionsNote": "TOEFL 79 / IELTS 6.0 for direct admission. No admitted GPA found (3.7 appears only as GHR scholarship eligibility).",
+    "enrollmentTotal": 9121,
+    "enrollmentUndergrad": 6044,
+    "intlStudentPct": 5,
+    "intlUndergradPct": 4,
+    "ipedsTuitionInState": 52284,
+    "ipedsTuitionOutState": 52284,
+    "ipedsName": "University of St Thomas",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "westernillinoiswiu-mens",
@@ -5690,7 +6784,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.wiu.edu/student_services/undergraduate_admissions/prospective/; https://www.wiu.edu/admissions/transfer/",
     "admissionsYear": "current",
     "admissionsConfidence": "high",
-    "admissionsNote": "Transfer min 2.0 cumulative GPA after 24 semester hours. Freshman auto-admit standard 2.75 (4.0 scale) is a threshold, not an admit average, so gpa left null. International TOEFL page not found."
+    "admissionsNote": "Transfer min 2.0 cumulative GPA after 24 semester hours. Freshman auto-admit standard 2.75 (4.0 scale) is a threshold, not an admit average, so gpa left null. International TOEFL page not found.",
+    "enrollmentTotal": 7073,
+    "enrollmentUndergrad": 5025,
+    "intlStudentPct": 13,
+    "intlUndergradPct": 4,
+    "ipedsTuitionInState": 14952,
+    "ipedsTuitionOutState": 14952,
+    "ipedsName": "Western Illinois University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "bostonuniversitybu-mens",
@@ -5731,7 +6833,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.bu.edu/admissions/apply/transfer/; https://www.bu.edu/admissions/why-bu/class-profile/",
     "admissionsYear": "Fall 2025",
     "admissionsConfidence": "high",
-    "admissionsNote": "Average college GPA of transfer applicants 3.7 (Fall 2025 profile). Freshman mid-50% GPA 3.7-4.0. TOEFL: no stated minimum, most competitive 90-100 so left null."
+    "admissionsNote": "Average college GPA of transfer applicants 3.7 (Fall 2025 profile). Freshman mid-50% GPA 3.7-4.0. TOEFL: no stated minimum, most competitive 90-100 so left null.",
+    "enrollmentTotal": 36624,
+    "enrollmentUndergrad": 18656,
+    "intlStudentPct": 29,
+    "intlUndergradPct": 22,
+    "ipedsTuitionInState": 65168,
+    "ipedsTuitionOutState": 65168,
+    "ipedsName": "Boston University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "loyolauniversitymary-mens",
@@ -5774,7 +6884,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.loyola.edu/admission/undergraduate/application-process/international/first-year/",
     "admissionsYear": "2026",
     "admissionsConfidence": "high",
-    "admissionsNote": "TOEFL iBT 80+ (4.5+ on new scale from Jan 21 2026); IELTS 6.5+. No GPA found."
+    "admissionsNote": "TOEFL iBT 80+ (4.5+ on new scale from Jan 21 2026); IELTS 6.5+. No GPA found.",
+    "enrollmentTotal": 5107,
+    "enrollmentUndergrad": 3987,
+    "intlStudentPct": 2,
+    "intlUndergradPct": 2,
+    "ipedsTuitionInState": 55480,
+    "ipedsTuitionOutState": 55480,
+    "ipedsName": "Loyola University Maryland",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "colgateuniversity-mens",
@@ -5817,7 +6935,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.colgate.edu/admission-financial-aid/apply/transfer-students",
     "admissionsYear": "2026",
     "admissionsConfidence": "high",
-    "admissionsNote": "Only new-scale TOEFL stated: iBT 4.5 minimum. IELTS 7, Duolingo 130. GPA not found."
+    "admissionsNote": "Only new-scale TOEFL stated: iBT 4.5 minimum. IELTS 7, Duolingo 130. GPA not found.",
+    "enrollmentTotal": 3146,
+    "enrollmentUndergrad": 3131,
+    "intlStudentPct": 8,
+    "intlUndergradPct": 8,
+    "ipedsTuitionInState": 67024,
+    "ipedsTuitionOutState": 67024,
+    "ipedsName": "Colgate University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "americanuniversity-mens",
@@ -5862,7 +6988,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.american.edu/admissions/international/instructions.cfm ; https://www.american.edu/admissions/transfer/instructions.cfm",
     "admissionsYear": "2026-27",
     "admissionsConfidence": "high",
-    "admissionsNote": "First-year international minimum TOEFL iBT 85, IELTS 6.5. Transfer: competitive applicants have at least 2.5/4.0 GPA (stated expectation, not a hard minimum). Admitted-student average GPA not found in CDS text."
+    "admissionsNote": "First-year international minimum TOEFL iBT 85, IELTS 6.5. Transfer: competitive applicants have at least 2.5/4.0 GPA (stated expectation, not a hard minimum). Admitted-student average GPA not found in CDS text.",
+    "enrollmentTotal": 13019,
+    "enrollmentUndergrad": 7817,
+    "intlStudentPct": 10,
+    "intlUndergradPct": 8,
+    "ipedsTuitionInState": 56543,
+    "ipedsTuitionOutState": 56543,
+    "ipedsName": "American University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "lafayettecollege-mens",
@@ -5905,7 +7039,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://admissions.lafayette.edu/international/",
     "admissionsYear": "2026",
     "admissionsConfidence": "high",
-    "admissionsNote": "'Typically looks for minimum' TOEFL 100 (new TOEFL 5), IELTS 7, Duolingo 130. No GPA found."
+    "admissionsNote": "'Typically looks for minimum' TOEFL 100 (new TOEFL 5), IELTS 7, Duolingo 130. No GPA found.",
+    "enrollmentTotal": 2764,
+    "enrollmentUndergrad": 2764,
+    "intlStudentPct": 7,
+    "intlUndergradPct": 7,
+    "ipedsTuitionInState": 62574,
+    "ipedsTuitionOutState": 62574,
+    "ipedsName": "Lafayette College",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "lehighuniversity-mens",
@@ -5943,7 +7085,15 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://lehighsports.com/sports/mens-soccer",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "localeCode": 13
+    "localeCode": 13,
+    "enrollmentTotal": 7590,
+    "enrollmentUndergrad": 5811,
+    "intlStudentPct": 14,
+    "intlUndergradPct": 8,
+    "ipedsTuitionInState": 62180,
+    "ipedsTuitionOutState": 62180,
+    "ipedsName": "Lehigh University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "collegeoftheholycros-mens",
@@ -5978,7 +7128,15 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://goholycross.com/sports/mens-soccer",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "localeCode": 12
+    "localeCode": 12,
+    "enrollmentTotal": 3035,
+    "enrollmentUndergrad": 3035,
+    "intlStudentPct": 3,
+    "intlUndergradPct": 3,
+    "ipedsTuitionInState": 60850,
+    "ipedsTuitionOutState": 60850,
+    "ipedsName": "College of the Holy Cross",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "bucknelluniversity-mens",
@@ -6024,7 +7182,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.bucknell.edu/admissions-aid/apply-bucknell/undergraduate-admission-requirements/information-transfer-applicants ; https://www.bucknell.edu/admissions-aid/apply-bucknell/undergraduate-admission-requirements/admission-requirements-international-students",
     "admissionsYear": "2026",
     "admissionsConfidence": "high",
-    "admissionsNote": "Average GPA of accepted transfers 3.4; GPA of at least 3.0 'typically expected'. Min TOEFL 100 if taken before Jan 21 2026; new 1-6 scale min 5. IELTS 7, PTE 68, DET 130."
+    "admissionsNote": "Average GPA of accepted transfers 3.4; GPA of at least 3.0 'typically expected'. Min TOEFL 100 if taken before Jan 21 2026; new 1-6 scale min 5. IELTS 7, PTE 68, DET 130.",
+    "enrollmentTotal": 3892,
+    "enrollmentUndergrad": 3846,
+    "intlStudentPct": 5,
+    "intlUndergradPct": 5,
+    "ipedsTuitionInState": 64772,
+    "ipedsTuitionOutState": 64772,
+    "ipedsName": "Bucknell University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "armywestpoint-mens",
@@ -6057,7 +7223,13 @@ const INITIAL_COLLEGES = [
     "strengthLevel": 1,
     "strengthNote": "平均168位 (2026年 197位 / 2025年 110位 / 2024年 196位)",
     "siteUrl": "https://goarmywestpoint.com/sports/mens-soccer",
-    "localeCode": 31
+    "localeCode": 31,
+    "enrollmentTotal": 4508,
+    "enrollmentUndergrad": 4508,
+    "intlStudentPct": 1,
+    "intlUndergradPct": 1,
+    "ipedsName": "United States Military Academy",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "navyusnavalacademy-mens",
@@ -6092,7 +7264,13 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://navysports.com/sports/mens-soccer",
     "assistantCoach": "William Chiles (Assistant Coach); Brooks Wilson (Assistant Coach)",
     "assistantCoachEmail": "chiles@usna.edu,bcwilson@usna.edu",
-    "localeCode": 21
+    "localeCode": 21,
+    "enrollmentTotal": 4465,
+    "enrollmentUndergrad": 4465,
+    "intlStudentPct": 1,
+    "intlUndergradPct": 1,
+    "ipedsName": "United States Naval Academy",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "oaklanduniversity-mens",
@@ -6137,7 +7315,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.oakland.edu/futurestudents/apply/freshmen/; https://www.oakland.edu/futurestudents/apply/international/",
     "admissionsYear": "current",
     "admissionsConfidence": "medium",
-    "admissionsNote": "Admission generally relies on cumulative HS GPA 3.2+; 2.5-3.2 considered case by case (first-year, not transfer; gpaMin is first-year floor). TOEFL 79 before Jan 2026 (4.0 on new scale); IELTS 6.0."
+    "admissionsNote": "Admission generally relies on cumulative HS GPA 3.2+; 2.5-3.2 considered case by case (first-year, not transfer; gpaMin is first-year floor). TOEFL 79 before Jan 2026 (4.0 on new scale); IELTS 6.0.",
+    "enrollmentTotal": 15922,
+    "enrollmentUndergrad": 12719,
+    "intlStudentPct": 5,
+    "intlUndergradPct": 2,
+    "ipedsTuitionInState": 14694,
+    "ipedsTuitionOutState": 23188,
+    "ipedsName": "Oakland University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "clevelandstate-mens",
@@ -6179,7 +7365,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.csuohio.edu/international-admissions/undergraduate-admission-requirements",
     "admissionsYear": "2025-26",
     "admissionsConfidence": "high",
-    "admissionsNote": "TOEFL iBT 78 (tests before 1/21/2026; new scale 4.0 overall with section minimums), IELTS 6.0. Min cumulative HS GPA 2.3 (first-year, not transfer). No admitted average GPA found."
+    "admissionsNote": "TOEFL iBT 78 (tests before 1/21/2026; new scale 4.0 overall with section minimums), IELTS 6.0. Min cumulative HS GPA 2.3 (first-year, not transfer). No admitted average GPA found.",
+    "enrollmentTotal": 14117,
+    "enrollmentUndergrad": 9463,
+    "intlStudentPct": 16,
+    "intlUndergradPct": 6,
+    "ipedsTuitionInState": 12613,
+    "ipedsTuitionOutState": 17973,
+    "ipedsName": "Cleveland State University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "wrightstateuniversit-mens",
@@ -6219,7 +7413,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.wright.edu/admissions/international/undergraduate-admission-requirements",
     "admissionsYear": "2025-26",
     "admissionsConfidence": "high",
-    "admissionsNote": "Academic transfers need 2.0 cumulative GPA (4.0 scale). First-year international min 2.5 GPA; TOEFL 61 (3.5 new scale), IELTS 5.5; Engineering TOEFL 71, English major TOEFL 79/IELTS 6.5. No admitted average GPA found."
+    "admissionsNote": "Academic transfers need 2.0 cumulative GPA (4.0 scale). First-year international min 2.5 GPA; TOEFL 61 (3.5 new scale), IELTS 5.5; Engineering TOEFL 71, English major TOEFL 79/IELTS 6.5. No admitted average GPA found.",
+    "enrollmentTotal": 9884,
+    "enrollmentUndergrad": 7012,
+    "intlStudentPct": 12,
+    "intlUndergradPct": 3,
+    "ipedsTuitionInState": 11188,
+    "ipedsTuitionOutState": 20606,
+    "ipedsName": "Wright State University-Main Campus",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "detroitmercy-mens",
@@ -6261,7 +7463,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.udmercy.edu/admission/international/admission-process.php",
     "admissionsYear": "current",
     "admissionsConfidence": "medium",
-    "admissionsNote": "TOEFL 81, IELTS 6.5 (page not undergrad-specific; nursing 83). No GPA stated; transfer GPA varies by program."
+    "admissionsNote": "TOEFL 81, IELTS 6.5 (page not undergrad-specific; nursing 83). No GPA stated; transfer GPA varies by program.",
+    "enrollmentTotal": 5528,
+    "enrollmentUndergrad": 3352,
+    "intlStudentPct": 25,
+    "intlUndergradPct": 28,
+    "ipedsTuitionInState": 32300,
+    "ipedsTuitionOutState": 32300,
+    "ipedsName": "University of Detroit Mercy",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "uw-greenbay-mens",
@@ -6300,7 +7510,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.uwgb.edu/apply/international/",
     "admissionsYear": "2026",
     "admissionsConfidence": "high",
-    "admissionsNote": "TOEFL 71 before Jan 21 2026; 4.0 new scale after. GPA not found."
+    "admissionsNote": "TOEFL 71 before Jan 21 2026; 4.0 new scale after. GPA not found.",
+    "enrollmentTotal": 10326,
+    "enrollmentUndergrad": 9853,
+    "intlStudentPct": 1,
+    "intlUndergradPct": 1,
+    "ipedsTuitionInState": 8342,
+    "ipedsTuitionOutState": 16929,
+    "ipedsName": "University of Wisconsin-Green Bay",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "uw-milwaukee-mens",
@@ -6339,7 +7557,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://uwm.edu/cie/international-admissions/bachelors-application/english-proficiency-requirement/; https://uwm.edu/undergrad-admission/apply/transfer/",
     "admissionsYear": "2025-26",
     "admissionsConfidence": "high",
-    "admissionsNote": "TOEFL iBT 74+ full admission (exam before 1/21/2026; 69-73 foundation); new 1-6 scale: 4.0+. IELTS 6.0+. No admitted-student GPA published on pages found; transfer guaranteed admission needs 2.0 GPA (not a stated minimum for all)."
+    "admissionsNote": "TOEFL iBT 74+ full admission (exam before 1/21/2026; 69-73 foundation); new 1-6 scale: 4.0+. IELTS 6.0+. No admitted-student GPA published on pages found; transfer guaranteed admission needs 2.0 GPA (not a stated minimum for all).",
+    "enrollmentTotal": 22481,
+    "enrollmentUndergrad": 18047,
+    "intlStudentPct": 7,
+    "intlUndergradPct": 2,
+    "ipedsTuitionInState": 10020,
+    "ipedsTuitionOutState": 22020,
+    "ipedsName": "University of Wisconsin-Milwaukee",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "northernkentuckynku-mens",
@@ -6372,7 +7598,15 @@ const INITIAL_COLLEGES = [
     "strengthLevel": 1,
     "strengthNote": "平均188位 (2026年 203位 / 2025年 187位 / 2024年 173位)",
     "siteUrl": "https://nkunorse.com/sports/mens-soccer",
-    "localeCode": 21
+    "localeCode": 21,
+    "enrollmentTotal": 14961,
+    "enrollmentUndergrad": 9927,
+    "intlStudentPct": 3,
+    "intlUndergradPct": 4,
+    "ipedsTuitionInState": 10896,
+    "ipedsTuitionOutState": 21480,
+    "ipedsName": "Northern Kentucky University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "purduefortwaynepfw-mens",
@@ -6410,7 +7644,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.pfw.edu/admissions-financial-aid/transfer; https://www.pfw.edu/admissions-financial-aid/apply",
     "admissionsYear": "current",
     "admissionsConfidence": "high",
-    "admissionsNote": "Transfer requires overall college GPA of at least 2.3 (4.0). Freshman HS GPA 2.3+ to apply (minimum, not average). TOEFL not found."
+    "admissionsNote": "Transfer requires overall college GPA of at least 2.3 (4.0). Freshman HS GPA 2.3+ to apply (minimum, not average). TOEFL not found.",
+    "enrollmentTotal": 8874,
+    "enrollmentUndergrad": 8110,
+    "intlStudentPct": 5,
+    "intlUndergradPct": 2,
+    "ipedsTuitionInState": 9254,
+    "ipedsTuitionOutState": 22220,
+    "ipedsName": "Purdue University Fort Wayne",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "robertmorrisuniversi-mens",
@@ -6453,7 +7695,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.rmu.edu/admissions/international/requirements",
     "admissionsYear": "2026",
     "admissionsConfidence": "high",
-    "admissionsNote": "Min TOEFL iBT 55, IELTS 5, DET 90, PTE 42. Transfer page lists program-specific GPAs only (e.g., Education 3.0, Engineering 3.0), no overall minimum."
+    "admissionsNote": "Min TOEFL iBT 55, IELTS 5, DET 90, PTE 42. Transfer page lists program-specific GPAs only (e.g., Education 3.0, Engineering 3.0), no overall minimum.",
+    "enrollmentTotal": 4737,
+    "enrollmentUndergrad": 3769,
+    "intlStudentPct": 13,
+    "intlUndergradPct": 6,
+    "ipedsTuitionInState": 34940,
+    "ipedsTuitionOutState": 34940,
+    "ipedsName": "Robert Morris University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "uncgreensborouncg-mens",
@@ -6496,7 +7746,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://admissions.uncg.edu/admissions/first-year-admissions/requirements-for-first-years/; https://admissions.uncg.edu/admissions/international-admissions/international-requirements/; https://admissions.uncg.edu/admissions/transfer-admissions/requirements-for-transfers/",
     "admissionsYear": "Fall 2024",
     "admissionsConfidence": "high",
-    "admissionsNote": "Enrolled Fall 2024 first-year average HS GPA 3.63 (weighted). Transfer min 2.0 overall/transferable GPA. IELTS 6.5; TOEFL listed only as 'IBT TOEFL 4' (new 1-6 scale band), no legacy 0-120 value stated, so toefl null."
+    "admissionsNote": "Enrolled Fall 2024 first-year average HS GPA 3.63 (weighted). Transfer min 2.0 overall/transferable GPA. IELTS 6.5; TOEFL listed only as 'IBT TOEFL 4' (new 1-6 scale band), no legacy 0-120 value stated, so toefl null.",
+    "enrollmentTotal": 17743,
+    "enrollmentUndergrad": 14156,
+    "intlStudentPct": 4,
+    "intlUndergradPct": 2,
+    "ipedsTuitionInState": 7593,
+    "ipedsTuitionOutState": 23339,
+    "ipedsName": "University of North Carolina at Greensboro",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "furmanuniversity-mens",
@@ -6540,7 +7798,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.furman.edu/admissions-aid/new-student-profile/; https://www.furman.edu/admissions-aid/apply/transfer-students/",
     "admissionsYear": "2026",
     "admissionsConfidence": "medium",
-    "admissionsNote": "Unweighted core GPA of first-year class 3.68. IELTS 7.0 listed for international transfer applicants; no TOEFL minimum found."
+    "admissionsNote": "Unweighted core GPA of first-year class 3.68. IELTS 7.0 listed for international transfer applicants; no TOEFL minimum found.",
+    "enrollmentTotal": 2505,
+    "enrollmentUndergrad": 2327,
+    "intlStudentPct": 5,
+    "intlUndergradPct": 5,
+    "ipedsTuitionInState": 58312,
+    "ipedsTuitionOutState": 58312,
+    "ipedsName": "Furman University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "merceruniversity-mens",
@@ -6584,7 +7850,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://undergrad.mercer.edu/first-year-admissions/ ; https://undergrad.mercer.edu/transfer-admissions/ ; https://undergrad.mercer.edu/international-admissions/",
     "admissionsYear": "Fall 2026 incoming class",
     "admissionsConfidence": "high",
-    "admissionsNote": "Average academic GPA of Fall 2026 incoming class 3.99 (weighting not stated; not a minimum). Transfer minimum 2.5 college GPA. International min TOEFL iBT 80, IELTS 6.5, Duolingo 115."
+    "admissionsNote": "Average academic GPA of Fall 2026 incoming class 3.99 (weighting not stated; not a minimum). Transfer minimum 2.5 college GPA. International min TOEFL iBT 80, IELTS 6.5, Duolingo 115.",
+    "enrollmentTotal": 9124,
+    "enrollmentUndergrad": 4807,
+    "intlStudentPct": 4,
+    "intlUndergradPct": 2,
+    "ipedsTuitionInState": 40890,
+    "ipedsTuitionOutState": 40890,
+    "ipedsName": "Mercer University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "easttennesseestateet-mens",
@@ -6625,7 +7899,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.etsu.edu/international/english_proficiency/default.php; https://www.etsu.edu/international/apply/undergraduate.php; https://www.etsu.edu/admissions/apply/transfer-student.php",
     "admissionsYear": "2026",
     "admissionsConfidence": "high",
-    "admissionsNote": "TOEFL iBT 61 (before Jan 21 2026; new scale 3.5 after), IELTS 5.5. Minimum GPA: freshmen 2.3; transfers sliding 1.4-2.0 (2.0 at 60+ hrs), so gpaMin=2.0 for 60+ hrs. No admit-average GPA found."
+    "admissionsNote": "TOEFL iBT 61 (before Jan 21 2026; new scale 3.5 after), IELTS 5.5. Minimum GPA: freshmen 2.3; transfers sliding 1.4-2.0 (2.0 at 60+ hrs), so gpaMin=2.0 for 60+ hrs. No admit-average GPA found.",
+    "enrollmentTotal": 13586,
+    "enrollmentUndergrad": 10633,
+    "intlStudentPct": 3,
+    "intlUndergradPct": 2,
+    "ipedsTuitionInState": 9950,
+    "ipedsTuitionOutState": 13790,
+    "ipedsName": "East Tennessee State University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "woffordcollege-mens",
@@ -6669,7 +7951,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.wofford.edu/admission/apply/international-applicants",
     "admissionsYear": "2026",
     "admissionsConfidence": "high",
-    "admissionsNote": "TOEFL min 90, IELTS min 7, Duolingo 115 for non-native speakers. GPA not stated (holistic review); CDS not located. PTK scholarship: competitive transfers 3.5 CC / 3.0 four-year GPA (not admit average)."
+    "admissionsNote": "TOEFL min 90, IELTS min 7, Duolingo 115 for non-native speakers. GPA not stated (holistic review); CDS not located. PTK scholarship: competitive transfers 3.5 CC / 3.0 four-year GPA (not admit average).",
+    "enrollmentTotal": 1873,
+    "enrollmentUndergrad": 1873,
+    "intlStudentPct": 2,
+    "intlUndergradPct": 2,
+    "ipedsTuitionInState": 54100,
+    "ipedsTuitionOutState": 54100,
+    "ipedsName": "Wofford College",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "vmi-mens",
@@ -6705,7 +7995,15 @@ const INITIAL_COLLEGES = [
     "strengthLevel": 1,
     "strengthNote": "平均211位 (2026年 211位 / 2025年 211位 / 2024年 212位)",
     "siteUrl": "https://vmikeydets.com/sports/mens-soccer",
-    "localeCode": 32
+    "localeCode": 32,
+    "enrollmentTotal": 1560,
+    "enrollmentUndergrad": 1560,
+    "intlStudentPct": 2,
+    "intlUndergradPct": 2,
+    "ipedsTuitionInState": 20484,
+    "ipedsTuitionOutState": 51186,
+    "ipedsName": "Virginia Military Institute",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "lipscombuniversity-mens",
@@ -6749,7 +8047,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.lipscomb.edu/admissions/international-admissions",
     "admissionsYear": "2026",
     "admissionsConfidence": "high",
-    "admissionsNote": "TOEFL iBT 80 (550 paper), IELTS 6.5, Duolingo 105. No GPA found on official pages."
+    "admissionsNote": "TOEFL iBT 80 (550 paper), IELTS 6.5, Duolingo 105. No GPA found on official pages.",
+    "enrollmentTotal": 5047,
+    "enrollmentUndergrad": 3270,
+    "intlStudentPct": 3,
+    "intlUndergradPct": 3,
+    "ipedsTuitionInState": 38824,
+    "ipedsTuitionOutState": 38824,
+    "ipedsName": "Lipscomb University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "stetsonuniversity-mens",
@@ -6787,7 +8093,15 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://gohatters.com/sports/mens-soccer",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "localeCode": 13
+    "localeCode": 13,
+    "enrollmentTotal": 3669,
+    "enrollmentUndergrad": 2338,
+    "intlStudentPct": 6,
+    "intlUndergradPct": 9,
+    "ipedsTuitionInState": 55220,
+    "ipedsTuitionOutState": 55220,
+    "ipedsName": "Stetson University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "fgcufloridagulfcoast-mens",
@@ -6827,7 +8141,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.fgcu.edu/admissionsandaid/undergraduateadmissions/internationalstudents/ ; https://www.fgcu.edu/admissionsandaid/undergraduateadmissions/transferadmissions",
     "admissionsYear": "current",
     "admissionsConfidence": "high",
-    "admissionsNote": "TOEFL iBT min 79, IELTS 6.5, Duolingo 110. Transfer: overall 2.0 GPA (60+ credits) minimum; programs may require more. Admitted average GPA not found."
+    "admissionsNote": "TOEFL iBT min 79, IELTS 6.5, Duolingo 110. Transfer: overall 2.0 GPA (60+ credits) minimum; programs may require more. Admitted average GPA not found.",
+    "enrollmentTotal": 16167,
+    "enrollmentUndergrad": 14227,
+    "intlStudentPct": 2,
+    "intlUndergradPct": 2,
+    "ipedsTuitionInState": 6118,
+    "ipedsTuitionOutState": 25162,
+    "ipedsName": "Florida Gulf Coast University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "bellarmineuniversity-mens",
@@ -6868,7 +8190,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.bellarmine.edu/admissions/transfer/index.php",
     "admissionsYear": "current",
     "admissionsConfidence": "high",
-    "admissionsNote": "Transfer: 2.0 GPA and 24 credit hours required. TOEFL 80 on international page is for graduate only, so undergrad TOEFL left null."
+    "admissionsNote": "Transfer: 2.0 GPA and 24 credit hours required. TOEFL 80 on international page is for graduate only, so undergrad TOEFL left null.",
+    "enrollmentTotal": 2993,
+    "enrollmentUndergrad": 2351,
+    "intlStudentPct": 2,
+    "intlUndergradPct": 2,
+    "ipedsTuitionInState": 47180,
+    "ipedsTuitionOutState": 47180,
+    "ipedsName": "Bellarmine University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "centralarkansasuca-mens",
@@ -6908,7 +8238,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://uca.edu/admissions/transfer/ ; https://uca.edu/ubulletin/general-policies-information/admission-to-the-university/ ; https://uca.edu/admissions/freshman/",
     "admissionsYear": "2026-27",
     "admissionsConfidence": "high",
-    "admissionsNote": "Transfer min 2.0 cumulative. Freshman min HS GPA 2.5 (3.0 test-optional) - minimums, not typical admit GPA, so gpa null. TOEFL iBT 61, IELTS 6."
+    "admissionsNote": "Transfer min 2.0 cumulative. Freshman min HS GPA 2.5 (3.0 test-optional) - minimums, not typical admit GPA, so gpa null. TOEFL iBT 61, IELTS 6.",
+    "enrollmentTotal": 9790,
+    "enrollmentUndergrad": 7884,
+    "intlStudentPct": 4,
+    "intlUndergradPct": 4,
+    "ipedsTuitionInState": 10118,
+    "ipedsTuitionOutState": 17258,
+    "ipedsName": "University of Central Arkansas",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "jacksonvilleuniversi-mens",
@@ -6950,7 +8288,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.ju.edu/international/undergraduate-international-admissions.php",
     "admissionsYear": "current",
     "admissionsConfidence": "high",
-    "admissionsNote": "Competitive minimums: TOEFL iBT 79, IELTS 6.5 (Duolingo 105, PTE 56). GPA not found."
+    "admissionsNote": "Competitive minimums: TOEFL iBT 79, IELTS 6.5 (Duolingo 105, PTE 56). GPA not found.",
+    "enrollmentTotal": 3957,
+    "enrollmentUndergrad": 2662,
+    "intlStudentPct": 5,
+    "intlUndergradPct": 5,
+    "ipedsTuitionInState": 46180,
+    "ipedsTuitionOutState": 46180,
+    "ipedsName": "Jacksonville University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "northfloridaunf-mens",
@@ -6989,7 +8335,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.unf.edu/admissions/english-language-proficiency.html",
     "admissionsYear": "current",
     "admissionsConfidence": "high",
-    "admissionsNote": "Undergraduate indicators TOEFL 79, IELTS 6.5, Duolingo 110. GPA not found."
+    "admissionsNote": "Undergraduate indicators TOEFL 79, IELTS 6.5, Duolingo 110. GPA not found.",
+    "enrollmentTotal": 16453,
+    "enrollmentUndergrad": 14264,
+    "intlStudentPct": 3,
+    "intlUndergradPct": 2,
+    "ipedsTuitionInState": 6389,
+    "ipedsTuitionOutState": 20793,
+    "ipedsName": "University of North Florida",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "queensuniversityofch-mens",
@@ -7024,7 +8378,15 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://queensathletics.com/sports/mens-soccer",
     "financialRisk": 2,
     "financialNote": "運営収支が赤字(収入が支出の85%)、純資産が3年で12%減 / IPEDS 2020-21～2022-23",
-    "localeCode": 11
+    "localeCode": 11,
+    "enrollmentTotal": 1846,
+    "enrollmentUndergrad": 1373,
+    "intlStudentPct": 11,
+    "intlUndergradPct": 13,
+    "ipedsTuitionInState": 43285,
+    "ipedsTuitionOutState": 43285,
+    "ipedsName": "Queens University of Charlotte",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "ionauniversity-mens",
@@ -7067,7 +8429,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.iona.edu/admissions-financial-aid/international-admissions/how-apply",
     "admissionsYear": "2026",
     "admissionsConfidence": "high",
-    "admissionsNote": "TOEFL iBT 80, IELTS 6.5, Duolingo 110. GPA not found."
+    "admissionsNote": "TOEFL iBT 80, IELTS 6.5, Duolingo 110. GPA not found.",
+    "enrollmentTotal": 3720,
+    "enrollmentUndergrad": 3134,
+    "intlStudentPct": 3,
+    "intlUndergradPct": 2,
+    "ipedsTuitionInState": 45880,
+    "ipedsTuitionOutState": 45880,
+    "ipedsName": "Iona University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "quinnipiacuniversity-mens",
@@ -7113,7 +8483,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.qu.edu/admissions/undergraduate/class-profile/ ; https://www.qu.edu/admissions/undergraduate/apply/international/ ; https://www.qu.edu/admissions/undergraduate/apply/transfer/",
     "admissionsYear": "Class of 2030 (enrolling first-years)",
     "admissionsConfidence": "medium",
-    "admissionsNote": "Average GPA 3.68 of enrolling first-year class (class profile; weighted/unweighted not stated). Transfer: minimum GPA of 2.5 expected for most majors (stated expectation). TOEFL iBT 85 (550 pBT), IELTS 6.5, Duolingo 105."
+    "admissionsNote": "Average GPA 3.68 of enrolling first-year class (class profile; weighted/unweighted not stated). Transfer: minimum GPA of 2.5 expected for most majors (stated expectation). TOEFL iBT 85 (550 pBT), IELTS 6.5, Duolingo 105.",
+    "enrollmentTotal": 8918,
+    "enrollmentUndergrad": 6248,
+    "intlStudentPct": 2,
+    "intlUndergradPct": 2,
+    "ipedsTuitionInState": 53090,
+    "ipedsTuitionOutState": 53090,
+    "ipedsName": "Quinnipiac University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "rideruniversity-mens",
@@ -7151,7 +8529,15 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://gobroncs.com/sports/mens-soccer",
     "financialRisk": 3,
     "financialNote": "運営収支が赤字(収入が支出の82%)、純資産が支出の0.6年分しかない、純資産が3年で40%減、負債が総資産の65% / IPEDS 2020-21～2022-23",
-    "localeCode": 21
+    "localeCode": 21,
+    "enrollmentTotal": 4083,
+    "enrollmentUndergrad": 3244,
+    "intlStudentPct": 4,
+    "intlUndergradPct": 4,
+    "ipedsTuitionInState": 38900,
+    "ipedsTuitionOutState": 38900,
+    "ipedsName": "Rider University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "maristcollege-mens",
@@ -7194,7 +8580,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.marist.edu/admission/undergraduate/apply",
     "admissionsYear": "2025-26",
     "admissionsConfidence": "medium",
-    "admissionsNote": "Marist states middle 50% of accepted students recalculated GPA 3.3-3.8 (91-97%); midpoint used. No TOEFL/IELTS minimum found on official pages; transfer GPA not found."
+    "admissionsNote": "Marist states middle 50% of accepted students recalculated GPA 3.3-3.8 (91-97%); midpoint used. No TOEFL/IELTS minimum found on official pages; transfer GPA not found.",
+    "enrollmentTotal": 6452,
+    "enrollmentUndergrad": 5545,
+    "intlStudentPct": 4,
+    "intlUndergradPct": 2,
+    "ipedsTuitionInState": 46140,
+    "ipedsTuitionOutState": 46140,
+    "ipedsName": "Marist College",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "sienacollege-mens",
@@ -7237,7 +8631,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.siena.edu/offices/admissions/international-students/how-to-apply/; https://www.siena.edu/offices/admissions/international-students/frequently-asked-questions/; https://www.siena.edu/offices/admissions/transfer-students/",
     "admissionsYear": "2025-26",
     "admissionsConfidence": "high",
-    "admissionsNote": "Transfer min 2.5 GPA stated. TOEFL 79/IELTS 6.5 stated on how-to-apply (Duolingo 115); FAQ lists absolute minimum TOEFL 65/IELTS 5.5 with English assessment on arrival. Admitted-student average GPA not extractable from CDS PDF."
+    "admissionsNote": "Transfer min 2.5 GPA stated. TOEFL 79/IELTS 6.5 stated on how-to-apply (Duolingo 115); FAQ lists absolute minimum TOEFL 65/IELTS 5.5 with English assessment on arrival. Admitted-student average GPA not extractable from CDS PDF.",
+    "enrollmentTotal": 3623,
+    "enrollmentUndergrad": 3497,
+    "intlStudentPct": 3,
+    "intlUndergradPct": 3,
+    "ipedsTuitionInState": 44405,
+    "ipedsTuitionOutState": 44405,
+    "ipedsName": "Siena College",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "fairfielduniversity-mens",
@@ -7281,7 +8683,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.fairfield.edu/admission-and-aid/apply/international-students/application-requirements/index.html ; https://www.fairfield.edu/admission-and-aid/apply/transfer-students/index.html ; https://www.fairfield.edu/admission-and-aid/apply/first-year-applicants/index.html",
     "admissionsYear": "2026",
     "admissionsConfidence": "high",
-    "admissionsNote": "TOEFL iBT 80 for exams before Jan 21 2026 (4.5 on new scale after); IELTS 6.5; Duolingo 115. Transfer min cumulative GPA 2.5 (Arts & Sciences, Engineering, Nursing/public health), 2.8 for Dolan School of Business. First-year: stated competitive applicant has solid A/A- weighted GPA (no numeric). TOEFL 80 is general; Education school requires 84."
+    "admissionsNote": "TOEFL iBT 80 for exams before Jan 21 2026 (4.5 on new scale after); IELTS 6.5; Duolingo 115. Transfer min cumulative GPA 2.5 (Arts & Sciences, Engineering, Nursing/public health), 2.8 for Dolan School of Business. First-year: stated competitive applicant has solid A/A- weighted GPA (no numeric). TOEFL 80 is general; Education school requires 84.",
+    "enrollmentTotal": 6289,
+    "enrollmentUndergrad": 4968,
+    "intlStudentPct": 2,
+    "intlUndergradPct": 2,
+    "ipedsTuitionInState": 56360,
+    "ipedsTuitionOutState": 56360,
+    "ipedsName": "Fairfield University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "manhattanuniversity-mens",
@@ -7328,7 +8738,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://content.manhattan.edu/institutional-research/CDS_2024-2025.pdf; https://manhattan.edu/admissions/transfer; https://manhattan.edu/admissions/international/requirements",
     "admissionsYear": "2024-25",
     "admissionsConfidence": "medium",
-    "admissionsNote": "CDS 2024-25 C12 avg HS GPA of enrolled first-years 3.59 (4.0 scale; weighting not stated). Transfer min 2.5 GPA stated. TOEFL iBT 80, IELTS 6.5 (also Duolingo 110)."
+    "admissionsNote": "CDS 2024-25 C12 avg HS GPA of enrolled first-years 3.59 (4.0 scale; weighting not stated). Transfer min 2.5 GPA stated. TOEFL iBT 80, IELTS 6.5 (also Duolingo 110).",
+    "enrollmentTotal": 3495,
+    "enrollmentUndergrad": 2928,
+    "intlStudentPct": 4,
+    "intlUndergradPct": 3,
+    "ipedsTuitionInState": 50850,
+    "ipedsTuitionOutState": 50850,
+    "ipedsName": "Manhattan College",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "mountstmarys-mens",
@@ -7371,7 +8789,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://msmary.edu/admissions/international-student-admissions/international-undergraduate-student-admissions.html",
     "admissionsYear": "current",
     "admissionsConfidence": "high",
-    "admissionsNote": "TOEFL iBT 80, IELTS 6.5. No GPA stated."
+    "admissionsNote": "TOEFL iBT 80, IELTS 6.5. No GPA stated.",
+    "enrollmentTotal": 2499,
+    "enrollmentUndergrad": 1873,
+    "intlStudentPct": 5,
+    "intlUndergradPct": 4,
+    "ipedsTuitionInState": 47240,
+    "ipedsTuitionOutState": 47240,
+    "ipedsName": "Mount St. Mary's University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "niagarauniversity-mens",
@@ -7417,7 +8843,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.niagara.edu/admissions/transfer/; https://www.niagara.edu/admissions/international/",
     "admissionsYear": "2025-26",
     "admissionsConfidence": "high",
-    "admissionsNote": "Transfer page lists average transfer GPA 3.26 (listed with a % typo). TOEFL 79/IELTS 6.0 minimum for unconditional acceptance (Duolingo 110)."
+    "admissionsNote": "Transfer page lists average transfer GPA 3.26 (listed with a % typo). TOEFL 79/IELTS 6.0 minimum for unconditional acceptance (Duolingo 110).",
+    "enrollmentTotal": 4221,
+    "enrollmentUndergrad": 2747,
+    "intlStudentPct": 30,
+    "intlUndergradPct": 23,
+    "ipedsTuitionInState": 38135,
+    "ipedsTuitionOutState": 38135,
+    "ipedsName": "Niagara University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "canisiusuniversity-mens",
@@ -7452,7 +8886,15 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://gogriffs.com/sports/mens-soccer",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "localeCode": 11
+    "localeCode": 11,
+    "enrollmentTotal": 2545,
+    "enrollmentUndergrad": 1798,
+    "intlStudentPct": 6,
+    "intlUndergradPct": 6,
+    "ipedsTuitionInState": 32720,
+    "ipedsTuitionOutState": 32720,
+    "ipedsName": "Canisius University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "saintpetersuniversit-mens",
@@ -7495,7 +8937,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.saintpeters.edu/international/apply-to-an-undergraduate-program/",
     "admissionsYear": "2026",
     "admissionsConfidence": "high",
-    "admissionsNote": "TOEFL iBT min 79 for exams before 1/21/2026; new-scale min stated as 4 (text truncated). IELTS value not captured. GPA not found."
+    "admissionsNote": "TOEFL iBT min 79 for exams before 1/21/2026; new-scale min stated as 4 (text truncated). IELTS value not captured. GPA not found.",
+    "enrollmentTotal": 3673,
+    "enrollmentUndergrad": 2101,
+    "intlStudentPct": 32,
+    "intlUndergradPct": 6,
+    "ipedsTuitionInState": 41054,
+    "ipedsTuitionOutState": 41054,
+    "ipedsName": "Saint Peter's University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "saintfrancisuniversi-mens",
@@ -7531,7 +8981,15 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://sfuathletics.com/sports/mens-soccer",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "localeCode": 42
+    "localeCode": 42,
+    "enrollmentTotal": 2835,
+    "enrollmentUndergrad": 2429,
+    "intlStudentPct": 0,
+    "intlUndergradPct": 0,
+    "ipedsTuitionInState": 41720,
+    "ipedsTuitionOutState": 41720,
+    "ipedsName": "Saint Francis University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "liulongislandunivers-mens",
@@ -7568,7 +9026,15 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://liuathletics.com/sports/mens-soccer",
     "assistantCoach": "Kemar Johnson (Lead Assistant Coach/Recruiting Coordinator); Naeem Charles (Assistant Coach/Player Development); Aidan Abolfazli (Assistant Coach/Goalkeepers)",
     "assistantCoachEmail": "Kemar.Johnson@liu.edu,Naeem.Charles@liu.edu,Aidan.Abolfazli@liu.edu",
-    "localeCode": 11
+    "localeCode": 11,
+    "enrollmentTotal": 16322,
+    "enrollmentUndergrad": 11753,
+    "intlStudentPct": 6,
+    "intlUndergradPct": 2,
+    "ipedsTuitionInState": 41642,
+    "ipedsTuitionOutState": 41642,
+    "ipedsName": "Long Island University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "fairleighdickinsonfd-mens",
@@ -7610,7 +9076,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.fdu.edu/admissions/international/english-proficiency/",
     "admissionsYear": "current (undated)",
     "admissionsConfidence": "high",
-    "admissionsNote": "Regular (direct) admission: TOEFL iBT 70 (4.5 new scale), IELTS 6.0, Duolingo 100. No admitted GPA found on admissions pages."
+    "admissionsNote": "Regular (direct) admission: TOEFL iBT 70 (4.5 new scale), IELTS 6.0, Duolingo 100. No admitted GPA found on admissions pages.",
+    "enrollmentTotal": 7607,
+    "enrollmentUndergrad": 5440,
+    "intlStudentPct": 8,
+    "intlUndergradPct": 6,
+    "ipedsTuitionInState": 35822,
+    "ipedsTuitionOutState": 35822,
+    "ipedsName": "Fairleigh Dickinson University-Metropolitan Campus",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "sacredheartuniversit-mens",
@@ -7654,7 +9128,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.sacredheart.edu/admissions--aid/undergraduate-admissions/freshman-admission/ ; https://www.sacredheart.edu/admissions--aid/international-admissions/undergraduate-international-admissions/application-instructions/",
     "admissionsYear": "Fall 2026 first-year class",
     "admissionsConfidence": "medium",
-    "admissionsNote": "Average high school GPA of admitted/enrolled first-year class on 4.0 scale (weighting not stated). International page requires an English proficiency test or waiver but states no minimum score."
+    "admissionsNote": "Average high school GPA of admitted/enrolled first-year class on 4.0 scale (weighting not stated). International page requires an English proficiency test or waiver but states no minimum score.",
+    "enrollmentTotal": 11179,
+    "enrollmentUndergrad": 6960,
+    "intlStudentPct": 18,
+    "intlUndergradPct": 1,
+    "ipedsTuitionInState": 48460,
+    "ipedsTuitionOutState": 48460,
+    "ipedsName": "Sacred Heart University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "centralconnecticutst-mens",
@@ -7694,7 +9176,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.ccsu.edu/international-admissions/first-year-students ; https://www.ccsu.edu/international-admissions/transfer-students",
     "admissionsYear": "2026",
     "admissionsConfidence": "high",
-    "admissionsNote": "TOEFL iBT minimum 79 (4.5 on new scale as of 1/1/26); IELTS 6.5; DET 95; PTE 59. No admitted-student GPA or transfer minimum found on retrievable pages."
+    "admissionsNote": "TOEFL iBT minimum 79 (4.5 on new scale as of 1/1/26); IELTS 6.5; DET 95; PTE 59. No admitted-student GPA or transfer minimum found on retrievable pages.",
+    "enrollmentTotal": 9712,
+    "enrollmentUndergrad": 7917,
+    "intlStudentPct": 2,
+    "intlUndergradPct": 2,
+    "ipedsTuitionInState": 12460,
+    "ipedsTuitionOutState": 25736,
+    "ipedsName": "Central Connecticut State University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "lemoynecollege-mens",
@@ -7738,7 +9228,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.lemoyne.edu/admission/international",
     "admissionsYear": "2026",
     "admissionsConfidence": "high",
-    "admissionsNote": "TOEFL 79, IELTS 6.5, Duolingo 110. GPA not found."
+    "admissionsNote": "TOEFL 79, IELTS 6.5, Duolingo 110. GPA not found.",
+    "enrollmentTotal": 3154,
+    "enrollmentUndergrad": 2551,
+    "intlStudentPct": 2,
+    "intlUndergradPct": 2,
+    "ipedsTuitionInState": 38970,
+    "ipedsTuitionOutState": 38970,
+    "ipedsName": "Le Moyne College",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "stonehillcollege-mens",
@@ -7773,7 +9271,15 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://stonehillskyhawks.com/sports/mens-soccer",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "localeCode": 21
+    "localeCode": 21,
+    "enrollmentTotal": 2584,
+    "enrollmentUndergrad": 2515,
+    "intlStudentPct": 2,
+    "intlUndergradPct": 2,
+    "ipedsTuitionInState": 54500,
+    "ipedsTuitionOutState": 54500,
+    "ipedsName": "Stonehill College",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "howarduniversity-mens",
@@ -7811,7 +9317,15 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://hubison.com/sports/mens-soccer",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "localeCode": 11
+    "localeCode": 11,
+    "enrollmentTotal": 13416,
+    "enrollmentUndergrad": 10190,
+    "intlStudentPct": 5,
+    "intlUndergradPct": 5,
+    "ipedsTuitionInState": 33344,
+    "ipedsTuitionOutState": 33344,
+    "ipedsName": "Howard University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "mercyhurstuniversity-mens",
@@ -7854,7 +9368,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.mercyhurst.edu/admissions/international",
     "admissionsYear": "2026",
     "admissionsConfidence": "high",
-    "admissionsNote": "TOEFL min 84 overall (4.0 per section), IELTS 5.8, PTE 53, Duolingo 100. No GPA found."
+    "admissionsNote": "TOEFL min 84 overall (4.0 per section), IELTS 5.8, PTE 53, Duolingo 100. No GPA found.",
+    "enrollmentTotal": 2668,
+    "enrollmentUndergrad": 2292,
+    "intlStudentPct": 6,
+    "intlUndergradPct": 5,
+    "ipedsTuitionInState": 44510,
+    "ipedsTuitionOutState": 44510,
+    "ipedsName": "Mercyhurst University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "chicagostateuniversi-mens",
@@ -7893,7 +9415,15 @@ const INITIAL_COLLEGES = [
     "minIELTS": 6,
     "admissionsSource": "https://www.csu.edu/admissions/undergraduate/international_students.htm ; https://www.csu.edu/admissions/undergraduate/transfer_requirements.htm ; https://www.csu.edu/admissions/index.htm",
     "admissionsYear": "2026",
-    "admissionsNote": "No admitted-student average GPA found. Transfer requires 2.0 cumulative GPA (4.0); freshman direct admission 2.5 unweighted. TOEFL iBT 68, IELTS 6.0 (also ACT 18/SAT 960 accepted), valid within 2 years."
+    "admissionsNote": "No admitted-student average GPA found. Transfer requires 2.0 cumulative GPA (4.0); freshman direct admission 2.5 unweighted. TOEFL iBT 68, IELTS 6.0 (also ACT 18/SAT 960 accepted), valid within 2 years.",
+    "enrollmentTotal": 2324,
+    "enrollmentUndergrad": 1495,
+    "intlStudentPct": 8,
+    "intlUndergradPct": 4,
+    "ipedsTuitionInState": 12754,
+    "ipedsTuitionOutState": 12754,
+    "ipedsName": "Chicago State University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "siuedwardsvillesiue-mens",
@@ -7932,7 +9462,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.siue.edu/admissions/international/how-to-apply/english-proficiency.shtml",
     "admissionsYear": "2026",
     "admissionsConfidence": "high",
-    "admissionsNote": "Undergraduate min TOEFL iBT 72, IELTS 6.0 (no component below 5.5), PTE 50, Duolingo 110. No admitted GPA found on pages reached."
+    "admissionsNote": "Undergraduate min TOEFL iBT 72, IELTS 6.0 (no component below 5.5), PTE 50, Duolingo 110. No admitted GPA found on pages reached.",
+    "enrollmentTotal": 12045,
+    "enrollmentUndergrad": 8975,
+    "intlStudentPct": 7,
+    "intlUndergradPct": 2,
+    "ipedsTuitionInState": 12922,
+    "ipedsTuitionOutState": 12922,
+    "ipedsName": "Southern Illinois University-Edwardsville",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "libertyuniversity-mens",
@@ -7975,7 +9513,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.liberty.edu/residential/international/undergraduate/; https://www.liberty.edu/residential/undergraduate/",
     "admissionsYear": "2026",
     "admissionsConfidence": "high",
-    "admissionsNote": "TOEFL iBT 61 (79 for School of Aeronautics); IELTS 6.0 (6.5 Aeronautics); Duolingo 90. Liberty states no set minimum GPA for undergraduate admission (case-by-case). CDS not located."
+    "admissionsNote": "TOEFL iBT 61 (79 for School of Aeronautics); IELTS 6.0 (6.5 Aeronautics); Duolingo 90. Liberty states no set minimum GPA for undergraduate admission (case-by-case). CDS not located.",
+    "enrollmentTotal": 103068,
+    "enrollmentUndergrad": 52823,
+    "intlStudentPct": 1,
+    "intlUndergradPct": 1,
+    "ipedsTuitionInState": 21222,
+    "ipedsTuitionOutState": 21222,
+    "ipedsName": "Liberty University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "lindenwooduniversity-mens",
@@ -8010,7 +9556,15 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://lindenwoodlions.com/sports/mens-soccer",
     "financialRisk": 2,
     "financialNote": "運営収支が赤字(収入が支出の79%)、純資産が3年で13%減、授業料収入への依存74% / IPEDS 2020-21～2022-23",
-    "localeCode": 13
+    "localeCode": 13,
+    "enrollmentTotal": 7288,
+    "enrollmentUndergrad": 4933,
+    "intlStudentPct": 6,
+    "intlUndergradPct": 7,
+    "ipedsTuitionInState": 21100,
+    "ipedsTuitionOutState": 21100,
+    "ipedsName": "Lindenwood University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "easternillinoisunive-mens",
@@ -8046,7 +9600,15 @@ const INITIAL_COLLEGES = [
     "coachVerified": true,
     "assistantCoach": "Andre Cavichione",
     "assistantCoachEmail": "acavichione@eiu.edu",
-    "localeCode": 33
+    "localeCode": 33,
+    "enrollmentTotal": 8804,
+    "enrollmentUndergrad": 6849,
+    "intlStudentPct": 10,
+    "intlUndergradPct": 2,
+    "ipedsTuitionInState": 13403,
+    "ipedsTuitionOutState": 15879,
+    "ipedsName": "Eastern Illinois University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "southernindianausi-mens",
@@ -8084,7 +9646,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.usi.edu/admissions/transfer-students",
     "admissionsYear": "current",
     "admissionsConfidence": "high",
-    "admissionsNote": "Transfer min cumulative 2.0 on 4.0 scale. TOEFL not found."
+    "admissionsNote": "Transfer min cumulative 2.0 on 4.0 scale. TOEFL not found.",
+    "enrollmentTotal": 9282,
+    "enrollmentUndergrad": 7428,
+    "intlStudentPct": 1,
+    "intlUndergradPct": 1,
+    "ipedsTuitionInState": 10136,
+    "ipedsTuitionOutState": 22573,
+    "ipedsName": "University of Southern Indiana",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "highpointuniversity-mens",
@@ -8121,7 +9691,15 @@ const INITIAL_COLLEGES = [
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "assistantCoach": "Josh Gillon (Associate Head Coach); Mason Marcey (Associate Head Coach)",
     "assistantCoachEmail": "jgillon@highpoint.edu,mmarcey1@highpoint.edu",
-    "localeCode": 12
+    "localeCode": 12,
+    "enrollmentTotal": 6052,
+    "enrollmentUndergrad": 5006,
+    "intlStudentPct": 0,
+    "intlUndergradPct": 0,
+    "ipedsTuitionInState": 44208,
+    "ipedsTuitionOutState": 44208,
+    "ipedsName": "High Point University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "winthropuniversity-mens",
@@ -8161,7 +9739,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.winthrop.edu/international/freshmen-students.aspx",
     "admissionsYear": "2026",
     "admissionsConfidence": "high",
-    "admissionsNote": "TOEFL iBT 68 (520 paper); IELTS 6.0 with no subscore below 5. Same for transfers. GPA not found on official pages (CDS not located)."
+    "admissionsNote": "TOEFL iBT 68 (520 paper); IELTS 6.0 with no subscore below 5. Same for transfers. GPA not found on official pages (CDS not located).",
+    "enrollmentTotal": 4694,
+    "enrollmentUndergrad": 3787,
+    "intlStudentPct": 2,
+    "intlUndergradPct": 2,
+    "ipedsTuitionInState": 15956,
+    "ipedsTuitionOutState": 30286,
+    "ipedsName": "Winthrop University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "gardner-webbuniversi-mens",
@@ -8199,7 +9785,15 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://gwusports.com/sports/mens-soccer",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "localeCode": 42
+    "localeCode": 42,
+    "enrollmentTotal": 3125,
+    "enrollmentUndergrad": 1840,
+    "intlStudentPct": 0,
+    "intlUndergradPct": 0,
+    "ipedsTuitionInState": 33450,
+    "ipedsTuitionOutState": 33450,
+    "ipedsName": "Gardner-Webb University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "longwooduniversity-mens",
@@ -8241,7 +9835,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.longwood.edu/admissions/international-students/",
     "admissionsYear": "2025-26",
     "admissionsConfidence": "high",
-    "admissionsNote": "TOEFL min 79/80, IELTS 6.5, Duolingo 115. GPA not found on official pages (CDS not located)."
+    "admissionsNote": "TOEFL min 79/80, IELTS 6.5, Duolingo 115. GPA not found on official pages (CDS not located).",
+    "enrollmentTotal": 4545,
+    "enrollmentUndergrad": 3223,
+    "intlStudentPct": 2,
+    "intlUndergradPct": 2,
+    "ipedsTuitionInState": 15200,
+    "ipedsTuitionOutState": 27410,
+    "ipedsName": "Longwood University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "presbyteriancollege-mens",
@@ -8279,7 +9881,15 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://gobluehose.com/sports/mens-soccer",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "localeCode": 32
+    "localeCode": 32,
+    "enrollmentTotal": 1136,
+    "enrollmentUndergrad": 903,
+    "intlStudentPct": 4,
+    "intlUndergradPct": 5,
+    "ipedsTuitionInState": 43300,
+    "ipedsTuitionOutState": 43300,
+    "ipedsName": "Presbyterian College",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "uncasheville-mens",
@@ -8321,7 +9931,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://admissions.unca.edu/apply/international-students; https://admissions.unca.edu/apply/first-year-students; https://admissions.unca.edu/apply/transfer-students",
     "admissionsYear": "2026",
     "admissionsConfidence": "high",
-    "admissionsNote": "TOEFL iBT 80 (550 paper) and IELTS 6.5 are minimums considered. First-year min 2.5 weighted HS GPA; transfers typically 2.0+ cumulative (not an explicit minimum). No admitted-student average GPA found (CDS only on Google Drive, text not extractable)."
+    "admissionsNote": "TOEFL iBT 80 (550 paper) and IELTS 6.5 are minimums considered. First-year min 2.5 weighted HS GPA; transfers typically 2.0+ cumulative (not an explicit minimum). No admitted-student average GPA found (CDS only on Google Drive, text not extractable).",
+    "enrollmentTotal": 2925,
+    "enrollmentUndergrad": 2907,
+    "intlStudentPct": 2,
+    "intlUndergradPct": 2,
+    "ipedsTuitionInState": 7461,
+    "ipedsTuitionOutState": 24809,
+    "ipedsName": "University of North Carolina Asheville",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "radforduniversity-mens",
@@ -8366,7 +9984,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.radford.edu/institutional-research/_documents/cds-2025.pdf ; https://www.radford.edu/admissions/international/application-requirements.html ; https://www.radford.edu/admissions/transfer/index.html",
     "admissionsYear": "2025-26",
     "admissionsConfidence": "medium",
-    "admissionsNote": "CDS C12 avg HS GPA 3.52. TOEFL undergrad 68, IELTS undergrad 6.0 (5.5 min reading). gpaMin 2.0 is the cumulative college GPA for Virginia CC associate-degree guaranteed-transfer pathway, not general minimum."
+    "admissionsNote": "CDS C12 avg HS GPA 3.52. TOEFL undergrad 68, IELTS undergrad 6.0 (5.5 min reading). gpaMin 2.0 is the cumulative college GPA for Virginia CC associate-degree guaranteed-transfer pathway, not general minimum.",
+    "enrollmentTotal": 7531,
+    "enrollmentUndergrad": 5704,
+    "intlStudentPct": 1,
+    "intlUndergradPct": 1,
+    "ipedsTuitionInState": 12286,
+    "ipedsTuitionOutState": 25185,
+    "ipedsName": "Radford University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "uscupstate-mens",
@@ -8405,7 +10031,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://uscupstate.edu/admissions/international-students/",
     "admissionsYear": "2026",
     "admissionsConfidence": "high",
-    "admissionsNote": "TOEFL iBT 61, IELTS 6. No admitted GPA found."
+    "admissionsNote": "TOEFL iBT 61, IELTS 6. No admitted GPA found.",
+    "enrollmentTotal": 4946,
+    "enrollmentUndergrad": 4471,
+    "intlStudentPct": 2,
+    "intlUndergradPct": 2,
+    "ipedsTuitionInState": 11583,
+    "ipedsTuitionOutState": 22545,
+    "ipedsName": "University of South Carolina-Upstate",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "sdsu-mens",
@@ -8445,7 +10079,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://admissions.sdsu.edu/international/first-years ; https://admissions.sdsu.edu/transfers/gpa-requirements",
     "admissionsYear": "2026-27",
     "admissionsConfidence": "high",
-    "admissionsNote": "Intl freshman min US-equivalent GPA 3.00. Transfer min GPA varies by major (2.00-3.00+), so gpaMin null. TOEFL iBT 80 (4 on new scale). No typical admit GPA found."
+    "admissionsNote": "Intl freshman min US-equivalent GPA 3.00. Transfer min GPA varies by major (2.00-3.00+), so gpaMin null. TOEFL iBT 80 (4 on new scale). No typical admit GPA found.",
+    "enrollmentTotal": 39241,
+    "enrollmentUndergrad": 34050,
+    "intlStudentPct": 4,
+    "intlUndergradPct": 3,
+    "ipedsTuitionInState": 8290,
+    "ipedsTuitionOutState": 20170,
+    "ipedsName": "San Diego State University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "franklinpierce-mens",
@@ -8481,7 +10123,15 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://fpuravens.com/sports/mens-soccer",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "localeCode": 42
+    "localeCode": 42,
+    "enrollmentTotal": 1637,
+    "enrollmentUndergrad": 1058,
+    "intlStudentPct": 4,
+    "intlUndergradPct": 4,
+    "ipedsTuitionInState": 44963,
+    "ipedsTuitionOutState": 44963,
+    "ipedsName": "Franklin Pierce University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "charleston-mens",
@@ -8525,7 +10175,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.ucwv.edu/admissions/transfer-students/",
     "admissionsYear": "2025-26",
     "admissionsConfidence": "medium",
-    "admissionsNote": "Transfer proof of English: TOEFL iBT 68, IELTS 5.5 (transfer pathway; freshman international TOEFL not verified). Transfer min 2.0 GPA (12+ credits). Admit GPA not found."
+    "admissionsNote": "Transfer proof of English: TOEFL iBT 68, IELTS 5.5 (transfer pathway; freshman international TOEFL not verified). Transfer min 2.0 GPA (12+ credits). Admit GPA not found.",
+    "enrollmentTotal": 2758,
+    "enrollmentUndergrad": 2087,
+    "intlStudentPct": 7,
+    "intlUndergradPct": 7,
+    "ipedsTuitionInState": 32842,
+    "ipedsTuitionOutState": 32842,
+    "ipedsName": "University of Charleston",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "calpolypomona-mens",
@@ -8566,7 +10224,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.cpp.edu/admissions/international/freshmen.shtml; https://www.cpp.edu/admissions/transfer/requirements.shtml; https://www.cpp.edu/admissions/freshmen/requirements.shtml",
     "admissionsYear": "2026-27",
     "admissionsConfidence": "high",
-    "admissionsNote": "TOEFL iBT 71 (old scale; new 1-6 scale: 4.0). IELTS 6.0. Transfer min 2.00 GPA in transferable coursework. No admitted-student average GPA published; freshman min A-G GPA 2.5 CA / 3.0 non-CA (floor, not typical)."
+    "admissionsNote": "TOEFL iBT 71 (old scale; new 1-6 scale: 4.0). IELTS 6.0. Transfer min 2.00 GPA in transferable coursework. No admitted-student average GPA published; freshman min A-G GPA 2.5 CA / 3.0 non-CA (floor, not typical).",
+    "enrollmentTotal": 26848,
+    "enrollmentUndergrad": 24455,
+    "intlStudentPct": 2,
+    "intlUndergradPct": 1,
+    "ipedsTuitionInState": 7439,
+    "ipedsTuitionOutState": 19319,
+    "ipedsName": "California State Polytechnic University-Pomona",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "lynn-mens",
@@ -8603,7 +10269,15 @@ const INITIAL_COLLEGES = [
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "strengthLevel": 4,
     "strengthNote": "United Soccer Coaches D2ポール 22位 (2026-12-08)",
-    "localeCode": 13
+    "localeCode": 13,
+    "enrollmentTotal": 3501,
+    "enrollmentUndergrad": 2823,
+    "intlStudentPct": 15,
+    "intlUndergradPct": 13,
+    "ipedsTuitionInState": 42950,
+    "ipedsTuitionOutState": 42950,
+    "ipedsName": "Lynn University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "tampa-mens",
@@ -8638,7 +10312,15 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://tampaspartans.com/sports/mens-soccer",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "localeCode": 11
+    "localeCode": 11,
+    "enrollmentTotal": 11054,
+    "enrollmentUndergrad": 10111,
+    "intlStudentPct": 7,
+    "intlUndergradPct": 5,
+    "ipedsTuitionInState": 33424,
+    "ipedsTuitionOutState": 33424,
+    "ipedsName": "The University of Tampa",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "wingate-mens",
@@ -8674,7 +10356,15 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://wingatebulldogs.com/sports/mens-soccer",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "localeCode": 21
+    "localeCode": 21,
+    "enrollmentTotal": 3322,
+    "enrollmentUndergrad": 2464,
+    "intlStudentPct": 8,
+    "intlUndergradPct": 10,
+    "ipedsTuitionInState": 40196,
+    "ipedsTuitionOutState": 40196,
+    "ipedsName": "Wingate University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "tufts-mens",
@@ -8706,7 +10396,15 @@ const INITIAL_COLLEGES = [
     "campUrl": "https://www.google.com/search?q=Tufts+University+Soccer+ID+Camp",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "localeCode": 21
+    "localeCode": 21,
+    "enrollmentTotal": 13274,
+    "enrollmentUndergrad": 6877,
+    "intlStudentPct": 15,
+    "intlUndergradPct": 12,
+    "ipedsTuitionInState": 67844,
+    "ipedsTuitionOutState": 67844,
+    "ipedsName": "Tufts University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "chicago-mens",
@@ -8739,7 +10437,15 @@ const INITIAL_COLLEGES = [
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "coachVerified": true,
-    "localeCode": 11
+    "localeCode": 11,
+    "enrollmentTotal": 18339,
+    "enrollmentUndergrad": 7643,
+    "intlStudentPct": 31,
+    "intlUndergradPct": 17,
+    "ipedsTuitionInState": 66939,
+    "ipedsTuitionOutState": 66939,
+    "ipedsName": "University of Chicago",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "messiah-mens",
@@ -8771,7 +10477,15 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://gomessiah.com/sports/mens-soccer",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "localeCode": 21
+    "localeCode": 21,
+    "enrollmentTotal": 3344,
+    "enrollmentUndergrad": 2586,
+    "intlStudentPct": 2,
+    "intlUndergradPct": 2,
+    "ipedsTuitionInState": 40640,
+    "ipedsTuitionOutState": 40640,
+    "ipedsName": "Messiah University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "williams-mens",
@@ -8802,7 +10516,15 @@ const INITIAL_COLLEGES = [
     "campUrl": "https://www.google.com/search?q=Williams+College+Soccer+ID+Camp",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "localeCode": 31
+    "localeCode": 31,
+    "enrollmentTotal": 2168,
+    "enrollmentUndergrad": 2112,
+    "intlStudentPct": 10,
+    "intlUndergradPct": 8,
+    "ipedsTuitionInState": 64860,
+    "ipedsTuitionOutState": 64860,
+    "ipedsName": "Williams College",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "grandview-mens",
@@ -8842,7 +10564,15 @@ const INITIAL_COLLEGES = [
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "strengthLevel": 5,
     "strengthNote": "NAIA全米優勝 (2025)",
-    "localeCode": 12
+    "localeCode": 12,
+    "enrollmentTotal": 1796,
+    "enrollmentUndergrad": 1483,
+    "intlStudentPct": 3,
+    "intlUndergradPct": 3,
+    "ipedsTuitionInState": 33450,
+    "ipedsTuitionOutState": 33450,
+    "ipedsName": "Grand View University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "keiser-mens",
@@ -8881,7 +10611,15 @@ const INITIAL_COLLEGES = [
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "strengthLevel": 5,
     "strengthNote": "NAIA全米優勝 (2021)",
-    "localeCode": 12
+    "localeCode": 12,
+    "enrollmentTotal": 20102,
+    "enrollmentUndergrad": 17634,
+    "intlStudentPct": 2,
+    "intlUndergradPct": 2,
+    "ipedsTuitionInState": 24136,
+    "ipedsTuitionOutState": 24136,
+    "ipedsName": "Keiser University-Ft Lauderdale",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "lindseywilson-mens",
@@ -8919,7 +10657,15 @@ const INITIAL_COLLEGES = [
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "strengthLevel": 5,
     "strengthNote": "NAIA全米優勝9回 (最新2011) / 2025全米大会出場",
-    "localeCode": 33
+    "localeCode": 33,
+    "enrollmentTotal": 4055,
+    "enrollmentUndergrad": 1783,
+    "intlStudentPct": 35,
+    "intlUndergradPct": 3,
+    "ipedsTuitionInState": 27274,
+    "ipedsTuitionOutState": 27274,
+    "ipedsName": "Lindsey Wilson College",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "midamerica-mens",
@@ -8957,7 +10703,15 @@ const INITIAL_COLLEGES = [
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "strengthLevel": 5,
     "strengthNote": "NAIA全米優勝 (2023)",
-    "localeCode": 21
+    "localeCode": 21,
+    "enrollmentTotal": 1539,
+    "enrollmentUndergrad": 1185,
+    "intlStudentPct": 3,
+    "intlUndergradPct": 4,
+    "ipedsTuitionInState": 36120,
+    "ipedsTuitionOutState": 36120,
+    "ipedsName": "MidAmerica Nazarene University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "oklahomawesleyan-mens",
@@ -8992,7 +10746,15 @@ const INITIAL_COLLEGES = [
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "strengthLevel": 4,
     "strengthNote": "NAIA 2025 全米大会出場校",
-    "localeCode": 32
+    "localeCode": 32,
+    "enrollmentTotal": 947,
+    "enrollmentUndergrad": 824,
+    "intlStudentPct": 7,
+    "intlUndergradPct": 6,
+    "ipedsTuitionInState": 31466,
+    "ipedsTuitionOutState": 31466,
+    "ipedsName": "Oklahoma Wesleyan University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "riogrande-mens",
@@ -9028,7 +10790,15 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://rioredstorm.com/sports/msoc/2026-27",
     "strengthLevel": 5,
     "strengthNote": "NAIA全米優勝2回 (2003, 2015) / 2025全米大会出場",
-    "localeCode": 42
+    "localeCode": 42,
+    "enrollmentTotal": 2168,
+    "enrollmentUndergrad": 2030,
+    "intlStudentPct": 11,
+    "intlUndergradPct": 6,
+    "ipedsTuitionInState": 20560,
+    "ipedsTuitionOutState": 20560,
+    "ipedsName": "University of Rio Grande",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "iowawestern-mens",
@@ -9064,7 +10834,15 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://goreivers.com/sports/msoc",
     "graduatingStats": "2年生以上 17名 / 全43名 (40%)",
     "japaneseGraduating": "日本人13名中 2年生以上 6名 (Shin Sasaki, Taiji Ikegame, Yamato Urakami, Shion Inagaki, Koki Ogawa, Taiyo Kushida)",
-    "localeCode": 21
+    "localeCode": 21,
+    "enrollmentTotal": 5503,
+    "enrollmentUndergrad": 5503,
+    "intlStudentPct": 3,
+    "intlUndergradPct": 3,
+    "ipedsTuitionInState": 6780,
+    "ipedsTuitionOutState": 6930,
+    "ipedsName": "Iowa Western Community College",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "tylerjc-mens",
@@ -9100,7 +10878,15 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://www.apacheathletics.com/sports/mens-soccer",
     "graduatingStats": "要確認 (公式ロスター取得不可)",
     "japaneseGraduating": "要確認 (公式ロスター取得不可)",
-    "localeCode": 12
+    "localeCode": 12,
+    "enrollmentTotal": 11977,
+    "enrollmentUndergrad": 11977,
+    "intlStudentPct": 1,
+    "intlUndergradPct": 1,
+    "ipedsTuitionInState": 5002,
+    "ipedsTuitionOutState": 5752,
+    "ipedsName": "Tyler Junior College",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "monroe-mens",
@@ -9138,7 +10924,15 @@ const INITIAL_COLLEGES = [
     "fwStats": "FW 15名 / 全60名 (25%) ※位置未掲載4名",
     "graduatingStats": "2年生以上 28名 / 全60名 (47%)",
     "japaneseGraduating": "日本人3名中 2年生以上 3名 (Takuto Kawase, Jin Yamamoto, Ryoma Ichihara)",
-    "localeCode": 21
+    "localeCode": 21,
+    "enrollmentTotal": 7924,
+    "enrollmentUndergrad": 6400,
+    "intlStudentPct": 22,
+    "intlUndergradPct": 10,
+    "ipedsTuitionInState": 17922,
+    "ipedsTuitionOutState": 17922,
+    "ipedsName": "Monroe College",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "caldwell-mens",
@@ -9183,7 +10977,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.caldwell.edu/admissions/international-students/prospective-international-students/international-student-application-requirements-and-deadlines/",
     "admissionsYear": "2026",
     "admissionsConfidence": "high",
-    "admissionsNote": "Undergrad minimum TOEFL 70 (or 4 on new scale), IELTS 6.0; graduate requires TOEFL 83/IELTS 6.5; no GPA found"
+    "admissionsNote": "Undergrad minimum TOEFL 70 (or 4 on new scale), IELTS 6.0; graduate requires TOEFL 83/IELTS 6.5; no GPA found",
+    "enrollmentTotal": 1864,
+    "enrollmentUndergrad": 1448,
+    "intlStudentPct": 13,
+    "intlUndergradPct": 17,
+    "ipedsTuitionInState": 39450,
+    "ipedsTuitionOutState": 39450,
+    "ipedsName": "Caldwell University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "saltlake-mens",
@@ -9219,7 +11021,15 @@ const INITIAL_COLLEGES = [
     "fwStats": "FW 9名 / 全29名 (31%)",
     "graduatingStats": "2年生以上 13名 / 全29名 (45%)",
     "japaneseGraduating": "日本人選手なし (0名)",
-    "localeCode": 21
+    "localeCode": 21,
+    "enrollmentTotal": 26764,
+    "enrollmentUndergrad": 26764,
+    "intlStudentPct": 1,
+    "intlUndergradPct": 1,
+    "ipedsTuitionInState": 4257,
+    "ipedsTuitionOutState": 13701,
+    "ipedsName": "Salt Lake Community College",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "barton-mens",
@@ -9255,7 +11065,15 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://www.bartonsports.com/sports/msoc",
     "graduatingStats": "2年生以上 16名 / 全39名 (41%)",
     "japaneseGraduating": "日本人10名中 2年生以上 3名 (Kotaro Kimura, Masaki Tsuji, Shoma Komata)",
-    "localeCode": 41
+    "localeCode": 41,
+    "enrollmentTotal": 4393,
+    "enrollmentUndergrad": 4393,
+    "intlStudentPct": 4,
+    "intlUndergradPct": 4,
+    "ipedsTuitionInState": 3904,
+    "ipedsTuitionOutState": 4832,
+    "ipedsName": "Barton County Community College",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "calstatela-mens",
@@ -9298,7 +11116,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.calstatela.edu/admissions/english-language-proficiency; https://www.calstatela.edu/admissions/international-transfer-admission",
     "admissionsYear": "2026-27",
     "admissionsConfidence": "high",
-    "admissionsNote": "Undergrad TOEFL iBT 61 (exam before 1/21/2026); new 1-6 scale 3.5. IELTS 5.5. Transfer min 2.0 GPA. Intl freshman min 3.00 GPA last 3 yrs. No admitted-average GPA found."
+    "admissionsNote": "Undergrad TOEFL iBT 61 (exam before 1/21/2026); new 1-6 scale 3.5. IELTS 5.5. Transfer min 2.0 GPA. Intl freshman min 3.00 GPA last 3 yrs. No admitted-average GPA found.",
+    "enrollmentTotal": 25080,
+    "enrollmentUndergrad": 21527,
+    "intlStudentPct": 2,
+    "intlUndergradPct": 1,
+    "ipedsTuitionInState": 6818,
+    "ipedsTuitionOutState": 18698,
+    "ipedsName": "California State University-Los Angeles",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "barry-mens",
@@ -9342,7 +11168,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.barry.edu/en/institutional-research/quick-facts/; https://www.barry.edu/en/admissions/undergraduate/international-students/",
     "admissionsYear": "Fall 2025",
     "admissionsConfidence": "medium",
-    "admissionsNote": "Entering first-year cohort avg HS GPA 3.50 (middle 50% 3.05-3.92), enrolled not admitted; weighting unknown. Transfer TAG guarantee at 2.8 AA GPA (not a minimum)"
+    "admissionsNote": "Entering first-year cohort avg HS GPA 3.50 (middle 50% 3.05-3.92), enrolled not admitted; weighting unknown. Transfer TAG guarantee at 2.8 AA GPA (not a minimum)",
+    "enrollmentTotal": 6836,
+    "enrollmentUndergrad": 3150,
+    "intlStudentPct": 7,
+    "intlUndergradPct": 9,
+    "ipedsTuitionInState": 33450,
+    "ipedsTuitionOutState": 33450,
+    "ipedsName": "Barry University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "midwesternstate-mens",
@@ -9384,7 +11218,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://msutexas.edu/global-education/international-students/test-scores.php",
     "admissionsYear": "2026",
     "admissionsConfidence": "high",
-    "admissionsNote": "Min TOEFL 79, IELTS 6.0, PTE 53, Duolingo 100. No GPA figures found."
+    "admissionsNote": "Min TOEFL 79, IELTS 6.0, PTE 53, Duolingo 100. No GPA figures found.",
+    "enrollmentTotal": 5573,
+    "enrollmentUndergrad": 4508,
+    "intlStudentPct": 7,
+    "intlUndergradPct": 4,
+    "ipedsTuitionInState": 10310,
+    "ipedsTuitionOutState": 12260,
+    "ipedsName": "Midwestern State University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "csupueblo-mens",
@@ -9425,7 +11267,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.csupueblo.edu/admissions/prospective-students/international-students/admissions-requirements.html",
     "admissionsYear": "2026",
     "admissionsConfidence": "high",
-    "admissionsNote": "Min 2.3 cumulative transfer GPA (4.0); first-year min 2.3 weighted. TOEFL score requirement not stated numerically"
+    "admissionsNote": "Min 2.3 cumulative transfer GPA (4.0); first-year min 2.3 weighted. TOEFL score requirement not stated numerically",
+    "enrollmentTotal": 6691,
+    "enrollmentUndergrad": 4816,
+    "intlStudentPct": 1,
+    "intlUndergradPct": 1,
+    "ipedsTuitionInState": 9401,
+    "ipedsTuitionOutState": 17242,
+    "ipedsName": "Colorado State University Pueblo",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "gannon-mens",
@@ -9469,7 +11319,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.gannon.edu/admissions/global-admissions-and-outreach/apply-to-gannon/",
     "admissionsYear": "2025-26",
     "admissionsConfidence": "high",
-    "admissionsNote": "TOEFL iBT 79 (below requires ESL). GPA requirements vary by program; none found."
+    "admissionsNote": "TOEFL iBT 79 (below requires ESL). GPA requirements vary by program; none found.",
+    "enrollmentTotal": 4548,
+    "enrollmentUndergrad": 2920,
+    "intlStudentPct": 24,
+    "intlUndergradPct": 12,
+    "ipedsTuitionInState": 37951,
+    "ipedsTuitionOutState": 37951,
+    "ipedsName": "Gannon University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "simonfraser-mens",
@@ -9545,7 +11403,15 @@ const INITIAL_COLLEGES = [
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "coachVerified": true,
-    "localeCode": 13
+    "localeCode": 13,
+    "enrollmentTotal": 2230,
+    "enrollmentUndergrad": 1477,
+    "intlStudentPct": 6,
+    "intlUndergradPct": 7,
+    "ipedsTuitionInState": 30900,
+    "ipedsTuitionOutState": 30900,
+    "ipedsName": "Lenoir-Rhyne University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "rollins-mens",
@@ -9581,7 +11447,15 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://rollinssports.com/sports/mens-soccer",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "localeCode": 21
+    "localeCode": 21,
+    "enrollmentTotal": 3013,
+    "enrollmentUndergrad": 2595,
+    "intlStudentPct": 8,
+    "intlUndergradPct": 8,
+    "ipedsTuitionInState": 58300,
+    "ipedsTuitionOutState": 58300,
+    "ipedsName": "Rollins College",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "fortlewis-mens",
@@ -9620,7 +11494,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.fortlewis.edu/international",
     "admissionsYear": "2026",
     "admissionsConfidence": "high",
-    "admissionsNote": "TOEFL min given only on new 1-6 scale: 3.5; Duolingo 95, PTE 44"
+    "admissionsNote": "TOEFL min given only on new 1-6 scale: 3.5; Duolingo 95, PTE 44",
+    "enrollmentTotal": 3413,
+    "enrollmentUndergrad": 3313,
+    "intlStudentPct": 1,
+    "intlUndergradPct": 1,
+    "ipedsTuitionInState": 9670,
+    "ipedsTuitionOutState": 20798,
+    "ipedsName": "Fort Lewis College",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "csumontereybay-mens",
@@ -9661,7 +11543,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://csumb.edu/admissions-aid/how-to-apply/international/; https://csumb.edu/admissions-aid/how-to-apply/transfer/",
     "admissionsYear": "2026-27",
     "admissionsConfidence": "high",
-    "admissionsNote": "Undergrad TOEFL iBT 61 (PBT 500), IELTS 6.0. Transfer min 2.0 GPA. Intl freshman min 2.5 HS GPA. No admitted-average GPA found."
+    "admissionsNote": "Undergrad TOEFL iBT 61 (PBT 500), IELTS 6.0. Transfer min 2.0 GPA. Intl freshman min 2.5 HS GPA. No admitted-average GPA found.",
+    "enrollmentTotal": 6742,
+    "enrollmentUndergrad": 5909,
+    "intlStudentPct": 2,
+    "intlUndergradPct": 2,
+    "ipedsTuitionInState": 7437,
+    "ipedsTuitionOutState": 19317,
+    "ipedsName": "California State University-Monterey Bay",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "chicostate-mens",
@@ -9702,7 +11592,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.csuchico.edu/admissions/english-proficiency.shtml; https://www.csuchico.edu/admissions/international/requirements.shtml",
     "admissionsYear": "2026-27",
     "admissionsConfidence": "high",
-    "admissionsNote": "Undergrad TOEFL iBT 61, IELTS 6.0. Transfer min 2.0 GPA in transferable coursework (overseas transfer 2.40; intl freshman 3.0 GPA). Conditional admission without test available. No admitted-average GPA found."
+    "admissionsNote": "Undergrad TOEFL iBT 61, IELTS 6.0. Transfer min 2.0 GPA in transferable coursework (overseas transfer 2.40; intl freshman 3.0 GPA). Conditional admission without test available. No admitted-average GPA found.",
+    "enrollmentTotal": 14523,
+    "enrollmentUndergrad": 13160,
+    "intlStudentPct": 2,
+    "intlUndergradPct": 1,
+    "ipedsTuitionInState": 8064,
+    "ipedsTuitionOutState": 19944,
+    "ipedsName": "California State University-Chico",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "csusb-mens",
@@ -9745,7 +11643,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.csusb.edu/international-education/international-admissions/future-international-students/english-proficiency; https://www.csusb.edu/join-the-pack/future-students/apply/transfer-admissions-requirements",
     "admissionsYear": "2026-27",
     "admissionsConfidence": "high",
-    "admissionsNote": "Undergrad TOEFL iBT 61 (before 1/21/2026); new scale 3.5. IELTS 5.5. Transfer min 2.0 GPA (higher for Pre-Nursing/Social Work). No admitted-average GPA found."
+    "admissionsNote": "Undergrad TOEFL iBT 61 (before 1/21/2026); new scale 3.5. IELTS 5.5. Transfer min 2.0 GPA (higher for Pre-Nursing/Social Work). No admitted-average GPA found.",
+    "enrollmentTotal": 18925,
+    "enrollmentUndergrad": 16067,
+    "intlStudentPct": 3,
+    "intlUndergradPct": 1,
+    "ipedsTuitionInState": 7675,
+    "ipedsTuitionOutState": 19555,
+    "ipedsName": "California State University-San Bernardino",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "pba-mens",
@@ -9781,7 +11687,15 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://pbasailfish.com/sports/mens-soccer",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "localeCode": 12
+    "localeCode": 12,
+    "enrollmentTotal": 3875,
+    "enrollmentUndergrad": 3094,
+    "intlStudentPct": 9,
+    "intlUndergradPct": 7,
+    "ipedsTuitionInState": 37990,
+    "ipedsTuitionOutState": 37990,
+    "ipedsName": "Palm Beach Atlantic University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "floridatech-mens",
@@ -9824,7 +11738,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.fit.edu/admissions/applying/transfer/ ; https://www.fit.edu/admission/applying/international/demonstrating-english-proficiency/",
     "admissionsYear": "2025-26",
     "admissionsConfidence": "high",
-    "admissionsNote": "Transfer min cumulative GPA 2.50 (general). TOEFL iBT 80 for tests before 2026-01-01; new 1-6 scale min 4.0 after. English proficiency required for enrollment. No admitted-GPA average found."
+    "admissionsNote": "Transfer min cumulative GPA 2.50 (general). TOEFL iBT 80 for tests before 2026-01-01; new 1-6 scale min 4.0 after. English proficiency required for enrollment. No admitted-GPA average found.",
+    "enrollmentTotal": 8516,
+    "enrollmentUndergrad": 3458,
+    "intlStudentPct": 19,
+    "intlUndergradPct": 19,
+    "ipedsTuitionInState": 44360,
+    "ipedsTuitionOutState": 44360,
+    "ipedsName": "Florida Institute of Technology",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "pointloma-mens",
@@ -9860,7 +11782,15 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://plnusealions.com/sports/mens-soccer",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "localeCode": 11
+    "localeCode": 11,
+    "enrollmentTotal": 4494,
+    "enrollmentUndergrad": 3158,
+    "intlStudentPct": 1,
+    "intlUndergradPct": 1,
+    "ipedsTuitionInState": 43550,
+    "ipedsTuitionOutState": 43550,
+    "ipedsName": "Point Loma Nazarene University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "saginawvalley-mens",
@@ -9903,7 +11833,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.svsu.edu/officeofinternationalprograms/admissions/transferstudent/",
     "admissionsYear": "2026",
     "admissionsConfidence": "high",
-    "admissionsNote": "Transfer min 2.5 GPA (also 2.5 for first-year intl; below may be probationary). TOEFL iBT 61 (sum of highest section scores) per transfer page; first-year page lists new-scale 4.0. IELTS 5.5."
+    "admissionsNote": "Transfer min 2.5 GPA (also 2.5 for first-year intl; below may be probationary). TOEFL iBT 61 (sum of highest section scores) per transfer page; first-year page lists new-scale 4.0. IELTS 5.5.",
+    "enrollmentTotal": 6889,
+    "enrollmentUndergrad": 6184,
+    "intlStudentPct": 3,
+    "intlUndergradPct": 3,
+    "ipedsTuitionInState": 12240,
+    "ipedsTuitionOutState": 28752,
+    "ipedsName": "Saginaw Valley State University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "uindy-mens",
@@ -9944,7 +11882,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://uindy.edu/admissions/admissions-transfers",
     "admissionsYear": "2026",
     "admissionsConfidence": "high",
-    "admissionsNote": "Transfer: 12+ college credits and 2.0 cumulative GPA for full-time admission. No admitted avg GPA or TOEFL minimum found on official pages."
+    "admissionsNote": "Transfer: 12+ college credits and 2.0 cumulative GPA for full-time admission. No admitted avg GPA or TOEFL minimum found on official pages.",
+    "enrollmentTotal": 5447,
+    "enrollmentUndergrad": 3957,
+    "intlStudentPct": 9,
+    "intlUndergradPct": 10,
+    "ipedsTuitionInState": 36136,
+    "ipedsTuitionOutState": 36136,
+    "ipedsName": "University of Indianapolis",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "lander-mens",
@@ -9985,7 +11931,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.lander.edu/admissions/undergraduate/international-students/how-to-apply.html; https://www.lander.edu/admissions/undergraduate/transfer-students.html",
     "admissionsYear": "2026",
     "admissionsConfidence": "high",
-    "admissionsNote": "TOEFL min 70 (IELTS 6.0, no subscore <5.0). Transfer min 2.0 cumulative GPA (12+ hrs). No admitted-GPA average found; CDS not located."
+    "admissionsNote": "TOEFL min 70 (IELTS 6.0, no subscore <5.0). Transfer min 2.0 cumulative GPA (12+ hrs). No admitted-GPA average found; CDS not located.",
+    "enrollmentTotal": 4363,
+    "enrollmentUndergrad": 3669,
+    "intlStudentPct": 3,
+    "intlUndergradPct": 3,
+    "ipedsTuitionInState": 11700,
+    "ipedsTuitionOutState": 21300,
+    "ipedsName": "Lander University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "youngharris-mens",
@@ -10021,7 +11975,15 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://yhcathletics.com/sports/mens-soccer",
     "financialRisk": 2,
     "financialNote": "運営収支が赤字(収入が支出の79%)、純資産が3年で11%減 / IPEDS 2020-21～2022-23",
-    "localeCode": 43
+    "localeCode": 43,
+    "enrollmentTotal": 1420,
+    "enrollmentUndergrad": 1403,
+    "intlStudentPct": 4,
+    "intlUndergradPct": 4,
+    "ipedsTuitionInState": 32305,
+    "ipedsTuitionOutState": 32305,
+    "ipedsName": "Young Harris College",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "snhu-mens",
@@ -10059,7 +12021,15 @@ const INITIAL_COLLEGES = [
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "strengthLevel": 5,
     "strengthNote": "United Soccer Coaches D2ポール 10位 (2026-12-08)",
-    "localeCode": 22
+    "localeCode": 22,
+    "enrollmentTotal": 184099,
+    "enrollmentUndergrad": 159653,
+    "intlStudentPct": 1,
+    "intlUndergradPct": 1,
+    "ipedsTuitionInState": 16450,
+    "ipedsTuitionOutState": 16450,
+    "ipedsName": "Southern New Hampshire University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "maryville-mens",
@@ -10097,7 +12067,15 @@ const INITIAL_COLLEGES = [
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "strengthLevel": 4,
     "strengthNote": "United Soccer Coaches D2ポール 21位 (2026-12-08)",
-    "localeCode": 21
+    "localeCode": 21,
+    "enrollmentTotal": 9883,
+    "enrollmentUndergrad": 6062,
+    "intlStudentPct": 3,
+    "intlUndergradPct": 3,
+    "ipedsTuitionInState": 27166,
+    "ipedsTuitionOutState": 27166,
+    "ipedsName": "Maryville University of Saint Louis",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "tiffin-mens",
@@ -10132,7 +12110,15 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://gotiffindragons.com/sports/mens-soccer",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "localeCode": 32
+    "localeCode": 32,
+    "enrollmentTotal": 3598,
+    "enrollmentUndergrad": 2669,
+    "intlStudentPct": 6,
+    "intlUndergradPct": 4,
+    "ipedsTuitionInState": 32400,
+    "ipedsTuitionOutState": 32400,
+    "ipedsName": "Tiffin University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "seattlepacific-mens",
@@ -10176,7 +12162,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://spu.edu/undergraduate-admissions/apply/international-students ; https://spu.edu/undergraduate-admissions/apply/transfer-students",
     "admissionsYear": "2025-26",
     "admissionsConfidence": "high",
-    "admissionsNote": "Transfer: typically min 2.5 GPA for general admission. TOEFL iBT 79 for tests before 2026; post-Jan-2026 new-scale min 4 (1-6 scale). English waiver for transfer GPA 3.0+. Admit GPA not found."
+    "admissionsNote": "Transfer: typically min 2.5 GPA for general admission. TOEFL iBT 79 for tests before 2026; post-Jan-2026 new-scale min 4 (1-6 scale). English waiver for transfer GPA 3.0+. Admit GPA not found.",
+    "enrollmentTotal": 2659,
+    "enrollmentUndergrad": 2082,
+    "intlStudentPct": 7,
+    "intlUndergradPct": 6,
+    "ipedsTuitionInState": 38814,
+    "ipedsTuitionOutState": 38814,
+    "ipedsName": "Seattle Pacific University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "southeastern-mens",
@@ -10210,7 +12204,15 @@ const INITIAL_COLLEGES = [
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "coachVerified": true,
-    "localeCode": 12
+    "localeCode": 12,
+    "enrollmentTotal": 10400,
+    "enrollmentUndergrad": 9167,
+    "intlStudentPct": 2,
+    "intlUndergradPct": 1,
+    "ipedsTuitionInState": 31732,
+    "ipedsTuitionOutState": 31732,
+    "ipedsName": "Southeastern University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "warner-mens",
@@ -10244,7 +12246,15 @@ const INITIAL_COLLEGES = [
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "coachVerified": true,
-    "localeCode": 41
+    "localeCode": 41,
+    "enrollmentTotal": 891,
+    "enrollmentUndergrad": 798,
+    "intlStudentPct": 4,
+    "intlUndergradPct": 5,
+    "ipedsTuitionInState": 28160,
+    "ipedsTuitionOutState": 28160,
+    "ipedsName": "Warner University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "avemaria-mens",
@@ -10278,7 +12288,15 @@ const INITIAL_COLLEGES = [
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "coachVerified": true,
     "siteUrl": "https://avemariagyrenes.com/sports/mens-soccer",
-    "localeCode": 42
+    "localeCode": 42,
+    "enrollmentTotal": 1335,
+    "enrollmentUndergrad": 1250,
+    "intlStudentPct": 2,
+    "intlUndergradPct": 2,
+    "ipedsTuitionInState": 28222,
+    "ipedsTuitionOutState": 28222,
+    "ipedsName": "Ave Maria University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "floridamemorial-mens",
@@ -10312,7 +12330,15 @@ const INITIAL_COLLEGES = [
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "coachVerified": true,
-    "localeCode": 21
+    "localeCode": 21,
+    "enrollmentTotal": 1365,
+    "enrollmentUndergrad": 1299,
+    "intlStudentPct": 13,
+    "intlUndergradPct": 13,
+    "ipedsTuitionInState": 19110,
+    "ipedsTuitionOutState": 19110,
+    "ipedsName": "Florida Memorial University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "georgiagwinnett-mens",
@@ -10347,7 +12373,15 @@ const INITIAL_COLLEGES = [
     "coachVerified": true,
     "strengthLevel": 4,
     "strengthNote": "NAIA 2025 全米大会出場校",
-    "localeCode": 21
+    "localeCode": 21,
+    "enrollmentTotal": 11907,
+    "enrollmentUndergrad": 11907,
+    "intlStudentPct": 3,
+    "intlUndergradPct": 3,
+    "ipedsTuitionInState": 4458,
+    "ipedsTuitionOutState": 13244,
+    "ipedsName": "Georgia Gwinnett College",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "thomasuniversity-mens",
@@ -10381,7 +12415,15 @@ const INITIAL_COLLEGES = [
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "coachVerified": true,
-    "localeCode": 32
+    "localeCode": 32,
+    "enrollmentTotal": 1583,
+    "enrollmentUndergrad": 882,
+    "intlStudentPct": 0,
+    "intlUndergradPct": 0,
+    "ipedsTuitionInState": 11640,
+    "ipedsTuitionOutState": 11640,
+    "ipedsName": "Thomas University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "pointuniversity-mens",
@@ -10413,7 +12455,15 @@ const INITIAL_COLLEGES = [
     "campUrl": "https://www.google.com/search?q=Point+University+Soccer+ID+Camp",
     "financialRisk": 2,
     "financialNote": "純資産が支出の0.7年分しかない、純資産が3年で15%減、負債が総資産の62% / IPEDS 2020-21～2022-23",
-    "localeCode": 32
+    "localeCode": 32,
+    "enrollmentTotal": 2827,
+    "enrollmentUndergrad": 2617,
+    "intlStudentPct": 1,
+    "intlUndergradPct": 1,
+    "ipedsTuitionInState": 22300,
+    "ipedsTuitionOutState": 22300,
+    "ipedsName": "Point University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "cumberlands-mens",
@@ -10450,7 +12500,15 @@ const INITIAL_COLLEGES = [
     "coachVerified": true,
     "strengthLevel": 4,
     "strengthNote": "NAIA 2025 全米大会出場校",
-    "localeCode": 33
+    "localeCode": 33,
+    "enrollmentTotal": 20327,
+    "enrollmentUndergrad": 6091,
+    "intlStudentPct": 0,
+    "intlUndergradPct": 0,
+    "ipedsTuitionInState": 9875,
+    "ipedsTuitionOutState": 9875,
+    "ipedsName": "University of the Cumberlands",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "cumberlanduniversity-mens",
@@ -10487,7 +12545,15 @@ const INITIAL_COLLEGES = [
     "coachVerified": true,
     "strengthLevel": 4,
     "strengthNote": "NAIA 2025 全米大会出場校",
-    "localeCode": 31
+    "localeCode": 31,
+    "enrollmentTotal": 3072,
+    "enrollmentUndergrad": 2652,
+    "intlStudentPct": 9,
+    "intlUndergradPct": 4,
+    "ipedsTuitionInState": 27840,
+    "ipedsTuitionOutState": 27840,
+    "ipedsName": "Cumberland University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "campbellsville-mens",
@@ -10521,7 +12587,15 @@ const INITIAL_COLLEGES = [
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "coachVerified": true,
-    "localeCode": 32
+    "localeCode": 32,
+    "enrollmentTotal": 12451,
+    "enrollmentUndergrad": 6853,
+    "intlStudentPct": 35,
+    "intlUndergradPct": 4,
+    "ipedsTuitionInState": 26990,
+    "ipedsTuitionOutState": 26990,
+    "ipedsName": "Campbellsville University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "georgetowncollege-mens",
@@ -10555,7 +12629,15 @@ const INITIAL_COLLEGES = [
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "coachVerified": true,
-    "localeCode": 31
+    "localeCode": 31,
+    "enrollmentTotal": 1463,
+    "enrollmentUndergrad": 1200,
+    "intlStudentPct": 3,
+    "intlUndergradPct": 4,
+    "ipedsTuitionInState": 42010,
+    "ipedsTuitionOutState": 42010,
+    "ipedsName": "Georgetown College",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "faulkner-mens",
@@ -10594,7 +12676,15 @@ const INITIAL_COLLEGES = [
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "strengthLevel": 4,
     "strengthNote": "NAIA 2025 全米大会出場校",
-    "localeCode": 12
+    "localeCode": 12,
+    "enrollmentTotal": 2933,
+    "enrollmentUndergrad": 1793,
+    "intlStudentPct": 3,
+    "intlUndergradPct": 4,
+    "ipedsTuitionInState": 23920,
+    "ipedsTuitionOutState": 23920,
+    "ipedsName": "Faulkner University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "williamcarey-mens",
@@ -10631,7 +12721,15 @@ const INITIAL_COLLEGES = [
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "strengthLevel": 4,
     "strengthNote": "NAIA 2025 全米大会出場校",
-    "localeCode": 13
+    "localeCode": 13,
+    "enrollmentTotal": 5448,
+    "enrollmentUndergrad": 3113,
+    "intlStudentPct": 5,
+    "intlUndergradPct": 4,
+    "ipedsTuitionInState": 14685,
+    "ipedsTuitionOutState": 14685,
+    "ipedsName": "William Carey University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "tennesseewesleyan-mens",
@@ -10665,7 +12763,15 @@ const INITIAL_COLLEGES = [
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "coachVerified": true,
-    "localeCode": 32
+    "localeCode": 32,
+    "enrollmentTotal": 1074,
+    "enrollmentUndergrad": 857,
+    "intlStudentPct": 11,
+    "intlUndergradPct": 7,
+    "ipedsTuitionInState": 29264,
+    "ipedsTuitionOutState": 29264,
+    "ipedsName": "Tennessee Wesleyan University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "reinhardt-mens",
@@ -10699,7 +12805,15 @@ const INITIAL_COLLEGES = [
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "coachVerified": true,
     "siteUrl": "https://reinhardteagles.com/sports/msoc/2026-27",
-    "localeCode": 41
+    "localeCode": 41,
+    "enrollmentTotal": 1170,
+    "enrollmentUndergrad": 1082,
+    "intlStudentPct": 4,
+    "intlUndergradPct": 4,
+    "ipedsTuitionInState": 28420,
+    "ipedsTuitionOutState": 28420,
+    "ipedsName": "Reinhardt University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "texaswesleyan-mens",
@@ -10733,7 +12847,15 @@ const INITIAL_COLLEGES = [
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "coachVerified": true,
-    "localeCode": 11
+    "localeCode": 11,
+    "enrollmentTotal": 2595,
+    "enrollmentUndergrad": 1910,
+    "intlStudentPct": 6,
+    "intlUndergradPct": 7,
+    "ipedsTuitionInState": 37934,
+    "ipedsTuitionOutState": 37934,
+    "ipedsName": "Texas Wesleyan University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "oklahomacity-mens",
@@ -10772,7 +12894,15 @@ const INITIAL_COLLEGES = [
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "strengthLevel": 4,
     "strengthNote": "NAIA 2025 全米大会出場校",
-    "localeCode": 11
+    "localeCode": 11,
+    "enrollmentTotal": 2763,
+    "enrollmentUndergrad": 1447,
+    "intlStudentPct": 10,
+    "intlUndergradPct": 5,
+    "ipedsTuitionInState": 33586,
+    "ipedsTuitionOutState": 33586,
+    "ipedsName": "Oklahoma City University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "bellevue-mens",
@@ -10806,7 +12936,15 @@ const INITIAL_COLLEGES = [
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "coachVerified": true,
     "siteUrl": "https://bubruins.com/sports/msoc/2026-27",
-    "localeCode": 21
+    "localeCode": 21,
+    "enrollmentTotal": 14476,
+    "enrollmentUndergrad": 11096,
+    "intlStudentPct": 0,
+    "intlUndergradPct": 0,
+    "ipedsTuitionInState": 8886,
+    "ipedsTuitionOutState": 8886,
+    "ipedsName": "Bellevue University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "benedictine-mens",
@@ -10840,7 +12978,15 @@ const INITIAL_COLLEGES = [
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "coachVerified": true,
-    "localeCode": 32
+    "localeCode": 32,
+    "enrollmentTotal": 2465,
+    "enrollmentUndergrad": 2391,
+    "intlStudentPct": 1,
+    "intlUndergradPct": 1,
+    "ipedsTuitionInState": 34800,
+    "ipedsTuitionOutState": 34800,
+    "ipedsName": "Benedictine College",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "baker-mens",
@@ -10877,7 +13023,15 @@ const INITIAL_COLLEGES = [
     "coachVerified": true,
     "strengthLevel": 4,
     "strengthNote": "NAIA 2025 全米大会出場校",
-    "localeCode": 42
+    "localeCode": 42,
+    "enrollmentTotal": 1945,
+    "enrollmentUndergrad": 1457,
+    "intlStudentPct": 2,
+    "intlUndergradPct": 2,
+    "ipedsTuitionInState": 33900,
+    "ipedsTuitionOutState": 33900,
+    "ipedsName": "Baker University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "avila-mens",
@@ -10911,7 +13065,15 @@ const INITIAL_COLLEGES = [
     "financialRisk": 2,
     "financialNote": "運営収支がやや赤字(収入が支出の94%)、純資産が支出の0.9年分と薄い、純資産が3年で19%減 / IPEDS 2020-21～2022-23",
     "coachVerified": true,
-    "localeCode": 11
+    "localeCode": 11,
+    "enrollmentTotal": 1733,
+    "enrollmentUndergrad": 1196,
+    "intlStudentPct": 12,
+    "intlUndergradPct": 2,
+    "ipedsTuitionInState": 38672,
+    "ipedsTuitionOutState": 38672,
+    "ipedsName": "Avila University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "columbiacollegemo-mens",
@@ -10945,7 +13107,15 @@ const INITIAL_COLLEGES = [
     "financialNote": "運営収支が赤字(収入が支出の82%)、純資産が3年で14%減 / IPEDS 2020-21～2022-23",
     "coachVerified": true,
     "siteUrl": "https://columbiacougars.com/sports/mens-soccer",
-    "localeCode": 12
+    "localeCode": 12,
+    "enrollmentTotal": 6046,
+    "enrollmentUndergrad": 5633,
+    "intlStudentPct": 4,
+    "intlUndergradPct": 3,
+    "ipedsTuitionInState": 24326,
+    "ipedsTuitionOutState": 24326,
+    "ipedsName": "Columbia College",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "indianawesleyan-mens",
@@ -10982,7 +13152,15 @@ const INITIAL_COLLEGES = [
     "coachVerified": true,
     "strengthLevel": 4,
     "strengthNote": "NAIA 2025 全米大会出場校",
-    "localeCode": 32
+    "localeCode": 32,
+    "enrollmentTotal": 2207,
+    "enrollmentUndergrad": 2079,
+    "intlStudentPct": 1,
+    "intlUndergradPct": 1,
+    "ipedsTuitionInState": 31168,
+    "ipedsTuitionOutState": 31168,
+    "ipedsName": "Indiana Wesleyan University-Marion",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "pikeville-mens",
@@ -11016,7 +13194,15 @@ const INITIAL_COLLEGES = [
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "coachVerified": true,
     "siteUrl": "https://upikebears.com/sports/mens-soccer",
-    "localeCode": 33
+    "localeCode": 33,
+    "enrollmentTotal": 2610,
+    "enrollmentUndergrad": 1596,
+    "intlStudentPct": 2,
+    "intlUndergradPct": 3,
+    "ipedsTuitionInState": 24150,
+    "ipedsTuitionOutState": 24150,
+    "ipedsName": "University of Pikeville",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "shawneestate-mens",
@@ -11054,7 +13240,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.shawnee.edu/admissions/international/requirements.html",
     "admissionsYear": "2025-26",
     "admissionsConfidence": "high",
-    "admissionsNote": "TOEFL iBT 60 minimum (Nursing needs 84). No GPA found."
+    "admissionsNote": "TOEFL iBT 60 minimum (Nursing needs 84). No GPA found.",
+    "enrollmentTotal": 3206,
+    "enrollmentUndergrad": 2982,
+    "intlStudentPct": 2,
+    "intlUndergradPct": 2,
+    "ipedsTuitionInState": 9622,
+    "ipedsTuitionOutState": 16157,
+    "ipedsName": "Shawnee State University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "westmont-mens",
@@ -11092,7 +13286,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.westmont.edu/admissions/international-students",
     "admissionsYear": "2026",
     "admissionsConfidence": "high",
-    "admissionsNote": "TOEFL/IELTS minimums stated; no admitted GPA found"
+    "admissionsNote": "TOEFL/IELTS minimums stated; no admitted GPA found",
+    "enrollmentTotal": 1310,
+    "enrollmentUndergrad": 1310,
+    "intlStudentPct": 2,
+    "intlUndergradPct": 2,
+    "ipedsTuitionInState": 51790,
+    "ipedsTuitionOutState": 51790,
+    "ipedsName": "Westmont College",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "vanguard-mens",
@@ -11126,7 +13328,15 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://vanguardlions.com/sports/mens-soccer",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "localeCode": 12
+    "localeCode": 12,
+    "enrollmentTotal": 2219,
+    "enrollmentUndergrad": 1987,
+    "intlStudentPct": 0,
+    "intlUndergradPct": 0,
+    "ipedsTuitionInState": 39950,
+    "ipedsTuitionOutState": 39950,
+    "ipedsName": "Vanguard University of Southern California",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "corban-mens",
@@ -11160,7 +13370,15 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://corbanwarriors.com/sports/mens-soccer",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "localeCode": 12
+    "localeCode": 12,
+    "enrollmentTotal": 866,
+    "enrollmentUndergrad": 785,
+    "intlStudentPct": 0,
+    "intlUndergradPct": 1,
+    "ipedsTuitionInState": 37208,
+    "ipedsTuitionOutState": 37208,
+    "ipedsName": "Corban University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "saintleo-mens",
@@ -11203,7 +13421,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.saintleo.edu/admissions/international",
     "admissionsYear": "2025-26",
     "admissionsConfidence": "high",
-    "admissionsNote": "Page states undergraduate GPA minimum 2.0/4.0 (holistic review); direct-entry TOEFL iBT 71, IELTS 6.0. No admitted-average GPA found."
+    "admissionsNote": "Page states undergraduate GPA minimum 2.0/4.0 (holistic review); direct-entry TOEFL iBT 71, IELTS 6.0. No admitted-average GPA found.",
+    "enrollmentTotal": 10231,
+    "enrollmentUndergrad": 7603,
+    "intlStudentPct": 8,
+    "intlUndergradPct": 4,
+    "ipedsTuitionInState": 28360,
+    "ipedsTuitionOutState": 28360,
+    "ipedsName": "Saint Leo University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "novasoutheastern-mens",
@@ -11237,7 +13463,15 @@ const INITIAL_COLLEGES = [
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "coachVerified": true,
-    "localeCode": 21
+    "localeCode": 21,
+    "enrollmentTotal": 20877,
+    "enrollmentUndergrad": 7219,
+    "intlStudentPct": 5,
+    "intlUndergradPct": 6,
+    "ipedsTuitionInState": 37080,
+    "ipedsTuitionOutState": 37080,
+    "ipedsName": "Nova Southeastern University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "floridasouthern-mens",
@@ -11271,7 +13505,15 @@ const INITIAL_COLLEGES = [
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "coachVerified": true,
-    "localeCode": 12
+    "localeCode": 12,
+    "enrollmentTotal": 3194,
+    "enrollmentUndergrad": 2626,
+    "intlStudentPct": 4,
+    "intlUndergradPct": 4,
+    "ipedsTuitionInState": 42360,
+    "ipedsTuitionOutState": 42360,
+    "ipedsName": "Florida Southern College",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "eckerd-mens",
@@ -11309,7 +13551,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.eckerd.edu/admission/international/",
     "admissionsYear": "2026",
     "admissionsConfidence": "high",
-    "admissionsNote": "TOEFL iBT 79 or 4.0 on new scale; no GPA found"
+    "admissionsNote": "TOEFL iBT 79 or 4.0 on new scale; no GPA found",
+    "enrollmentTotal": 1986,
+    "enrollmentUndergrad": 1986,
+    "intlStudentPct": 4,
+    "intlUndergradPct": 4,
+    "ipedsTuitionInState": 50374,
+    "ipedsTuitionOutState": 50374,
+    "ipedsName": "Eckerd College",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "flagler-mens",
@@ -11345,7 +13595,15 @@ const INITIAL_COLLEGES = [
     "coachVerified": true,
     "strengthLevel": 5,
     "strengthNote": "United Soccer Coaches D2ポール 4位 (2026-12-08)",
-    "localeCode": 23
+    "localeCode": 23,
+    "enrollmentTotal": 2441,
+    "enrollmentUndergrad": 2432,
+    "intlStudentPct": 4,
+    "intlUndergradPct": 4,
+    "ipedsTuitionInState": 26610,
+    "ipedsTuitionOutState": 26610,
+    "ipedsName": "Flagler College",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "westflorida-mens",
@@ -11386,7 +13644,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://uwf.edu/academic-affairs/departments/institutional-research/uwf-common-data-set/ (CDS_2025_2026.pdf C12) ; https://uwf.edu/admissions/undergraduate/apply/international/requirements/",
     "admissionsYear": "CDS 2025-26",
     "admissionsConfidence": "medium",
-    "admissionsNote": "CDS C12 average HS GPA 3.65 of enrolled first-time first-year students (4.0 scale; enrolled not admitted). Transfer min 2.00 college GPA overall and at last institution; international freshman min 2.50 HS GPA. TOEFL 79 for exams before Jan 21 2026 (4.5 on new scale after); IELTS 6.0; UWF holistic review."
+    "admissionsNote": "CDS C12 average HS GPA 3.65 of enrolled first-time first-year students (4.0 scale; enrolled not admitted). Transfer min 2.00 college GPA overall and at last institution; international freshman min 2.50 HS GPA. TOEFL 79 for exams before Jan 21 2026 (4.5 on new scale after); IELTS 6.0; UWF holistic review.",
+    "enrollmentTotal": 14371,
+    "enrollmentUndergrad": 9661,
+    "intlStudentPct": 4,
+    "intlUndergradPct": 2,
+    "ipedsTuitionInState": 6360,
+    "ipedsTuitionOutState": 19241,
+    "ipedsName": "University of West Florida",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "leeuniversity-mens",
@@ -11424,7 +13690,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.leeuniversity.edu/wp-content/uploads/FA25_UpdatedInternationalStudentBooklet.pdf",
     "admissionsYear": "2025",
     "admissionsConfidence": "high",
-    "admissionsNote": "Intl booklet FA25: TOEFL iBT 45+ (PBT 450), IELTS 6, Duolingo 80. Alternative: SAT/ACT accepted per web page. No admitted-GPA found."
+    "admissionsNote": "Intl booklet FA25: TOEFL iBT 45+ (PBT 450), IELTS 6, Duolingo 80. Alternative: SAT/ACT accepted per web page. No admitted-GPA found.",
+    "enrollmentTotal": 3680,
+    "enrollmentUndergrad": 3253,
+    "intlStudentPct": 3,
+    "intlUndergradPct": 2,
+    "ipedsTuitionInState": 22690,
+    "ipedsTuitionOutState": 22690,
+    "ipedsName": "Lee University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "unionuniversity-mens",
@@ -11458,7 +13732,15 @@ const INITIAL_COLLEGES = [
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "coachVerified": true,
-    "localeCode": 13
+    "localeCode": 13,
+    "enrollmentTotal": 2674,
+    "enrollmentUndergrad": 1891,
+    "intlStudentPct": 1,
+    "intlUndergradPct": 2,
+    "ipedsTuitionInState": 38450,
+    "ipedsTuitionOutState": 38450,
+    "ipedsName": "Union University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "valdostastate-mens",
@@ -11498,7 +13780,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.valdosta.edu/administration/institutional-research/documents/common-data-set/cds-2024-2025.pdf ; https://www.valdosta.edu/admissions/undergraduate/student-information/international-students.php ; https://www.valdosta.edu/admissions/undergraduate/student-information/transfer-students.php",
     "admissionsYear": "2024-25",
     "admissionsConfidence": "medium",
-    "admissionsNote": "CDS Fall 2024 C12 avg HS GPA 3.43. Transfer min 2.0 cumulative. TOEFL iBT 69, IELTS 6.0."
+    "admissionsNote": "CDS Fall 2024 C12 avg HS GPA 3.43. Transfer min 2.0 cumulative. TOEFL iBT 69, IELTS 6.0.",
+    "enrollmentTotal": 10151,
+    "enrollmentUndergrad": 7230,
+    "intlStudentPct": 1,
+    "intlUndergradPct": 1,
+    "ipedsTuitionInState": 6007,
+    "ipedsTuitionOutState": 17062,
+    "ipedsName": "Valdosta State University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "columbusstate-mens",
@@ -11537,7 +13827,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.columbusstate.edu/institutional-research/_docs/common-data-set/cds-2024-2025.pdf ; https://www.columbusstate.edu/admissions/international/freshmen.php ; https://www.columbusstate.edu/admissions/international/transfer.php",
     "admissionsYear": "2024-25",
     "admissionsConfidence": "medium",
-    "admissionsNote": "CDS C12 avg HS GPA 3.18 (enrolled first-years). Transfer min college GPA 2.0 (intl transfer page); intl freshman min GPA 2.5 w/ evaluation. TOEFL 69 (iBT; Essentials not accepted), IELTS 6.0."
+    "admissionsNote": "CDS C12 avg HS GPA 3.18 (enrolled first-years). Transfer min college GPA 2.0 (intl transfer page); intl freshman min GPA 2.5 w/ evaluation. TOEFL 69 (iBT; Essentials not accepted), IELTS 6.0.",
+    "enrollmentTotal": 7610,
+    "enrollmentUndergrad": 6008,
+    "intlStudentPct": 2,
+    "intlUndergradPct": 1,
+    "ipedsTuitionInState": 5751,
+    "ipedsTuitionOutState": 16805,
+    "ipedsName": "Columbus State University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "northgeorgia-mens",
@@ -11582,7 +13880,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.ung.edu/institutional-effectiveness-research-administration/_uploads/files/common-data-sets/cds-2024-2025-final.xlsx ; https://ung.edu/undergraduate-admissions/how-to-apply/international-student.php",
     "admissionsYear": "2024-25",
     "admissionsConfidence": "medium",
-    "admissionsNote": "CDS C12 avg HS GPA 3.4. Transfer min 2.0. Bachelor pathway TOEFL iBT 79 if taken before 2026 (new scale 4.0); associate pathway 69 (3.5 new); IELTS 6.5 bachelor (6.0 associate)."
+    "admissionsNote": "CDS C12 avg HS GPA 3.4. Transfer min 2.0. Bachelor pathway TOEFL iBT 79 if taken before 2026 (new scale 4.0); associate pathway 69 (3.5 new); IELTS 6.5 bachelor (6.0 associate).",
+    "enrollmentTotal": 18074,
+    "enrollmentUndergrad": 17242,
+    "intlStudentPct": 1,
+    "intlUndergradPct": 1,
+    "ipedsTuitionInState": 5009,
+    "ipedsTuitionOutState": 15441,
+    "ipedsName": "University of North Georgia",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "uscaiken-mens",
@@ -11620,7 +13926,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.usca.edu/admissions/admission-types/international/english-proficiency-requirements/; https://www.usca.edu/admissions/admission-types/transfer/",
     "admissionsYear": "2026",
     "admissionsConfidence": "high",
-    "admissionsNote": "TOEFL iBT 80+ regular admission (61-79 provisional); IELTS 6.0 regular (5.5-6.0 provisional). Transfer min 2.0 GPA on 12+ transferable hours. No admitted-GPA average found."
+    "admissionsNote": "TOEFL iBT 80+ regular admission (61-79 provisional); IELTS 6.0 regular (5.5-6.0 provisional). Transfer min 2.0 GPA on 12+ transferable hours. No admitted-GPA average found.",
+    "enrollmentTotal": 3855,
+    "enrollmentUndergrad": 3109,
+    "intlStudentPct": 2,
+    "intlUndergradPct": 1,
+    "ipedsTuitionInState": 10760,
+    "ipedsTuitionOutState": 21218,
+    "ipedsName": "University of South Carolina Aiken",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "francismarion-mens",
@@ -11656,7 +13970,15 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://fmupatriots.com/sports/mens-soccer",
     "strengthLevel": 4,
     "strengthNote": "United Soccer Coaches D2ポール 13位 (2026-12-08)",
-    "localeCode": 41
+    "localeCode": 41,
+    "enrollmentTotal": 4017,
+    "enrollmentUndergrad": 3623,
+    "intlStudentPct": 3,
+    "intlUndergradPct": 2,
+    "ipedsTuitionInState": 11160,
+    "ipedsTuitionOutState": 21544,
+    "ipedsName": "Francis Marion University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "uncpembroke-mens",
@@ -11691,7 +14013,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.uncp.edu/admissions/how-to-apply/transfer-students.html ; https://www.uncp.edu/admissions/how-to-apply/international-students.html",
     "admissionsYear": "2025-26",
     "admissionsConfidence": "high",
-    "admissionsNote": "Transfer minimum 2.0 cumulative GPA; freshman minimum 2.5 weighted HS GPA; international page lists no TOEFL/IELTS minimum"
+    "admissionsNote": "Transfer minimum 2.0 cumulative GPA; freshman minimum 2.5 weighted HS GPA; international page lists no TOEFL/IELTS minimum",
+    "enrollmentTotal": 7630,
+    "enrollmentUndergrad": 5485,
+    "intlStudentPct": 2,
+    "intlUndergradPct": 3,
+    "ipedsTuitionInState": 3571,
+    "ipedsTuitionOutState": 7571,
+    "ipedsName": "University of North Carolina at Pembroke",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "belmontabbey-mens",
@@ -11725,7 +14055,15 @@ const INITIAL_COLLEGES = [
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "coachVerified": true,
-    "localeCode": 22
+    "localeCode": 22,
+    "enrollmentTotal": 1650,
+    "enrollmentUndergrad": 1549,
+    "intlStudentPct": 4,
+    "intlUndergradPct": 4,
+    "ipedsTuitionInState": 19500,
+    "ipedsTuitionOutState": 19500,
+    "ipedsName": "Belmont Abbey College",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "mountolive-mens",
@@ -11759,7 +14097,15 @@ const INITIAL_COLLEGES = [
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "coachVerified": true,
-    "localeCode": 42
+    "localeCode": 42,
+    "enrollmentTotal": 2128,
+    "enrollmentUndergrad": 1937,
+    "intlStudentPct": 3,
+    "intlUndergradPct": 4,
+    "ipedsTuitionInState": 25950,
+    "ipedsTuitionOutState": 25950,
+    "ipedsName": "University of Mount Olive",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "catawba-mens",
@@ -11802,7 +14148,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.catawba.edu/international/ ; https://www.catawba.edu/transfer/",
     "admissionsYear": "2026",
     "admissionsConfidence": "high",
-    "admissionsNote": "TOEFL iBT 79/IELTS 6.0 listed as English proficiency options; transfer requires cumulative college GPA 2.0+; no admitted GPA found"
+    "admissionsNote": "TOEFL iBT 79/IELTS 6.0 listed as English proficiency options; transfer requires cumulative college GPA 2.0+; no admitted GPA found",
+    "enrollmentTotal": 1241,
+    "enrollmentUndergrad": 1153,
+    "intlStudentPct": 6,
+    "intlUndergradPct": 6,
+    "ipedsTuitionInState": 33400,
+    "ipedsTuitionOutState": 33400,
+    "ipedsName": "Catawba College",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "carsonnewman-mens",
@@ -11841,7 +14195,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.cn.edu/admissions-and-aid/international-students/",
     "admissionsYear": "2026",
     "admissionsConfidence": "high",
-    "admissionsNote": "Undergrad min TOEFL iBT 74, IELTS 6.0 (Duolingo 90). Transfer page gives no minimum GPA number. No admitted-GPA average found."
+    "admissionsNote": "Undergrad min TOEFL iBT 74, IELTS 6.0 (Duolingo 90). Transfer page gives no minimum GPA number. No admitted-GPA average found.",
+    "enrollmentTotal": 2735,
+    "enrollmentUndergrad": 1669,
+    "intlStudentPct": 4,
+    "intlUndergradPct": 5,
+    "ipedsTuitionInState": 34700,
+    "ipedsTuitionOutState": 34700,
+    "ipedsName": "Carson-Newman University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "marshill-mens",
@@ -11879,7 +14241,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.mhu.edu/future-students/traditional-undergraduate/international-students/",
     "admissionsYear": "2026",
     "admissionsConfidence": "high",
-    "admissionsNote": "Minimum TOEFL stated as 61 internet-based (500 paper, 173 computer); no GPA stated"
+    "admissionsNote": "Minimum TOEFL stated as 61 internet-based (500 paper, 173 computer); no GPA stated",
+    "enrollmentTotal": 1049,
+    "enrollmentUndergrad": 1002,
+    "intlStudentPct": 5,
+    "intlUndergradPct": 4,
+    "ipedsTuitionInState": 37270,
+    "ipedsTuitionOutState": 37270,
+    "ipedsName": "Mars Hill University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "newberry-mens",
@@ -11912,7 +14282,15 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://newberrywolves.com/sports/mens-soccer",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "localeCode": 32
+    "localeCode": 32,
+    "enrollmentTotal": 1507,
+    "enrollmentUndergrad": 1462,
+    "intlStudentPct": 4,
+    "intlUndergradPct": 4,
+    "ipedsTuitionInState": 30050,
+    "ipedsTuitionOutState": 30050,
+    "ipedsName": "Newberry College",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "tusculum-mens",
@@ -11944,7 +14322,15 @@ const INITIAL_COLLEGES = [
     "campUrl": "https://www.google.com/search?q=Tusculum+University+Soccer+ID+Camp",
     "financialRisk": 2,
     "financialNote": "運営収支が赤字(収入が支出の89%)、純資産が3年で10%減 / IPEDS 2020-21～2022-23",
-    "localeCode": 32
+    "localeCode": 32,
+    "enrollmentTotal": 1200,
+    "enrollmentUndergrad": 1022,
+    "intlStudentPct": 6,
+    "intlUndergradPct": 7,
+    "ipedsTuitionInState": 28500,
+    "ipedsTuitionOutState": 28500,
+    "ipedsName": "Tusculum University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "lincolnmemorial-mens",
@@ -11986,7 +14372,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.lmunet.edu/undergraduate-admissions/international-student-admissions.php",
     "admissionsYear": "2026",
     "admissionsConfidence": "high",
-    "admissionsNote": "Min iBT 61, IELTS 5.5 for admission. Transfer page states no minimum GPA (3.0 only for a scholarship). No admitted-GPA average found."
+    "admissionsNote": "Min iBT 61, IELTS 5.5 for admission. Transfer page states no minimum GPA (3.0 only for a scholarship). No admitted-GPA average found.",
+    "enrollmentTotal": 5805,
+    "enrollmentUndergrad": 1605,
+    "intlStudentPct": 2,
+    "intlUndergradPct": 7,
+    "ipedsTuitionInState": 26150,
+    "ipedsTuitionOutState": 26150,
+    "ipedsName": "Lincoln Memorial University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "lewisuniversity-mens",
@@ -12026,7 +14420,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.lewisu.edu/admissions/international/english-proficiency-requirements.htm",
     "admissionsYear": "2025-26",
     "admissionsConfidence": "high",
-    "admissionsNote": "TOEFL iBT min 79, IELTS min 6.5 (PTE 52, Duolingo 105). No GPA data found."
+    "admissionsNote": "TOEFL iBT min 79, IELTS min 6.5 (PTE 52, Duolingo 105). No GPA data found.",
+    "enrollmentTotal": 6636,
+    "enrollmentUndergrad": 3948,
+    "intlStudentPct": 21,
+    "intlUndergradPct": 3,
+    "ipedsTuitionInState": 37882,
+    "ipedsTuitionOutState": 37882,
+    "ipedsName": "Lewis University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "drury-mens",
@@ -12060,7 +14462,15 @@ const INITIAL_COLLEGES = [
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "coachVerified": true,
-    "localeCode": 12
+    "localeCode": 12,
+    "enrollmentTotal": 1596,
+    "enrollmentUndergrad": 1368,
+    "intlStudentPct": 8,
+    "intlUndergradPct": 8,
+    "ipedsTuitionInState": 35235,
+    "ipedsTuitionOutState": 35235,
+    "ipedsName": "Drury University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "rockhurst-mens",
@@ -12094,7 +14504,15 @@ const INITIAL_COLLEGES = [
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "coachVerified": true,
-    "localeCode": 11
+    "localeCode": 11,
+    "enrollmentTotal": 3496,
+    "enrollmentUndergrad": 2430,
+    "intlStudentPct": 2,
+    "intlUndergradPct": 2,
+    "ipedsTuitionInState": 43420,
+    "ipedsTuitionOutState": 43420,
+    "ipedsName": "Rockhurst University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "quincy-mens",
@@ -12128,7 +14546,15 @@ const INITIAL_COLLEGES = [
     "financialRisk": 3,
     "financialNote": "運営収支がやや赤字(収入が支出の92%)、純資産が支出の0.5年分しかない、純資産が3年で24%減、負債が総資産の73% / IPEDS 2020-21～2022-23",
     "coachVerified": true,
-    "localeCode": 33
+    "localeCode": 33,
+    "enrollmentTotal": 1280,
+    "enrollmentUndergrad": 1130,
+    "intlStudentPct": 6,
+    "intlUndergradPct": 6,
+    "ipedsTuitionInState": 35740,
+    "ipedsTuitionOutState": 35740,
+    "ipedsName": "Quincy University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "trumanstate-mens",
@@ -12166,7 +14592,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://international.truman.edu/new-students/requirements/",
     "admissionsYear": "2026",
     "admissionsConfidence": "high",
-    "admissionsNote": "Min TOEFL iBT 81 (new scale 4.5); IELTS 6.5 (7.0 nursing). Test-optional if HS GPA 3.0+ (freshman). No admitted avg GPA found."
+    "admissionsNote": "Min TOEFL iBT 81 (new scale 4.5); IELTS 6.5 (7.0 nursing). Test-optional if HS GPA 3.0+ (freshman). No admitted avg GPA found.",
+    "enrollmentTotal": 3636,
+    "enrollmentUndergrad": 3302,
+    "intlStudentPct": 7,
+    "intlUndergradPct": 8,
+    "ipedsTuitionInState": 9470,
+    "ipedsTuitionOutState": 17870,
+    "ipedsName": "Truman State University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "missouriST-mens",
@@ -12204,7 +14638,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://futurestudents.mst.edu/admissions/international/freshmen/",
     "admissionsYear": "2026",
     "admissionsConfidence": "high",
-    "admissionsNote": "Full admission TOEFL iBT 80 for tests before 1/1/2026 (new scale 4.5); IELTS 6.5. Transfer min cum GPA 2.5 (futurestudents.mst.edu/admissions/international/transfer/). Freshmen with core GPA below 3.2 may need extra documents."
+    "admissionsNote": "Full admission TOEFL iBT 80 for tests before 1/1/2026 (new scale 4.5); IELTS 6.5. Transfer min cum GPA 2.5 (futurestudents.mst.edu/admissions/international/transfer/). Freshmen with core GPA below 3.2 may need extra documents.",
+    "enrollmentTotal": 7156,
+    "enrollmentUndergrad": 5510,
+    "intlStudentPct": 14,
+    "intlUndergradPct": 3,
+    "ipedsTuitionInState": 14278,
+    "ipedsTuitionOutState": 31678,
+    "ipedsName": "Missouri University of Science and Technology",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "kentuckywesleyan-mens",
@@ -12244,7 +14686,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://kwc.edu/admissions/international/how-to-apply/",
     "admissionsYear": "2026",
     "admissionsConfidence": "high",
-    "admissionsNote": "Min TOEFL iBT 70, IELTS 6.0, Duolingo 105. No GPA stated."
+    "admissionsNote": "Min TOEFL iBT 70, IELTS 6.0, Duolingo 105. No GPA stated.",
+    "enrollmentTotal": 834,
+    "enrollmentUndergrad": 834,
+    "intlStudentPct": 4,
+    "intlUndergradPct": 4,
+    "ipedsTuitionInState": 33393,
+    "ipedsTuitionOutState": 33393,
+    "ipedsName": "Kentucky Wesleyan College",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "uwparkside-mens",
@@ -12280,7 +14730,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.uwp.edu/international/internationaladmissions/",
     "admissionsYear": "2025-26",
     "admissionsConfidence": "high",
-    "admissionsNote": "TOEFL iBT 71, IELTS 6.0. Admit GPA not found."
+    "admissionsNote": "TOEFL iBT 71, IELTS 6.0. Admit GPA not found.",
+    "enrollmentTotal": 4008,
+    "enrollmentUndergrad": 3263,
+    "intlStudentPct": 3,
+    "intlUndergradPct": 3,
+    "ipedsTuitionInState": 7855,
+    "ipedsTuitionOutState": 16497,
+    "ipedsName": "University of Wisconsin-Parkside",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "illinoisspringfield-mens",
@@ -12316,7 +14774,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.uis.edu/international-applicants/english-proficiency-requirements",
     "admissionsYear": "2026",
     "admissionsConfidence": "high",
-    "admissionsNote": "TOEFL iBT 75 undergrad min (new TOEFL scale 4.0 from Jan 2026); IELTS 6.0. No admitted-GPA found."
+    "admissionsNote": "TOEFL iBT 75 undergrad min (new TOEFL scale 4.0 from Jan 2026); IELTS 6.0. No admitted-GPA found.",
+    "enrollmentTotal": 4661,
+    "enrollmentUndergrad": 2342,
+    "intlStudentPct": 22,
+    "intlUndergradPct": 4,
+    "ipedsTuitionInState": 12252,
+    "ipedsTuitionOutState": 22017,
+    "ipedsName": "University of Illinois Springfield",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "walsh-mens",
@@ -12357,7 +14823,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.walsh.edu/international-academic-requirements.html; https://www.walsh.edu/international-freshmen-admissions.html; https://www.walsh.edu/transfer/admissions.html",
     "admissionsYear": "2025-26",
     "admissionsConfidence": "high",
-    "admissionsNote": "Transfers with 2.0+ GPA automatically accepted; international freshmen/transfer min 2.0 on 4.0 scale. No typical admitted GPA found."
+    "admissionsNote": "Transfers with 2.0+ GPA automatically accepted; international freshmen/transfer min 2.0 on 4.0 scale. No typical admitted GPA found.",
+    "enrollmentTotal": 2160,
+    "enrollmentUndergrad": 1423,
+    "intlStudentPct": 6,
+    "intlUndergradPct": 9,
+    "ipedsTuitionInState": 34595,
+    "ipedsTuitionOutState": 34595,
+    "ipedsName": "Walsh University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "findlay-mens",
@@ -12393,7 +14867,15 @@ const INITIAL_COLLEGES = [
     "coachVerified": true,
     "strengthLevel": 4,
     "strengthNote": "United Soccer Coaches D2ポール 20位 (2026-12-08)",
-    "localeCode": 32
+    "localeCode": 32,
+    "enrollmentTotal": 5057,
+    "enrollmentUndergrad": 3954,
+    "intlStudentPct": 9,
+    "intlUndergradPct": 2,
+    "ipedsTuitionInState": 39646,
+    "ipedsTuitionOutState": 39646,
+    "ipedsName": "The University of Findlay",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "malone-mens",
@@ -12433,7 +14915,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.malone.edu/admissions-and-aid/undergraduate-admissions/",
     "admissionsYear": "2025-26",
     "admissionsConfidence": "high",
-    "admissionsNote": "Stated: typically look for GPA 2.5+ and ACT 15+ (first-year); test-optional requires 2.8. International requires TOEFL/IELTS/DET but no minimum published. Transfer min not stated."
+    "admissionsNote": "Stated: typically look for GPA 2.5+ and ACT 15+ (first-year); test-optional requires 2.8. International requires TOEFL/IELTS/DET but no minimum published. Transfer min not stated.",
+    "enrollmentTotal": 1205,
+    "enrollmentUndergrad": 987,
+    "intlStudentPct": 1,
+    "intlUndergradPct": 2,
+    "ipedsTuitionInState": 36120,
+    "ipedsTuitionOutState": 36120,
+    "ipedsName": "Malone University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "waynestate-mens",
@@ -12471,7 +14961,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://wayne.edu/admissions/international/english-proficiency",
     "admissionsYear": "2026",
     "admissionsConfidence": "high",
-    "admissionsNote": "TOEFL iBT 79 for exams before 1/21/2026 (new scale 4.5 after); IELTS 6.5. Transfer min cumulative GPA 2.5 (wayne.edu/admissions/international/deadlines)."
+    "admissionsNote": "TOEFL iBT 79 for exams before 1/21/2026 (new scale 4.5 after); IELTS 6.5. Transfer min cumulative GPA 2.5 (wayne.edu/admissions/international/deadlines).",
+    "enrollmentTotal": 23553,
+    "enrollmentUndergrad": 16117,
+    "intlStudentPct": 6,
+    "intlUndergradPct": 2,
+    "ipedsTuitionInState": 14297,
+    "ipedsTuitionOutState": 30419,
+    "ipedsName": "Wayne State University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "northwood-mens",
@@ -12509,7 +15007,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://international.northwood.edu/admissions/english-proficiency-policy/",
     "admissionsYear": "2026",
     "admissionsConfidence": "high",
-    "admissionsNote": "Undergrad min TOEFL iBT 61 (new scale 4); IELTS 6.0. Northwood requires min 2.0 GPA for admission (freshman, www.northwood.edu/admissions/). No admitted avg GPA found."
+    "admissionsNote": "Undergrad min TOEFL iBT 61 (new scale 4); IELTS 6.0. Northwood requires min 2.0 GPA for admission (freshman, www.northwood.edu/admissions/). No admitted avg GPA found.",
+    "enrollmentTotal": 2360,
+    "enrollmentUndergrad": 1989,
+    "intlStudentPct": 5,
+    "intlUndergradPct": 2,
+    "ipedsTuitionInState": 33000,
+    "ipedsTuitionOutState": 33000,
+    "ipedsName": "Northwood University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "adelphi-mens",
@@ -12549,7 +15055,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.adelphi.edu/admissions/international/english-proficiency-requirements/",
     "admissionsYear": "2026",
     "admissionsConfidence": "high",
-    "admissionsNote": "TOEFL iBT 80+, IELTS 6.5+, Duolingo 110+; no admitted GPA found"
+    "admissionsNote": "TOEFL iBT 80+, IELTS 6.5+, Duolingo 110+; no admitted GPA found",
+    "enrollmentTotal": 7406,
+    "enrollmentUndergrad": 5124,
+    "intlStudentPct": 8,
+    "intlUndergradPct": 5,
+    "ipedsTuitionInState": 47290,
+    "ipedsTuitionOutState": 47290,
+    "ipedsName": "Adelphi University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "bentley-mens",
@@ -12589,7 +15103,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.bentley.edu/undergraduate/apply/transfer-applicant",
     "admissionsYear": "2026",
     "admissionsConfidence": "high",
-    "admissionsNote": "Preferred overall TOEFL iBT 90 (min sub-score 20) for tests before 1/21/26; new scale 4.5. IELTS preferred 7 (sub 6.5). Preferred score, not hard minimum. No admitted GPA found."
+    "admissionsNote": "Preferred overall TOEFL iBT 90 (min sub-score 20) for tests before 1/21/26; new scale 4.5. IELTS preferred 7 (sub 6.5). Preferred score, not hard minimum. No admitted GPA found.",
+    "enrollmentTotal": 5264,
+    "enrollmentUndergrad": 4350,
+    "intlStudentPct": 16,
+    "intlUndergradPct": 15,
+    "ipedsTuitionInState": 58150,
+    "ipedsTuitionOutState": 58150,
+    "ipedsName": "Bentley University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "saintanselm-mens",
@@ -12621,7 +15143,15 @@ const INITIAL_COLLEGES = [
     "campUrl": "https://www.google.com/search?q=Saint+Anselm+College+Soccer+ID+Camp",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "localeCode": 22
+    "localeCode": 22,
+    "enrollmentTotal": 2078,
+    "enrollmentUndergrad": 2052,
+    "intlStudentPct": 1,
+    "intlUndergradPct": 1,
+    "ipedsTuitionInState": 46810,
+    "ipedsTuitionOutState": 46810,
+    "ipedsName": "Saint Anselm College",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "southernct-mens",
@@ -12659,7 +15189,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.southernct.edu/admissions/international",
     "admissionsYear": "2026",
     "admissionsConfidence": "high",
-    "admissionsNote": "TOEFL 72 iBT (pre-2026), new scale 4.0 from 1/1/2026; no admitted GPA found"
+    "admissionsNote": "TOEFL 72 iBT (pre-2026), new scale 4.0 from 1/1/2026; no admitted GPA found",
+    "enrollmentTotal": 8820,
+    "enrollmentUndergrad": 6781,
+    "intlStudentPct": 1,
+    "intlUndergradPct": 1,
+    "ipedsTuitionInState": 12828,
+    "ipedsTuitionOutState": 26104,
+    "ipedsName": "Southern Connecticut State University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "newhaven-mens",
@@ -12701,7 +15239,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.newhaven.edu/admissions/undergraduate/international/admission-requirements/english-language.php",
     "admissionsYear": "current",
     "admissionsConfidence": "high",
-    "admissionsNote": "Min TOEFL iBT 75, IELTS 6.0 (also Duolingo 105, PTE 53, SAT ERW 450). Typical admitted GPA not found."
+    "admissionsNote": "Min TOEFL iBT 75, IELTS 6.0 (also Duolingo 105, PTE 53, SAT ERW 450). Typical admitted GPA not found.",
+    "enrollmentTotal": 9830,
+    "enrollmentUndergrad": 4865,
+    "intlStudentPct": 37,
+    "intlUndergradPct": 3,
+    "ipedsTuitionInState": 45730,
+    "ipedsTuitionOutState": 45730,
+    "ipedsName": "University of New Haven",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "assumption-mens",
@@ -12733,7 +15279,15 @@ const INITIAL_COLLEGES = [
     "campUrl": "https://www.google.com/search?q=Assumption+University+Soccer+ID+Camp",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "localeCode": 12
+    "localeCode": 12,
+    "enrollmentTotal": 2046,
+    "enrollmentUndergrad": 1688,
+    "intlStudentPct": 2,
+    "intlUndergradPct": 3,
+    "ipedsTuitionInState": 49414,
+    "ipedsTuitionOutState": 49414,
+    "ipedsName": "Assumption University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "pace-mens",
@@ -12767,7 +15321,15 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://paceuathletics.com/sports/mens-soccer",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "localeCode": 11
+    "localeCode": 11,
+    "enrollmentTotal": 14092,
+    "enrollmentUndergrad": 8176,
+    "intlStudentPct": 22,
+    "intlUndergradPct": 10,
+    "ipedsTuitionInState": 51424,
+    "ipedsTuitionOutState": 51424,
+    "ipedsName": "Pace University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "saintmichaels-mens",
@@ -12807,7 +15369,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.smcvt.edu/admission-aid/applysmc/languageproficiency/",
     "admissionsYear": "2025-26",
     "admissionsConfidence": "high",
-    "admissionsNote": "Duolingo min 110. GPA not found on official pages."
+    "admissionsNote": "Duolingo min 110. GPA not found on official pages.",
+    "enrollmentTotal": 1370,
+    "enrollmentUndergrad": 1178,
+    "intlStudentPct": 4,
+    "intlUndergradPct": 4,
+    "ipedsTuitionInState": 50040,
+    "ipedsTuitionOutState": 50040,
+    "ipedsName": "Saint Michael's College",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "nyit-mens",
@@ -12845,7 +15415,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.nyit.edu/admissions/international/",
     "admissionsYear": "2025-26",
     "admissionsConfidence": "high",
-    "admissionsNote": "Page lists TOEFL iBT 79 (old scale) / 4.0 (new scale) for full admission. No GPA found."
+    "admissionsNote": "Page lists TOEFL iBT 79 (old scale) / 4.0 (new scale) for full admission. No GPA found.",
+    "enrollmentTotal": 6757,
+    "enrollmentUndergrad": 3355,
+    "intlStudentPct": 17,
+    "intlUndergradPct": 8,
+    "ipedsTuitionInState": 44360,
+    "ipedsTuitionOutState": 44360,
+    "ipedsName": "New York Institute of Technology",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "molloy-mens",
@@ -12886,7 +15464,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.molloy.edu/admissions-aid/first-year-admissions/admissions-criteria.php ; https://www.molloy.edu/admissions-aid/transfer-admissions/index.php",
     "admissionsYear": "2026",
     "admissionsConfidence": "high",
-    "admissionsNote": "Stated first-year HS GPA requirement of 3.0 (Molloy-recalculated, 100-pt scale noted); transfer minimum 2.0 cumulative for most majors (gpaMin left null as program-specific); TOEFL not found"
+    "admissionsNote": "Stated first-year HS GPA requirement of 3.0 (Molloy-recalculated, 100-pt scale noted); transfer minimum 2.0 cumulative for most majors (gpaMin left null as program-specific); TOEFL not found",
+    "enrollmentTotal": 4970,
+    "enrollmentUndergrad": 3259,
+    "intlStudentPct": 1,
+    "intlUndergradPct": 1,
+    "ipedsTuitionInState": 37840,
+    "ipedsTuitionOutState": 37840,
+    "ipedsName": "Molloy College",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "westchester-mens",
@@ -12924,7 +15510,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.wcupa.edu/_admissions/SCH_ADM/internationalAdmission.aspx",
     "admissionsYear": "2025-26",
     "admissionsConfidence": "high",
-    "admissionsNote": "TOEFL iBT 80 min (4.5 on new scale). No GPA found."
+    "admissionsNote": "TOEFL iBT 80 min (4.5 on new scale). No GPA found.",
+    "enrollmentTotal": 17076,
+    "enrollmentUndergrad": 14344,
+    "intlStudentPct": 1,
+    "intlUndergradPct": 0,
+    "ipedsTuitionInState": 10687,
+    "ipedsTuitionOutState": 22511,
+    "ipedsName": "West Chester University of Pennsylvania",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "iup-mens",
@@ -12961,7 +15555,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.iup.edu/admissions/international/undergraduate-student-requirements/index.html",
     "admissionsYear": "2025-26",
     "admissionsConfidence": "high",
-    "admissionsNote": "TOEFL iBT 61 min undergrad. No GPA found."
+    "admissionsNote": "TOEFL iBT 61 min undergrad. No GPA found.",
+    "enrollmentTotal": 9246,
+    "enrollmentUndergrad": 7432,
+    "intlStudentPct": 5,
+    "intlUndergradPct": 2,
+    "ipedsTuitionInState": 11380,
+    "ipedsTuitionOutState": 16297,
+    "ipedsName": "Indiana University of Pennsylvania-Main Campus",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "eaststroudsburg-mens",
@@ -12999,7 +15601,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.esu.edu/admission-aid/international-admissions/international-undergraduate-admissions.php",
     "admissionsYear": "2025-26",
     "admissionsConfidence": "high",
-    "admissionsNote": "TOEFL iBT 79 min. No GPA found."
+    "admissionsNote": "TOEFL iBT 79 min. No GPA found.",
+    "enrollmentTotal": 5460,
+    "enrollmentUndergrad": 4697,
+    "intlStudentPct": 1,
+    "intlUndergradPct": 1,
+    "ipedsTuitionInState": 11036,
+    "ipedsTuitionOutState": 19002,
+    "ipedsName": "East Stroudsburg University of Pennsylvania",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "millersville-mens",
@@ -13038,7 +15648,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.millersville.edu/international/prospective-students/english-proficiency.php; https://www.millersville.edu/admissions/undergrad/apply/transfers.php",
     "admissionsYear": "2025-26",
     "admissionsConfidence": "high",
-    "admissionsNote": "Transfer: typically need 2.0 min cumulative GPA. TOEFL iBT 70 undergrad; IELTS 6.0 no subscore below 5. No typical admitted GPA found."
+    "admissionsNote": "Transfer: typically need 2.0 min cumulative GPA. TOEFL iBT 70 undergrad; IELTS 6.0 no subscore below 5. No typical admitted GPA found.",
+    "enrollmentTotal": 6732,
+    "enrollmentUndergrad": 5724,
+    "intlStudentPct": 1,
+    "intlUndergradPct": 2,
+    "ipedsTuitionInState": 12262,
+    "ipedsTuitionOutState": 16232,
+    "ipedsName": "Millersville University of Pennsylvania",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "setonhill-mens",
@@ -13072,7 +15690,15 @@ const INITIAL_COLLEGES = [
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "coachVerified": true,
-    "localeCode": 21
+    "localeCode": 21,
+    "enrollmentTotal": 1984,
+    "enrollmentUndergrad": 1597,
+    "intlStudentPct": 0,
+    "intlUndergradPct": 0,
+    "ipedsTuitionInState": 41414,
+    "ipedsTuitionOutState": 41414,
+    "ipedsName": "Seton Hill University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "wvwesleyan-mens",
@@ -13105,7 +15731,15 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://wesleyanbobcats.com/sports/mens-soccer",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "localeCode": 33
+    "localeCode": 33,
+    "enrollmentTotal": 991,
+    "enrollmentUndergrad": 938,
+    "intlStudentPct": 8,
+    "intlUndergradPct": 8,
+    "ipedsTuitionInState": 33494,
+    "ipedsTuitionOutState": 33494,
+    "ipedsName": "West Virginia Wesleyan College",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "wheeling-mens",
@@ -13144,7 +15778,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://wheeling.edu/admissions/international-students/ ; https://wheeling.edu/admissions/transfer-students/",
     "admissionsYear": "2025-26",
     "admissionsConfidence": "high",
-    "admissionsNote": "TOEFL iBT 80, IELTS 6.0; intl secondary school GPA 2.75; transfer min 2.0 college GPA. Admit GPA not found."
+    "admissionsNote": "TOEFL iBT 80, IELTS 6.0; intl secondary school GPA 2.75; transfer min 2.0 college GPA. Admit GPA not found.",
+    "enrollmentTotal": 748,
+    "enrollmentUndergrad": 588,
+    "intlStudentPct": 2,
+    "intlUndergradPct": 3,
+    "ipedsTuitionInState": 29475,
+    "ipedsTuitionOutState": 29475,
+    "ipedsName": "Wheeling University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "concordwv-mens",
@@ -13182,7 +15824,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.concord.edu/admissions/international/admission-requirements ; https://www.concord.edu/admissions/transfer-students",
     "admissionsYear": "2025-26",
     "admissionsConfidence": "high",
-    "admissionsNote": "TOEFL stated only on new scale: iBT 4.0 composite (sections 3.5). IELTS 6.0. Transfer min 2.0 cumulative college GPA. CDS PDF form fields not extractable."
+    "admissionsNote": "TOEFL stated only on new scale: iBT 4.0 composite (sections 3.5). IELTS 6.0. Transfer min 2.0 cumulative college GPA. CDS PDF form fields not extractable.",
+    "enrollmentTotal": 1798,
+    "enrollmentUndergrad": 1472,
+    "intlStudentPct": 4,
+    "intlUndergradPct": 4,
+    "ipedsTuitionInState": 9700,
+    "ipedsTuitionOutState": 20600,
+    "ipedsName": "Concord University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "hawaiipacific-mens",
@@ -13216,7 +15866,15 @@ const INITIAL_COLLEGES = [
     "financialRisk": 3,
     "financialNote": "純資産が支出の0.7年分しかない、純資産が3年で19%減、授業料収入への依存74%、負債が総資産の72% / IPEDS 2020-21～2022-23",
     "coachVerified": true,
-    "localeCode": 11
+    "localeCode": 11,
+    "enrollmentTotal": 4748,
+    "enrollmentUndergrad": 3814,
+    "intlStudentPct": 8,
+    "intlUndergradPct": 9,
+    "ipedsTuitionInState": 33020,
+    "ipedsTuitionOutState": 33020,
+    "ipedsName": "Hawaii Pacific University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "chaminade-mens",
@@ -13248,7 +15906,15 @@ const INITIAL_COLLEGES = [
     "campUrl": "https://www.google.com/search?q=Chaminade+University+of+Honolulu+Soccer+ID+Camp",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "localeCode": 11
+    "localeCode": 11,
+    "enrollmentTotal": 2602,
+    "enrollmentUndergrad": 1764,
+    "intlStudentPct": 0,
+    "intlUndergradPct": 0,
+    "ipedsTuitionInState": 29970,
+    "ipedsTuitionOutState": 29970,
+    "ipedsName": "Chaminade University of Honolulu",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "fresnopacific-mens",
@@ -13288,7 +15954,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.fresno.edu/undergraduate/admission/international-students/international-undergraduate-english-proficiency",
     "admissionsYear": "2026-27",
     "admissionsConfidence": "high",
-    "admissionsNote": "TOEFL iBT 61 overall (PBT 500; section minimums 13/15/15), IELTS 6.0. No GPA info found on admissions pages."
+    "admissionsNote": "TOEFL iBT 61 overall (PBT 500; section minimums 13/15/15), IELTS 6.0. No GPA info found on admissions pages.",
+    "enrollmentTotal": 2921,
+    "enrollmentUndergrad": 1616,
+    "intlStudentPct": 3,
+    "intlUndergradPct": 3,
+    "ipedsTuitionInState": 35558,
+    "ipedsTuitionOutState": 35558,
+    "ipedsName": "Fresno Pacific University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "dominicanca-mens",
@@ -13330,7 +16004,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.dominican.edu/admissions/international-admissions; https://www.dominican.edu/admissions/transfer-admissions/penguin-path",
     "admissionsYear": "2026-27",
     "admissionsConfidence": "high",
-    "admissionsNote": "TOEFL iBT 80 (PBT 550), IELTS 6.5. No admitted GPA or general minimum found; Penguin Path guaranteed transfer admission requires 2.5 cumulative GPA (program criterion only)."
+    "admissionsNote": "TOEFL iBT 80 (PBT 550), IELTS 6.5. No admitted GPA or general minimum found; Penguin Path guaranteed transfer admission requires 2.5 cumulative GPA (program criterion only).",
+    "enrollmentTotal": 2026,
+    "enrollmentUndergrad": 1182,
+    "intlStudentPct": 15,
+    "intlUndergradPct": 3,
+    "ipedsTuitionInState": 50666,
+    "ipedsTuitionOutState": 50666,
+    "ipedsName": "Dominican University of California",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "csudh-mens",
@@ -13371,7 +16053,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.csudh.edu/future-students/international/english-proficiency; https://www.csudh.edu/future-students/transfer/admitted/admissions-requirements/",
     "admissionsYear": "2026-27",
     "admissionsConfidence": "high",
-    "admissionsNote": "Undergrad TOEFL iBT 61, IELTS 5.5 (graduate: 80/6.5). Transfer min 2.00 GPA in transferable units. No admitted-student average GPA found."
+    "admissionsNote": "Undergrad TOEFL iBT 61, IELTS 5.5 (graduate: 80/6.5). Transfer min 2.00 GPA in transferable units. No admitted-student average GPA found.",
+    "enrollmentTotal": 15181,
+    "enrollmentUndergrad": 12730,
+    "intlStudentPct": 2,
+    "intlUndergradPct": 1,
+    "ipedsTuitionInState": 7064,
+    "ipedsTuitionOutState": 18944,
+    "ipedsName": "California State University-Dominguez Hills",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "csueastbay-mens",
@@ -13404,7 +16094,15 @@ const INITIAL_COLLEGES = [
     "coachVerified": true,
     "assistantCoach": "Dannylo Ayllon",
     "assistantCoachEmail": "dannylo.ayllon@csueastbay.edu",
-    "localeCode": 21
+    "localeCode": 21,
+    "enrollmentTotal": 13333,
+    "enrollmentUndergrad": 10562,
+    "intlStudentPct": 8,
+    "intlUndergradPct": 2,
+    "ipedsTuitionInState": 7055,
+    "ipedsTuitionOutState": 18935,
+    "ipedsName": "California State University-East Bay",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "csusanmarcos-mens",
@@ -13443,7 +16141,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.csusm.edu/global/admissions/ugadmiss/wanttoapply.html; https://www.csusm.edu/admissions/how-to-apply/transfer/index.html",
     "admissionsYear": "2026-27",
     "admissionsConfidence": "medium",
-    "admissionsNote": "Transfer min 2.0 cumulative GPA. Intl freshman requires equivalent of 2.5 GPA. English proficiency page did not display a numeric TOEFL minimum (conditional admission available without a passing score). No admitted-average GPA found."
+    "admissionsNote": "Transfer min 2.0 cumulative GPA. Intl freshman requires equivalent of 2.5 GPA. English proficiency page did not display a numeric TOEFL minimum (conditional admission available without a passing score). No admitted-average GPA found.",
+    "enrollmentTotal": 15431,
+    "enrollmentUndergrad": 14246,
+    "intlStudentPct": 1,
+    "intlUndergradPct": 1,
+    "ipedsTuitionInState": 7739,
+    "ipedsTuitionOutState": 19619,
+    "ipedsName": "California State University-San Marcos",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "sfstate-mens",
@@ -13480,7 +16186,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.sfsu.edu/departments/undergraduate-admissions-and-recruitment/admission-requirements/international/english-language-proficiency; https://www.sfsu.edu/admission-aid/how-apply/transfer-sfsu; https://www.sfsu.edu/admission-aid/how-apply/international-freshmen",
     "admissionsYear": "2026-27",
     "admissionsConfidence": "high",
-    "admissionsNote": "Undergrad TOEFL iBT 61, IELTS 6.0. Transfer min 2.00 GPA in transferable courses; intl freshman (non-US HS) min 2.50. No admitted-average GPA published on these pages."
+    "admissionsNote": "Undergrad TOEFL iBT 61, IELTS 6.0. Transfer min 2.00 GPA in transferable courses; intl freshman (non-US HS) min 2.50. No admitted-average GPA published on these pages.",
+    "enrollmentTotal": 23908,
+    "enrollmentUndergrad": 20756,
+    "intlStudentPct": 5,
+    "intlUndergradPct": 4,
+    "ipedsTuitionInState": 7424,
+    "ipedsTuitionOutState": 19304,
+    "ipedsName": "San Francisco State University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "westernwashington-mens",
@@ -13518,7 +16232,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://admissions.wwu.edu/international/apply",
     "admissionsYear": "2025-26",
     "admissionsConfidence": "high",
-    "admissionsNote": "TOEFL iBT 79 prior to Jan 21 2026; from Jan 21 2026 new scale 4.0 or higher. IELTS 6.0, Duolingo 105. Admit GPA not found."
+    "admissionsNote": "TOEFL iBT 79 prior to Jan 21 2026; from Jan 21 2026 new scale 4.0 or higher. IELTS 6.0, Duolingo 105. Admit GPA not found.",
+    "enrollmentTotal": 14651,
+    "enrollmentUndergrad": 13704,
+    "intlStudentPct": 1,
+    "intlUndergradPct": 1,
+    "ipedsTuitionInState": 9286,
+    "ipedsTuitionOutState": 27853,
+    "ipedsName": "Western Washington University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "saintmartins-mens",
@@ -13558,7 +16280,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.stmartin.edu/admissions-financial-aid/international-students/ell-program",
     "admissionsYear": "2025-26 (effective spring 2026)",
     "admissionsConfidence": "high",
-    "admissionsNote": "Full undergraduate admission: TOEFL iBT 71, IELTS 6.0, Duolingo 100. Trustee scholarship transfers need 3.5 (not admit GPA). Admit GPA not found."
+    "admissionsNote": "Full undergraduate admission: TOEFL iBT 71, IELTS 6.0, Duolingo 100. Trustee scholarship transfers need 3.5 (not admit GPA). Admit GPA not found.",
+    "enrollmentTotal": 1505,
+    "enrollmentUndergrad": 1267,
+    "intlStudentPct": 4,
+    "intlUndergradPct": 2,
+    "ipedsTuitionInState": 44210,
+    "ipedsTuitionOutState": 44210,
+    "ipedsName": "Saint Martin's University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "coloradomesa-mens",
@@ -13595,7 +16325,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.coloradomesa.edu/admissions/requirements/transfer/index.html",
     "admissionsYear": "2026",
     "admissionsConfidence": "high",
-    "admissionsNote": "Min cumulative transfer GPA 2.40 generally required; no TOEFL minimum found on international page"
+    "admissionsNote": "Min cumulative transfer GPA 2.40 generally required; no TOEFL minimum found on international page",
+    "enrollmentTotal": 8995,
+    "enrollmentUndergrad": 8711,
+    "intlStudentPct": 1,
+    "intlUndergradPct": 1,
+    "ipedsTuitionInState": 9712,
+    "ipedsTuitionOutState": 24312,
+    "ipedsName": "Colorado Mesa University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "regis-mens",
@@ -13639,7 +16377,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.regis.edu/admissions/international-students/index",
     "admissionsYear": "2026",
     "admissionsConfidence": "high",
-    "admissionsNote": "TOEFL iBT 78+, IELTS 6.0+; no GPA found"
+    "admissionsNote": "TOEFL iBT 78+, IELTS 6.0+; no GPA found",
+    "enrollmentTotal": 4631,
+    "enrollmentUndergrad": 2680,
+    "intlStudentPct": 2,
+    "intlUndergradPct": 1,
+    "ipedsTuitionInState": 43980,
+    "ipedsTuitionOutState": 43980,
+    "ipedsName": "Regis University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "metrostatedenver-mens",
@@ -13669,7 +16415,15 @@ const INITIAL_COLLEGES = [
     "rosterStats": "要確認",
     "questionnaireUrl": "https://www.google.com/search?q=Metropolitan+State+University+of+Denver+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=Metropolitan+State+University+of+Denver+Soccer+ID+Camp",
-    "localeCode": 11
+    "localeCode": 11,
+    "enrollmentTotal": 17593,
+    "enrollmentUndergrad": 16430,
+    "intlStudentPct": 1,
+    "intlUndergradPct": 1,
+    "ipedsTuitionInState": 10780,
+    "ipedsTuitionOutState": 29503,
+    "ipedsName": "Metropolitan State University of Denver",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "coloradochristian-mens",
@@ -13701,7 +16455,15 @@ const INITIAL_COLLEGES = [
     "campUrl": "https://www.google.com/search?q=Colorado+Christian+University+Soccer+ID+Camp",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "localeCode": 21
+    "localeCode": 21,
+    "enrollmentTotal": 8254,
+    "enrollmentUndergrad": 6730,
+    "intlStudentPct": 0,
+    "intlUndergradPct": 0,
+    "ipedsTuitionInState": 39266,
+    "ipedsTuitionOutState": 39266,
+    "ipedsName": "Colorado Christian University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "stedwards-mens",
@@ -13742,7 +16504,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.stedwards.edu/academics/student-success/international-students/new-returning-international-students; https://www.stedwards.edu/admission/transfer",
     "admissionsYear": "2026",
     "admissionsConfidence": "medium",
-    "admissionsNote": "TOEFL 79/IELTS 6.0 from international-student page (context partly dual-degree/exchange; admission page lists TOEFL without a number). Transfer: applicants encouraged to have cumulative college GPA of at least 2.5."
+    "admissionsNote": "TOEFL 79/IELTS 6.0 from international-student page (context partly dual-degree/exchange; admission page lists TOEFL without a number). Transfer: applicants encouraged to have cumulative college GPA of at least 2.5.",
+    "enrollmentTotal": 3309,
+    "enrollmentUndergrad": 2731,
+    "intlStudentPct": 6,
+    "intlUndergradPct": 7,
+    "ipedsTuitionInState": 51384,
+    "ipedsTuitionOutState": 51384,
+    "ipedsName": "Saint Edward's University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "stmarystx-mens",
@@ -13781,7 +16551,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.stmarytx.edu/admission/international-admission/; https://www.stmarytx.edu/admission/transfer/",
     "admissionsYear": "2026",
     "admissionsConfidence": "high",
-    "admissionsNote": "TOEFL iBT 80, IELTS 6.0, Duolingo 110+. Transfer: cumulative 2.5 on 4.0 is a good starting point (not hard minimum). No admitted-GPA average found."
+    "admissionsNote": "TOEFL iBT 80, IELTS 6.0, Duolingo 110+. Transfer: cumulative 2.5 on 4.0 is a good starting point (not hard minimum). No admitted-GPA average found.",
+    "enrollmentTotal": 3411,
+    "enrollmentUndergrad": 2147,
+    "intlStudentPct": 6,
+    "intlUndergradPct": 8,
+    "ipedsTuitionInState": 36242,
+    "ipedsTuitionOutState": 36242,
+    "ipedsName": "St. Mary's University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "uttyler-mens",
@@ -13818,7 +16596,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.uttyler.edu/admissions/international/",
     "admissionsYear": "2025-26",
     "admissionsConfidence": "high",
-    "admissionsNote": "Transfer min 2.0 cumulative GPA (30+ hrs); freshman min 2.75 GPA if not top quartile. Typical admitted GPA not found."
+    "admissionsNote": "Transfer min 2.0 cumulative GPA (30+ hrs); freshman min 2.75 GPA if not top quartile. Typical admitted GPA not found.",
+    "enrollmentTotal": 9678,
+    "enrollmentUndergrad": 7287,
+    "intlStudentPct": 3,
+    "intlUndergradPct": 2,
+    "ipedsTuitionInState": 9920,
+    "ipedsTuitionOutState": 25198,
+    "ipedsName": "The University of Texas at Tyler",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "utpb-mens",
@@ -13856,7 +16642,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.utpb.edu/admissions-aid/apply-to-ut-permian-basin/international-student; https://www.utpb.edu/admissions-aid/apply-to-ut-permian-basin/transfer-student",
     "admissionsYear": "2026",
     "admissionsConfidence": "high",
-    "admissionsNote": "TOEFL iBT 79 (pBT 550); IELTS 6.5 with 6.0 each subscore. Transfer min 2.0 GPA. Freshman automatic admission at 3.0 GPA (threshold, not average), so gpa left null."
+    "admissionsNote": "TOEFL iBT 79 (pBT 550); IELTS 6.5 with 6.0 each subscore. Transfer min 2.0 GPA. Freshman automatic admission at 3.0 GPA (threshold, not average), so gpa left null.",
+    "enrollmentTotal": 5899,
+    "enrollmentUndergrad": 4654,
+    "intlStudentPct": 7,
+    "intlUndergradPct": 6,
+    "ipedsTuitionInState": 10904,
+    "ipedsTuitionOutState": 23212,
+    "ipedsName": "The University of Texas Permian Basin",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "lubbockchristian-mens",
@@ -13890,7 +16684,15 @@ const INITIAL_COLLEGES = [
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "coachVerified": true,
-    "localeCode": 11
+    "localeCode": 11,
+    "enrollmentTotal": 1589,
+    "enrollmentUndergrad": 1320,
+    "intlStudentPct": 3,
+    "intlUndergradPct": 4,
+    "ipedsTuitionInState": 27298,
+    "ipedsTuitionOutState": 27298,
+    "ipedsName": "Lubbock Christian University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "daytonastate-mens",
@@ -13926,7 +16728,15 @@ const INITIAL_COLLEGES = [
     "fwStats": "FW 7名 / 全28名 (25%)",
     "graduatingStats": "2年生以上 8名 / 全28名 (29%)",
     "japaneseGraduating": "日本人1名中 2年生以上 0名",
-    "localeCode": 13
+    "localeCode": 13,
+    "enrollmentTotal": 11807,
+    "enrollmentUndergrad": 11807,
+    "intlStudentPct": 1,
+    "intlUndergradPct": 1,
+    "ipedsTuitionInState": 3106,
+    "ipedsTuitionOutState": 11994,
+    "ipedsName": "Daytona State College",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "easternflorida-mens",
@@ -13962,7 +16772,15 @@ const INITIAL_COLLEGES = [
     "fwStats": "FW 8名 / 全32名 (25%)",
     "graduatingStats": "2年生以上 11名 / 全32名 (34%)",
     "japaneseGraduating": "日本人4名中 2年生以上 2名 (Rio Narita, Yuto Inaba)",
-    "localeCode": 13
+    "localeCode": 13,
+    "enrollmentTotal": 13601,
+    "enrollmentUndergrad": 13601,
+    "intlStudentPct": 1,
+    "intlUndergradPct": 1,
+    "ipedsTuitionInState": 2496,
+    "ipedsTuitionOutState": 9739,
+    "ipedsName": "Eastern Florida State College",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "arizonawestern-mens",
@@ -13999,7 +16817,15 @@ const INITIAL_COLLEGES = [
     "fwStats": "FW 9名 / 全33名 (27%)",
     "graduatingStats": "2年生以上 15名 / 全33名 (45%)",
     "japaneseGraduating": "日本人9名中 2年生以上 4名 (Yusei Nishida, Shota Kotera, Takuto Yamaguchi, Taikan Naito)",
-    "localeCode": 13
+    "localeCode": 13,
+    "enrollmentTotal": 8038,
+    "enrollmentUndergrad": 8038,
+    "intlStudentPct": 1,
+    "intlUndergradPct": 1,
+    "ipedsTuitionInState": 3020,
+    "ipedsTuitionOutState": 9830,
+    "ipedsName": "Arizona Western College",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "lewisandclark-mens",
@@ -14035,7 +16861,15 @@ const INITIAL_COLLEGES = [
     "fwStats": "FW 9名 / 全29名 (31%)",
     "graduatingStats": "2年生以上 10名 / 全29名 (34%)",
     "japaneseGraduating": "日本人3名中 2年生以上 1名 (Hikaru Nakagawa)",
-    "localeCode": 23
+    "localeCode": 23,
+    "enrollmentTotal": 4196,
+    "enrollmentUndergrad": 4196,
+    "intlStudentPct": 0,
+    "intlUndergradPct": 0,
+    "ipedsTuitionInState": 9552,
+    "ipedsTuitionOutState": 12552,
+    "ipedsName": "Lewis and Clark Community College",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "cowley-mens",
@@ -14071,7 +16905,15 @@ const INITIAL_COLLEGES = [
     "fwStats": "FW 8名 / 全27名 (30%)",
     "graduatingStats": "2年生以上 10名 / 全27名 (37%)",
     "japaneseGraduating": "日本人9名中 2年生以上 3名 (Rikito Takeuchi, Yushin Nakano, Shuto Sasaki)",
-    "localeCode": 32
+    "localeCode": 32,
+    "enrollmentTotal": 2158,
+    "enrollmentUndergrad": 2158,
+    "intlStudentPct": 6,
+    "intlUndergradPct": 6,
+    "ipedsTuitionInState": 4650,
+    "ipedsTuitionOutState": 6150,
+    "ipedsName": "Cowley County Community College",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "northidaho-mens",
@@ -14107,7 +16949,15 @@ const INITIAL_COLLEGES = [
     "fwStats": "FW 6名 / 全32名 (19%)",
     "graduatingStats": "2年生以上 14名 / 全32名 (44%)",
     "japaneseGraduating": "日本人1名中 2年生以上 0名",
-    "localeCode": 13
+    "localeCode": 13,
+    "enrollmentTotal": 3979,
+    "enrollmentUndergrad": 3979,
+    "intlStudentPct": 0,
+    "intlUndergradPct": 0,
+    "ipedsTuitionInState": 4960,
+    "ipedsTuitionOutState": 8736,
+    "ipedsName": "North Idaho College",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "gardencity-mens",
@@ -14143,7 +16993,15 @@ const INITIAL_COLLEGES = [
     "fwStats": "FW表記なし (公式ロスターはMF/DF/GKのみ)",
     "graduatingStats": "2年生以上 17名 / 全40名 (42%)",
     "japaneseGraduating": "日本人1名中 2年生以上 0名",
-    "localeCode": 33
+    "localeCode": 33,
+    "enrollmentTotal": 1904,
+    "enrollmentUndergrad": 1904,
+    "intlStudentPct": 4,
+    "intlUndergradPct": 4,
+    "ipedsTuitionInState": 3630,
+    "ipedsTuitionOutState": 4200,
+    "ipedsName": "Garden City Community College",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "northwest-mens",
@@ -14179,7 +17037,15 @@ const INITIAL_COLLEGES = [
     "fwStats": "FW 8名 / 全33名 (24%)",
     "graduatingStats": "2年生以上 9名 / 全33名 (27%)",
     "japaneseGraduating": "日本人7名中 2年生以上 1名 (Taenaka)",
-    "localeCode": 33
+    "localeCode": 33,
+    "enrollmentTotal": 1379,
+    "enrollmentUndergrad": 1379,
+    "intlStudentPct": 7,
+    "intlUndergradPct": 7,
+    "ipedsTuitionInState": 4935,
+    "ipedsTuitionOutState": 11235,
+    "ipedsName": "Northwest College",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "hill-mens",
@@ -14215,7 +17081,15 @@ const INITIAL_COLLEGES = [
     "fwStats": "FW 8名 / 全28名 (29%)",
     "graduatingStats": "2年生以上 19名 / 全28名 (68%)",
     "japaneseGraduating": "要確認 (ホームタウン非公開)",
-    "localeCode": 32
+    "localeCode": 32,
+    "enrollmentTotal": 4000,
+    "enrollmentUndergrad": 4000,
+    "intlStudentPct": 1,
+    "intlUndergradPct": 1,
+    "ipedsTuitionInState": 4320,
+    "ipedsTuitionOutState": 4720,
+    "ipedsName": "Hill College",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "ccbcessex-mens",
@@ -14249,7 +17123,15 @@ const INITIAL_COLLEGES = [
     "coachVerified": true,
     "graduatingStats": "2年生以上 14名 / 全30名 (47%)",
     "japaneseGraduating": "日本人5名中 2年生以上 4名 (Taisuke Yamamoto, Tamaki Oba, Zen Shimono, Ryo Mayama)",
-    "localeCode": 21
+    "localeCode": 21,
+    "enrollmentTotal": 15803,
+    "enrollmentUndergrad": 15803,
+    "intlStudentPct": 8,
+    "intlUndergradPct": 8,
+    "ipedsTuitionInState": 7474,
+    "ipedsTuitionOutState": 10880,
+    "ipedsName": "Community College of Baltimore County",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "phoenixcollege-mens",
@@ -14283,7 +17165,15 @@ const INITIAL_COLLEGES = [
     "coachVerified": true,
     "graduatingStats": "2年生以上 12名 / 学年公開32名 (全33名中1名は学年未掲載・公開分のみ)",
     "japaneseGraduating": "要確認 (ホームタウン非公開)",
-    "localeCode": 11
+    "localeCode": 11,
+    "enrollmentTotal": 10384,
+    "enrollmentUndergrad": 10384,
+    "intlStudentPct": 1,
+    "intlUndergradPct": 1,
+    "ipedsTuitionInState": 2358,
+    "ipedsTuitionOutState": 8958,
+    "ipedsName": "Phoenix College",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "northeastcc-mens",
@@ -14318,7 +17208,15 @@ const INITIAL_COLLEGES = [
     "coachVerified": true,
     "graduatingStats": "2年生以上 10名 / 全36名 (28%)",
     "japaneseGraduating": "日本人2名中 2年生以上 0名",
-    "localeCode": 33
+    "localeCode": 33,
+    "enrollmentTotal": 5595,
+    "enrollmentUndergrad": 5595,
+    "intlStudentPct": 2,
+    "intlUndergradPct": 2,
+    "ipedsTuitionInState": 3840,
+    "ipedsTuitionOutState": 5130,
+    "ipedsName": "Northeast Community College",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "iowalakes-mens",
@@ -14354,7 +17252,15 @@ const INITIAL_COLLEGES = [
     "fwStats": "FW 16名 / 全47名 (34%)",
     "graduatingStats": "2年生以上 17名 / 全47名 (36%)",
     "japaneseGraduating": "日本人3名中 2年生以上 1名 (Kohki Takeichi)",
-    "localeCode": 33
+    "localeCode": 33,
+    "enrollmentTotal": 2024,
+    "enrollmentUndergrad": 2024,
+    "intlStudentPct": 4,
+    "intlUndergradPct": 4,
+    "ipedsTuitionInState": 7196,
+    "ipedsTuitionOutState": 7644,
+    "ipedsName": "Iowa Lakes Community College",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "madisoncollege-mens",
@@ -14389,7 +17295,15 @@ const INITIAL_COLLEGES = [
     "coachVerified": true,
     "graduatingStats": "2年生以上 7名 / 全26名 (27%)",
     "japaneseGraduating": "日本人選手なし (0名)",
-    "localeCode": 11
+    "localeCode": 11,
+    "enrollmentTotal": 13281,
+    "enrollmentUndergrad": 13238,
+    "intlStudentPct": 1,
+    "intlUndergradPct": 1,
+    "ipedsTuitionInState": 4780,
+    "ipedsTuitionOutState": 7027,
+    "ipedsName": "Madison Area Technical College",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "pearlriver-mens",
@@ -14425,7 +17339,15 @@ const INITIAL_COLLEGES = [
     "fwStats": "FW 8名 / 全24名 (33%)",
     "graduatingStats": "2年生以上 11名 / 全24名 (46%)",
     "japaneseGraduating": "日本人選手なし (0名)",
-    "localeCode": 43
+    "localeCode": 43,
+    "enrollmentTotal": 5620,
+    "enrollmentUndergrad": 5620,
+    "intlStudentPct": 0,
+    "intlUndergradPct": 0,
+    "ipedsTuitionInState": 3650,
+    "ipedsTuitionOutState": 5650,
+    "ipedsName": "Pearl River Community College",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "neosho-mens",
@@ -14459,7 +17381,15 @@ const INITIAL_COLLEGES = [
     "coachVerified": true,
     "graduatingStats": "2年生以上 9名 / 全32名 (28%)",
     "japaneseGraduating": "日本人5名中 2年生以上 1名 (Yuki Suzuki)",
-    "localeCode": 33
+    "localeCode": 33,
+    "enrollmentTotal": 1783,
+    "enrollmentUndergrad": 1783,
+    "intlStudentPct": 4,
+    "intlUndergradPct": 4,
+    "ipedsTuitionInState": 5644,
+    "ipedsTuitionOutState": 5644,
+    "ipedsName": "Neosho County Community College",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "glendaleaz-mens",
@@ -14491,7 +17421,15 @@ const INITIAL_COLLEGES = [
     "fwStats": "要確認 (公式ロスター取得不可)",
     "graduatingStats": "要確認 (公式ロスター取得不可)",
     "japaneseGraduating": "要確認 (公式ロスター取得不可)",
-    "localeCode": 21
+    "localeCode": 21,
+    "enrollmentTotal": 13480,
+    "enrollmentUndergrad": 13480,
+    "intlStudentPct": 1,
+    "intlUndergradPct": 1,
+    "ipedsTuitionInState": 2358,
+    "ipedsTuitionOutState": 8958,
+    "ipedsName": "Glendale Community College",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "pima-mens",
@@ -14527,7 +17465,15 @@ const INITIAL_COLLEGES = [
     "fwStats": "FW 2名 / 全28名 (7%)",
     "graduatingStats": "2年生以上 14名 / 全28名 (50%)",
     "japaneseGraduating": "日本人選手なし (0名)",
-    "localeCode": 11
+    "localeCode": 11,
+    "enrollmentTotal": 15819,
+    "enrollmentUndergrad": 15819,
+    "intlStudentPct": 1,
+    "intlUndergradPct": 1,
+    "ipedsTuitionInState": 2370,
+    "ipedsTuitionOutState": 7686,
+    "ipedsName": "Pima Community College",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "wallacestate-mens",
@@ -14561,7 +17507,15 @@ const INITIAL_COLLEGES = [
     "fwStats": "FW 3名 / 公開12名 (25%・公開分のみ)",
     "graduatingStats": "2年生以上 13名 / 学年公開13名 (全31名中18名は学年未掲載・公開分のみ)",
     "japaneseGraduating": "要確認 (ホームタウン非公開)",
-    "localeCode": 42
+    "localeCode": 42,
+    "enrollmentTotal": 6023,
+    "enrollmentUndergrad": 6023,
+    "intlStudentPct": 0,
+    "intlUndergradPct": 0,
+    "ipedsTuitionInState": 4980,
+    "ipedsTuitionOutState": 8790,
+    "ipedsName": "George C Wallace State Community College-Hanceville",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "schoolcraft-mens",
@@ -14597,7 +17551,15 @@ const INITIAL_COLLEGES = [
     "fwStats": "FW 8名 / 全30名 (27%)",
     "graduatingStats": "2年生以上 15名 / 全30名 (50%)",
     "japaneseGraduating": "日本人選手なし (0名)",
-    "localeCode": 13
+    "localeCode": 13,
+    "enrollmentTotal": 7596,
+    "enrollmentUndergrad": 7596,
+    "intlStudentPct": 3,
+    "intlUndergradPct": 3,
+    "ipedsTuitionInState": 5982,
+    "ipedsTuitionOutState": 7906,
+    "ipedsName": "Schoolcraft Community College District",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "heartland-mens",
@@ -14633,7 +17595,15 @@ const INITIAL_COLLEGES = [
     "fwStats": "FW 2名 / 全22名 (9%)",
     "graduatingStats": "2年生以上 4名 / 全22名 (18%)",
     "japaneseGraduating": "日本人選手なし (0名)",
-    "localeCode": 22
+    "localeCode": 22,
+    "enrollmentTotal": 4795,
+    "enrollmentUndergrad": 4795,
+    "intlStudentPct": 1,
+    "intlUndergradPct": 1,
+    "ipedsTuitionInState": 10440,
+    "ipedsTuitionOutState": 15420,
+    "ipedsName": "Heartland Community College",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "bethelind-mens",
@@ -14671,7 +17641,15 @@ const INITIAL_COLLEGES = [
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "strengthLevel": 5,
     "strengthNote": "NAIA全米優勝 (2022)",
-    "localeCode": 13
+    "localeCode": 13,
+    "enrollmentTotal": 1222,
+    "enrollmentUndergrad": 1107,
+    "intlStudentPct": 8,
+    "intlUndergradPct": 9,
+    "ipedsTuitionInState": 33320,
+    "ipedsTuitionOutState": 33320,
+    "ipedsName": "Bethel University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "bethelten-mens",
@@ -14709,7 +17687,15 @@ const INITIAL_COLLEGES = [
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "strengthLevel": 4,
     "strengthNote": "NAIA 2025 全米大会出場校",
-    "localeCode": 32
+    "localeCode": 32,
+    "enrollmentTotal": 2974,
+    "enrollmentUndergrad": 2719,
+    "intlStudentPct": 3,
+    "intlUndergradPct": 3,
+    "ipedsTuitionInState": 18168,
+    "ipedsTuitionOutState": 18168,
+    "ipedsName": "Bethel University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "carrollmt-mens",
@@ -14747,7 +17733,15 @@ const INITIAL_COLLEGES = [
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "strengthLevel": 4,
     "strengthNote": "NAIA 2025 全米大会出場校",
-    "localeCode": 13
+    "localeCode": 13,
+    "enrollmentTotal": 1103,
+    "enrollmentUndergrad": 1062,
+    "intlStudentPct": 0,
+    "intlUndergradPct": 0,
+    "ipedsTuitionInState": 40352,
+    "ipedsTuitionOutState": 40352,
+    "ipedsName": "Carroll College",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "concordianeb-mens",
@@ -14783,7 +17777,15 @@ const INITIAL_COLLEGES = [
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "strengthLevel": 4,
     "strengthNote": "NAIA 2025 全米大会出場校",
-    "localeCode": 32
+    "localeCode": 32,
+    "enrollmentTotal": 3423,
+    "enrollmentUndergrad": 2934,
+    "intlStudentPct": 4,
+    "intlUndergradPct": 4,
+    "ipedsTuitionInState": 39330,
+    "ipedsTuitionOutState": 39330,
+    "ipedsName": "Concordia University-Nebraska",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "daltonstate-mens",
@@ -14819,7 +17821,15 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://dsroadrunners.com/sports/mens-soccer",
     "strengthLevel": 5,
     "strengthNote": "NAIA全米優勝 (2024)",
-    "localeCode": 13
+    "localeCode": 13,
+    "enrollmentTotal": 4902,
+    "enrollmentUndergrad": 4902,
+    "intlStudentPct": 1,
+    "intlUndergradPct": 1,
+    "ipedsTuitionInState": 3283,
+    "ipedsTuitionOutState": 10189,
+    "ipedsName": "Dalton State College",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "easternoregon-mens",
@@ -14855,7 +17865,15 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://eousports.com/sports/mens-soccer",
     "strengthLevel": 4,
     "strengthNote": "NAIA 2025 全米大会出場校",
-    "localeCode": 33
+    "localeCode": 33,
+    "enrollmentTotal": 2798,
+    "enrollmentUndergrad": 2515,
+    "intlStudentPct": 1,
+    "intlUndergradPct": 1,
+    "ipedsTuitionInState": 10671,
+    "ipedsTuitionOutState": 24621,
+    "ipedsName": "Eastern Oregon University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "grace-mens",
@@ -14893,7 +17911,15 @@ const INITIAL_COLLEGES = [
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "strengthLevel": 4,
     "strengthNote": "NAIA 2025 全米大会出場校",
-    "localeCode": 32
+    "localeCode": 32,
+    "enrollmentTotal": 2271,
+    "enrollmentUndergrad": 1817,
+    "intlStudentPct": 4,
+    "intlUndergradPct": 3,
+    "ipedsTuitionInState": 30034,
+    "ipedsTuitionOutState": 30034,
+    "ipedsName": "Grace College and Theological Seminary",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "harrisstowe-mens",
@@ -14929,7 +17955,15 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://hornetsathletics.com/sports/mens-soccer",
     "strengthLevel": 4,
     "strengthNote": "NAIA 2025 全米大会出場校",
-    "localeCode": 11
+    "localeCode": 11,
+    "enrollmentTotal": 1098,
+    "enrollmentUndergrad": 1098,
+    "intlStudentPct": 5,
+    "intlUndergradPct": 5,
+    "ipedsTuitionInState": 6442,
+    "ipedsTuitionOutState": 11074,
+    "ipedsName": "Harris-Stowe State University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "indianatech-mens",
@@ -14967,7 +18001,15 @@ const INITIAL_COLLEGES = [
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "strengthLevel": 4,
     "strengthNote": "NAIA 2025 全米大会出場校",
-    "localeCode": 11
+    "localeCode": 11,
+    "enrollmentTotal": 2862,
+    "enrollmentUndergrad": 1642,
+    "intlStudentPct": 22,
+    "intlUndergradPct": 8,
+    "ipedsTuitionInState": 30446,
+    "ipedsTuitionOutState": 30446,
+    "ipedsName": "Indiana Institute of Technology",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "johnbrown-mens",
@@ -15003,7 +18045,15 @@ const INITIAL_COLLEGES = [
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "strengthLevel": 4,
     "strengthNote": "NAIA 2025 全米大会出場校",
-    "localeCode": 32
+    "localeCode": 32,
+    "enrollmentTotal": 2341,
+    "enrollmentUndergrad": 1882,
+    "intlStudentPct": 6,
+    "intlUndergradPct": 7,
+    "ipedsTuitionInState": 30832,
+    "ipedsTuitionOutState": 30832,
+    "ipedsName": "John Brown University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "lasierra-mens",
@@ -15041,7 +18091,15 @@ const INITIAL_COLLEGES = [
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "strengthLevel": 4,
     "strengthNote": "NAIA 2025 全米大会出場校",
-    "localeCode": 11
+    "localeCode": 11,
+    "enrollmentTotal": 1611,
+    "enrollmentUndergrad": 1244,
+    "intlStudentPct": 9,
+    "intlUndergradPct": 8,
+    "ipedsTuitionInState": 35910,
+    "ipedsTuitionOutState": 35910,
+    "ipedsName": "La Sierra University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "life-mens",
@@ -15079,7 +18137,15 @@ const INITIAL_COLLEGES = [
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "strengthLevel": 4,
     "strengthNote": "NAIA 2025 全米大会出場校",
-    "localeCode": 13
+    "localeCode": 13,
+    "enrollmentTotal": 2711,
+    "enrollmentUndergrad": 873,
+    "intlStudentPct": 8,
+    "intlUndergradPct": 16,
+    "ipedsTuitionInState": 15036,
+    "ipedsTuitionOutState": 15036,
+    "ipedsName": "Life University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "lsualexandria-mens",
@@ -15115,7 +18181,15 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://lsuagenerals.com/sports/mens-soccer",
     "strengthLevel": 4,
     "strengthNote": "NAIA 2025 全米大会出場校",
-    "localeCode": 41
+    "localeCode": 41,
+    "enrollmentTotal": 5330,
+    "enrollmentUndergrad": 5330,
+    "intlStudentPct": 1,
+    "intlUndergradPct": 1,
+    "ipedsTuitionInState": 7050,
+    "ipedsTuitionOutState": 14650,
+    "ipedsName": "Louisiana State University-Alexandria",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "lsushreveport-mens",
@@ -15149,7 +18223,15 @@ const INITIAL_COLLEGES = [
     "coachVerified": true,
     "strengthLevel": 4,
     "strengthNote": "NAIA 2025 全米大会出場校",
-    "localeCode": 12
+    "localeCode": 12,
+    "enrollmentTotal": 9736,
+    "enrollmentUndergrad": 2548,
+    "intlStudentPct": 4,
+    "intlUndergradPct": 4,
+    "ipedsTuitionInState": 7327,
+    "ipedsTuitionOutState": 20481,
+    "ipedsName": "Louisiana State University-Shreveport",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "madonna-mens",
@@ -15187,7 +18269,15 @@ const INITIAL_COLLEGES = [
     "financialNote": "運営収支が赤字(収入が支出の90%)、純資産が3年で15%減、授業料収入への依存72% / IPEDS 2020-21～2022-23",
     "strengthLevel": 4,
     "strengthNote": "NAIA 2025 全米大会出場校",
-    "localeCode": 13
+    "localeCode": 13,
+    "enrollmentTotal": 2054,
+    "enrollmentUndergrad": 1740,
+    "intlStudentPct": 10,
+    "intlUndergradPct": 10,
+    "ipedsTuitionInState": 27360,
+    "ipedsTuitionOutState": 27360,
+    "ipedsName": "Madonna University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "milligan-mens",
@@ -15225,7 +18315,15 @@ const INITIAL_COLLEGES = [
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "strengthLevel": 4,
     "strengthNote": "NAIA 2025 全米大会出場校",
-    "localeCode": 22
+    "localeCode": 22,
+    "enrollmentTotal": 1200,
+    "enrollmentUndergrad": 834,
+    "intlStudentPct": 7,
+    "intlUndergradPct": 8,
+    "ipedsTuitionInState": 39350,
+    "ipedsTuitionOutState": 39350,
+    "ipedsName": "Milligan University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "olivetnazarene-mens",
@@ -15261,7 +18359,15 @@ const INITIAL_COLLEGES = [
     "coachVerified": true,
     "strengthLevel": 4,
     "strengthNote": "NAIA 2025 全米大会出場校",
-    "localeCode": 23
+    "localeCode": 23,
+    "enrollmentTotal": 3275,
+    "enrollmentUndergrad": 2569,
+    "intlStudentPct": 2,
+    "intlUndergradPct": 2,
+    "ipedsTuitionInState": 37940,
+    "ipedsTuitionOutState": 37940,
+    "ipedsName": "Olivet Nazarene University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "ottawa-mens",
@@ -15299,7 +18405,15 @@ const INITIAL_COLLEGES = [
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "strengthLevel": 4,
     "strengthNote": "NAIA 2025 全米大会出場校",
-    "localeCode": 32
+    "localeCode": 32,
+    "enrollmentTotal": 1055,
+    "enrollmentUndergrad": 936,
+    "intlStudentPct": 6,
+    "intlUndergradPct": 5,
+    "ipedsTuitionInState": 35300,
+    "ipedsTuitionOutState": 35300,
+    "ipedsName": "Ottawa University-Ottawa",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "rockymountain-mens",
@@ -15337,7 +18451,15 @@ const INITIAL_COLLEGES = [
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "strengthLevel": 4,
     "strengthNote": "NAIA 2025 全米大会出場校",
-    "localeCode": 12
+    "localeCode": 12,
+    "enrollmentTotal": 991,
+    "enrollmentUndergrad": 794,
+    "intlStudentPct": 5,
+    "intlUndergradPct": 6,
+    "ipedsTuitionInState": 33252,
+    "ipedsTuitionOutState": 33252,
+    "ipedsName": "Rocky Mountain College",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "unioncommonwealth-mens",
@@ -15371,7 +18493,15 @@ const INITIAL_COLLEGES = [
     "coachVerified": true,
     "strengthLevel": 4,
     "strengthNote": "NAIA 2025 全米大会出場校",
-    "localeCode": 33
+    "localeCode": 33,
+    "enrollmentTotal": 1129,
+    "enrollmentUndergrad": 737,
+    "intlStudentPct": 28,
+    "intlUndergradPct": 15,
+    "ipedsTuitionInState": 30946,
+    "ipedsTuitionOutState": 30946,
+    "ipedsName": "Union College",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "warnerpacific-mens",
@@ -15409,7 +18539,15 @@ const INITIAL_COLLEGES = [
     "financialNote": "運営収支が赤字(収入が支出の83%)、純資産が支出の0.7年分しかない、純資産が3年で27%減 / IPEDS 2020-21～2022-23",
     "strengthLevel": 4,
     "strengthNote": "NAIA 2025 全米大会出場校",
-    "localeCode": 11
+    "localeCode": 11,
+    "enrollmentTotal": 350,
+    "enrollmentUndergrad": 350,
+    "intlStudentPct": 0,
+    "intlUndergradPct": 0,
+    "ipedsTuitionInState": 21010,
+    "ipedsTuitionOutState": 21010,
+    "ipedsName": "Warner Pacific University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "westcliff-mens",
@@ -15445,7 +18583,15 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://westcliffathletics.com/sports/msoc/2026-27",
     "strengthLevel": 4,
     "strengthNote": "NAIA 2025 全米大会出場校",
-    "localeCode": 11
+    "localeCode": 11,
+    "enrollmentTotal": 6532,
+    "enrollmentUndergrad": 2037,
+    "intlStudentPct": 58,
+    "intlUndergradPct": 10,
+    "ipedsTuitionInState": 21000,
+    "ipedsTuitionOutState": 21000,
+    "ipedsName": "Westcliff University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "wiley-mens",
@@ -15480,7 +18626,15 @@ const INITIAL_COLLEGES = [
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "strengthLevel": 4,
     "strengthNote": "NAIA 2025 全米大会出場校",
-    "localeCode": 32
+    "localeCode": 32,
+    "enrollmentTotal": 636,
+    "enrollmentUndergrad": 636,
+    "intlStudentPct": 2,
+    "intlUndergradPct": 2,
+    "ipedsTuitionInState": 12500,
+    "ipedsTuitionOutState": 12500,
+    "ipedsName": "Wiley University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "williampenn-mens",
@@ -15516,7 +18670,15 @@ const INITIAL_COLLEGES = [
     "coachVerified": true,
     "strengthLevel": 4,
     "strengthNote": "NAIA 2025 全米大会出場校",
-    "localeCode": 33
+    "localeCode": 33,
+    "enrollmentTotal": 1536,
+    "enrollmentUndergrad": 1449,
+    "intlStudentPct": 7,
+    "intlUndergradPct": 6,
+    "ipedsTuitionInState": 28750,
+    "ipedsTuitionOutState": 28750,
+    "ipedsName": "William Penn University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "wvutech-mens",
@@ -15552,7 +18714,15 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://goldenbearathletics.com/sports/mens-soccer",
     "strengthLevel": 4,
     "strengthNote": "NAIA 2025 全米大会出場校",
-    "localeCode": 13
+    "localeCode": 13,
+    "enrollmentTotal": 1448,
+    "enrollmentUndergrad": 1448,
+    "intlStudentPct": 7,
+    "intlUndergradPct": 7,
+    "ipedsTuitionInState": 8064,
+    "ipedsTuitionOutState": 20120,
+    "ipedsName": "West Virginia University Institute of Technology",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "xavierla-mens",
@@ -15590,7 +18760,15 @@ const INITIAL_COLLEGES = [
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "strengthLevel": 4,
     "strengthNote": "NAIA 2025 全米大会出場校",
-    "localeCode": 11
+    "localeCode": 11,
+    "enrollmentTotal": 3181,
+    "enrollmentUndergrad": 2591,
+    "intlStudentPct": 3,
+    "intlUndergradPct": 3,
+    "ipedsTuitionInState": 27868,
+    "ipedsTuitionOutState": 27868,
+    "ipedsName": "Xavier University of Louisiana",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "loyolauniversitychic-mens",
@@ -15631,7 +18809,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.luc.edu/undergrad/admissions/internationalstudents/ ; https://www.luc.edu/undergrad/admissions/transferstudents/",
     "admissionsYear": "2026",
     "admissionsConfidence": "high",
-    "admissionsNote": "TOEFL min 79 (4.5 on new scale for tests after Jan 1 2026), IELTS 6.5, PTE 53, Duolingo 110. No admitted-student GPA found. The 3.0 transfer GPA seen applies only to the Engineering program, so not recorded as gpaMin."
+    "admissionsNote": "TOEFL min 79 (4.5 on new scale for tests after Jan 1 2026), IELTS 6.5, PTE 53, Duolingo 110. No admitted-student GPA found. The 3.0 transfer GPA seen applies only to the Engineering program, so not recorded as gpaMin.",
+    "enrollmentTotal": 17397,
+    "enrollmentUndergrad": 12487,
+    "intlStudentPct": 3,
+    "intlUndergradPct": 2,
+    "ipedsTuitionInState": 51716,
+    "ipedsTuitionOutState": 51716,
+    "ipedsName": "Loyola University Chicago",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "northwesternuniversi-mens",
@@ -15666,7 +18852,15 @@ const INITIAL_COLLEGES = [
     "roomAndBoardUSD": 22941,
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
-    "localeCode": 13
+    "localeCode": 13,
+    "enrollmentTotal": 23203,
+    "enrollmentUndergrad": 9157,
+    "intlStudentPct": 21,
+    "intlUndergradPct": 10,
+    "ipedsTuitionInState": 65997,
+    "ipedsTuitionOutState": 65997,
+    "ipedsName": "Northwestern University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "merrimackcollege-mens",
@@ -15707,7 +18901,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.merrimack.edu/admission/undergraduate/international/application-process/",
     "admissionsYear": "current",
     "admissionsConfidence": "high",
-    "admissionsNote": "TOEFL iBT 79 (no subscore under 18); IELTS 6.5. No GPA published."
+    "admissionsNote": "TOEFL iBT 79 (no subscore under 18); IELTS 6.5. No GPA published.",
+    "enrollmentTotal": 5688,
+    "enrollmentUndergrad": 4199,
+    "intlStudentPct": 2,
+    "intlUndergradPct": 2,
+    "ipedsTuitionInState": 51786,
+    "ipedsTuitionOutState": 51786,
+    "ipedsName": "Merrimack College",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "iuindy-mens",
@@ -15746,7 +18948,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://indianapolis.iu.edu/admissions/class-profile.html",
     "admissionsYear": "current class profile",
     "admissionsConfidence": "high",
-    "admissionsNote": "Average HS GPA 3.53, middle 50% 3.22-3.92. TOEFL not found."
+    "admissionsNote": "Average HS GPA 3.53, middle 50% 3.22-3.92. TOEFL not found.",
+    "enrollmentTotal": 25497,
+    "enrollmentUndergrad": 17037,
+    "intlStudentPct": 7,
+    "intlUndergradPct": 2,
+    "ipedsTuitionInState": 10449,
+    "ipedsTuitionOutState": 33717,
+    "ipedsName": "Indiana University-Indianapolis",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "utahtechuniversity-mens",
@@ -15786,7 +18996,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://international.utahtech.edu/prospective-faq/; https://admissions.utahtech.edu/first-year-admissions/",
     "admissionsYear": "2026",
     "admissionsConfidence": "high",
-    "admissionsNote": "TOEFL iBT overall 68+ with Reading 22+ and Writing 24+ (before Dec 2025); new scale overall 4+ (Reading 4.0+, Writing 4.5+). IELTS 6.0 (R and W 6.0+). Open-enrollment; no GPA stated; only old CDS (to 2017-18) posted."
+    "admissionsNote": "TOEFL iBT overall 68+ with Reading 22+ and Writing 24+ (before Dec 2025); new scale overall 4+ (Reading 4.0+, Writing 4.5+). IELTS 6.0 (R and W 6.0+). Open-enrollment; no GPA stated; only old CDS (to 2017-18) posted.",
+    "enrollmentTotal": 12567,
+    "enrollmentUndergrad": 12481,
+    "intlStudentPct": 1,
+    "intlUndergradPct": 1,
+    "ipedsTuitionInState": 6074,
+    "ipedsTuitionOutState": 17644,
+    "ipedsName": "Utah Tech University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "loyolamarymountunive-mens",
@@ -15828,7 +19046,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://bulletin.lmu.edu/admission/",
     "admissionsYear": "2026-27",
     "admissionsConfidence": "high",
-    "admissionsNote": "Transfer min cumulative 3.00 (may not suffice). TOEFL iBT 90 for tests before 2026-01-21 (4.5 on new scale). Typical admit GPA not found."
+    "admissionsNote": "Transfer min cumulative 3.00 (may not suffice). TOEFL iBT 90 for tests before 2026-01-21 (4.5 on new scale). Typical admit GPA not found.",
+    "enrollmentTotal": 10256,
+    "enrollmentUndergrad": 7336,
+    "intlStudentPct": 9,
+    "intlUndergradPct": 10,
+    "ipedsTuitionInState": 58974,
+    "ipedsTuitionOutState": 58974,
+    "ipedsName": "Loyola Marymount University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "indianhills-mens",
@@ -15863,7 +19089,15 @@ const INITIAL_COLLEGES = [
     "fwStats": "FW 10名 / 全40名 (25%)",
     "graduatingStats": "2年生以上 14名 / 全40名 (35%)",
     "japaneseGraduating": "日本人6名中 2年生以上 2名 (Taiga Kunishima, Rao Nishigami)",
-    "localeCode": 33
+    "localeCode": 33,
+    "enrollmentTotal": 3236,
+    "enrollmentUndergrad": 3236,
+    "intlStudentPct": 4,
+    "intlUndergradPct": 4,
+    "ipedsTuitionInState": 4872,
+    "ipedsTuitionOutState": 6120,
+    "ipedsName": "Indian Hills Community College",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "montgomery-mens",
@@ -15898,7 +19132,15 @@ const INITIAL_COLLEGES = [
     "fwStats": "FW 5名 / 全28名 (18%)",
     "graduatingStats": "2年生以上 17名 / 全28名 (61%)",
     "japaneseGraduating": "日本人2名中 2年生以上 0名",
-    "localeCode": 13
+    "localeCode": 13,
+    "enrollmentTotal": 17780,
+    "enrollmentUndergrad": 17780,
+    "intlStudentPct": 9,
+    "intlUndergradPct": 9,
+    "ipedsTuitionInState": 10398,
+    "ipedsTuitionOutState": 14250,
+    "ipedsName": "Montgomery College",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "mohave-mens",
@@ -15933,7 +19175,15 @@ const INITIAL_COLLEGES = [
     "fwStats": "FW 6名 / 全25名 (24%)",
     "graduatingStats": "2年生以上 16名 / 全25名 (64%)",
     "japaneseGraduating": "日本人選手なし (0名)",
-    "localeCode": 41
+    "localeCode": 41,
+    "enrollmentTotal": 3693,
+    "enrollmentUndergrad": 3693,
+    "intlStudentPct": 0,
+    "intlUndergradPct": 0,
+    "ipedsTuitionInState": 2136,
+    "ipedsTuitionOutState": 7248,
+    "ipedsName": "Mohave Community College",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "otero-mens",
@@ -15968,7 +19218,15 @@ const INITIAL_COLLEGES = [
     "fwStats": "FW 4名 / 全32名 (12%)",
     "graduatingStats": "2年生以上 13名 / 全32名 (41%)",
     "japaneseGraduating": "日本人7名中 2年生以上 4名 (Soju Sekiguchi, Hikaru Maekawa, Shuma Arai, Rio Okamoto)",
-    "localeCode": 33
+    "localeCode": 33,
+    "enrollmentTotal": 972,
+    "enrollmentUndergrad": 972,
+    "intlStudentPct": 5,
+    "intlUndergradPct": 5,
+    "ipedsTuitionInState": 4418,
+    "ipedsTuitionOutState": 7048,
+    "ipedsName": "Otero College",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "murraystate-mens",
@@ -16003,7 +19261,15 @@ const INITIAL_COLLEGES = [
     "fwStats": "FW 6名 / 全21名 (29%)",
     "graduatingStats": "2年生以上 5名 / 全21名 (24%)",
     "japaneseGraduating": "日本人3名中 2年生以上 2名 (Woohee Chung, Yui Hasegawa)",
-    "localeCode": 43
+    "localeCode": 43,
+    "enrollmentTotal": 2686,
+    "enrollmentUndergrad": 2686,
+    "intlStudentPct": 0,
+    "intlUndergradPct": 0,
+    "ipedsTuitionInState": 6630,
+    "ipedsTuitionOutState": 10830,
+    "ipedsName": "Murray State College",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "blinn-mens",
@@ -16038,7 +19304,15 @@ const INITIAL_COLLEGES = [
     "fwStats": "FW 12名 / 全36名 (33%)",
     "graduatingStats": "2年生以上 12名 / 全36名 (33%)",
     "japaneseGraduating": "日本人選手なし (0名)",
-    "localeCode": 32
+    "localeCode": 32,
+    "enrollmentTotal": 18545,
+    "enrollmentUndergrad": 18545,
+    "intlStudentPct": 1,
+    "intlUndergradPct": 1,
+    "ipedsTuitionInState": 6350,
+    "ipedsTuitionOutState": 11030,
+    "ipedsName": "Blinn College District",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "angelina-mens",
@@ -16073,7 +19347,15 @@ const INITIAL_COLLEGES = [
     "fwStats": "FW 5名 / 全22名 (23%) ※位置未掲載1名",
     "graduatingStats": "2年生以上 11名 / 全22名 (50%)",
     "japaneseGraduating": "日本人3名中 2年生以上 3名 (Yumeki Matsumoto, Ryudai Seki, Kanta Maruyama)",
-    "localeCode": 33
+    "localeCode": 33,
+    "enrollmentTotal": 3896,
+    "enrollmentUndergrad": 3896,
+    "intlStudentPct": 2,
+    "intlUndergradPct": 2,
+    "ipedsTuitionInState": 4740,
+    "ipedsTuitionOutState": 6150,
+    "ipedsName": "Angelina College",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "chowan-mens",
@@ -16110,7 +19392,15 @@ const INITIAL_COLLEGES = [
     "japanesePct": "6% (2/36名)",
     "graduatingStats": "2年生以上 24名 / 全36名 (67%)",
     "japaneseGraduating": "日本人2名中 2年生以上 1名 (Ken Naito Jr.)",
-    "localeCode": 43
+    "localeCode": 43,
+    "enrollmentTotal": 708,
+    "enrollmentUndergrad": 638,
+    "intlStudentPct": 7,
+    "intlUndergradPct": 7,
+    "ipedsTuitionInState": 27110,
+    "ipedsTuitionOutState": 27110,
+    "ipedsName": "Chowan University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "coloradoschoolofmines-mens",
@@ -16147,7 +19437,15 @@ const INITIAL_COLLEGES = [
     "japanesePct": "4% (1/27名)",
     "graduatingStats": "2年生以上 8名 / 全27名 (30%) ※R-Fr. 4名は2年目だが学年はFr.扱いのため除外",
     "japaneseGraduating": "日本人1名中 2年生以上 0名 (Kaoru Kato Fr.)",
-    "localeCode": 21
+    "localeCode": 21,
+    "enrollmentTotal": 7599,
+    "enrollmentUndergrad": 5839,
+    "intlStudentPct": 8,
+    "intlUndergradPct": 3,
+    "ipedsTuitionInState": 21186,
+    "ipedsTuitionOutState": 44376,
+    "ipedsName": "Colorado School of Mines",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "southernnazarene-mens",
@@ -16184,7 +19482,15 @@ const INITIAL_COLLEGES = [
     "japanesePct": "3% (1/33名)",
     "graduatingStats": "2年生以上 23名 / 全33名 (70%)",
     "japaneseGraduating": "日本人1名中 2年生以上 1名 (Ryunosuke Noda Jr.)",
-    "localeCode": 21
+    "localeCode": 21,
+    "enrollmentTotal": 2165,
+    "enrollmentUndergrad": 1465,
+    "intlStudentPct": 2,
+    "intlUndergradPct": 2,
+    "ipedsTuitionInState": 29600,
+    "ipedsTuitionOutState": 29600,
+    "ipedsName": "Southern Nazarene University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "tennesseesouthern-mens",
@@ -16223,7 +19529,15 @@ const INITIAL_COLLEGES = [
     "japanesePct": "14% (4/28名)",
     "graduatingStats": "2年生以上 21名 / 全28名 (75%)",
     "japaneseGraduating": "日本人4名中 2年生以上 0名 (全員Fr.)",
-    "localeCode": 32
+    "localeCode": 32,
+    "enrollmentTotal": 978,
+    "enrollmentUndergrad": 946,
+    "intlStudentPct": 7,
+    "intlUndergradPct": 7,
+    "ipedsTuitionInState": 10506,
+    "ipedsTuitionOutState": 10506,
+    "ipedsName": "The University of Tennessee Southern",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "utrgv-discontinued-mens",
@@ -16258,7 +19572,15 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://utrgvvaqueros.com/sports/mens-soccer",
     "strengthLevel": 1,
     "strengthNote": "廃部予定につき参考外",
-    "localeCode": 12
+    "localeCode": 12,
+    "enrollmentTotal": 31931,
+    "enrollmentUndergrad": 27040,
+    "intlStudentPct": 2,
+    "intlUndergradPct": 2,
+    "ipedsTuitionInState": 9859,
+    "ipedsTuitionOutState": 19939,
+    "ipedsName": "The University of Texas Rio Grande Valley",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "marianuniversity-indy-mens",
@@ -16290,7 +19612,15 @@ const INITIAL_COLLEGES = [
     "questionnaireUrl": "https://www.google.com/search?q=Marian+University+Indianapolis+Men%27s+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=Marian+University+Indianapolis+Soccer+ID+Camp",
     "siteUrl": "https://marianknights.com/sports/mens-soccer",
-    "localeCode": 11
+    "localeCode": 11,
+    "enrollmentTotal": 3586,
+    "enrollmentUndergrad": 2492,
+    "intlStudentPct": 2,
+    "intlUndergradPct": 3,
+    "ipedsTuitionInState": 39100,
+    "ipedsTuitionOutState": 39100,
+    "ipedsName": "Marian University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "forthaysstate-mens",
@@ -16325,7 +19655,15 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://fhsuathletics.com/sports/mens-soccer",
     "strengthLevel": 5,
     "strengthNote": "United Soccer Coaches D2ポール 2位 (2026-12-08)",
-    "localeCode": 33
+    "localeCode": 33,
+    "enrollmentTotal": 12843,
+    "enrollmentUndergrad": 10206,
+    "intlStudentPct": 2,
+    "intlUndergradPct": 2,
+    "ipedsTuitionInState": 5633,
+    "ipedsTuitionOutState": 16811,
+    "ipedsName": "Fort Hays State University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "lincolnuniversitymo-mens",
@@ -16360,7 +19698,15 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://lubluetigers.com/sports/mens-soccer",
     "strengthLevel": 5,
     "strengthNote": "United Soccer Coaches D2ポール 6位 (2026-12-08)",
-    "localeCode": 13
+    "localeCode": 13,
+    "enrollmentTotal": 1799,
+    "enrollmentUndergrad": 1707,
+    "intlStudentPct": 7,
+    "intlUndergradPct": 5,
+    "ipedsTuitionInState": 9290,
+    "ipedsTuitionOutState": 16882,
+    "ipedsName": "Lincoln University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "daviselkinscollege-mens",
@@ -16402,7 +19748,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.dewv.edu/new-students/international/ ; https://www.dewv.edu/new-students/transfer/",
     "admissionsYear": "2025-26",
     "admissionsConfidence": "high",
-    "admissionsNote": "TOEFL iBT min 63 (paper 500), IELTS 5.0. Transfer min 2.5 GPA (12+ credits). Admit GPA not found."
+    "admissionsNote": "TOEFL iBT min 63 (paper 500), IELTS 5.0. Transfer min 2.5 GPA (12+ credits). Admit GPA not found.",
+    "enrollmentTotal": 683,
+    "enrollmentUndergrad": 683,
+    "intlStudentPct": 13,
+    "intlUndergradPct": 13,
+    "ipedsTuitionInState": 31270,
+    "ipedsTuitionOutState": 31270,
+    "ipedsName": "Davis & Elkins College",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "emoryhenry-mens",
@@ -16445,7 +19799,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.ehc.edu/admission/ ; https://www.emoryhenry.edu/admission/how-to-apply/international/",
     "admissionsYear": "2025-26",
     "admissionsConfidence": "high",
-    "admissionsNote": "Admission FAQ: average GPA for new students First-Year 3.5, Transfer 3.3 (weighting unstated). TOEFL min 60 (41-59 admitted with ELL support)."
+    "admissionsNote": "Admission FAQ: average GPA for new students First-Year 3.5, Transfer 3.3 (weighting unstated). TOEFL min 60 (41-59 admitted with ELL support).",
+    "enrollmentTotal": 1364,
+    "enrollmentUndergrad": 1107,
+    "intlStudentPct": 3,
+    "intlUndergradPct": 3,
+    "ipedsTuitionInState": 35280,
+    "ipedsTuitionOutState": 35280,
+    "ipedsName": "Emory & Henry University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "treveccanazarene-mens",
@@ -16486,7 +19848,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.trevecca.edu/admissions/international-students",
     "admissionsYear": "2026",
     "admissionsConfidence": "high",
-    "admissionsNote": "Trevecca requires TOEFL 79, IELTS 6.5, Duolingo 110. No GPA figures found."
+    "admissionsNote": "Trevecca requires TOEFL 79, IELTS 6.5, Duolingo 110. No GPA figures found.",
+    "enrollmentTotal": 3196,
+    "enrollmentUndergrad": 1825,
+    "intlStudentPct": 7,
+    "intlUndergradPct": 11,
+    "ipedsTuitionInState": 29790,
+    "ipedsTuitionOutState": 29790,
+    "ipedsName": "Trevecca Nazarene University",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "uccs-mens",
@@ -16521,7 +19891,15 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://gomountainlions.com/sports/mens-soccer",
     "strengthLevel": 4,
     "strengthNote": "United Soccer Coaches D2ポール 19位 (2026-12-08)",
-    "localeCode": 11
+    "localeCode": 11,
+    "enrollmentTotal": 11213,
+    "enrollmentUndergrad": 9398,
+    "intlStudentPct": 2,
+    "intlUndergradPct": 1,
+    "ipedsTuitionInState": 9712,
+    "ipedsTuitionOutState": 20492,
+    "ipedsName": "University of Colorado Colorado Springs",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "leesmcrae-mens",
@@ -16562,7 +19940,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.lmc.edu/admissions/undergraduate/index.htm",
     "admissionsYear": "2026",
     "admissionsConfidence": "high",
-    "admissionsNote": "TOEFL iBT 80, IELTS 6.5, Duolingo 110; transfer needs 2.0 GPA at Lees-McRae for graduation only; no admitted GPA found"
+    "admissionsNote": "TOEFL iBT 80, IELTS 6.5, Duolingo 110; transfer needs 2.0 GPA at Lees-McRae for graduation only; no admitted GPA found",
+    "enrollmentTotal": 839,
+    "enrollmentUndergrad": 818,
+    "intlStudentPct": 4,
+    "intlUndergradPct": 4,
+    "ipedsTuitionInState": 31140,
+    "ipedsTuitionOutState": 31140,
+    "ipedsName": "Lees-McRae College",
+    "ipedsYear": "2023-24"
   },
   {
     "id": "westernoregon-mens",
@@ -16603,7 +19989,15 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://wou.edu/international/admission/; https://wou.edu/admissions/transfer/",
     "admissionsYear": "2026-27",
     "admissionsConfidence": "high",
-    "admissionsNote": "Min 2.75 unweighted HS GPA (freshman); transfer min 2.25 cumulative (2.0 for Oregon transfer module/associate). TOEFL iBT 60 undergrad (3.5 new scale). No typical admitted GPA found."
+    "admissionsNote": "Min 2.75 unweighted HS GPA (freshman); transfer min 2.25 cumulative (2.0 for Oregon transfer module/associate). TOEFL iBT 60 undergrad (3.5 new scale). No typical admitted GPA found.",
+    "enrollmentTotal": 3857,
+    "enrollmentUndergrad": 3249,
+    "intlStudentPct": 1,
+    "intlUndergradPct": 1,
+    "ipedsTuitionInState": 11025,
+    "ipedsTuitionOutState": 30735,
+    "ipedsName": "Western Oregon University",
+    "ipedsYear": "2023-24"
   }
 ];
 
@@ -16662,6 +20056,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "Transfer: cumulative 2.5 minimum, 3.0 preferred. TOEFL iBT 80 (4 on new scale); IELTS 6.5 with 6.0 subscores. No admitted GPA found."
+    ],
+    "enrollmentTotal": [
+      null,
+      28747
+    ],
+    "enrollmentUndergrad": [
+      null,
+      22875
+    ],
+    "intlStudentPct": [
+      null,
+      6
+    ],
+    "intlUndergradPct": [
+      null,
+      1
+    ],
+    "ipedsTuitionInState": [
+      null,
+      15554
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      39498
+    ],
+    "ipedsName": [
+      null,
+      "Clemson University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "wakeforestuniversity-mens": {
@@ -16712,6 +20138,38 @@ const COLLEGE_DATA_FIXES = {
     "minTOEFL": [
       75,
       null
+    ],
+    "enrollmentTotal": [
+      null,
+      9121
+    ],
+    "enrollmentUndergrad": [
+      null,
+      5471
+    ],
+    "intlStudentPct": [
+      null,
+      8
+    ],
+    "intlUndergradPct": [
+      null,
+      8
+    ],
+    "ipedsTuitionInState": [
+      null,
+      64758
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      64758
+    ],
+    "ipedsName": [
+      null,
+      "Wake Forest University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "universityofvirginia-mens": {
@@ -16746,6 +20204,38 @@ const COLLEGE_DATA_FIXES = {
     "minTOEFL": [
       100,
       null
+    ],
+    "enrollmentTotal": [
+      null,
+      25924
+    ],
+    "enrollmentUndergrad": [
+      null,
+      17612
+    ],
+    "intlStudentPct": [
+      null,
+      9
+    ],
+    "intlUndergradPct": [
+      null,
+      5
+    ],
+    "ipedsTuitionInState": [
+      null,
+      20986
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      58014
+    ],
+    "ipedsName": [
+      null,
+      "University of Virginia-Main Campus"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "syracuseuniversity-mens": {
@@ -16816,6 +20306,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "Page table gives PREFERRED scores by college: TOEFL 85+ (new scale 4.5) / IELTS 6.5+ for most colleges (Arts & Sciences etc.); Whitman/Architecture 90 (5) / 7.0; Newhouse 102 (5) / 7.0. No GPA found."
+    ],
+    "enrollmentTotal": [
+      null,
+      22948
+    ],
+    "enrollmentUndergrad": [
+      null,
+      15739
+    ],
+    "intlStudentPct": [
+      null,
+      18
+    ],
+    "intlUndergradPct": [
+      null,
+      11
+    ],
+    "ipedsTuitionInState": [
+      null,
+      63061
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      63061
+    ],
+    "ipedsName": [
+      null,
+      "Syracuse University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "southernmethodistuni-mens": {
@@ -16894,6 +20416,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "TOEFL iBT 90 minimum (taken before Jan 2026; new scale 4.5 min, subscores 4+). IELTS 6.5 (6.5 each section). Transfer requirement: 24 transferable credits with 2.7 GPA. CDS not located; no admit-average GPA."
+    ],
+    "enrollmentTotal": [
+      null,
+      11842
+    ],
+    "enrollmentUndergrad": [
+      null,
+      7115
+    ],
+    "intlStudentPct": [
+      null,
+      9
+    ],
+    "intlUndergradPct": [
+      null,
+      4
+    ],
+    "ipedsTuitionInState": [
+      null,
+      64460
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      64460
+    ],
+    "ipedsName": [
+      null,
+      "Southern Methodist University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "uncchapelhill-mens": {
@@ -16936,6 +20490,38 @@ const COLLEGE_DATA_FIXES = {
     "minTOEFL": [
       75,
       null
+    ],
+    "enrollmentTotal": [
+      null,
+      32234
+    ],
+    "enrollmentUndergrad": [
+      null,
+      20681
+    ],
+    "intlStudentPct": [
+      null,
+      8
+    ],
+    "intlUndergradPct": [
+      null,
+      5
+    ],
+    "ipedsTuitionInState": [
+      null,
+      8989
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      39330
+    ],
+    "ipedsName": [
+      null,
+      "University of North Carolina at Chapel Hill"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "universityofnotredam-mens": {
@@ -16998,6 +20584,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "Average GPA of admitted transfers 3.75 or higher. No minimum GPA for freshmen. TOEFL minimum not found."
+    ],
+    "enrollmentTotal": [
+      null,
+      13174
+    ],
+    "enrollmentUndergrad": [
+      null,
+      8968
+    ],
+    "intlStudentPct": [
+      null,
+      14
+    ],
+    "intlUndergradPct": [
+      null,
+      7
+    ],
+    "ipedsTuitionInState": [
+      null,
+      62693
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      62693
+    ],
+    "ipedsName": [
+      null,
+      "University of Notre Dame"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "universityofpittsbur-mens": {
@@ -17060,6 +20678,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "CDS C12 avg HS GPA of enrolled first-years (weighted, exceeds 4.0). TOEFL/IELTS minimums not found on fetchable official pages (admissions.pitt.edu blocks bots)."
+    ],
+    "enrollmentTotal": [
+      null,
+      34525
+    ],
+    "enrollmentUndergrad": [
+      null,
+      25171
+    ],
+    "intlStudentPct": [
+      null,
+      9
+    ],
+    "intlUndergradPct": [
+      null,
+      4
+    ],
+    "ipedsTuitionInState": [
+      null,
+      21524
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      39890
+    ],
+    "ipedsName": [
+      null,
+      "University of Pittsburgh-Pittsburgh Campus"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "dukeuniversity-mens": {
@@ -17126,6 +20776,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "Transfer: successful applicants typically present college GPA of at least 3.7. TOEFL 100 (tests before Jan 21 2026; 5.0 on new 1-6 scale) is stated as minimum score expected; IELTS 7."
+    ],
+    "enrollmentTotal": [
+      null,
+      17112
+    ],
+    "enrollmentUndergrad": [
+      null,
+      6488
+    ],
+    "intlStudentPct": [
+      null,
+      25
+    ],
+    "intlUndergradPct": [
+      null,
+      10
+    ],
+    "ipedsTuitionInState": [
+      null,
+      65805
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      65805
+    ],
+    "ipedsName": [
+      null,
+      "Duke University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "ucberkeleycal-mens": {
@@ -17204,6 +20886,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "Transfer college GPA middle 50% 3.69-3.96 (midpoint). gpaMin 3.0 = minimum UC-transferable GPA for most majors (some majors 3.5). First-year unweighted 3.90-4.00. TOEFL 80 is UC system-wide (prior to Jan 2026); from Jan 2026 UC lists 4.5 on new TOEFL scale. Not a Berkeley-specific page."
+    ],
+    "enrollmentTotal": [
+      null,
+      45699
+    ],
+    "enrollmentUndergrad": [
+      null,
+      33078
+    ],
+    "intlStudentPct": [
+      null,
+      17
+    ],
+    "intlUndergradPct": [
+      null,
+      11
+    ],
+    "ipedsTuitionInState": [
+      null,
+      14850
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      45627
+    ],
+    "ipedsName": [
+      null,
+      "University of California-Berkeley"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "universityoflouisvil-mens": {
@@ -17270,6 +20984,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "TOEFL iBT 79 (4.0 on new scale after Jan 2026), IELTS 6.5. GPA not found."
+    ],
+    "enrollmentTotal": [
+      null,
+      22139
+    ],
+    "enrollmentUndergrad": [
+      null,
+      16194
+    ],
+    "intlStudentPct": [
+      null,
+      4
+    ],
+    "intlUndergradPct": [
+      null,
+      1
+    ],
+    "ipedsTuitionInState": [
+      null,
+      12828
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      29174
+    ],
+    "ipedsName": [
+      null,
+      "University of Louisville"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "ncstateuniversity-mens": {
@@ -17328,6 +21074,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "Full undergraduate admission: TOEFL iBT 80 (min 18 each sub-score) for exams before Jan 21 2026; 4.5 on new scale after. IELTS 6.5 (6.0 each sub-score). No admitted GPA found."
+    ],
+    "enrollmentTotal": [
+      null,
+      37323
+    ],
+    "enrollmentUndergrad": [
+      null,
+      27323
+    ],
+    "intlStudentPct": [
+      null,
+      10
+    ],
+    "intlUndergradPct": [
+      null,
+      3
+    ],
+    "ipedsTuitionInState": [
+      null,
+      8895
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      31767
+    ],
+    "ipedsName": [
+      null,
+      "North Carolina State University at Raleigh"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "virginiatech-mens": {
@@ -17390,6 +21168,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "Transfer: no minimum GPA; most competitive applicants present cumulative 3.0 or higher (stated competitive value, not an admit average). TOEFL 80 (no subsection <16) for exams before Jan 21 2026; 4.5 new scale; IELTS 6.5."
+    ],
+    "enrollmentTotal": [
+      null,
+      38294
+    ],
+    "enrollmentUndergrad": [
+      null,
+      30504
+    ],
+    "intlStudentPct": [
+      null,
+      10
+    ],
+    "intlUndergradPct": [
+      null,
+      5
+    ],
+    "ipedsTuitionInState": [
+      null,
+      15478
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      36694
+    ],
+    "ipedsName": [
+      null,
+      "Virginia Polytechnic Institute and State University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "bostoncollege-mens": {
@@ -17468,6 +21278,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "TOEFL 100 / IELTS 7.5 are RECOMMENDED minimums, not hard requirements. GPA not found."
+    ],
+    "enrollmentTotal": [
+      null,
+      15280
+    ],
+    "enrollmentUndergrad": [
+      null,
+      10083
+    ],
+    "intlStudentPct": [
+      null,
+      12
+    ],
+    "intlUndergradPct": [
+      null,
+      8
+    ],
+    "ipedsTuitionInState": [
+      null,
+      67680
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      67680
+    ],
+    "ipedsName": [
+      null,
+      "Boston College"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "indianauniversityblo-mens": {
@@ -17530,6 +21372,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "Freshman admit GPA middle range 3.74-4.00 (midpoint 3.87), average/median listed 3.99; weighted if reported by school. gpaMin 2.5 = suggested min college GPA for nonresident transfers (2.3 residents), not strictly required. TOEFL not found."
+    ],
+    "enrollmentTotal": [
+      null,
+      47527
+    ],
+    "enrollmentUndergrad": [
+      null,
+      36833
+    ],
+    "intlStudentPct": [
+      null,
+      11
+    ],
+    "intlUndergradPct": [
+      null,
+      5
+    ],
+    "ipedsTuitionInState": [
+      null,
+      11790
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      40482
+    ],
+    "ipedsName": [
+      null,
+      "Indiana University-Bloomington"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "universityofmaryland-mens": {
@@ -17584,6 +21458,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "TOEFL iBT 95, IELTS 7. No GPA published on transfer page."
+    ],
+    "enrollmentTotal": [
+      null,
+      40813
+    ],
+    "enrollmentUndergrad": [
+      null,
+      30608
+    ],
+    "intlStudentPct": [
+      null,
+      12
+    ],
+    "intlUndergradPct": [
+      null,
+      4
+    ],
+    "ipedsTuitionInState": [
+      null,
+      11505
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      40306
+    ],
+    "ipedsName": [
+      null,
+      "University of Maryland-College Park"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "universityofwashingt-mens": {
@@ -17662,6 +21568,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "Transfer average college GPA middle 50%: 3.26-3.86 (midpoint 3.56). First-year HS GPA middle 50% 3.75-3.98. TOEFL 76 before Jan 21 2026 (4.0 new scale); IELTS 6.0."
+    ],
+    "enrollmentTotal": [
+      null,
+      55620
+    ],
+    "enrollmentUndergrad": [
+      null,
+      39515
+    ],
+    "intlStudentPct": [
+      null,
+      15
+    ],
+    "intlUndergradPct": [
+      null,
+      11
+    ],
+    "ipedsTuitionInState": [
+      null,
+      12643
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      41997
+    ],
+    "ipedsName": [
+      null,
+      "University of Washington-Seattle Campus"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "ohiostateuniversity-mens": {
@@ -17704,6 +21642,38 @@ const COLLEGE_DATA_FIXES = {
     "minTOEFL": [
       75,
       null
+    ],
+    "enrollmentTotal": [
+      null,
+      60046
+    ],
+    "enrollmentUndergrad": [
+      null,
+      45728
+    ],
+    "intlStudentPct": [
+      null,
+      10
+    ],
+    "intlUndergradPct": [
+      null,
+      7
+    ],
+    "ipedsTuitionInState": [
+      null,
+      12859
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      38365
+    ],
+    "ipedsName": [
+      null,
+      "Ohio State University-Main Campus"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "pennstateuniversity-mens": {
@@ -17758,6 +21728,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "TOEFL iBT 80 (taken before Jan 21 2026); new 1-6 scale min 4.5. IELTS 6.5. No GPA found."
+    ],
+    "enrollmentTotal": [
+      null,
+      50399
+    ],
+    "enrollmentUndergrad": [
+      null,
+      42223
+    ],
+    "intlStudentPct": [
+      null,
+      15
+    ],
+    "intlUndergradPct": [
+      null,
+      10
+    ],
+    "ipedsTuitionInState": [
+      null,
+      20234
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      40188
+    ],
+    "ipedsName": [
+      null,
+      "Pennsylvania State University-Main Campus"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "universityofmichigan-mens": {
@@ -17796,6 +21798,38 @@ const COLLEGE_DATA_FIXES = {
     "minTOEFL": [
       85,
       null
+    ],
+    "enrollmentTotal": [
+      null,
+      52065
+    ],
+    "enrollmentUndergrad": [
+      null,
+      33730
+    ],
+    "intlStudentPct": [
+      null,
+      17
+    ],
+    "intlUndergradPct": [
+      null,
+      8
+    ],
+    "ipedsTuitionInState": [
+      null,
+      17228
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      58072
+    ],
+    "ipedsName": [
+      null,
+      "University of Michigan-Ann Arbor"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "michiganstateunivers-mens": {
@@ -17870,6 +21904,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "Midpoint of middle-50% enrolled first-year HS GPA 3.5-4.0 (weighting unknown). Transfer minimum cumulative GPA 2.5. TOEFL 79 regular admission for tests before Jan 21 2026 (4 on new scale); IELTS 6.5."
+    ],
+    "enrollmentTotal": [
+      null,
+      51316
+    ],
+    "enrollmentUndergrad": [
+      null,
+      40483
+    ],
+    "intlStudentPct": [
+      null,
+      9
+    ],
+    "intlUndergradPct": [
+      null,
+      6
+    ],
+    "ipedsTuitionInState": [
+      null,
+      15988
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      43372
+    ],
+    "ipedsName": [
+      null,
+      "Michigan State University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "universityofwisconsi-mens": {
@@ -17936,6 +22002,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "TOEFL 80 for tests on/before 1/20/26; 4.5 new scale after. GPA not found."
+    ],
+    "enrollmentTotal": [
+      null,
+      49605
+    ],
+    "enrollmentUndergrad": [
+      null,
+      36797
+    ],
+    "intlStudentPct": [
+      null,
+      15
+    ],
+    "intlUndergradPct": [
+      null,
+      11
+    ],
+    "ipedsTuitionInState": [
+      null,
+      11205
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      40603
+    ],
+    "ipedsName": [
+      null,
+      "University of Wisconsin-Madison"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "rutgersuniversity-mens": {
@@ -17994,6 +22092,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "TOEFL 79 for exams through 1/21/2026 (New Brunswick, Newark, Camden); new 1-6 scale from 1/22/2026: 4.5 NB, 4.0 Newark/Camden. Nursing/Pharmacy 100. GPA not found."
+    ],
+    "enrollmentTotal": [
+      null,
+      50617
+    ],
+    "enrollmentUndergrad": [
+      null,
+      36588
+    ],
+    "intlStudentPct": [
+      null,
+      10
+    ],
+    "intlUndergradPct": [
+      null,
+      7
+    ],
+    "ipedsTuitionInState": [
+      null,
+      17239
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      36001
+    ],
+    "ipedsName": [
+      null,
+      "Rutgers University-New Brunswick"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "georgetownuniversity-mens": {
@@ -18044,6 +22174,38 @@ const COLLEGE_DATA_FIXES = {
     "minTOEFL": [
       100,
       null
+    ],
+    "enrollmentTotal": [
+      null,
+      20392
+    ],
+    "enrollmentUndergrad": [
+      null,
+      7968
+    ],
+    "intlStudentPct": [
+      null,
+      17
+    ],
+    "intlUndergradPct": [
+      null,
+      14
+    ],
+    "ipedsTuitionInState": [
+      null,
+      65081
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      65081
+    ],
+    "ipedsName": [
+      null,
+      "Georgetown University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "universityofakron-mens": {
@@ -18106,6 +22268,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "TOEFL iBT 71 (3.5 on new scale for tests after 1/21/2026), IELTS 6.0, Duolingo 95. No GPA data found on official pages."
+    ],
+    "enrollmentTotal": [
+      null,
+      13518
+    ],
+    "enrollmentUndergrad": [
+      null,
+      11452
+    ],
+    "intlStudentPct": [
+      null,
+      4
+    ],
+    "intlUndergradPct": [
+      null,
+      2
+    ],
+    "ipedsTuitionInState": [
+      null,
+      12799
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      17239
+    ],
+    "ipedsName": [
+      null,
+      "University of Akron Main Campus"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "creightonuniversity-mens": {
@@ -18176,6 +22370,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "Creighton states no minimum GPA or test requirements. TOEFL 88+ (no section below 20) / IELTS 6.5 for unconditional admission; bridge admission at TOEFL 68-87. No admitted GPA found (CDS page not located)."
+    ],
+    "enrollmentTotal": [
+      null,
+      8255
+    ],
+    "enrollmentUndergrad": [
+      null,
+      4262
+    ],
+    "intlStudentPct": [
+      null,
+      2
+    ],
+    "intlUndergradPct": [
+      null,
+      2
+    ],
+    "ipedsTuitionInState": [
+      null,
+      47000
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      47000
+    ],
+    "ipedsName": [
+      null,
+      "Creighton University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "providencecollege-mens": {
@@ -18242,6 +22468,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "Transfer: min cumulative 3.0 to be competitive. TOEFL 90 (exams before Jan 21 2026), 5 on new scale after. DET 120. No admitted GPA found."
+    ],
+    "enrollmentTotal": [
+      null,
+      4635
+    ],
+    "enrollmentUndergrad": [
+      null,
+      4191
+    ],
+    "intlStudentPct": [
+      null,
+      2
+    ],
+    "intlUndergradPct": [
+      null,
+      2
+    ],
+    "ipedsTuitionInState": [
+      null,
+      60848
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      60848
+    ],
+    "ipedsName": [
+      null,
+      "Providence College"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "stjohnsuniversity-mens": {
@@ -18308,6 +22566,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "TOEFL iBT 80+/IELTS 6.5+ for Direct Admission; Elite pathway 61-79 / IELTS 6. No admitted GPA found on official pages."
+    ],
+    "enrollmentTotal": [
+      null,
+      19691
+    ],
+    "enrollmentUndergrad": [
+      null,
+      15699
+    ],
+    "intlStudentPct": [
+      null,
+      3
+    ],
+    "intlUndergradPct": [
+      null,
+      2
+    ],
+    "ipedsTuitionInState": [
+      null,
+      50110
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      50110
+    ],
+    "ipedsName": [
+      null,
+      "St. John's University-New York"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "uconnuniversityofcon-mens": {
@@ -18370,6 +22660,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "Transfer min cumulative GPA 2.7 (some limited-enrollment programs 3.0+); international transfer w/ US coursework 3.0. TOEFL 79 per official first-year page (UConn Storrs). Typical admitted GPA not found."
+    ],
+    "enrollmentTotal": [
+      null,
+      27364
+    ],
+    "enrollmentUndergrad": [
+      null,
+      19388
+    ],
+    "intlStudentPct": [
+      null,
+      12
+    ],
+    "intlUndergradPct": [
+      null,
+      8
+    ],
+    "ipedsTuitionInState": [
+      null,
+      20366
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      43034
+    ],
+    "ipedsName": [
+      null,
+      "University of Connecticut"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "butleruniversity-mens": {
@@ -18448,6 +22770,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "TOEFL iBT 79 / IELTS 6.0. GPA not found."
+    ],
+    "enrollmentTotal": [
+      null,
+      5763
+    ],
+    "enrollmentUndergrad": [
+      null,
+      4519
+    ],
+    "intlStudentPct": [
+      null,
+      1
+    ],
+    "intlUndergradPct": [
+      null,
+      1
+    ],
+    "ipedsTuitionInState": [
+      null,
+      45980
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      45980
+    ],
+    "ipedsName": [
+      null,
+      "Butler University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "xavieruniversity-mens": {
@@ -18514,6 +22868,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "TOEFL 79 for full admission (70 with extra English courses, Fall only); IELTS 6.5 (6.0 with courses). No GPA published; CDS PDFs temporarily removed; holistic review."
+    ],
+    "enrollmentTotal": [
+      null,
+      6000
+    ],
+    "enrollmentUndergrad": [
+      null,
+      4748
+    ],
+    "intlStudentPct": [
+      null,
+      2
+    ],
+    "intlUndergradPct": [
+      null,
+      1
+    ],
+    "ipedsTuitionInState": [
+      null,
+      48125
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      48125
+    ],
+    "ipedsName": [
+      null,
+      "Xavier University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "setonhalluniversity-mens": {
@@ -18588,6 +22974,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "Page says average Seton Hall student has about 3.4 (B+) GPA (weighting not stated). TOEFL 79 iBT / IELTS 6.0 for students submitting in lieu of SAT."
+    ],
+    "enrollmentTotal": [
+      null,
+      9494
+    ],
+    "enrollmentUndergrad": [
+      null,
+      6061
+    ],
+    "intlStudentPct": [
+      null,
+      2
+    ],
+    "intlUndergradPct": [
+      null,
+      2
+    ],
+    "ipedsTuitionInState": [
+      null,
+      51370
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      51370
+    ],
+    "ipedsName": [
+      null,
+      "Seton Hall University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "marquetteuniversity-mens": {
@@ -18642,6 +23060,38 @@ const COLLEGE_DATA_FIXES = {
     "minTOEFL": [
       75,
       null
+    ],
+    "enrollmentTotal": [
+      null,
+      11373
+    ],
+    "enrollmentUndergrad": [
+      null,
+      7652
+    ],
+    "intlStudentPct": [
+      null,
+      5
+    ],
+    "intlUndergradPct": [
+      null,
+      4
+    ],
+    "ipedsTuitionInState": [
+      null,
+      48700
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      48700
+    ],
+    "ipedsName": [
+      null,
+      "Marquette University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "villanovauniversity-mens": {
@@ -18712,6 +23162,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "Class profile middle 50% unweighted GPA 3.85-4.10 (midpoint); weighted 4.20-4.55. No TOEFL/IELTS minimum stated."
+    ],
+    "enrollmentTotal": [
+      null,
+      10111
+    ],
+    "enrollmentUndergrad": [
+      null,
+      7063
+    ],
+    "intlStudentPct": [
+      null,
+      4
+    ],
+    "intlUndergradPct": [
+      null,
+      2
+    ],
+    "ipedsTuitionInState": [
+      null,
+      64701
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      64701
+    ],
+    "ipedsName": [
+      null,
+      "Villanova University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "depauluniversity-mens": {
@@ -18766,6 +23248,38 @@ const COLLEGE_DATA_FIXES = {
     "minTOEFL": [
       75,
       null
+    ],
+    "enrollmentTotal": [
+      null,
+      21348
+    ],
+    "enrollmentUndergrad": [
+      null,
+      14374
+    ],
+    "intlStudentPct": [
+      null,
+      11
+    ],
+    "intlUndergradPct": [
+      null,
+      4
+    ],
+    "ipedsTuitionInState": [
+      null,
+      44460
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      44460
+    ],
+    "ipedsName": [
+      null,
+      "DePaul University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "marshalluniversity-mens": {
@@ -18832,6 +23346,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "Undergrad TOEFL iBT min 61 (exam before 1/21/2026); exams after 1/20/2026: 4.0 (new scale) or 72 per page. IELTS 6.0. gpaMin 2.0 is stated min GPA on US college transcripts for international applicants. No admitted GPA found."
+    ],
+    "enrollmentTotal": [
+      null,
+      11027
+    ],
+    "enrollmentUndergrad": [
+      null,
+      8235
+    ],
+    "intlStudentPct": [
+      null,
+      1
+    ],
+    "intlUndergradPct": [
+      null,
+      1
+    ],
+    "ipedsTuitionInState": [
+      null,
+      8942
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      20294
+    ],
+    "ipedsName": [
+      null,
+      "Marshall University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "westvirginiauniversi-mens": {
@@ -18870,6 +23416,38 @@ const COLLEGE_DATA_FIXES = {
     "minTOEFL": [
       100,
       null
+    ],
+    "enrollmentTotal": [
+      null,
+      24200
+    ],
+    "enrollmentUndergrad": [
+      null,
+      18615
+    ],
+    "intlStudentPct": [
+      null,
+      5
+    ],
+    "intlUndergradPct": [
+      null,
+      2
+    ],
+    "ipedsTuitionInState": [
+      null,
+      9648
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      27360
+    ],
+    "ipedsName": [
+      null,
+      "West Virginia University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "universityofkentucky-mens": {
@@ -18904,6 +23482,38 @@ const COLLEGE_DATA_FIXES = {
     "minTOEFL": [
       75,
       null
+    ],
+    "enrollmentTotal": [
+      null,
+      32703
+    ],
+    "enrollmentUndergrad": [
+      null,
+      23930
+    ],
+    "intlStudentPct": [
+      null,
+      4
+    ],
+    "intlUndergradPct": [
+      null,
+      2
+    ],
+    "ipedsTuitionInState": [
+      null,
+      13212
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      33406
+    ],
+    "ipedsName": [
+      null,
+      "University of Kentucky"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "ucfunivofcentralflor-mens": {
@@ -18962,6 +23572,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "Midpoint of mid-range admitted freshman HS GPA 4.11-4.57 (weighted; UCF adds weight for AP/IB/AICE/DE/honors). No transfer-admit GPA published (transfer requires a competitive college GPA that varies by semester; 2.0 only for good standing). TOEFL iBT 80 (for tests prior to Jan 2026; new TOEFL scale from Jan 2026 not specified), IELTS 6.5."
+    ],
+    "enrollmentTotal": [
+      null,
+      69233
+    ],
+    "enrollmentUndergrad": [
+      null,
+      59470
+    ],
+    "intlStudentPct": [
+      null,
+      5
+    ],
+    "intlUndergradPct": [
+      null,
+      3
+    ],
+    "ipedsTuitionInState": [
+      null,
+      6368
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      22467
+    ],
+    "ipedsName": [
+      null,
+      "University of Central Florida"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "jamesmadisonuniversi-mens": {
@@ -19028,6 +23670,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "Transfer: competitive applicants should have at least a 3.0 cumulative GPA (stated competitive threshold, not a hard minimum). TOEFL iBT 81 (or 4.5 on new scale for tests after Jan 21 2026); IELTS 6.5 with 3 subscores 6.5+ and one 6.0+. No admit-average GPA on official pages found."
+    ],
+    "enrollmentTotal": [
+      null,
+      22758
+    ],
+    "enrollmentUndergrad": [
+      null,
+      21006
+    ],
+    "intlStudentPct": [
+      null,
+      1
+    ],
+    "intlUndergradPct": [
+      null,
+      1
+    ],
+    "ipedsTuitionInState": [
+      null,
+      13576
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      30790
+    ],
+    "ipedsName": [
+      null,
+      "James Madison University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "universityofsouthcar-mens": {
@@ -19090,6 +23764,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "Middle 50% freshman HS GPA 4.1-4.8 (weighted; midpoint). Transfer min cumulative 2.25. TOEFL iBT 77 (4.5 on new scale after Jan 21 2026)."
+    ],
+    "enrollmentTotal": [
+      null,
+      36579
+    ],
+    "enrollmentUndergrad": [
+      null,
+      28470
+    ],
+    "intlStudentPct": [
+      null,
+      5
+    ],
+    "intlUndergradPct": [
+      null,
+      2
+    ],
+    "ipedsTuitionInState": [
+      null,
+      12688
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      34934
+    ],
+    "ipedsName": [
+      null,
+      "University of South Carolina-Columbia"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "coastalcarolinaunive-mens": {
@@ -19168,6 +23874,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "Transfer collegiate GPA average 2.9 (as stated on transfer page); min 2.0. TOEFL iBT 71; IELTS 6.0 (no subscore below 5.0)."
+    ],
+    "enrollmentTotal": [
+      null,
+      10829
+    ],
+    "enrollmentUndergrad": [
+      null,
+      10306
+    ],
+    "intlStudentPct": [
+      null,
+      1
+    ],
+    "intlUndergradPct": [
+      null,
+      1
+    ],
+    "ipedsTuitionInState": [
+      null,
+      11640
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      29628
+    ],
+    "ipedsName": [
+      null,
+      "Coastal Carolina University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "olddominionuniversit-mens": {
@@ -19230,6 +23968,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "CDS C12 avg HS GPA 3.45 (2024-25; 2025-26 CDS shows 3.52 per different copy not verified for ODU). TOEFL 79 for exams before Jan 21 2026 (new scale 4.5 after); IELTS 6.5; transfer min GPA not verified."
+    ],
+    "enrollmentTotal": [
+      null,
+      22541
+    ],
+    "enrollmentUndergrad": [
+      null,
+      17736
+    ],
+    "intlStudentPct": [
+      null,
+      3
+    ],
+    "intlUndergradPct": [
+      null,
+      1
+    ],
+    "ipedsTuitionInState": [
+      null,
+      12262
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      32662
+    ],
+    "ipedsName": [
+      null,
+      "Old Dominion University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "georgiastateuniversi-mens": {
@@ -19268,6 +24038,38 @@ const COLLEGE_DATA_FIXES = {
     "minTOEFL": [
       75,
       null
+    ],
+    "enrollmentTotal": [
+      null,
+      34974
+    ],
+    "enrollmentUndergrad": [
+      null,
+      27588
+    ],
+    "intlStudentPct": [
+      null,
+      8
+    ],
+    "intlUndergradPct": [
+      null,
+      4
+    ],
+    "ipedsTuitionInState": [
+      null,
+      8478
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      23709
+    ],
+    "ipedsName": [
+      null,
+      "Georgia State University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "georgiasouthernunive-mens": {
@@ -19330,6 +24132,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "No admitted-student average GPA found on official pages (CDS not located). First-year min HS GPA 2.5 (not a transfer min). TOEFL: page says 3.5 on new scale (69 if taken prior to 2026); IELTS 6.0; Duolingo 115. toefl value is the legacy iBT 69."
+    ],
+    "enrollmentTotal": [
+      null,
+      26041
+    ],
+    "enrollmentUndergrad": [
+      null,
+      22295
+    ],
+    "intlStudentPct": [
+      null,
+      2
+    ],
+    "intlUndergradPct": [
+      null,
+      1
+    ],
+    "ipedsTuitionInState": [
+      null,
+      5905
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      16959
+    ],
+    "ipedsName": [
+      null,
+      "Georgia Southern University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "fiufloridainternatio-mens": {
@@ -19376,6 +24210,38 @@ const COLLEGE_DATA_FIXES = {
     "minTOEFL": [
       75,
       null
+    ],
+    "enrollmentTotal": [
+      null,
+      53953
+    ],
+    "enrollmentUndergrad": [
+      null,
+      44363
+    ],
+    "intlStudentPct": [
+      null,
+      9
+    ],
+    "intlUndergradPct": [
+      null,
+      7
+    ],
+    "ipedsTuitionInState": [
+      null,
+      6565
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      18963
+    ],
+    "ipedsName": [
+      null,
+      "Florida International University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "unccharlotte-mens": {
@@ -19454,6 +24320,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "CDS C12 average HS GPA of first-year students 3.56 (weighted/unweighted not stated). Transfer min 2.0 cumulative college GPA (does not guarantee admission). TOEFL iBT 70+ (min 14 per subscore); IELTS 6.0+."
+    ],
+    "enrollmentTotal": [
+      null,
+      30298
+    ],
+    "enrollmentUndergrad": [
+      null,
+      23981
+    ],
+    "intlStudentPct": [
+      null,
+      8
+    ],
+    "intlUndergradPct": [
+      null,
+      2
+    ],
+    "ipedsTuitionInState": [
+      null,
+      7214
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      21876
+    ],
+    "ipedsName": [
+      null,
+      "University of North Carolina at Charlotte"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "universityoftulsa-mens": {
@@ -19524,6 +24422,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "TOEFL iBT 70, IELTS 6.0 (page does not separate UG/grad). No GPA found."
+    ],
+    "enrollmentTotal": [
+      null,
+      3559
+    ],
+    "enrollmentUndergrad": [
+      null,
+      2485
+    ],
+    "intlStudentPct": [
+      null,
+      10
+    ],
+    "intlUndergradPct": [
+      null,
+      5
+    ],
+    "ipedsTuitionInState": [
+      null,
+      48602
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      48602
+    ],
+    "ipedsName": [
+      null,
+      "University of Tulsa"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "usfunivofsouthflorid-mens": {
@@ -19586,6 +24516,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "Midpoint of Fall 2026 admitted class average GPA range 4.13-4.58 (USF recalculated, weighted). USF states TOEFL/IELTS/Duolingo are NOT accepted as substitutes; international freshmen must meet SAT/ACT/CLT minimums instead (SAT RW>=490, ACT E>=17 R>=19, CLT V+W>=38). No transfer GPA found."
+    ],
+    "enrollmentTotal": [
+      null,
+      48572
+    ],
+    "enrollmentUndergrad": [
+      null,
+      37269
+    ],
+    "intlStudentPct": [
+      null,
+      12
+    ],
+    "intlUndergradPct": [
+      null,
+      8
+    ],
+    "ipedsTuitionInState": [
+      null,
+      6410
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      17324
+    ],
+    "ipedsName": [
+      null,
+      "University of South Florida"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "universityofmemphis-mens": {
@@ -19652,6 +24614,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "TOEFL iBT 61 (exams before 2026; 4 on new 1-6 scale after 2025), IELTS 6, Duolingo 95. Transfer: cumulative 2.0 typically expected. No admit-average GPA found."
+    ],
+    "enrollmentTotal": [
+      null,
+      21736
+    ],
+    "enrollmentUndergrad": [
+      null,
+      16771
+    ],
+    "intlStudentPct": [
+      null,
+      8
+    ],
+    "intlUndergradPct": [
+      null,
+      1
+    ],
+    "ipedsTuitionInState": [
+      null,
+      10344
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      14784
+    ],
+    "ipedsName": [
+      null,
+      "University of Memphis"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "floridaatlanticfau-mens": {
@@ -19714,6 +24708,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "FAU lists TOEFL iBT minimum as \"(4.5)\" (new 1-6 band scale, not a 0-120 total) so no numeric total recorded; IELTS 6.5. Transfer: only program-specific GPAs (Business 2.5). No admitted average found."
+    ],
+    "enrollmentTotal": [
+      null,
+      30790
+    ],
+    "enrollmentUndergrad": [
+      null,
+      24614
+    ],
+    "intlStudentPct": [
+      null,
+      7
+    ],
+    "intlUndergradPct": [
+      null,
+      3
+    ],
+    "ipedsTuitionInState": [
+      null,
+      4879
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      17324
+    ],
+    "ipedsName": [
+      null,
+      "Florida Atlantic University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "templeuniversity-mens": {
@@ -19792,6 +24818,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "3.22 is average GPA of ENROLLED transfers (not admitted). TOEFL 79 (old scale)/4.0 new scale for University Admission; 74-78 bridge. IELTS 6.0."
+    ],
+    "enrollmentTotal": [
+      null,
+      30205
+    ],
+    "enrollmentUndergrad": [
+      null,
+      21720
+    ],
+    "intlStudentPct": [
+      null,
+      6
+    ],
+    "intlUndergradPct": [
+      null,
+      4
+    ],
+    "ipedsTuitionInState": [
+      null,
+      22082
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      37462
+    ],
+    "ipedsName": [
+      null,
+      "Temple University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "uabunivofalabamabirm-mens": {
@@ -19854,6 +24912,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "TOEFL iBT 77 (page: \"4.0 new scoring, old scoring 77\"); IELTS 6.0 overall, 5.5 each section. Typical admitted GPA not found on official pages."
+    ],
+    "enrollmentTotal": [
+      null,
+      21160
+    ],
+    "enrollmentUndergrad": [
+      null,
+      12382
+    ],
+    "intlStudentPct": [
+      null,
+      8
+    ],
+    "intlUndergradPct": [
+      null,
+      2
+    ],
+    "ipedsTuitionInState": [
+      null,
+      8832
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      21864
+    ],
+    "ipedsName": [
+      null,
+      "University of Alabama at Birmingham"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "princetonuniversity-mens": {
@@ -19896,6 +24986,38 @@ const COLLEGE_DATA_FIXES = {
     "minTOEFL": [
       100,
       null
+    ],
+    "enrollmentTotal": [
+      null,
+      8922
+    ],
+    "enrollmentUndergrad": [
+      null,
+      5671
+    ],
+    "intlStudentPct": [
+      null,
+      24
+    ],
+    "intlUndergradPct": [
+      null,
+      12
+    ],
+    "ipedsTuitionInState": [
+      null,
+      59710
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      59710
+    ],
+    "ipedsName": [
+      null,
+      "Princeton University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "pennuniversityofpenn-mens": {
@@ -19946,6 +25068,38 @@ const COLLEGE_DATA_FIXES = {
     "minTOEFL": [
       100,
       null
+    ],
+    "enrollmentTotal": [
+      null,
+      28711
+    ],
+    "enrollmentUndergrad": [
+      null,
+      11611
+    ],
+    "intlStudentPct": [
+      null,
+      24
+    ],
+    "intlUndergradPct": [
+      null,
+      14
+    ],
+    "ipedsTuitionInState": [
+      null,
+      66104
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      66104
+    ],
+    "ipedsName": [
+      null,
+      "University of Pennsylvania"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "cornelluniversity-mens": {
@@ -20004,6 +25158,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "TOEFL min 100 for exams before Jan 2026; new scale min 5.0 (recommended 5.5). IELTS 7.5 min. GPA not found (CDS fields empty)."
+    ],
+    "enrollmentTotal": [
+      null,
+      26264
+    ],
+    "enrollmentUndergrad": [
+      null,
+      16051
+    ],
+    "intlStudentPct": [
+      null,
+      26
+    ],
+    "intlUndergradPct": [
+      null,
+      10
+    ],
+    "ipedsTuitionInState": [
+      null,
+      66014
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      66014
+    ],
+    "ipedsName": [
+      null,
+      "Cornell University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "harvarduniversity-mens": {
@@ -20074,6 +25260,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "CDS C12 average HS GPA (4.21; likely weighted). Harvard does not require TOEFL/IELTS."
+    ],
+    "enrollmentTotal": [
+      null,
+      30386
+    ],
+    "enrollmentUndergrad": [
+      null,
+      9095
+    ],
+    "intlStudentPct": [
+      null,
+      26
+    ],
+    "intlUndergradPct": [
+      null,
+      14
+    ],
+    "ipedsTuitionInState": [
+      null,
+      59076
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      59076
+    ],
+    "ipedsName": [
+      null,
+      "Harvard University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "yaleuniversity-mens": {
@@ -20116,6 +25334,38 @@ const COLLEGE_DATA_FIXES = {
     "minTOEFL": [
       100,
       null
+    ],
+    "enrollmentTotal": [
+      null,
+      15081
+    ],
+    "enrollmentUndergrad": [
+      null,
+      6818
+    ],
+    "intlStudentPct": [
+      null,
+      24
+    ],
+    "intlUndergradPct": [
+      null,
+      11
+    ],
+    "ipedsTuitionInState": [
+      null,
+      64700
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      64700
+    ],
+    "ipedsName": [
+      null,
+      "Yale University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "dartmouthcollege-mens": {
@@ -20158,6 +25408,38 @@ const COLLEGE_DATA_FIXES = {
     "minTOEFL": [
       100,
       null
+    ],
+    "enrollmentTotal": [
+      null,
+      6746
+    ],
+    "enrollmentUndergrad": [
+      null,
+      4447
+    ],
+    "intlStudentPct": [
+      null,
+      21
+    ],
+    "intlUndergradPct": [
+      null,
+      14
+    ],
+    "ipedsTuitionInState": [
+      null,
+      65739
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      65739
+    ],
+    "ipedsName": [
+      null,
+      "Dartmouth College"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "brownuniversity-mens": {
@@ -20220,6 +25502,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "TOEFL 105 for tests before Jan 2026 (5.5 on new scale after); IELTS 8.0; \"expected in most cases\". No GPA found."
+    ],
+    "enrollmentTotal": [
+      null,
+      11516
+    ],
+    "enrollmentUndergrad": [
+      null,
+      7741
+    ],
+    "intlStudentPct": [
+      null,
+      20
+    ],
+    "intlUndergradPct": [
+      null,
+      13
+    ],
+    "ipedsTuitionInState": [
+      null,
+      68230
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      68230
+    ],
+    "ipedsName": [
+      null,
+      "Brown University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "columbiauniversity-mens": {
@@ -20270,6 +25584,38 @@ const COLLEGE_DATA_FIXES = {
     "minTOEFL": [
       100,
       null
+    ],
+    "enrollmentTotal": [
+      null,
+      35279
+    ],
+    "enrollmentUndergrad": [
+      null,
+      9111
+    ],
+    "intlStudentPct": [
+      null,
+      39
+    ],
+    "intlUndergradPct": [
+      null,
+      19
+    ],
+    "ipedsTuitionInState": [
+      null,
+      69045
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      69045
+    ],
+    "ipedsName": [
+      null,
+      "Columbia University in the City of New York"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "ucsantabarbaraucsb-mens": {
@@ -20352,6 +25698,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "UCSB states a selective transfer GPA for most majors is 3.4 and above (stated threshold, not an admit average). gpaMin 2.4 CA residents (2.8 nonresident). TOEFL 80 is UC-system minimum (prior to Jan 2026; 4.5 new scale), not UCSB-specific page."
+    ],
+    "enrollmentTotal": [
+      null,
+      26068
+    ],
+    "enrollmentUndergrad": [
+      null,
+      23232
+    ],
+    "intlStudentPct": [
+      null,
+      12
+    ],
+    "intlUndergradPct": [
+      null,
+      10
+    ],
+    "ipedsTuitionInState": [
+      null,
+      14965
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      45742
+    ],
+    "ipedsName": [
+      null,
+      "University of California-Santa Barbara"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "calpolysanluisobispo-mens": {
@@ -20456,6 +25834,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "Selected transfer target GPA range 3.39-3.91 (2025 preliminary), midpoint 3.65; GPA type not stated. gpaMin 2.00 is the CSU minimum cited by Cal Poly. TOEFL iBT 80 (or 4.5 on new 1-6 scale), IELTS 6.5; Duolingo also accepted."
+    ],
+    "enrollmentTotal": [
+      null,
+      22485
+    ],
+    "enrollmentUndergrad": [
+      null,
+      21559
+    ],
+    "intlStudentPct": [
+      null,
+      1
+    ],
+    "intlUndergradPct": [
+      null,
+      1
+    ],
+    "ipedsTuitionInState": [
+      null,
+      11075
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      30995
+    ],
+    "ipedsName": [
+      null,
+      "California Polytechnic State University-San Luis Obispo"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "ucirvine-mens": {
@@ -20534,6 +25944,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "Median GPA of California community college transfer admits 3.8 (median, not midpoint). gpaMin 2.4 UC-transferable for CA residents (2.8 non-residents/4-year transfers). First-year unweighted median 3.95 (middle 50% 3.84-4.00). TOEFL 80 (prior to Jan 2026; 4.5 on new scale from Jan 2026), UC-wide standard."
+    ],
+    "enrollmentTotal": [
+      null,
+      36582
+    ],
+    "enrollmentUndergrad": [
+      null,
+      29503
+    ],
+    "intlStudentPct": [
+      null,
+      16
+    ],
+    "intlUndergradPct": [
+      null,
+      12
+    ],
+    "ipedsTuitionInState": [
+      null,
+      14237
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      45014
+    ],
+    "ipedsName": [
+      null,
+      "University of California-Irvine"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "calstatefullerton-mens": {
@@ -20580,6 +26022,38 @@ const COLLEGE_DATA_FIXES = {
     "minTOEFL": [
       85,
       null
+    ],
+    "enrollmentTotal": [
+      null,
+      41962
+    ],
+    "enrollmentUndergrad": [
+      null,
+      37125
+    ],
+    "intlStudentPct": [
+      null,
+      3
+    ],
+    "intlUndergradPct": [
+      null,
+      1
+    ],
+    "ipedsTuitionInState": [
+      null,
+      7073
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      18953
+    ],
+    "ipedsName": [
+      null,
+      "California State University-Fullerton"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "ucdavis-mens": {
@@ -20668,6 +26142,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "Transfer GPA middle 50% 3.46-3.90 (midpoint). gpaMin 2.80 required for admission (UC min 2.4; 2.8 non-residents). First-year unweighted 3.79-4.00. TOEFL 80 is UC system-wide (prior to Jan 2026; new scale 4.5 from Jan 2026)."
+    ],
+    "enrollmentTotal": [
+      null,
+      39707
+    ],
+    "enrollmentUndergrad": [
+      null,
+      31797
+    ],
+    "intlStudentPct": [
+      null,
+      15
+    ],
+    "intlUndergradPct": [
+      null,
+      13
+    ],
+    "ipedsTuitionInState": [
+      null,
+      15247
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      46024
+    ],
+    "ipedsName": [
+      null,
+      "University of California-Davis"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "calstatenorthridgecs-mens": {
@@ -20750,6 +26256,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "Transfer min college GPA 2.0 (higher for impacted majors). Intl freshman min GPA 3.0. TOEFL iBT 61 (old scale) / 3.5 (new scale). No typical admit GPA found."
+    ],
+    "enrollmentTotal": [
+      null,
+      37760
+    ],
+    "enrollmentUndergrad": [
+      null,
+      32429
+    ],
+    "intlStudentPct": [
+      null,
+      5
+    ],
+    "intlUndergradPct": [
+      null,
+      3
+    ],
+    "ipedsTuitionInState": [
+      null,
+      7095
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      18975
+    ],
+    "ipedsName": [
+      null,
+      "California State University-Northridge"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "ucriverside-mens": {
@@ -20838,6 +26376,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "No admitted-student GPA found on official admissions pages (profiles.ucr.edu not retrievable). gpaMin 2.4 UC-transferable (2.8 non-resident). TOEFL 80 (prior to Jan 2026; 4.5 on new scale from Jan 2026)."
+    ],
+    "enrollmentTotal": [
+      null,
+      26426
+    ],
+    "enrollmentUndergrad": [
+      null,
+      22646
+    ],
+    "intlStudentPct": [
+      null,
+      9
+    ],
+    "intlUndergradPct": [
+      null,
+      4
+    ],
+    "ipedsTuitionInState": [
+      null,
+      14170
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      44947
+    ],
+    "ipedsName": [
+      null,
+      "University of California-Riverside"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "ucsandiegoucsd-mens": {
@@ -20930,6 +26500,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "Transfer GPA middle 50% 3.61-3.95 (midpoint). TOEFL 83 (exams before Jan 2026; 4.5 on new scale) and IELTS 7 from UCSD international transfer English-proficiency section; UC-wide freshman minimum is 80/6.5."
+    ],
+    "enrollmentTotal": [
+      null,
+      42376
+    ],
+    "enrollmentUndergrad": [
+      null,
+      33792
+    ],
+    "intlStudentPct": [
+      null,
+      18
+    ],
+    "intlUndergradPct": [
+      null,
+      12
+    ],
+    "ipedsTuitionInState": [
+      null,
+      15265
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      46042
+    ],
+    "ipedsName": [
+      null,
+      "University of California-San Diego"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "sacramentostate-mens": {
@@ -21016,6 +26618,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "Transfer min post-secondary GPA 2.4 (higher for impacted majors); freshman min HS GPA 3.0. TOEFL iBT 64 (3.5 new scale). No typical admit GPA found."
+    ],
+    "enrollmentTotal": [
+      null,
+      31172
+    ],
+    "enrollmentUndergrad": [
+      null,
+      28268
+    ],
+    "intlStudentPct": [
+      null,
+      2
+    ],
+    "intlUndergradPct": [
+      null,
+      2
+    ],
+    "ipedsTuitionInState": [
+      null,
+      7602
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      19482
+    ],
+    "ipedsName": [
+      null,
+      "California State University-Sacramento"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "calstatebakersfield-mens": {
@@ -21094,6 +26728,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "Transfer min college GPA 2.00 for CA residents, 2.40 for non-residents (applies to international). No typical admit GPA or TOEFL/IELTS found on accessible pages."
+    ],
+    "enrollmentTotal": [
+      null,
+      9787
+    ],
+    "enrollmentUndergrad": [
+      null,
+      8336
+    ],
+    "intlStudentPct": [
+      null,
+      1
+    ],
+    "intlUndergradPct": [
+      null,
+      1
+    ],
+    "ipedsTuitionInState": [
+      null,
+      7696
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      19576
+    ],
+    "ipedsName": [
+      null,
+      "California State University-Bakersfield"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "universityofportland-mens": {
@@ -21168,6 +26834,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "TOEFL iBT 71 overall (min 16 reading and writing); IELTS 6.5 overall (min 6.0 reading and writing). No GPA found."
+    ],
+    "enrollmentTotal": [
+      null,
+      3457
+    ],
+    "enrollmentUndergrad": [
+      null,
+      3136
+    ],
+    "intlStudentPct": [
+      null,
+      5
+    ],
+    "intlUndergradPct": [
+      null,
+      3
+    ],
+    "ipedsTuitionInState": [
+      null,
+      54900
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      54900
+    ],
+    "ipedsName": [
+      null,
+      "University of Portland"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "universityofsandiego-mens": {
@@ -21254,6 +26952,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "First-year middle 50% admitted WEIGHTED GPA 3.8-4.2 (midpoint 4.0; weighted so can exceed 4.0); another USD page cites 3.9-4.3. No transfer GPA or TOEFL/IELTS minimum found on retrievable official pages (international tabs not retrievable)."
+    ],
+    "enrollmentTotal": [
+      null,
+      9110
+    ],
+    "enrollmentUndergrad": [
+      null,
+      5726
+    ],
+    "intlStudentPct": [
+      null,
+      6
+    ],
+    "intlUndergradPct": [
+      null,
+      7
+    ],
+    "ipedsTuitionInState": [
+      null,
+      56444
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      56444
+    ],
+    "ipedsName": [
+      null,
+      "University of San Diego"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "oregonstateuniversit-mens": {
@@ -21346,6 +27076,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "International first-year: TOEFL iBT 70, IELTS 6.0, min 3.0 HS GPA. Transfer: 2.25-2.49 college GPA with college math, 2.50 without (gpaMin=2.25); transfer English req 80 TOEFL / 6.5 IELTS. No admit-average GPA published."
+    ],
+    "enrollmentTotal": [
+      null,
+      35622
+    ],
+    "enrollmentUndergrad": [
+      null,
+      30021
+    ],
+    "intlStudentPct": [
+      null,
+      6
+    ],
+    "intlUndergradPct": [
+      null,
+      3
+    ],
+    "ipedsTuitionInState": [
+      null,
+      13494
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      35664
+    ],
+    "ipedsName": [
+      null,
+      "Oregon State University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "santaclarauniversity-mens": {
@@ -21432,6 +27194,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "GPA 3.4 = midpoint of recommended GPAs listed by school (Arts&Sci 3.3, Business 3.5, Engineering 3.5); not stated whether min or average. TOEFL iBT 90 pre-2026-01-21 (4.5 new scale), IELTS 6.5."
+    ],
+    "enrollmentTotal": [
+      null,
+      9340
+    ],
+    "enrollmentUndergrad": [
+      null,
+      6249
+    ],
+    "intlStudentPct": [
+      null,
+      16
+    ],
+    "intlUndergradPct": [
+      null,
+      8
+    ],
+    "ipedsTuitionInState": [
+      null,
+      59241
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      59241
+    ],
+    "ipedsName": [
+      null,
+      "Santa Clara University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "saintmaryscollegeca-mens": {
@@ -21498,6 +27292,38 @@ const COLLEGE_DATA_FIXES = {
     "minTOEFL": [
       75,
       null
+    ],
+    "enrollmentTotal": [
+      null,
+      2775
+    ],
+    "enrollmentUndergrad": [
+      null,
+      2044
+    ],
+    "intlStudentPct": [
+      null,
+      3
+    ],
+    "intlUndergradPct": [
+      null,
+      3
+    ],
+    "ipedsTuitionInState": [
+      null,
+      56134
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      56134
+    ],
+    "ipedsName": [
+      null,
+      "Saint Mary's College of California"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "sanfranciscousf-mens": {
@@ -21588,6 +27414,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "TOEFL iBT 65 minimum (80 preferred), IELTS 6.0 min (6.5 preferred). Transfer min cumulative 2.5 (3.0 engineering, 3.3 nursing). No typical admit GPA found."
+    ],
+    "enrollmentTotal": [
+      null,
+      9212
+    ],
+    "enrollmentUndergrad": [
+      null,
+      5729
+    ],
+    "intlStudentPct": [
+      null,
+      12
+    ],
+    "intlUndergradPct": [
+      null,
+      10
+    ],
+    "ipedsTuitionInState": [
+      null,
+      58222
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      58222
+    ],
+    "ipedsName": [
+      null,
+      "University of San Francisco"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "gonzagauniversity-mens": {
@@ -21664,6 +27522,38 @@ const COLLEGE_DATA_FIXES = {
     "minTOEFL": [
       75,
       null
+    ],
+    "enrollmentTotal": [
+      null,
+      7306
+    ],
+    "enrollmentUndergrad": [
+      null,
+      5163
+    ],
+    "intlStudentPct": [
+      null,
+      6
+    ],
+    "intlUndergradPct": [
+      null,
+      5
+    ],
+    "ipedsTuitionInState": [
+      null,
+      53500
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      53500
+    ],
+    "ipedsName": [
+      null,
+      "Gonzaga University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "universityofthepacif-mens": {
@@ -21750,6 +27640,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "TOEFL 80 (0-120 scale; 4.5 on 1-6 scale), IELTS 6.5, Duolingo 110, PTE 53. No admitted GPA found on official pages."
+    ],
+    "enrollmentTotal": [
+      null,
+      6755
+    ],
+    "enrollmentUndergrad": [
+      null,
+      3297
+    ],
+    "intlStudentPct": [
+      null,
+      13
+    ],
+    "intlUndergradPct": [
+      null,
+      8
+    ],
+    "ipedsTuitionInState": [
+      null,
+      55340
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      55340
+    ],
+    "ipedsName": [
+      null,
+      "University of the Pacific"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "saintlouisuniversity-mens": {
@@ -21820,6 +27742,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "Admission English proficiency minimums TOEFL iBT 80, IELTS 6.5 (page notes graduate programs may be higher). No GPA found on pages fetched."
+    ],
+    "enrollmentTotal": [
+      null,
+      17202
+    ],
+    "enrollmentUndergrad": [
+      null,
+      10519
+    ],
+    "intlStudentPct": [
+      null,
+      18
+    ],
+    "intlUndergradPct": [
+      null,
+      3
+    ],
+    "ipedsTuitionInState": [
+      null,
+      53244
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      53244
+    ],
+    "ipedsName": [
+      null,
+      "Saint Louis University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "universityofdayton-mens": {
@@ -21866,6 +27820,38 @@ const COLLEGE_DATA_FIXES = {
     "minTOEFL": [
       75,
       null
+    ],
+    "enrollmentTotal": [
+      null,
+      11304
+    ],
+    "enrollmentUndergrad": [
+      null,
+      8176
+    ],
+    "intlStudentPct": [
+      null,
+      12
+    ],
+    "intlUndergradPct": [
+      null,
+      3
+    ],
+    "ipedsTuitionInState": [
+      null,
+      47600
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      47600
+    ],
+    "ipedsName": [
+      null,
+      "University of Dayton"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "vcu-mens": {
@@ -21932,6 +27918,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "TOEFL 70 for exams on/before Jan 20 2026 (4.0 on new scale); IELTS 6.0. Transfer: 'minimum cumulative GPA of 2.5 preferred' (not a hard minimum). No admitted-GPA stat found."
+    ],
+    "enrollmentTotal": [
+      null,
+      28238
+    ],
+    "enrollmentUndergrad": [
+      null,
+      21205
+    ],
+    "intlStudentPct": [
+      null,
+      4
+    ],
+    "intlUndergradPct": [
+      null,
+      2
+    ],
+    "ipedsTuitionInState": [
+      null,
+      16458
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      39042
+    ],
+    "ipedsName": [
+      null,
+      "Virginia Commonwealth University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "fordhamuniversity-mens": {
@@ -22006,6 +28024,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "TOEFL 90+ for scores prior to Jan 2026; new scale 4.5+. IELTS 7.0+. GPA not found."
+    ],
+    "enrollmentTotal": [
+      null,
+      16153
+    ],
+    "enrollmentUndergrad": [
+      null,
+      10307
+    ],
+    "intlStudentPct": [
+      null,
+      11
+    ],
+    "intlUndergradPct": [
+      null,
+      7
+    ],
+    "ipedsTuitionInState": [
+      null,
+      61992
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      61992
+    ],
+    "ipedsName": [
+      null,
+      "Fordham University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "umassamherst-mens": {
@@ -22066,6 +28116,38 @@ const COLLEGE_DATA_FIXES = {
     "minTOEFL": [
       75,
       null
+    ],
+    "enrollmentTotal": [
+      null,
+      31810
+    ],
+    "enrollmentUndergrad": [
+      null,
+      23936
+    ],
+    "intlStudentPct": [
+      null,
+      14
+    ],
+    "intlUndergradPct": [
+      null,
+      8
+    ],
+    "ipedsTuitionInState": [
+      null,
+      17357
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      39293
+    ],
+    "ipedsName": [
+      null,
+      "University of Massachusetts-Amherst"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "davidsoncollege-mens": {
@@ -22120,6 +28202,38 @@ const COLLEGE_DATA_FIXES = {
     "minTOEFL": [
       75,
       null
+    ],
+    "enrollmentTotal": [
+      null,
+      1904
+    ],
+    "enrollmentUndergrad": [
+      null,
+      1904
+    ],
+    "intlStudentPct": [
+      null,
+      10
+    ],
+    "intlUndergradPct": [
+      null,
+      10
+    ],
+    "ipedsTuitionInState": [
+      null,
+      60300
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      60300
+    ],
+    "ipedsName": [
+      null,
+      "Davidson College"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "duquesneuniversity-mens": {
@@ -22166,6 +28280,38 @@ const COLLEGE_DATA_FIXES = {
     "minTOEFL": [
       75,
       null
+    ],
+    "enrollmentTotal": [
+      null,
+      8137
+    ],
+    "enrollmentUndergrad": [
+      null,
+      5226
+    ],
+    "intlStudentPct": [
+      null,
+      6
+    ],
+    "intlUndergradPct": [
+      null,
+      3
+    ],
+    "ipedsTuitionInState": [
+      null,
+      47146
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      47146
+    ],
+    "ipedsName": [
+      null,
+      "Duquesne University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "georgemasonuniversit-mens": {
@@ -22236,6 +28382,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "TOEFL iBT 80 with 18 per subsection for tests before Jan 21 2026 (new scale 4.5 overall, 4.0 each subsection); IELTS 6.5 with 6.0 each subsection; Duolingo 110. Competitive transfer applicants: min 2.5 cumulative GPA and 24 credits (stated as competitive minimum). CDS page blocked (403); no admit-average GPA."
+    ],
+    "enrollmentTotal": [
+      null,
+      39527
+    ],
+    "enrollmentUndergrad": [
+      null,
+      27666
+    ],
+    "intlStudentPct": [
+      null,
+      11
+    ],
+    "intlUndergradPct": [
+      null,
+      5
+    ],
+    "ipedsTuitionInState": [
+      null,
+      13815
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      39397
+    ],
+    "ipedsName": [
+      null,
+      "George Mason University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "georgewashingtongw-mens": {
@@ -22294,6 +28472,38 @@ const COLLEGE_DATA_FIXES = {
     "minTOEFL": [
       75,
       null
+    ],
+    "enrollmentTotal": [
+      null,
+      25568
+    ],
+    "enrollmentUndergrad": [
+      null,
+      11387
+    ],
+    "intlStudentPct": [
+      null,
+      14
+    ],
+    "intlUndergradPct": [
+      null,
+      8
+    ],
+    "ipedsTuitionInState": [
+      null,
+      64990
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      64990
+    ],
+    "ipedsName": [
+      null,
+      "George Washington University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "lasalleuniversity-mens": {
@@ -22368,6 +28578,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "TOEFL iBT 80+, IELTS 6.0+, Duolingo 105 for undergrad freshman and transfer. No GPA stated on transfer page."
+    ],
+    "enrollmentTotal": [
+      null,
+      3554
+    ],
+    "enrollmentUndergrad": [
+      null,
+      2426
+    ],
+    "intlStudentPct": [
+      null,
+      4
+    ],
+    "intlUndergradPct": [
+      null,
+      5
+    ],
+    "ipedsTuitionInState": [
+      null,
+      35570
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      35570
+    ],
+    "ipedsName": [
+      null,
+      "La Salle University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "rhodeislanduri-mens": {
@@ -22426,6 +28668,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "Middle 50% GPA for admitted first-years 3.2-4.1 (midpoint; weighted/unweighted not stated). TOEFL/IELTS minimum not found on fetchable page."
+    ],
+    "enrollmentTotal": [
+      null,
+      17351
+    ],
+    "enrollmentUndergrad": [
+      null,
+      14670
+    ],
+    "intlStudentPct": [
+      null,
+      3
+    ],
+    "intlUndergradPct": [
+      null,
+      1
+    ],
+    "ipedsTuitionInState": [
+      null,
+      16408
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      35804
+    ],
+    "ipedsName": [
+      null,
+      "University of Rhode Island"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "saintjosephsuniversi-mens": {
@@ -22500,6 +28774,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "No GPA published (transfer page states no minimum/average; no CDS found). TOEFL listed only as new 1-6 scale: 4 iBT with consistent subsection scores. IELTS 6.5."
+    ],
+    "enrollmentTotal": [
+      null,
+      7201
+    ],
+    "enrollmentUndergrad": [
+      null,
+      4828
+    ],
+    "intlStudentPct": [
+      null,
+      4
+    ],
+    "intlUndergradPct": [
+      null,
+      2
+    ],
+    "ipedsTuitionInState": [
+      null,
+      51340
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      51340
+    ],
+    "ipedsName": [
+      null,
+      "Saint Joseph's University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "stbonaventureunivers-mens": {
@@ -22574,6 +28880,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "TOEFL 80 and IELTS 6 are listed as RECOMMENDED scores (Duolingo min 105). Transfer page: majority of transfer applicants have cumulative GPA 2.5 or better (not a stated minimum). No admitted average GPA found."
+    ],
+    "enrollmentTotal": [
+      null,
+      2603
+    ],
+    "enrollmentUndergrad": [
+      null,
+      1914
+    ],
+    "intlStudentPct": [
+      null,
+      4
+    ],
+    "intlUndergradPct": [
+      null,
+      5
+    ],
+    "ipedsTuitionInState": [
+      null,
+      40150
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      40150
+    ],
+    "ipedsName": [
+      null,
+      "St Bonaventure University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "hofstrauniversity-mens": {
@@ -22632,6 +28970,38 @@ const COLLEGE_DATA_FIXES = {
     "minTOEFL": [
       75,
       null
+    ],
+    "enrollmentTotal": [
+      null,
+      10393
+    ],
+    "enrollmentUndergrad": [
+      null,
+      6224
+    ],
+    "intlStudentPct": [
+      null,
+      6
+    ],
+    "intlUndergradPct": [
+      null,
+      4
+    ],
+    "ipedsTuitionInState": [
+      null,
+      55450
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      55450
+    ],
+    "ipedsName": [
+      null,
+      "Hofstra University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "uncwilmingtonuncw-mens": {
@@ -22694,6 +29064,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "Middle 50% weighted GPA of admitted seniors 3.80-4.43 (midpoint 4.115, weighted; exceeds 4.0). Transfer: cumulative 2.4 college GPA is a recommendation, not stated minimum. TOEFL iBT min 71 (new-scale 4.0); IELTS 6.0."
+    ],
+    "enrollmentTotal": [
+      null,
+      17987
+    ],
+    "enrollmentUndergrad": [
+      null,
+      14494
+    ],
+    "intlStudentPct": [
+      null,
+      2
+    ],
+    "intlUndergradPct": [
+      null,
+      2
+    ],
+    "ipedsTuitionInState": [
+      null,
+      7317
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      22985
+    ],
+    "ipedsName": [
+      null,
+      "University of North Carolina Wilmington"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "elonuniversity-mens": {
@@ -22740,6 +29142,38 @@ const COLLEGE_DATA_FIXES = {
     "minTOEFL": [
       75,
       null
+    ],
+    "enrollmentTotal": [
+      null,
+      7207
+    ],
+    "enrollmentUndergrad": [
+      null,
+      6402
+    ],
+    "intlStudentPct": [
+      null,
+      2
+    ],
+    "intlUndergradPct": [
+      null,
+      2
+    ],
+    "ipedsTuitionInState": [
+      null,
+      44536
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      44536
+    ],
+    "ipedsName": [
+      null,
+      "Elon University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "drexeluniversity-mens": {
@@ -22798,6 +29232,38 @@ const COLLEGE_DATA_FIXES = {
     "minTOEFL": [
       75,
       null
+    ],
+    "enrollmentTotal": [
+      null,
+      21703
+    ],
+    "enrollmentUndergrad": [
+      null,
+      13589
+    ],
+    "intlStudentPct": [
+      null,
+      11
+    ],
+    "intlUndergradPct": [
+      null,
+      9
+    ],
+    "ipedsTuitionInState": [
+      null,
+      60663
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      60663
+    ],
+    "ipedsName": [
+      null,
+      "Drexel University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "campbelluniversity-mens": {
@@ -22872,6 +29338,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "TOEFL iBT 61 minimum; IELTS 5.5 accepted instead. No GPA found."
+    ],
+    "enrollmentTotal": [
+      null,
+      5115
+    ],
+    "enrollmentUndergrad": [
+      null,
+      2813
+    ],
+    "intlStudentPct": [
+      null,
+      2
+    ],
+    "intlUndergradPct": [
+      null,
+      2
+    ],
+    "ipedsTuitionInState": [
+      null,
+      40410
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      40410
+    ],
+    "ipedsName": [
+      null,
+      "Campbell University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "universityofdelaware-mens": {
@@ -22956,6 +29454,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "Direct-admission TOEFL iBT 79 for tests before 21 Jan 2026 (new 1-6 scale: 4); IELTS 6.5; Duolingo 110. Transfer GPA requirements vary by major (2.5-3.0+); no overall admitted GPA found (CDS not retrievable)."
+    ],
+    "enrollmentTotal": [
+      null,
+      24221
+    ],
+    "enrollmentUndergrad": [
+      null,
+      19772
+    ],
+    "intlStudentPct": [
+      null,
+      12
+    ],
+    "intlUndergradPct": [
+      null,
+      6
+    ],
+    "ipedsTuitionInState": [
+      null,
+      16080
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      39720
+    ],
+    "ipedsName": [
+      null,
+      "University of Delaware"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "william&mary-mens": {
@@ -22994,6 +29524,38 @@ const COLLEGE_DATA_FIXES = {
     "minTOEFL": [
       75,
       null
+    ],
+    "enrollmentTotal": [
+      null,
+      9762
+    ],
+    "enrollmentUndergrad": [
+      null,
+      6963
+    ],
+    "intlStudentPct": [
+      null,
+      6
+    ],
+    "intlUndergradPct": [
+      null,
+      4
+    ],
+    "ipedsTuitionInState": [
+      null,
+      25040
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      49412
+    ],
+    "ipedsName": [
+      null,
+      "William & Mary"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "collegeofcharleston-mens": {
@@ -23032,6 +29594,38 @@ const COLLEGE_DATA_FIXES = {
     "minTOEFL": [
       75,
       null
+    ],
+    "enrollmentTotal": [
+      null,
+      11729
+    ],
+    "enrollmentUndergrad": [
+      null,
+      10660
+    ],
+    "intlStudentPct": [
+      null,
+      1
+    ],
+    "intlUndergradPct": [
+      null,
+      1
+    ],
+    "ipedsTuitionInState": [
+      null,
+      12978
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      36858
+    ],
+    "ipedsName": [
+      null,
+      "College of Charleston"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "monmouthuniversity-mens": {
@@ -23098,6 +29692,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "Internet-based TOEFL 79 (550 paper); IELTS 6.0. No GPA figures found on admissions pages; CDS not located."
+    ],
+    "enrollmentTotal": [
+      null,
+      4981
+    ],
+    "enrollmentUndergrad": [
+      null,
+      3842
+    ],
+    "intlStudentPct": [
+      null,
+      2
+    ],
+    "intlUndergradPct": [
+      null,
+      2
+    ],
+    "ipedsTuitionInState": [
+      null,
+      44850
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      44850
+    ],
+    "ipedsName": [
+      null,
+      "Monmouth University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "stonybrookuniversity-mens": {
@@ -23160,6 +29786,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "Transfer page: admitted transfers typically have 24+ credits with cumulative GPA 2.8 or higher (stated typical, not a formal minimum). TOEFL iBT 80 (tests before 1/21/2026; new scale 4), IELTS 6.5, Duolingo 105. CDS C12 first-year avg HS GPA is 94.48 on a 100-point scale, not 4.0, so not used."
+    ],
+    "enrollmentTotal": [
+      null,
+      25865
+    ],
+    "enrollmentUndergrad": [
+      null,
+      17549
+    ],
+    "intlStudentPct": [
+      null,
+      13
+    ],
+    "intlUndergradPct": [
+      null,
+      9
+    ],
+    "ipedsTuitionInState": [
+      null,
+      10560
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      30350
+    ],
+    "ipedsName": [
+      null,
+      "Stony Brook University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "northeasternuniversi-mens": {
@@ -23238,6 +29896,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "Transfer page: most successful transfer applicants have cumulative GPA 3.3+ (benchmark, not average). No TOEFL minimum; admitted middle-50% TOEFL 102-110, IELTS 7.5-8.0 (not a cutoff)."
+    ],
+    "enrollmentTotal": [
+      null,
+      31159
+    ],
+    "enrollmentUndergrad": [
+      null,
+      15891
+    ],
+    "intlStudentPct": [
+      null,
+      39
+    ],
+    "intlUndergradPct": [
+      null,
+      15
+    ],
+    "ipedsTuitionInState": [
+      null,
+      63141
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      63141
+    ],
+    "ipedsName": [
+      null,
+      "Northeastern University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "newhampshireunh-mens": {
@@ -23296,6 +29986,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "TOEFL iBT min 87 (taken before Jan 2026; 4.5 on new scale); IELTS 6.5. Transfer GPA is college-specific (e.g. most admitted COLA transfers 2.80+); no overall admitted GPA. CDS 2025-26 C12 average not extractable."
+    ],
+    "enrollmentTotal": [
+      null,
+      13626
+    ],
+    "enrollmentUndergrad": [
+      null,
+      11376
+    ],
+    "intlStudentPct": [
+      null,
+      3
+    ],
+    "intlUndergradPct": [
+      null,
+      1
+    ],
+    "ipedsTuitionInState": [
+      null,
+      19112
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      38882
+    ],
+    "ipedsName": [
+      null,
+      "University of New Hampshire-Main Campus"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "vermontuvm-mens": {
@@ -23362,6 +30084,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "Transfer: 'minimum requirements... cumulative GPA of at least 3.0 in college coursework; most successful applicants exceed'. TOEFL 80 (4.5 new scale); IELTS 6.5."
+    ],
+    "enrollmentTotal": [
+      null,
+      14320
+    ],
+    "enrollmentUndergrad": [
+      null,
+      12168
+    ],
+    "intlStudentPct": [
+      null,
+      3
+    ],
+    "intlUndergradPct": [
+      null,
+      1
+    ],
+    "ipedsTuitionInState": [
+      null,
+      18890
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      43890
+    ],
+    "ipedsName": [
+      null,
+      "University of Vermont"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "umbc-mens": {
@@ -23420,6 +30174,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "Recommended levels: TOEFL iBT 80 (before Jan 21 2026; 4.5 on new scale), IELTS 6.5; exceptions possible. No GPA stated."
+    ],
+    "enrollmentTotal": [
+      null,
+      14148
+    ],
+    "enrollmentUndergrad": [
+      null,
+      10490
+    ],
+    "intlStudentPct": [
+      null,
+      18
+    ],
+    "intlUndergradPct": [
+      null,
+      5
+    ],
+    "ipedsTuitionInState": [
+      null,
+      12952
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      30308
+    ],
+    "ipedsName": [
+      null,
+      "University of Maryland-Baltimore County"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "bryantuniversity-mens": {
@@ -23490,6 +30276,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "GPA 3.60 on 4.0 is guideline for admitted first-years (weighted/unweighted not stated). TOEFL 80 for tests before Jan 21 2027; 4.0 on new scale after."
+    ],
+    "enrollmentTotal": [
+      null,
+      3592
+    ],
+    "enrollmentUndergrad": [
+      null,
+      3240
+    ],
+    "intlStudentPct": [
+      null,
+      6
+    ],
+    "intlUndergradPct": [
+      null,
+      5
+    ],
+    "ipedsTuitionInState": [
+      null,
+      51169
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      51169
+    ],
+    "ipedsName": [
+      null,
+      "Bryant University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "njit-mens": {
@@ -23552,6 +30370,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "TOEFL 79, IELTS 6.0 for international applicants. Transfers below 2.0 cumulative GPA not admitted (gpaMin 2.0). First-year: top 25% of class or about 3.0 GPA equivalent (a general expectation, not an admitted average, so gpa left null)."
+    ],
+    "enrollmentTotal": [
+      null,
+      13007
+    ],
+    "enrollmentUndergrad": [
+      null,
+      9523
+    ],
+    "intlStudentPct": [
+      null,
+      20
+    ],
+    "intlUndergradPct": [
+      null,
+      5
+    ],
+    "ipedsTuitionInState": [
+      null,
+      19022
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      35934
+    ],
+    "ipedsName": [
+      null,
+      "New Jersey Institute of Technology"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "binghamtonuniversity-mens": {
@@ -23622,6 +30472,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "Transfer: previous successful Harpur applicants had GPA 3.0 or higher (SOM 3.4; Watson 3.0-3.2 preferred). No stated TOEFL minimum; mid-50% TOEFL 80-95 (new scale 4.0-5.0), IELTS 6.5-7.0."
+    ],
+    "enrollmentTotal": [
+      null,
+      18456
+    ],
+    "enrollmentUndergrad": [
+      null,
+      14409
+    ],
+    "intlStudentPct": [
+      null,
+      12
+    ],
+    "intlUndergradPct": [
+      null,
+      4
+    ],
+    "ipedsTuitionInState": [
+      null,
+      10363
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      29453
+    ],
+    "ipedsName": [
+      null,
+      "Binghamton University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "ualbany-mens": {
@@ -23692,6 +30574,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "Transfer admission criteria: 2.5 GPA for most programs (3.0 for Accounting, Business Admin, Education etc.; 3.2 Financial Market Regulation). TOEFL iBT 70 (4 on new scale), IELTS 6.0. No average admitted GPA published on those pages."
+    ],
+    "enrollmentTotal": [
+      null,
+      16880
+    ],
+    "enrollmentUndergrad": [
+      null,
+      12190
+    ],
+    "intlStudentPct": [
+      null,
+      10
+    ],
+    "intlUndergradPct": [
+      null,
+      3
+    ],
+    "ipedsTuitionInState": [
+      null,
+      10408
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      28998
+    ],
+    "ipedsName": [
+      null,
+      "University at Albany"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "umasslowell-mens": {
@@ -23738,6 +30652,38 @@ const COLLEGE_DATA_FIXES = {
     "minTOEFL": [
       75,
       null
+    ],
+    "enrollmentTotal": [
+      null,
+      16770
+    ],
+    "enrollmentUndergrad": [
+      null,
+      12128
+    ],
+    "intlStudentPct": [
+      null,
+      7
+    ],
+    "intlUndergradPct": [
+      null,
+      2
+    ],
+    "ipedsTuitionInState": [
+      null,
+      16570
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      35396
+    ],
+    "ipedsName": [
+      null,
+      "University of Massachusetts-Lowell"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "westernmichigan-mens": {
@@ -23808,6 +30754,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "gpaMin = minimum cumulative 2.00 for transfer consideration. TOEFL 71 is undergrad most-programs minimum (91 for Aviation Flight Science). No typical admitted GPA found."
+    ],
+    "enrollmentTotal": [
+      null,
+      16693
+    ],
+    "enrollmentUndergrad": [
+      null,
+      13026
+    ],
+    "intlStudentPct": [
+      null,
+      8
+    ],
+    "intlUndergradPct": [
+      null,
+      5
+    ],
+    "ipedsTuitionInState": [
+      null,
+      15298
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      19098
+    ],
+    "ipedsName": [
+      null,
+      "Western Michigan University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "missouristate-mens": {
@@ -23896,6 +30874,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "International applicants (freshman and transfer): minimum GPA 2.5/4.0; standard admission TOEFL iBT 61, IELTS 5.5. No typical admitted GPA found."
+    ],
+    "enrollmentTotal": [
+      null,
+      23418
+    ],
+    "enrollmentUndergrad": [
+      null,
+      19259
+    ],
+    "intlStudentPct": [
+      null,
+      5
+    ],
+    "intlUndergradPct": [
+      null,
+      2
+    ],
+    "ipedsTuitionInState": [
+      null,
+      9024
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      17928
+    ],
+    "ipedsName": [
+      null,
+      "Missouri State University-Springfield"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "uicunivofillinoischi-mens": {
@@ -23962,6 +30972,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "TOEFL iBT 80 / IELTS 6.5 minimums. GPA not found."
+    ],
+    "enrollmentTotal": [
+      null,
+      33522
+    ],
+    "enrollmentUndergrad": [
+      null,
+      22107
+    ],
+    "intlStudentPct": [
+      null,
+      13
+    ],
+    "intlUndergradPct": [
+      null,
+      8
+    ],
+    "ipedsTuitionInState": [
+      null,
+      14338
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      29360
+    ],
+    "ipedsName": [
+      null,
+      "University of Illinois Chicago"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "bowlinggreenbgsu-mens": {
@@ -24020,6 +31062,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "TOEFL iBT 71 for tests 2025 and before (new scale 4 for 2026+), IELTS 6.0, Duolingo 100. Min cumulative HS GPA for international first-year applicants 2.5 (not a transfer min). No admitted average GPA found."
+    ],
+    "enrollmentTotal": [
+      null,
+      17027
+    ],
+    "enrollmentUndergrad": [
+      null,
+      14014
+    ],
+    "intlStudentPct": [
+      null,
+      5
+    ],
+    "intlUndergradPct": [
+      null,
+      3
+    ],
+    "ipedsTuitionInState": [
+      null,
+      14081
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      22070
+    ],
+    "ipedsName": [
+      null,
+      "Bowling Green State University-Main Campus"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "drakeuniversity-mens": {
@@ -24090,6 +31164,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "Average HS GPA 3.68 (4.0 scale) of entering first-year class; weighting not stated. No transfer GPA published. TOEFL iBT min 4.0 on new scale (71 on old scale); IELTS 6.0; Duolingo 105."
+    ],
+    "enrollmentTotal": [
+      null,
+      4504
+    ],
+    "enrollmentUndergrad": [
+      null,
+      2702
+    ],
+    "intlStudentPct": [
+      null,
+      3
+    ],
+    "intlUndergradPct": [
+      null,
+      4
+    ],
+    "ipedsTuitionInState": [
+      null,
+      49944
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      49944
+    ],
+    "ipedsName": [
+      null,
+      "Drake University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "universityofevansvil-mens": {
@@ -24168,6 +31274,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "Undergrad TOEFL iBT min 85 (old scale; 4.5 on new scale from Jan 21 2026), IELTS 6.5. Transfer min cumulative GPA 2.5. (TOEFL 90 on same page is graduate.) Admit GPA not found."
+    ],
+    "enrollmentTotal": [
+      null,
+      2109
+    ],
+    "enrollmentUndergrad": [
+      null,
+      1741
+    ],
+    "intlStudentPct": [
+      null,
+      6
+    ],
+    "intlUndergradPct": [
+      null,
+      7
+    ],
+    "ipedsTuitionInState": [
+      null,
+      42676
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      42676
+    ],
+    "ipedsName": [
+      null,
+      "University of Evansville"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "belmontuniversity-mens": {
@@ -24242,6 +31380,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "TOEFL 80 (or 4 on new 1-6 scale), IELTS 6.5, Duolingo 115 (first-year); transfer page lists Duolingo 105. GPA not found (CDS page 403)."
+    ],
+    "enrollmentTotal": [
+      null,
+      8862
+    ],
+    "enrollmentUndergrad": [
+      null,
+      7330
+    ],
+    "intlStudentPct": [
+      null,
+      1
+    ],
+    "intlUndergradPct": [
+      null,
+      1
+    ],
+    "ipedsTuitionInState": [
+      null,
+      41320
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      41320
+    ],
+    "ipedsName": [
+      null,
+      "Belmont University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "bradleyuniversity-mens": {
@@ -24316,6 +31486,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "No GPA stated on first-year or transfer pages (transfer requires good standing only); CDS not located. TOEFL iBT 79 for exams before Jan 21 2026 (4.5 on new scale after); IELTS 6.5; Duolingo 115."
+    ],
+    "enrollmentTotal": [
+      null,
+      5217
+    ],
+    "enrollmentUndergrad": [
+      null,
+      3883
+    ],
+    "intlStudentPct": [
+      null,
+      9
+    ],
+    "intlUndergradPct": [
+      null,
+      2
+    ],
+    "ipedsTuitionInState": [
+      null,
+      39680
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      39680
+    ],
+    "ipedsName": [
+      null,
+      "Bradley University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "northernillinoisniu-mens": {
@@ -24396,6 +31598,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "No admitted-class average GPA found. Transfer min 2.00 cumulative GPA; freshman guaranteed admission at 3.00 HS GPA. TOEFL iBT 71 (3.5 on new scale for tests after Jan 21 2026), IELTS 6.0, PTE 48, Duolingo 105."
+    ],
+    "enrollmentTotal": [
+      null,
+      15504
+    ],
+    "enrollmentUndergrad": [
+      null,
+      11358
+    ],
+    "intlStudentPct": [
+      null,
+      7
+    ],
+    "intlUndergradPct": [
+      null,
+      1
+    ],
+    "ipedsTuitionInState": [
+      null,
+      12700
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      12700
+    ],
+    "ipedsName": [
+      null,
+      "Northern Illinois University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "seattleuniversity-mens": {
@@ -24492,6 +31726,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "TOEFL 68 minimum (admitted with ELCB bridge program; 86 to be exempt); new scale 4.0/4.5. IELTS 6.0 (6.5 exempt). GPA not found."
+    ],
+    "enrollmentTotal": [
+      null,
+      7182
+    ],
+    "enrollmentUndergrad": [
+      null,
+      4137
+    ],
+    "intlStudentPct": [
+      null,
+      12
+    ],
+    "intlUndergradPct": [
+      null,
+      8
+    ],
+    "ipedsTuitionInState": [
+      null,
+      54285
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      54285
+    ],
+    "ipedsName": [
+      null,
+      "Seattle University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "grandcanyongcu-mens": {
@@ -24564,6 +31830,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "Transfer min 2.25 GPA + 25 credits. Freshman min unweighted 2.8 (or 2.5 with test). No TOEFL/IELTS stated on international page (mentions Berlitz/Duolingo only)."
+    ],
+    "enrollmentTotal": [
+      null,
+      107563
+    ],
+    "enrollmentUndergrad": [
+      null,
+      70929
+    ],
+    "intlStudentPct": [
+      null,
+      1
+    ],
+    "intlUndergradPct": [
+      null,
+      1
+    ],
+    "ipedsTuitionInState": [
+      null,
+      17450
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      17450
+    ],
+    "ipedsName": [
+      null,
+      "Grand Canyon University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "californiabaptistcbu-mens": {
@@ -24668,6 +31966,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "TOEFL iBT 72, IELTS 5.5 (no band below 4.5). Typical admit GPA not found."
+    ],
+    "enrollmentTotal": [
+      null,
+      11407
+    ],
+    "enrollmentUndergrad": [
+      null,
+      8110
+    ],
+    "intlStudentPct": [
+      null,
+      3
+    ],
+    "intlUndergradPct": [
+      null,
+      2
+    ],
+    "ipedsTuitionInState": [
+      null,
+      39720
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      39720
+    ],
+    "ipedsName": [
+      null,
+      "California Baptist University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "sanjosestatesjsu-mens": {
@@ -24756,6 +32086,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "TOEFL iBT 61 (old scale; 3.5 new) non-engineering; engineering 80. Transfer min 2.00 (CSU eligibility). No typical admit GPA found."
+    ],
+    "enrollmentTotal": [
+      null,
+      36062
+    ],
+    "enrollmentUndergrad": [
+      null,
+      27111
+    ],
+    "intlStudentPct": [
+      null,
+      8
+    ],
+    "intlUndergradPct": [
+      null,
+      4
+    ],
+    "ipedsTuitionInState": [
+      null,
+      7992
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      19872
+    ],
+    "ipedsName": [
+      null,
+      "San Jose State University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "unlv-mens": {
@@ -24836,6 +32198,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "Transfer min 2.5 GPA in transferable coursework; freshman min 3.0 core GPA (minimum, not typical). TOEFL 72 legacy scale (new scale 4.0 from Jan 2026); IELTS 6.0 overall."
+    ],
+    "enrollmentTotal": [
+      null,
+      31094
+    ],
+    "enrollmentUndergrad": [
+      null,
+      25794
+    ],
+    "intlStudentPct": [
+      null,
+      3
+    ],
+    "intlUndergradPct": [
+      null,
+      2
+    ],
+    "ipedsTuitionInState": [
+      null,
+      9142
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      26098
+    ],
+    "ipedsName": [
+      null,
+      "University of Nevada-Las Vegas"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "airforceacademy-mens": {
@@ -24892,6 +32286,30 @@ const COLLEGE_DATA_FIXES = {
     "minTOEFL": [
       75,
       null
+    ],
+    "enrollmentTotal": [
+      null,
+      4124
+    ],
+    "enrollmentUndergrad": [
+      null,
+      4124
+    ],
+    "intlStudentPct": [
+      null,
+      1
+    ],
+    "intlUndergradPct": [
+      null,
+      1
+    ],
+    "ipedsName": [
+      null,
+      "United States Air Force Academy"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "utahvalleyuvu-mens": {
@@ -24980,6 +32398,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "TOEFL iBT 66 (or 3.5 on new scale), IELTS 6.0, Duolingo 100. Open-enrollment; no GPA stated; CDS not located."
+    ],
+    "enrollmentTotal": [
+      null,
+      44651
+    ],
+    "enrollmentUndergrad": [
+      null,
+      43794
+    ],
+    "intlStudentPct": [
+      null,
+      1
+    ],
+    "intlUndergradPct": [
+      null,
+      1
+    ],
+    "ipedsTuitionInState": [
+      null,
+      6270
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      17830
+    ],
+    "ipedsName": [
+      null,
+      "Utah Valley University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "utrgv-mens": {
@@ -25060,6 +32510,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "Undergrad TOEFL iBT 61 (4 on new scale for tests on/after Jan 21 2026), IELTS 6, Duolingo 95, PTE 45. Transfer minimum cumulative GPA 2.0 (0-23 hours also need freshman requirements). No admit-average GPA found."
+    ],
+    "enrollmentTotal": [
+      null,
+      31931
+    ],
+    "enrollmentUndergrad": [
+      null,
+      27040
+    ],
+    "intlStudentPct": [
+      null,
+      2
+    ],
+    "intlUndergradPct": [
+      null,
+      2
+    ],
+    "ipedsTuitionInState": [
+      null,
+      9859
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      19939
+    ],
+    "ipedsName": [
+      null,
+      "The University of Texas Rio Grande Valley"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "incarnateworduiw-mens": {
@@ -25160,6 +32642,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "CDS 2024-25 C12: average HS GPA of enrolled first-time first-year students 3.54 (enrolled, not admitted; weighting unspecified). Min 2.5 GPA for unconditional admission (transfer and freshman). TOEFL iBT 79 undergrad, IELTS 6.5, Duolingo 110."
+    ],
+    "enrollmentTotal": [
+      null,
+      7251
+    ],
+    "enrollmentUndergrad": [
+      null,
+      4726
+    ],
+    "intlStudentPct": [
+      null,
+      5
+    ],
+    "intlUndergradPct": [
+      null,
+      4
+    ],
+    "ipedsTuitionInState": [
+      null,
+      35660
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      35660
+    ],
+    "ipedsName": [
+      null,
+      "University of the Incarnate Word"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "houstonchristian-mens": {
@@ -25252,6 +32766,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "Freshman: generally seeks 3.0+ unweighted GPA, top half of class (stated, not admit average). Transfer min 2.0 cumulative (nursing 3.0). TOEFL iBT 80 for exams before Jan 21 2026; 4.0 on new scale after. IELTS 6.5."
+    ],
+    "enrollmentTotal": [
+      null,
+      4189
+    ],
+    "enrollmentUndergrad": [
+      null,
+      2787
+    ],
+    "intlStudentPct": [
+      null,
+      5
+    ],
+    "intlUndergradPct": [
+      null,
+      3
+    ],
+    "ipedsTuitionInState": [
+      null,
+      38100
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      38100
+    ],
+    "ipedsName": [
+      null,
+      "Houston Christian University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "universityofdenver-mens": {
@@ -25340,6 +32886,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "Average GPA of accepted first-years Fall 2025 3.79 weighted (middle 50% 3.58-4.0 weighted, 3.4-3.9 unweighted). Transfer: GPA around 3.0 or better is usual expectation (stated, not hard minimum; gpaMin 3.0 approximate). TOEFL 80 for exams before Jan 21 2026 (section min 18); 4 on new scale after. IELTS 6.5 (no band below 5.5)."
+    ],
+    "enrollmentTotal": [
+      null,
+      13387
+    ],
+    "enrollmentUndergrad": [
+      null,
+      6415
+    ],
+    "intlStudentPct": [
+      null,
+      6
+    ],
+    "intlUndergradPct": [
+      null,
+      3
+    ],
+    "ipedsTuitionInState": [
+      null,
+      59340
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      59340
+    ],
+    "ipedsName": [
+      null,
+      "University of Denver"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "oralrobertsoru-mens": {
@@ -25406,6 +32984,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "Min TOEFL iBT 61, IELTS 6.0. No GPA found."
+    ],
+    "enrollmentTotal": [
+      null,
+      5365
+    ],
+    "enrollmentUndergrad": [
+      null,
+      4565
+    ],
+    "intlStudentPct": [
+      null,
+      18
+    ],
+    "intlUndergradPct": [
+      null,
+      16
+    ],
+    "ipedsTuitionInState": [
+      null,
+      34100
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      34100
+    ],
+    "ipedsName": [
+      null,
+      "Oral Roberts University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "omahanebraskaomaha-mens": {
@@ -25464,6 +33074,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "Undergraduate general admission: TOEFL iBT 61 (80 for Engineering, 100 for English major); IELTS 6.0. Transfer GPA requirement is program-specific and no number found; no admitted GPA found."
+    ],
+    "enrollmentTotal": [
+      null,
+      15015
+    ],
+    "enrollmentUndergrad": [
+      null,
+      11859
+    ],
+    "intlStudentPct": [
+      null,
+      5
+    ],
+    "intlUndergradPct": [
+      null,
+      3
+    ],
+    "ipedsTuitionInState": [
+      null,
+      8370
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      22358
+    ],
+    "ipedsName": [
+      null,
+      "University of Nebraska at Omaha"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "kansascityumkc-mens": {
@@ -25502,6 +33144,38 @@ const COLLEGE_DATA_FIXES = {
     "minTOEFL": [
       75,
       null
+    ],
+    "enrollmentTotal": [
+      null,
+      15277
+    ],
+    "enrollmentUndergrad": [
+      null,
+      10149
+    ],
+    "intlStudentPct": [
+      null,
+      11
+    ],
+    "intlUndergradPct": [
+      null,
+      3
+    ],
+    "ipedsTuitionInState": [
+      null,
+      11988
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      28788
+    ],
+    "ipedsName": [
+      null,
+      "University of Missouri-Kansas City"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "stthomasminnesota-mens": {
@@ -25568,6 +33242,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "TOEFL 79 / IELTS 6.0 for direct admission. No admitted GPA found (3.7 appears only as GHR scholarship eligibility)."
+    ],
+    "enrollmentTotal": [
+      null,
+      9121
+    ],
+    "enrollmentUndergrad": [
+      null,
+      6044
+    ],
+    "intlStudentPct": [
+      null,
+      5
+    ],
+    "intlUndergradPct": [
+      null,
+      4
+    ],
+    "ipedsTuitionInState": [
+      null,
+      52284
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      52284
+    ],
+    "ipedsName": [
+      null,
+      "University of St Thomas"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "westernillinoiswiu-mens": {
@@ -25656,6 +33362,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "Transfer min 2.0 cumulative GPA after 24 semester hours. Freshman auto-admit standard 2.75 (4.0 scale) is a threshold, not an admit average, so gpa left null. International TOEFL page not found."
+    ],
+    "enrollmentTotal": [
+      null,
+      7073
+    ],
+    "enrollmentUndergrad": [
+      null,
+      5025
+    ],
+    "intlStudentPct": [
+      null,
+      13
+    ],
+    "intlUndergradPct": [
+      null,
+      4
+    ],
+    "ipedsTuitionInState": [
+      null,
+      14952
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      14952
+    ],
+    "ipedsName": [
+      null,
+      "Western Illinois University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "bostonuniversitybu-mens": {
@@ -25722,6 +33460,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "Average college GPA of transfer applicants 3.7 (Fall 2025 profile). Freshman mid-50% GPA 3.7-4.0. TOEFL: no stated minimum, most competitive 90-100 so left null."
+    ],
+    "enrollmentTotal": [
+      null,
+      36624
+    ],
+    "enrollmentUndergrad": [
+      null,
+      18656
+    ],
+    "intlStudentPct": [
+      null,
+      29
+    ],
+    "intlUndergradPct": [
+      null,
+      22
+    ],
+    "ipedsTuitionInState": [
+      null,
+      65168
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      65168
+    ],
+    "ipedsName": [
+      null,
+      "Boston University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "loyolauniversitymary-mens": {
@@ -25788,6 +33558,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "TOEFL iBT 80+ (4.5+ on new scale from Jan 21 2026); IELTS 6.5+. No GPA found."
+    ],
+    "enrollmentTotal": [
+      null,
+      5107
+    ],
+    "enrollmentUndergrad": [
+      null,
+      3987
+    ],
+    "intlStudentPct": [
+      null,
+      2
+    ],
+    "intlUndergradPct": [
+      null,
+      2
+    ],
+    "ipedsTuitionInState": [
+      null,
+      55480
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      55480
+    ],
+    "ipedsName": [
+      null,
+      "Loyola University Maryland"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "colgateuniversity-mens": {
@@ -25862,6 +33664,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "Only new-scale TOEFL stated: iBT 4.5 minimum. IELTS 7, Duolingo 130. GPA not found."
+    ],
+    "enrollmentTotal": [
+      null,
+      3146
+    ],
+    "enrollmentUndergrad": [
+      null,
+      3131
+    ],
+    "intlStudentPct": [
+      null,
+      8
+    ],
+    "intlUndergradPct": [
+      null,
+      8
+    ],
+    "ipedsTuitionInState": [
+      null,
+      67024
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      67024
+    ],
+    "ipedsName": [
+      null,
+      "Colgate University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "americanuniversity-mens": {
@@ -25940,6 +33774,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "First-year international minimum TOEFL iBT 85, IELTS 6.5. Transfer: competitive applicants have at least 2.5/4.0 GPA (stated expectation, not a hard minimum). Admitted-student average GPA not found in CDS text."
+    ],
+    "enrollmentTotal": [
+      null,
+      13019
+    ],
+    "enrollmentUndergrad": [
+      null,
+      7817
+    ],
+    "intlStudentPct": [
+      null,
+      10
+    ],
+    "intlUndergradPct": [
+      null,
+      8
+    ],
+    "ipedsTuitionInState": [
+      null,
+      56543
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      56543
+    ],
+    "ipedsName": [
+      null,
+      "American University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "lafayettecollege-mens": {
@@ -26006,6 +33872,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "'Typically looks for minimum' TOEFL 100 (new TOEFL 5), IELTS 7, Duolingo 130. No GPA found."
+    ],
+    "enrollmentTotal": [
+      null,
+      2764
+    ],
+    "enrollmentUndergrad": [
+      null,
+      2764
+    ],
+    "intlStudentPct": [
+      null,
+      7
+    ],
+    "intlUndergradPct": [
+      null,
+      7
+    ],
+    "ipedsTuitionInState": [
+      null,
+      62574
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      62574
+    ],
+    "ipedsName": [
+      null,
+      "Lafayette College"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "lehighuniversity-mens": {
@@ -26060,6 +33958,38 @@ const COLLEGE_DATA_FIXES = {
     "minTOEFL": [
       75,
       null
+    ],
+    "enrollmentTotal": [
+      null,
+      7590
+    ],
+    "enrollmentUndergrad": [
+      null,
+      5811
+    ],
+    "intlStudentPct": [
+      null,
+      14
+    ],
+    "intlUndergradPct": [
+      null,
+      8
+    ],
+    "ipedsTuitionInState": [
+      null,
+      62180
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      62180
+    ],
+    "ipedsName": [
+      null,
+      "Lehigh University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "collegeoftheholycros-mens": {
@@ -26106,6 +34036,38 @@ const COLLEGE_DATA_FIXES = {
     "minTOEFL": [
       75,
       null
+    ],
+    "enrollmentTotal": [
+      null,
+      3035
+    ],
+    "enrollmentUndergrad": [
+      null,
+      3035
+    ],
+    "intlStudentPct": [
+      null,
+      3
+    ],
+    "intlUndergradPct": [
+      null,
+      3
+    ],
+    "ipedsTuitionInState": [
+      null,
+      60850
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      60850
+    ],
+    "ipedsName": [
+      null,
+      "College of the Holy Cross"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "bucknelluniversity-mens": {
@@ -26180,6 +34142,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "Average GPA of accepted transfers 3.4; GPA of at least 3.0 'typically expected'. Min TOEFL 100 if taken before Jan 21 2026; new 1-6 scale min 5. IELTS 7, PTE 68, DET 130."
+    ],
+    "enrollmentTotal": [
+      null,
+      3892
+    ],
+    "enrollmentUndergrad": [
+      null,
+      3846
+    ],
+    "intlStudentPct": [
+      null,
+      5
+    ],
+    "intlUndergradPct": [
+      null,
+      5
+    ],
+    "ipedsTuitionInState": [
+      null,
+      64772
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      64772
+    ],
+    "ipedsName": [
+      null,
+      "Bucknell University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "armywestpoint-mens": {
@@ -26218,6 +34212,30 @@ const COLLEGE_DATA_FIXES = {
     "minTOEFL": [
       75,
       null
+    ],
+    "enrollmentTotal": [
+      null,
+      4508
+    ],
+    "enrollmentUndergrad": [
+      null,
+      4508
+    ],
+    "intlStudentPct": [
+      null,
+      1
+    ],
+    "intlUndergradPct": [
+      null,
+      1
+    ],
+    "ipedsName": [
+      null,
+      "United States Military Academy"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "navyusnavalacademy-mens": {
@@ -26264,6 +34282,30 @@ const COLLEGE_DATA_FIXES = {
     "minTOEFL": [
       75,
       null
+    ],
+    "enrollmentTotal": [
+      null,
+      4465
+    ],
+    "enrollmentUndergrad": [
+      null,
+      4465
+    ],
+    "intlStudentPct": [
+      null,
+      1
+    ],
+    "intlUndergradPct": [
+      null,
+      1
+    ],
+    "ipedsName": [
+      null,
+      "United States Naval Academy"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "oaklanduniversity-mens": {
@@ -26338,6 +34380,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "Admission generally relies on cumulative HS GPA 3.2+; 2.5-3.2 considered case by case (first-year, not transfer; gpaMin is first-year floor). TOEFL 79 before Jan 2026 (4.0 on new scale); IELTS 6.0."
+    ],
+    "enrollmentTotal": [
+      null,
+      15922
+    ],
+    "enrollmentUndergrad": [
+      null,
+      12719
+    ],
+    "intlStudentPct": [
+      null,
+      5
+    ],
+    "intlUndergradPct": [
+      null,
+      2
+    ],
+    "ipedsTuitionInState": [
+      null,
+      14694
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      23188
+    ],
+    "ipedsName": [
+      null,
+      "Oakland University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "clevelandstate-mens": {
@@ -26408,6 +34482,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "TOEFL iBT 78 (tests before 1/21/2026; new scale 4.0 overall with section minimums), IELTS 6.0. Min cumulative HS GPA 2.3 (first-year, not transfer). No admitted average GPA found."
+    ],
+    "enrollmentTotal": [
+      null,
+      14117
+    ],
+    "enrollmentUndergrad": [
+      null,
+      9463
+    ],
+    "intlStudentPct": [
+      null,
+      16
+    ],
+    "intlUndergradPct": [
+      null,
+      6
+    ],
+    "ipedsTuitionInState": [
+      null,
+      12613
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      17973
+    ],
+    "ipedsName": [
+      null,
+      "Cleveland State University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "wrightstateuniversit-mens": {
@@ -26470,6 +34576,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "Academic transfers need 2.0 cumulative GPA (4.0 scale). First-year international min 2.5 GPA; TOEFL 61 (3.5 new scale), IELTS 5.5; Engineering TOEFL 71, English major TOEFL 79/IELTS 6.5. No admitted average GPA found."
+    ],
+    "enrollmentTotal": [
+      null,
+      9884
+    ],
+    "enrollmentUndergrad": [
+      null,
+      7012
+    ],
+    "intlStudentPct": [
+      null,
+      12
+    ],
+    "intlUndergradPct": [
+      null,
+      3
+    ],
+    "ipedsTuitionInState": [
+      null,
+      11188
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      20606
+    ],
+    "ipedsName": [
+      null,
+      "Wright State University-Main Campus"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "detroitmercy-mens": {
@@ -26544,6 +34682,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "TOEFL 81, IELTS 6.5 (page not undergrad-specific; nursing 83). No GPA stated; transfer GPA varies by program."
+    ],
+    "enrollmentTotal": [
+      null,
+      5528
+    ],
+    "enrollmentUndergrad": [
+      null,
+      3352
+    ],
+    "intlStudentPct": [
+      null,
+      25
+    ],
+    "intlUndergradPct": [
+      null,
+      28
+    ],
+    "ipedsTuitionInState": [
+      null,
+      32300
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      32300
+    ],
+    "ipedsName": [
+      null,
+      "University of Detroit Mercy"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "uw-greenbay-mens": {
@@ -26602,6 +34772,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "TOEFL 71 before Jan 21 2026; 4.0 new scale after. GPA not found."
+    ],
+    "enrollmentTotal": [
+      null,
+      10326
+    ],
+    "enrollmentUndergrad": [
+      null,
+      9853
+    ],
+    "intlStudentPct": [
+      null,
+      1
+    ],
+    "intlUndergradPct": [
+      null,
+      1
+    ],
+    "ipedsTuitionInState": [
+      null,
+      8342
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      16929
+    ],
+    "ipedsName": [
+      null,
+      "University of Wisconsin-Green Bay"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "uw-milwaukee-mens": {
@@ -26660,6 +34862,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "TOEFL iBT 74+ full admission (exam before 1/21/2026; 69-73 foundation); new 1-6 scale: 4.0+. IELTS 6.0+. No admitted-student GPA published on pages found; transfer guaranteed admission needs 2.0 GPA (not a stated minimum for all)."
+    ],
+    "enrollmentTotal": [
+      null,
+      22481
+    ],
+    "enrollmentUndergrad": [
+      null,
+      18047
+    ],
+    "intlStudentPct": [
+      null,
+      7
+    ],
+    "intlUndergradPct": [
+      null,
+      2
+    ],
+    "ipedsTuitionInState": [
+      null,
+      10020
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      22020
+    ],
+    "ipedsName": [
+      null,
+      "University of Wisconsin-Milwaukee"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "northernkentuckynku-mens": {
@@ -26698,6 +34932,38 @@ const COLLEGE_DATA_FIXES = {
     "minTOEFL": [
       75,
       null
+    ],
+    "enrollmentTotal": [
+      null,
+      14961
+    ],
+    "enrollmentUndergrad": [
+      null,
+      9927
+    ],
+    "intlStudentPct": [
+      null,
+      3
+    ],
+    "intlUndergradPct": [
+      null,
+      4
+    ],
+    "ipedsTuitionInState": [
+      null,
+      10896
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      21480
+    ],
+    "ipedsName": [
+      null,
+      "Northern Kentucky University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "purduefortwaynepfw-mens": {
@@ -26756,6 +35022,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "Transfer requires overall college GPA of at least 2.3 (4.0). Freshman HS GPA 2.3+ to apply (minimum, not average). TOEFL not found."
+    ],
+    "enrollmentTotal": [
+      null,
+      8874
+    ],
+    "enrollmentUndergrad": [
+      null,
+      8110
+    ],
+    "intlStudentPct": [
+      null,
+      5
+    ],
+    "intlUndergradPct": [
+      null,
+      2
+    ],
+    "ipedsTuitionInState": [
+      null,
+      9254
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      22220
+    ],
+    "ipedsName": [
+      null,
+      "Purdue University Fort Wayne"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "robertmorrisuniversi-mens": {
@@ -26822,6 +35120,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "Min TOEFL iBT 55, IELTS 5, DET 90, PTE 42. Transfer page lists program-specific GPAs only (e.g., Education 3.0, Engineering 3.0), no overall minimum."
+    ],
+    "enrollmentTotal": [
+      null,
+      4737
+    ],
+    "enrollmentUndergrad": [
+      null,
+      3769
+    ],
+    "intlStudentPct": [
+      null,
+      13
+    ],
+    "intlUndergradPct": [
+      null,
+      6
+    ],
+    "ipedsTuitionInState": [
+      null,
+      34940
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      34940
+    ],
+    "ipedsName": [
+      null,
+      "Robert Morris University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "uncgreensborouncg-mens": {
@@ -26888,6 +35218,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "Enrolled Fall 2024 first-year average HS GPA 3.63 (weighted). Transfer min 2.0 overall/transferable GPA. IELTS 6.5; TOEFL listed only as 'IBT TOEFL 4' (new 1-6 scale band), no legacy 0-120 value stated, so toefl null."
+    ],
+    "enrollmentTotal": [
+      null,
+      17743
+    ],
+    "enrollmentUndergrad": [
+      null,
+      14156
+    ],
+    "intlStudentPct": [
+      null,
+      4
+    ],
+    "intlUndergradPct": [
+      null,
+      2
+    ],
+    "ipedsTuitionInState": [
+      null,
+      7593
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      23339
+    ],
+    "ipedsName": [
+      null,
+      "University of North Carolina at Greensboro"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "furmanuniversity-mens": {
@@ -26970,6 +35332,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "Unweighted core GPA of first-year class 3.68. IELTS 7.0 listed for international transfer applicants; no TOEFL minimum found."
+    ],
+    "enrollmentTotal": [
+      null,
+      2505
+    ],
+    "enrollmentUndergrad": [
+      null,
+      2327
+    ],
+    "intlStudentPct": [
+      null,
+      5
+    ],
+    "intlUndergradPct": [
+      null,
+      5
+    ],
+    "ipedsTuitionInState": [
+      null,
+      58312
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      58312
+    ],
+    "ipedsName": [
+      null,
+      "Furman University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "merceruniversity-mens": {
@@ -27044,6 +35438,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "Average academic GPA of Fall 2026 incoming class 3.99 (weighting not stated; not a minimum). Transfer minimum 2.5 college GPA. International min TOEFL iBT 80, IELTS 6.5, Duolingo 115."
+    ],
+    "enrollmentTotal": [
+      null,
+      9124
+    ],
+    "enrollmentUndergrad": [
+      null,
+      4807
+    ],
+    "intlStudentPct": [
+      null,
+      4
+    ],
+    "intlUndergradPct": [
+      null,
+      2
+    ],
+    "ipedsTuitionInState": [
+      null,
+      40890
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      40890
+    ],
+    "ipedsName": [
+      null,
+      "Mercer University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "easttennesseestateet-mens": {
@@ -27118,6 +35544,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "TOEFL iBT 61 (before Jan 21 2026; new scale 3.5 after), IELTS 5.5. Minimum GPA: freshmen 2.3; transfers sliding 1.4-2.0 (2.0 at 60+ hrs), so gpaMin=2.0 for 60+ hrs. No admit-average GPA found."
+    ],
+    "enrollmentTotal": [
+      null,
+      13586
+    ],
+    "enrollmentUndergrad": [
+      null,
+      10633
+    ],
+    "intlStudentPct": [
+      null,
+      3
+    ],
+    "intlUndergradPct": [
+      null,
+      2
+    ],
+    "ipedsTuitionInState": [
+      null,
+      9950
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      13790
+    ],
+    "ipedsName": [
+      null,
+      "East Tennessee State University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "woffordcollege-mens": {
@@ -27196,6 +35654,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "TOEFL min 90, IELTS min 7, Duolingo 115 for non-native speakers. GPA not stated (holistic review); CDS not located. PTK scholarship: competitive transfers 3.5 CC / 3.0 four-year GPA (not admit average)."
+    ],
+    "enrollmentTotal": [
+      null,
+      1873
+    ],
+    "enrollmentUndergrad": [
+      null,
+      1873
+    ],
+    "intlStudentPct": [
+      null,
+      2
+    ],
+    "intlUndergradPct": [
+      null,
+      2
+    ],
+    "ipedsTuitionInState": [
+      null,
+      54100
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      54100
+    ],
+    "ipedsName": [
+      null,
+      "Wofford College"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "vmi-mens": {
@@ -27242,6 +35732,38 @@ const COLLEGE_DATA_FIXES = {
     "minTOEFL": [
       75,
       null
+    ],
+    "enrollmentTotal": [
+      null,
+      1560
+    ],
+    "enrollmentUndergrad": [
+      null,
+      1560
+    ],
+    "intlStudentPct": [
+      null,
+      2
+    ],
+    "intlUndergradPct": [
+      null,
+      2
+    ],
+    "ipedsTuitionInState": [
+      null,
+      20484
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      51186
+    ],
+    "ipedsName": [
+      null,
+      "Virginia Military Institute"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "lipscombuniversity-mens": {
@@ -27316,6 +35838,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "TOEFL iBT 80 (550 paper), IELTS 6.5, Duolingo 105. No GPA found on official pages."
+    ],
+    "enrollmentTotal": [
+      null,
+      5047
+    ],
+    "enrollmentUndergrad": [
+      null,
+      3270
+    ],
+    "intlStudentPct": [
+      null,
+      3
+    ],
+    "intlUndergradPct": [
+      null,
+      3
+    ],
+    "ipedsTuitionInState": [
+      null,
+      38824
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      38824
+    ],
+    "ipedsName": [
+      null,
+      "Lipscomb University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "stetsonuniversity-mens": {
@@ -27370,6 +35924,38 @@ const COLLEGE_DATA_FIXES = {
     "minTOEFL": [
       75,
       null
+    ],
+    "enrollmentTotal": [
+      null,
+      3669
+    ],
+    "enrollmentUndergrad": [
+      null,
+      2338
+    ],
+    "intlStudentPct": [
+      null,
+      6
+    ],
+    "intlUndergradPct": [
+      null,
+      9
+    ],
+    "ipedsTuitionInState": [
+      null,
+      55220
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      55220
+    ],
+    "ipedsName": [
+      null,
+      "Stetson University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "fgcufloridagulfcoast-mens": {
@@ -27432,6 +36018,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "TOEFL iBT min 79, IELTS 6.5, Duolingo 110. Transfer: overall 2.0 GPA (60+ credits) minimum; programs may require more. Admitted average GPA not found."
+    ],
+    "enrollmentTotal": [
+      null,
+      16167
+    ],
+    "enrollmentUndergrad": [
+      null,
+      14227
+    ],
+    "intlStudentPct": [
+      null,
+      2
+    ],
+    "intlUndergradPct": [
+      null,
+      2
+    ],
+    "ipedsTuitionInState": [
+      null,
+      6118
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      25162
+    ],
+    "ipedsName": [
+      null,
+      "Florida Gulf Coast University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "bellarmineuniversity-mens": {
@@ -27510,6 +36128,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "Transfer: 2.0 GPA and 24 credit hours required. TOEFL 80 on international page is for graduate only, so undergrad TOEFL left null."
+    ],
+    "enrollmentTotal": [
+      null,
+      2993
+    ],
+    "enrollmentUndergrad": [
+      null,
+      2351
+    ],
+    "intlStudentPct": [
+      null,
+      2
+    ],
+    "intlUndergradPct": [
+      null,
+      2
+    ],
+    "ipedsTuitionInState": [
+      null,
+      47180
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      47180
+    ],
+    "ipedsName": [
+      null,
+      "Bellarmine University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "centralarkansasuca-mens": {
@@ -27572,6 +36222,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "Transfer min 2.0 cumulative. Freshman min HS GPA 2.5 (3.0 test-optional) - minimums, not typical admit GPA, so gpa null. TOEFL iBT 61, IELTS 6."
+    ],
+    "enrollmentTotal": [
+      null,
+      9790
+    ],
+    "enrollmentUndergrad": [
+      null,
+      7884
+    ],
+    "intlStudentPct": [
+      null,
+      4
+    ],
+    "intlUndergradPct": [
+      null,
+      4
+    ],
+    "ipedsTuitionInState": [
+      null,
+      10118
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      17258
+    ],
+    "ipedsName": [
+      null,
+      "University of Central Arkansas"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "jacksonvilleuniversi-mens": {
@@ -27638,6 +36320,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "Competitive minimums: TOEFL iBT 79, IELTS 6.5 (Duolingo 105, PTE 56). GPA not found."
+    ],
+    "enrollmentTotal": [
+      null,
+      3957
+    ],
+    "enrollmentUndergrad": [
+      null,
+      2662
+    ],
+    "intlStudentPct": [
+      null,
+      5
+    ],
+    "intlUndergradPct": [
+      null,
+      5
+    ],
+    "ipedsTuitionInState": [
+      null,
+      46180
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      46180
+    ],
+    "ipedsName": [
+      null,
+      "Jacksonville University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "northfloridaunf-mens": {
@@ -27696,6 +36410,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "Undergraduate indicators TOEFL 79, IELTS 6.5, Duolingo 110. GPA not found."
+    ],
+    "enrollmentTotal": [
+      null,
+      16453
+    ],
+    "enrollmentUndergrad": [
+      null,
+      14264
+    ],
+    "intlStudentPct": [
+      null,
+      3
+    ],
+    "intlUndergradPct": [
+      null,
+      2
+    ],
+    "ipedsTuitionInState": [
+      null,
+      6389
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      20793
+    ],
+    "ipedsName": [
+      null,
+      "University of North Florida"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "queensuniversityofch-mens": {
@@ -27742,6 +36488,38 @@ const COLLEGE_DATA_FIXES = {
     "minTOEFL": [
       75,
       null
+    ],
+    "enrollmentTotal": [
+      null,
+      1846
+    ],
+    "enrollmentUndergrad": [
+      null,
+      1373
+    ],
+    "intlStudentPct": [
+      null,
+      11
+    ],
+    "intlUndergradPct": [
+      null,
+      13
+    ],
+    "ipedsTuitionInState": [
+      null,
+      43285
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      43285
+    ],
+    "ipedsName": [
+      null,
+      "Queens University of Charlotte"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "ionauniversity-mens": {
@@ -27826,6 +36604,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "TOEFL iBT 80, IELTS 6.5, Duolingo 110. GPA not found."
+    ],
+    "enrollmentTotal": [
+      null,
+      3720
+    ],
+    "enrollmentUndergrad": [
+      null,
+      3134
+    ],
+    "intlStudentPct": [
+      null,
+      3
+    ],
+    "intlUndergradPct": [
+      null,
+      2
+    ],
+    "ipedsTuitionInState": [
+      null,
+      45880
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      45880
+    ],
+    "ipedsName": [
+      null,
+      "Iona University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "quinnipiacuniversity-mens": {
@@ -27918,6 +36728,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "Average GPA 3.68 of enrolling first-year class (class profile; weighted/unweighted not stated). Transfer: minimum GPA of 2.5 expected for most majors (stated expectation). TOEFL iBT 85 (550 pBT), IELTS 6.5, Duolingo 105."
+    ],
+    "enrollmentTotal": [
+      null,
+      8918
+    ],
+    "enrollmentUndergrad": [
+      null,
+      6248
+    ],
+    "intlStudentPct": [
+      null,
+      2
+    ],
+    "intlUndergradPct": [
+      null,
+      2
+    ],
+    "ipedsTuitionInState": [
+      null,
+      53090
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      53090
+    ],
+    "ipedsName": [
+      null,
+      "Quinnipiac University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "rideruniversity-mens": {
@@ -27994,6 +36836,38 @@ const COLLEGE_DATA_FIXES = {
     "minTOEFL": [
       75,
       null
+    ],
+    "enrollmentTotal": [
+      null,
+      4083
+    ],
+    "enrollmentUndergrad": [
+      null,
+      3244
+    ],
+    "intlStudentPct": [
+      null,
+      4
+    ],
+    "intlUndergradPct": [
+      null,
+      4
+    ],
+    "ipedsTuitionInState": [
+      null,
+      38900
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      38900
+    ],
+    "ipedsName": [
+      null,
+      "Rider University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "maristcollege-mens": {
@@ -28078,6 +36952,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "Marist states middle 50% of accepted students recalculated GPA 3.3-3.8 (91-97%); midpoint used. No TOEFL/IELTS minimum found on official pages; transfer GPA not found."
+    ],
+    "enrollmentTotal": [
+      null,
+      6452
+    ],
+    "enrollmentUndergrad": [
+      null,
+      5545
+    ],
+    "intlStudentPct": [
+      null,
+      4
+    ],
+    "intlUndergradPct": [
+      null,
+      2
+    ],
+    "ipedsTuitionInState": [
+      null,
+      46140
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      46140
+    ],
+    "ipedsName": [
+      null,
+      "Marist College"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "sienacollege-mens": {
@@ -28166,6 +37072,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "Transfer min 2.5 GPA stated. TOEFL 79/IELTS 6.5 stated on how-to-apply (Duolingo 115); FAQ lists absolute minimum TOEFL 65/IELTS 5.5 with English assessment on arrival. Admitted-student average GPA not extractable from CDS PDF."
+    ],
+    "enrollmentTotal": [
+      null,
+      3623
+    ],
+    "enrollmentUndergrad": [
+      null,
+      3497
+    ],
+    "intlStudentPct": [
+      null,
+      3
+    ],
+    "intlUndergradPct": [
+      null,
+      3
+    ],
+    "ipedsTuitionInState": [
+      null,
+      44405
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      44405
+    ],
+    "ipedsName": [
+      null,
+      "Siena College"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "fairfielduniversity-mens": {
@@ -28254,6 +37192,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "TOEFL iBT 80 for exams before Jan 21 2026 (4.5 on new scale after); IELTS 6.5; Duolingo 115. Transfer min cumulative GPA 2.5 (Arts & Sciences, Engineering, Nursing/public health), 2.8 for Dolan School of Business. First-year: stated competitive applicant has solid A/A- weighted GPA (no numeric). TOEFL 80 is general; Education school requires 84."
+    ],
+    "enrollmentTotal": [
+      null,
+      6289
+    ],
+    "enrollmentUndergrad": [
+      null,
+      4968
+    ],
+    "intlStudentPct": [
+      null,
+      2
+    ],
+    "intlUndergradPct": [
+      null,
+      2
+    ],
+    "ipedsTuitionInState": [
+      null,
+      56360
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      56360
+    ],
+    "ipedsName": [
+      null,
+      "Fairfield University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "manhattanuniversity-mens": {
@@ -28358,6 +37328,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "CDS 2024-25 C12 avg HS GPA of enrolled first-years 3.59 (4.0 scale; weighting not stated). Transfer min 2.5 GPA stated. TOEFL iBT 80, IELTS 6.5 (also Duolingo 110)."
+    ],
+    "enrollmentTotal": [
+      null,
+      3495
+    ],
+    "enrollmentUndergrad": [
+      null,
+      2928
+    ],
+    "intlStudentPct": [
+      null,
+      4
+    ],
+    "intlUndergradPct": [
+      null,
+      3
+    ],
+    "ipedsTuitionInState": [
+      null,
+      50850
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      50850
+    ],
+    "ipedsName": [
+      null,
+      "Manhattan College"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "mountstmarys-mens": {
@@ -28442,6 +37444,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "TOEFL iBT 80, IELTS 6.5. No GPA stated."
+    ],
+    "enrollmentTotal": [
+      null,
+      2499
+    ],
+    "enrollmentUndergrad": [
+      null,
+      1873
+    ],
+    "intlStudentPct": [
+      null,
+      5
+    ],
+    "intlUndergradPct": [
+      null,
+      4
+    ],
+    "ipedsTuitionInState": [
+      null,
+      47240
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      47240
+    ],
+    "ipedsName": [
+      null,
+      "Mount St. Mary's University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "niagarauniversity-mens": {
@@ -28538,6 +37572,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "Transfer page lists average transfer GPA 3.26 (listed with a % typo). TOEFL 79/IELTS 6.0 minimum for unconditional acceptance (Duolingo 110)."
+    ],
+    "enrollmentTotal": [
+      null,
+      4221
+    ],
+    "enrollmentUndergrad": [
+      null,
+      2747
+    ],
+    "intlStudentPct": [
+      null,
+      30
+    ],
+    "intlUndergradPct": [
+      null,
+      23
+    ],
+    "ipedsTuitionInState": [
+      null,
+      38135
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      38135
+    ],
+    "ipedsName": [
+      null,
+      "Niagara University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "canisiusuniversity-mens": {
@@ -28602,6 +37668,38 @@ const COLLEGE_DATA_FIXES = {
     "minTOEFL": [
       75,
       null
+    ],
+    "enrollmentTotal": [
+      null,
+      2545
+    ],
+    "enrollmentUndergrad": [
+      null,
+      1798
+    ],
+    "intlStudentPct": [
+      null,
+      6
+    ],
+    "intlUndergradPct": [
+      null,
+      6
+    ],
+    "ipedsTuitionInState": [
+      null,
+      32720
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      32720
+    ],
+    "ipedsName": [
+      null,
+      "Canisius University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "saintpetersuniversit-mens": {
@@ -28690,6 +37788,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "TOEFL iBT min 79 for exams before 1/21/2026; new-scale min stated as 4 (text truncated). IELTS value not captured. GPA not found."
+    ],
+    "enrollmentTotal": [
+      null,
+      3673
+    ],
+    "enrollmentUndergrad": [
+      null,
+      2101
+    ],
+    "intlStudentPct": [
+      null,
+      32
+    ],
+    "intlUndergradPct": [
+      null,
+      6
+    ],
+    "ipedsTuitionInState": [
+      null,
+      41054
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      41054
+    ],
+    "ipedsName": [
+      null,
+      "Saint Peter's University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "saintfrancisuniversi-mens": {
@@ -28790,6 +37920,38 @@ const COLLEGE_DATA_FIXES = {
     "minTOEFL": [
       75,
       null
+    ],
+    "enrollmentTotal": [
+      null,
+      2835
+    ],
+    "enrollmentUndergrad": [
+      null,
+      2429
+    ],
+    "intlStudentPct": [
+      null,
+      0
+    ],
+    "intlUndergradPct": [
+      null,
+      0
+    ],
+    "ipedsTuitionInState": [
+      null,
+      41720
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      41720
+    ],
+    "ipedsName": [
+      null,
+      "Saint Francis University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "liulongislandunivers-mens": {
@@ -28836,6 +37998,38 @@ const COLLEGE_DATA_FIXES = {
     "minTOEFL": [
       75,
       null
+    ],
+    "enrollmentTotal": [
+      null,
+      16322
+    ],
+    "enrollmentUndergrad": [
+      null,
+      11753
+    ],
+    "intlStudentPct": [
+      null,
+      6
+    ],
+    "intlUndergradPct": [
+      null,
+      2
+    ],
+    "ipedsTuitionInState": [
+      null,
+      41642
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      41642
+    ],
+    "ipedsName": [
+      null,
+      "Long Island University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "fairleighdickinsonfd-mens": {
@@ -28906,6 +38100,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "Regular (direct) admission: TOEFL iBT 70 (4.5 new scale), IELTS 6.0, Duolingo 100. No admitted GPA found on admissions pages."
+    ],
+    "enrollmentTotal": [
+      null,
+      7607
+    ],
+    "enrollmentUndergrad": [
+      null,
+      5440
+    ],
+    "intlStudentPct": [
+      null,
+      8
+    ],
+    "intlUndergradPct": [
+      null,
+      6
+    ],
+    "ipedsTuitionInState": [
+      null,
+      35822
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      35822
+    ],
+    "ipedsName": [
+      null,
+      "Fairleigh Dickinson University-Metropolitan Campus"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "sacredheartuniversit-mens": {
@@ -29002,6 +38228,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "Average high school GPA of admitted/enrolled first-year class on 4.0 scale (weighting not stated). International page requires an English proficiency test or waiver but states no minimum score."
+    ],
+    "enrollmentTotal": [
+      null,
+      11179
+    ],
+    "enrollmentUndergrad": [
+      null,
+      6960
+    ],
+    "intlStudentPct": [
+      null,
+      18
+    ],
+    "intlUndergradPct": [
+      null,
+      1
+    ],
+    "ipedsTuitionInState": [
+      null,
+      48460
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      48460
+    ],
+    "ipedsName": [
+      null,
+      "Sacred Heart University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "centralconnecticutst-mens": {
@@ -29064,6 +38322,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "TOEFL iBT minimum 79 (4.5 on new scale as of 1/1/26); IELTS 6.5; DET 95; PTE 59. No admitted-student GPA or transfer minimum found on retrievable pages."
+    ],
+    "enrollmentTotal": [
+      null,
+      9712
+    ],
+    "enrollmentUndergrad": [
+      null,
+      7917
+    ],
+    "intlStudentPct": [
+      null,
+      2
+    ],
+    "intlUndergradPct": [
+      null,
+      2
+    ],
+    "ipedsTuitionInState": [
+      null,
+      12460
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      25736
+    ],
+    "ipedsName": [
+      null,
+      "Central Connecticut State University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "lemoynecollege-mens": {
@@ -29138,6 +38428,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "TOEFL 79, IELTS 6.5, Duolingo 110. GPA not found."
+    ],
+    "enrollmentTotal": [
+      null,
+      3154
+    ],
+    "enrollmentUndergrad": [
+      null,
+      2551
+    ],
+    "intlStudentPct": [
+      null,
+      2
+    ],
+    "intlUndergradPct": [
+      null,
+      2
+    ],
+    "ipedsTuitionInState": [
+      null,
+      38970
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      38970
+    ],
+    "ipedsName": [
+      null,
+      "Le Moyne College"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "stonehillcollege-mens": {
@@ -29184,6 +38506,38 @@ const COLLEGE_DATA_FIXES = {
     "minTOEFL": [
       75,
       null
+    ],
+    "enrollmentTotal": [
+      null,
+      2584
+    ],
+    "enrollmentUndergrad": [
+      null,
+      2515
+    ],
+    "intlStudentPct": [
+      null,
+      2
+    ],
+    "intlUndergradPct": [
+      null,
+      2
+    ],
+    "ipedsTuitionInState": [
+      null,
+      54500
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      54500
+    ],
+    "ipedsName": [
+      null,
+      "Stonehill College"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "howarduniversity-mens": {
@@ -29238,6 +38592,38 @@ const COLLEGE_DATA_FIXES = {
     "minTOEFL": [
       75,
       null
+    ],
+    "enrollmentTotal": [
+      null,
+      13416
+    ],
+    "enrollmentUndergrad": [
+      null,
+      10190
+    ],
+    "intlStudentPct": [
+      null,
+      5
+    ],
+    "intlUndergradPct": [
+      null,
+      5
+    ],
+    "ipedsTuitionInState": [
+      null,
+      33344
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      33344
+    ],
+    "ipedsName": [
+      null,
+      "Howard University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "mercyhurstuniversity-mens": {
@@ -29308,6 +38694,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "TOEFL min 84 overall (4.0 per section), IELTS 5.8, PTE 53, Duolingo 100. No GPA found."
+    ],
+    "enrollmentTotal": [
+      null,
+      2668
+    ],
+    "enrollmentUndergrad": [
+      null,
+      2292
+    ],
+    "intlStudentPct": [
+      null,
+      6
+    ],
+    "intlUndergradPct": [
+      null,
+      5
+    ],
+    "ipedsTuitionInState": [
+      null,
+      44510
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      44510
+    ],
+    "ipedsName": [
+      null,
+      "Mercyhurst University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "chicagostateuniversi-mens": {
@@ -29366,6 +38784,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "No admitted-student average GPA found. Transfer requires 2.0 cumulative GPA (4.0); freshman direct admission 2.5 unweighted. TOEFL iBT 68, IELTS 6.0 (also ACT 18/SAT 960 accepted), valid within 2 years."
+    ],
+    "enrollmentTotal": [
+      null,
+      2324
+    ],
+    "enrollmentUndergrad": [
+      null,
+      1495
+    ],
+    "intlStudentPct": [
+      null,
+      8
+    ],
+    "intlUndergradPct": [
+      null,
+      4
+    ],
+    "ipedsTuitionInState": [
+      null,
+      12754
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      12754
+    ],
+    "ipedsName": [
+      null,
+      "Chicago State University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "siuedwardsvillesiue-mens": {
@@ -29424,6 +38874,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "Undergraduate min TOEFL iBT 72, IELTS 6.0 (no component below 5.5), PTE 50, Duolingo 110. No admitted GPA found on pages reached."
+    ],
+    "enrollmentTotal": [
+      null,
+      12045
+    ],
+    "enrollmentUndergrad": [
+      null,
+      8975
+    ],
+    "intlStudentPct": [
+      null,
+      7
+    ],
+    "intlUndergradPct": [
+      null,
+      2
+    ],
+    "ipedsTuitionInState": [
+      null,
+      12922
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      12922
+    ],
+    "ipedsName": [
+      null,
+      "Southern Illinois University-Edwardsville"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "libertyuniversity-mens": {
@@ -29508,6 +38990,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "TOEFL iBT 61 (79 for School of Aeronautics); IELTS 6.0 (6.5 Aeronautics); Duolingo 90. Liberty states no set minimum GPA for undergraduate admission (case-by-case). CDS not located."
+    ],
+    "enrollmentTotal": [
+      null,
+      103068
+    ],
+    "enrollmentUndergrad": [
+      null,
+      52823
+    ],
+    "intlStudentPct": [
+      null,
+      1
+    ],
+    "intlUndergradPct": [
+      null,
+      1
+    ],
+    "ipedsTuitionInState": [
+      null,
+      21222
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      21222
+    ],
+    "ipedsName": [
+      null,
+      "Liberty University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "lindenwooduniversity-mens": {
@@ -29554,6 +39068,38 @@ const COLLEGE_DATA_FIXES = {
     "minTOEFL": [
       75,
       null
+    ],
+    "enrollmentTotal": [
+      null,
+      7288
+    ],
+    "enrollmentUndergrad": [
+      null,
+      4933
+    ],
+    "intlStudentPct": [
+      null,
+      6
+    ],
+    "intlUndergradPct": [
+      null,
+      7
+    ],
+    "ipedsTuitionInState": [
+      null,
+      21100
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      21100
+    ],
+    "ipedsName": [
+      null,
+      "Lindenwood University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "easternillinoisunive-mens": {
@@ -29604,6 +39150,38 @@ const COLLEGE_DATA_FIXES = {
     "minTOEFL": [
       75,
       null
+    ],
+    "enrollmentTotal": [
+      null,
+      8804
+    ],
+    "enrollmentUndergrad": [
+      null,
+      6849
+    ],
+    "intlStudentPct": [
+      null,
+      10
+    ],
+    "intlUndergradPct": [
+      null,
+      2
+    ],
+    "ipedsTuitionInState": [
+      null,
+      13403
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      15879
+    ],
+    "ipedsName": [
+      null,
+      "Eastern Illinois University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "southernindianausi-mens": {
@@ -29662,6 +39240,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "Transfer min cumulative 2.0 on 4.0 scale. TOEFL not found."
+    ],
+    "enrollmentTotal": [
+      null,
+      9282
+    ],
+    "enrollmentUndergrad": [
+      null,
+      7428
+    ],
+    "intlStudentPct": [
+      null,
+      1
+    ],
+    "intlUndergradPct": [
+      null,
+      1
+    ],
+    "ipedsTuitionInState": [
+      null,
+      10136
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      22573
+    ],
+    "ipedsName": [
+      null,
+      "University of Southern Indiana"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "highpointuniversity-mens": {
@@ -29708,6 +39318,38 @@ const COLLEGE_DATA_FIXES = {
     "minTOEFL": [
       75,
       null
+    ],
+    "enrollmentTotal": [
+      null,
+      6052
+    ],
+    "enrollmentUndergrad": [
+      null,
+      5006
+    ],
+    "intlStudentPct": [
+      null,
+      0
+    ],
+    "intlUndergradPct": [
+      null,
+      0
+    ],
+    "ipedsTuitionInState": [
+      null,
+      44208
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      44208
+    ],
+    "ipedsName": [
+      null,
+      "High Point University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "winthropuniversity-mens": {
@@ -29778,6 +39420,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "TOEFL iBT 68 (520 paper); IELTS 6.0 with no subscore below 5. Same for transfers. GPA not found on official pages (CDS not located)."
+    ],
+    "enrollmentTotal": [
+      null,
+      4694
+    ],
+    "enrollmentUndergrad": [
+      null,
+      3787
+    ],
+    "intlStudentPct": [
+      null,
+      2
+    ],
+    "intlUndergradPct": [
+      null,
+      2
+    ],
+    "ipedsTuitionInState": [
+      null,
+      15956
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      30286
+    ],
+    "ipedsName": [
+      null,
+      "Winthrop University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "gardner-webbuniversi-mens": {
@@ -29836,6 +39510,38 @@ const COLLEGE_DATA_FIXES = {
     "minTOEFL": [
       75,
       null
+    ],
+    "enrollmentTotal": [
+      null,
+      3125
+    ],
+    "enrollmentUndergrad": [
+      null,
+      1840
+    ],
+    "intlStudentPct": [
+      null,
+      0
+    ],
+    "intlUndergradPct": [
+      null,
+      0
+    ],
+    "ipedsTuitionInState": [
+      null,
+      33450
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      33450
+    ],
+    "ipedsName": [
+      null,
+      "Gardner-Webb University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "longwooduniversity-mens": {
@@ -29902,6 +39608,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "TOEFL min 79/80, IELTS 6.5, Duolingo 115. GPA not found on official pages (CDS not located)."
+    ],
+    "enrollmentTotal": [
+      null,
+      4545
+    ],
+    "enrollmentUndergrad": [
+      null,
+      3223
+    ],
+    "intlStudentPct": [
+      null,
+      2
+    ],
+    "intlUndergradPct": [
+      null,
+      2
+    ],
+    "ipedsTuitionInState": [
+      null,
+      15200
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      27410
+    ],
+    "ipedsName": [
+      null,
+      "Longwood University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "presbyteriancollege-mens": {
@@ -29956,6 +39694,38 @@ const COLLEGE_DATA_FIXES = {
     "minTOEFL": [
       75,
       null
+    ],
+    "enrollmentTotal": [
+      null,
+      1136
+    ],
+    "enrollmentUndergrad": [
+      null,
+      903
+    ],
+    "intlStudentPct": [
+      null,
+      4
+    ],
+    "intlUndergradPct": [
+      null,
+      5
+    ],
+    "ipedsTuitionInState": [
+      null,
+      43300
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      43300
+    ],
+    "ipedsName": [
+      null,
+      "Presbyterian College"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "uncasheville-mens": {
@@ -30026,6 +39796,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "TOEFL iBT 80 (550 paper) and IELTS 6.5 are minimums considered. First-year min 2.5 weighted HS GPA; transfers typically 2.0+ cumulative (not an explicit minimum). No admitted-student average GPA found (CDS only on Google Drive, text not extractable)."
+    ],
+    "enrollmentTotal": [
+      null,
+      2925
+    ],
+    "enrollmentUndergrad": [
+      null,
+      2907
+    ],
+    "intlStudentPct": [
+      null,
+      2
+    ],
+    "intlUndergradPct": [
+      null,
+      2
+    ],
+    "ipedsTuitionInState": [
+      null,
+      7461
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      24809
+    ],
+    "ipedsName": [
+      null,
+      "University of North Carolina Asheville"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "radforduniversity-mens": {
@@ -30104,6 +39906,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "CDS C12 avg HS GPA 3.52. TOEFL undergrad 68, IELTS undergrad 6.0 (5.5 min reading). gpaMin 2.0 is the cumulative college GPA for Virginia CC associate-degree guaranteed-transfer pathway, not general minimum."
+    ],
+    "enrollmentTotal": [
+      null,
+      7531
+    ],
+    "enrollmentUndergrad": [
+      null,
+      5704
+    ],
+    "intlStudentPct": [
+      null,
+      1
+    ],
+    "intlUndergradPct": [
+      null,
+      1
+    ],
+    "ipedsTuitionInState": [
+      null,
+      12286
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      25185
+    ],
+    "ipedsName": [
+      null,
+      "Radford University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "uscupstate-mens": {
@@ -30162,6 +39996,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "TOEFL iBT 61, IELTS 6. No admitted GPA found."
+    ],
+    "enrollmentTotal": [
+      null,
+      4946
+    ],
+    "enrollmentUndergrad": [
+      null,
+      4471
+    ],
+    "intlStudentPct": [
+      null,
+      2
+    ],
+    "intlUndergradPct": [
+      null,
+      2
+    ],
+    "ipedsTuitionInState": [
+      null,
+      11583
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      22545
+    ],
+    "ipedsName": [
+      null,
+      "University of South Carolina-Upstate"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "sdsu-mens": {
@@ -30232,6 +40098,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "Intl freshman min US-equivalent GPA 3.00. Transfer min GPA varies by major (2.00-3.00+), so gpaMin null. TOEFL iBT 80 (4 on new scale). No typical admit GPA found."
+    ],
+    "enrollmentTotal": [
+      null,
+      39241
+    ],
+    "enrollmentUndergrad": [
+      null,
+      34050
+    ],
+    "intlStudentPct": [
+      null,
+      4
+    ],
+    "intlUndergradPct": [
+      null,
+      3
+    ],
+    "ipedsTuitionInState": [
+      null,
+      8290
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      20170
+    ],
+    "ipedsName": [
+      null,
+      "San Diego State University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "franklinpierce-mens": {
@@ -30286,6 +40184,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       42
+    ],
+    "enrollmentTotal": [
+      null,
+      1637
+    ],
+    "enrollmentUndergrad": [
+      null,
+      1058
+    ],
+    "intlStudentPct": [
+      null,
+      4
+    ],
+    "intlUndergradPct": [
+      null,
+      4
+    ],
+    "ipedsTuitionInState": [
+      null,
+      44963
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      44963
+    ],
+    "ipedsName": [
+      null,
+      "Franklin Pierce University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "charleston-mens": {
@@ -30360,6 +40290,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "Transfer proof of English: TOEFL iBT 68, IELTS 5.5 (transfer pathway; freshman international TOEFL not verified). Transfer min 2.0 GPA (12+ credits). Admit GPA not found."
+    ],
+    "enrollmentTotal": [
+      null,
+      2758
+    ],
+    "enrollmentUndergrad": [
+      null,
+      2087
+    ],
+    "intlStudentPct": [
+      null,
+      7
+    ],
+    "intlUndergradPct": [
+      null,
+      7
+    ],
+    "ipedsTuitionInState": [
+      null,
+      32842
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      32842
+    ],
+    "ipedsName": [
+      null,
+      "University of Charleston"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "lynn-mens": {
@@ -30394,6 +40356,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       13
+    ],
+    "enrollmentTotal": [
+      null,
+      3501
+    ],
+    "enrollmentUndergrad": [
+      null,
+      2823
+    ],
+    "intlStudentPct": [
+      null,
+      15
+    ],
+    "intlUndergradPct": [
+      null,
+      13
+    ],
+    "ipedsTuitionInState": [
+      null,
+      42950
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      42950
+    ],
+    "ipedsName": [
+      null,
+      "Lynn University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "tufts-mens": {
@@ -30428,6 +40422,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       21
+    ],
+    "enrollmentTotal": [
+      null,
+      13274
+    ],
+    "enrollmentUndergrad": [
+      null,
+      6877
+    ],
+    "intlStudentPct": [
+      null,
+      15
+    ],
+    "intlUndergradPct": [
+      null,
+      12
+    ],
+    "ipedsTuitionInState": [
+      null,
+      67844
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      67844
+    ],
+    "ipedsName": [
+      null,
+      "Tufts University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "chicago-mens": {
@@ -30474,6 +40500,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       11
+    ],
+    "enrollmentTotal": [
+      null,
+      18339
+    ],
+    "enrollmentUndergrad": [
+      null,
+      7643
+    ],
+    "intlStudentPct": [
+      null,
+      31
+    ],
+    "intlUndergradPct": [
+      null,
+      17
+    ],
+    "ipedsTuitionInState": [
+      null,
+      66939
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      66939
+    ],
+    "ipedsName": [
+      null,
+      "University of Chicago"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "messiah-mens": {
@@ -30508,6 +40566,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       21
+    ],
+    "enrollmentTotal": [
+      null,
+      3344
+    ],
+    "enrollmentUndergrad": [
+      null,
+      2586
+    ],
+    "intlStudentPct": [
+      null,
+      2
+    ],
+    "intlUndergradPct": [
+      null,
+      2
+    ],
+    "ipedsTuitionInState": [
+      null,
+      40640
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      40640
+    ],
+    "ipedsName": [
+      null,
+      "Messiah University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "williams-mens": {
@@ -30542,6 +40632,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       31
+    ],
+    "enrollmentTotal": [
+      null,
+      2168
+    ],
+    "enrollmentUndergrad": [
+      null,
+      2112
+    ],
+    "intlStudentPct": [
+      null,
+      10
+    ],
+    "intlUndergradPct": [
+      null,
+      8
+    ],
+    "ipedsTuitionInState": [
+      null,
+      64860
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      64860
+    ],
+    "ipedsName": [
+      null,
+      "Williams College"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "grandview-mens": {
@@ -30584,6 +40706,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       12
+    ],
+    "enrollmentTotal": [
+      null,
+      1796
+    ],
+    "enrollmentUndergrad": [
+      null,
+      1483
+    ],
+    "intlStudentPct": [
+      null,
+      3
+    ],
+    "intlUndergradPct": [
+      null,
+      3
+    ],
+    "ipedsTuitionInState": [
+      null,
+      33450
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      33450
+    ],
+    "ipedsName": [
+      null,
+      "Grand View University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "keiser-mens": {
@@ -30614,6 +40768,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       12
+    ],
+    "enrollmentTotal": [
+      null,
+      20102
+    ],
+    "enrollmentUndergrad": [
+      null,
+      17634
+    ],
+    "intlStudentPct": [
+      null,
+      2
+    ],
+    "intlUndergradPct": [
+      null,
+      2
+    ],
+    "ipedsTuitionInState": [
+      null,
+      24136
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      24136
+    ],
+    "ipedsName": [
+      null,
+      "Keiser University-Ft Lauderdale"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "lindseywilson-mens": {
@@ -30660,6 +40846,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       33
+    ],
+    "enrollmentTotal": [
+      null,
+      4055
+    ],
+    "enrollmentUndergrad": [
+      null,
+      1783
+    ],
+    "intlStudentPct": [
+      null,
+      35
+    ],
+    "intlUndergradPct": [
+      null,
+      3
+    ],
+    "ipedsTuitionInState": [
+      null,
+      27274
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      27274
+    ],
+    "ipedsName": [
+      null,
+      "Lindsey Wilson College"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "midamerica-mens": {
@@ -30702,6 +40920,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       21
+    ],
+    "enrollmentTotal": [
+      null,
+      1539
+    ],
+    "enrollmentUndergrad": [
+      null,
+      1185
+    ],
+    "intlStudentPct": [
+      null,
+      3
+    ],
+    "intlUndergradPct": [
+      null,
+      4
+    ],
+    "ipedsTuitionInState": [
+      null,
+      36120
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      36120
+    ],
+    "ipedsName": [
+      null,
+      "MidAmerica Nazarene University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "oklahomawesleyan-mens": {
@@ -30736,6 +40986,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       32
+    ],
+    "enrollmentTotal": [
+      null,
+      947
+    ],
+    "enrollmentUndergrad": [
+      null,
+      824
+    ],
+    "intlStudentPct": [
+      null,
+      7
+    ],
+    "intlUndergradPct": [
+      null,
+      6
+    ],
+    "ipedsTuitionInState": [
+      null,
+      31466
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      31466
+    ],
+    "ipedsName": [
+      null,
+      "Oklahoma Wesleyan University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "riogrande-mens": {
@@ -30778,6 +41060,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       42
+    ],
+    "enrollmentTotal": [
+      null,
+      2168
+    ],
+    "enrollmentUndergrad": [
+      null,
+      2030
+    ],
+    "intlStudentPct": [
+      null,
+      11
+    ],
+    "intlUndergradPct": [
+      null,
+      6
+    ],
+    "ipedsTuitionInState": [
+      null,
+      20560
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      20560
+    ],
+    "ipedsName": [
+      null,
+      "University of Rio Grande"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "iowawestern-mens": {
@@ -30828,6 +41142,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       21
+    ],
+    "enrollmentTotal": [
+      null,
+      5503
+    ],
+    "enrollmentUndergrad": [
+      null,
+      5503
+    ],
+    "intlStudentPct": [
+      null,
+      3
+    ],
+    "intlUndergradPct": [
+      null,
+      3
+    ],
+    "ipedsTuitionInState": [
+      null,
+      6780
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      6930
+    ],
+    "ipedsName": [
+      null,
+      "Iowa Western Community College"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "tylerjc-mens": {
@@ -30886,6 +41232,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       12
+    ],
+    "enrollmentTotal": [
+      null,
+      11977
+    ],
+    "enrollmentUndergrad": [
+      null,
+      11977
+    ],
+    "intlStudentPct": [
+      null,
+      1
+    ],
+    "intlUndergradPct": [
+      null,
+      1
+    ],
+    "ipedsTuitionInState": [
+      null,
+      5002
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      5752
+    ],
+    "ipedsName": [
+      null,
+      "Tyler Junior College"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "monroe-mens": {
@@ -30986,6 +41364,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       21
+    ],
+    "enrollmentTotal": [
+      null,
+      7924
+    ],
+    "enrollmentUndergrad": [
+      null,
+      6400
+    ],
+    "intlStudentPct": [
+      null,
+      22
+    ],
+    "intlUndergradPct": [
+      null,
+      10
+    ],
+    "ipedsTuitionInState": [
+      null,
+      17922
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      17922
+    ],
+    "ipedsName": [
+      null,
+      "Monroe College"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "saltlake-mens": {
@@ -31055,6 +41465,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       21
+    ],
+    "enrollmentTotal": [
+      null,
+      26764
+    ],
+    "enrollmentUndergrad": [
+      null,
+      26764
+    ],
+    "intlStudentPct": [
+      null,
+      1
+    ],
+    "intlUndergradPct": [
+      null,
+      1
+    ],
+    "ipedsTuitionInState": [
+      null,
+      4257
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      13701
+    ],
+    "ipedsName": [
+      null,
+      "Salt Lake Community College"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "barton-mens": {
@@ -31113,6 +41555,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       41
+    ],
+    "enrollmentTotal": [
+      null,
+      4393
+    ],
+    "enrollmentUndergrad": [
+      null,
+      4393
+    ],
+    "intlStudentPct": [
+      null,
+      4
+    ],
+    "intlUndergradPct": [
+      null,
+      4
+    ],
+    "ipedsTuitionInState": [
+      null,
+      3904
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      4832
+    ],
+    "ipedsName": [
+      null,
+      "Barton County Community College"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "southeastern-mens": {
@@ -31155,6 +41629,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       12
+    ],
+    "enrollmentTotal": [
+      null,
+      10400
+    ],
+    "enrollmentUndergrad": [
+      null,
+      9167
+    ],
+    "intlStudentPct": [
+      null,
+      2
+    ],
+    "intlUndergradPct": [
+      null,
+      1
+    ],
+    "ipedsTuitionInState": [
+      null,
+      31732
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      31732
+    ],
+    "ipedsName": [
+      null,
+      "Southeastern University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "warner-mens": {
@@ -31193,6 +41699,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       41
+    ],
+    "enrollmentTotal": [
+      null,
+      891
+    ],
+    "enrollmentUndergrad": [
+      null,
+      798
+    ],
+    "intlStudentPct": [
+      null,
+      4
+    ],
+    "intlUndergradPct": [
+      null,
+      5
+    ],
+    "ipedsTuitionInState": [
+      null,
+      28160
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      28160
+    ],
+    "ipedsName": [
+      null,
+      "Warner University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "avemaria-mens": {
@@ -31239,6 +41777,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       42
+    ],
+    "enrollmentTotal": [
+      null,
+      1335
+    ],
+    "enrollmentUndergrad": [
+      null,
+      1250
+    ],
+    "intlStudentPct": [
+      null,
+      2
+    ],
+    "intlUndergradPct": [
+      null,
+      2
+    ],
+    "ipedsTuitionInState": [
+      null,
+      28222
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      28222
+    ],
+    "ipedsName": [
+      null,
+      "Ave Maria University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "floridamemorial-mens": {
@@ -31277,6 +41847,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       21
+    ],
+    "enrollmentTotal": [
+      null,
+      1365
+    ],
+    "enrollmentUndergrad": [
+      null,
+      1299
+    ],
+    "intlStudentPct": [
+      null,
+      13
+    ],
+    "intlUndergradPct": [
+      null,
+      13
+    ],
+    "ipedsTuitionInState": [
+      null,
+      19110
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      19110
+    ],
+    "ipedsName": [
+      null,
+      "Florida Memorial University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "georgiagwinnett-mens": {
@@ -31331,6 +41933,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       21
+    ],
+    "enrollmentTotal": [
+      null,
+      11907
+    ],
+    "enrollmentUndergrad": [
+      null,
+      11907
+    ],
+    "intlStudentPct": [
+      null,
+      3
+    ],
+    "intlUndergradPct": [
+      null,
+      3
+    ],
+    "ipedsTuitionInState": [
+      null,
+      4458
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      13244
+    ],
+    "ipedsName": [
+      null,
+      "Georgia Gwinnett College"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "thomasuniversity-mens": {
@@ -31391,6 +42025,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       32
+    ],
+    "enrollmentTotal": [
+      null,
+      1583
+    ],
+    "enrollmentUndergrad": [
+      null,
+      882
+    ],
+    "intlStudentPct": [
+      null,
+      0
+    ],
+    "intlUndergradPct": [
+      null,
+      0
+    ],
+    "ipedsTuitionInState": [
+      null,
+      11640
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      11640
+    ],
+    "ipedsName": [
+      null,
+      "Thomas University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "pointuniversity-mens": {
@@ -31431,6 +42097,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       32
+    ],
+    "enrollmentTotal": [
+      null,
+      2827
+    ],
+    "enrollmentUndergrad": [
+      null,
+      2617
+    ],
+    "intlStudentPct": [
+      null,
+      1
+    ],
+    "intlUndergradPct": [
+      null,
+      1
+    ],
+    "ipedsTuitionInState": [
+      null,
+      22300
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      22300
+    ],
+    "ipedsName": [
+      null,
+      "Point University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "cumberlands-mens": {
@@ -31473,6 +42171,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       33
+    ],
+    "enrollmentTotal": [
+      null,
+      20327
+    ],
+    "enrollmentUndergrad": [
+      null,
+      6091
+    ],
+    "intlStudentPct": [
+      null,
+      0
+    ],
+    "intlUndergradPct": [
+      null,
+      0
+    ],
+    "ipedsTuitionInState": [
+      null,
+      9875
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      9875
+    ],
+    "ipedsName": [
+      null,
+      "University of the Cumberlands"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "cumberlanduniversity-mens": {
@@ -31515,6 +42245,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       31
+    ],
+    "enrollmentTotal": [
+      null,
+      3072
+    ],
+    "enrollmentUndergrad": [
+      null,
+      2652
+    ],
+    "intlStudentPct": [
+      null,
+      9
+    ],
+    "intlUndergradPct": [
+      null,
+      4
+    ],
+    "ipedsTuitionInState": [
+      null,
+      27840
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      27840
+    ],
+    "ipedsName": [
+      null,
+      "Cumberland University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "campbellsville-mens": {
@@ -31553,6 +42315,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       32
+    ],
+    "enrollmentTotal": [
+      null,
+      12451
+    ],
+    "enrollmentUndergrad": [
+      null,
+      6853
+    ],
+    "intlStudentPct": [
+      null,
+      35
+    ],
+    "intlUndergradPct": [
+      null,
+      4
+    ],
+    "ipedsTuitionInState": [
+      null,
+      26990
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      26990
+    ],
+    "ipedsName": [
+      null,
+      "Campbellsville University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "georgetowncollege-mens": {
@@ -31595,6 +42389,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       31
+    ],
+    "enrollmentTotal": [
+      null,
+      1463
+    ],
+    "enrollmentUndergrad": [
+      null,
+      1200
+    ],
+    "intlStudentPct": [
+      null,
+      3
+    ],
+    "intlUndergradPct": [
+      null,
+      4
+    ],
+    "ipedsTuitionInState": [
+      null,
+      42010
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      42010
+    ],
+    "ipedsName": [
+      null,
+      "Georgetown College"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "faulkner-mens": {
@@ -31641,6 +42467,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       12
+    ],
+    "enrollmentTotal": [
+      null,
+      2933
+    ],
+    "enrollmentUndergrad": [
+      null,
+      1793
+    ],
+    "intlStudentPct": [
+      null,
+      3
+    ],
+    "intlUndergradPct": [
+      null,
+      4
+    ],
+    "ipedsTuitionInState": [
+      null,
+      23920
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      23920
+    ],
+    "ipedsName": [
+      null,
+      "Faulkner University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "williamcarey-mens": {
@@ -31679,6 +42537,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       13
+    ],
+    "enrollmentTotal": [
+      null,
+      5448
+    ],
+    "enrollmentUndergrad": [
+      null,
+      3113
+    ],
+    "intlStudentPct": [
+      null,
+      5
+    ],
+    "intlUndergradPct": [
+      null,
+      4
+    ],
+    "ipedsTuitionInState": [
+      null,
+      14685
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      14685
+    ],
+    "ipedsName": [
+      null,
+      "William Carey University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "tennesseewesleyan-mens": {
@@ -31721,6 +42611,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       32
+    ],
+    "enrollmentTotal": [
+      null,
+      1074
+    ],
+    "enrollmentUndergrad": [
+      null,
+      857
+    ],
+    "intlStudentPct": [
+      null,
+      11
+    ],
+    "intlUndergradPct": [
+      null,
+      7
+    ],
+    "ipedsTuitionInState": [
+      null,
+      29264
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      29264
+    ],
+    "ipedsName": [
+      null,
+      "Tennessee Wesleyan University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "reinhardt-mens": {
@@ -31763,6 +42685,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       41
+    ],
+    "enrollmentTotal": [
+      null,
+      1170
+    ],
+    "enrollmentUndergrad": [
+      null,
+      1082
+    ],
+    "intlStudentPct": [
+      null,
+      4
+    ],
+    "intlUndergradPct": [
+      null,
+      4
+    ],
+    "ipedsTuitionInState": [
+      null,
+      28420
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      28420
+    ],
+    "ipedsName": [
+      null,
+      "Reinhardt University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "texaswesleyan-mens": {
@@ -31805,6 +42759,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       11
+    ],
+    "enrollmentTotal": [
+      null,
+      2595
+    ],
+    "enrollmentUndergrad": [
+      null,
+      1910
+    ],
+    "intlStudentPct": [
+      null,
+      6
+    ],
+    "intlUndergradPct": [
+      null,
+      7
+    ],
+    "ipedsTuitionInState": [
+      null,
+      37934
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      37934
+    ],
+    "ipedsName": [
+      null,
+      "Texas Wesleyan University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "oklahomacity-mens": {
@@ -31851,6 +42837,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       11
+    ],
+    "enrollmentTotal": [
+      null,
+      2763
+    ],
+    "enrollmentUndergrad": [
+      null,
+      1447
+    ],
+    "intlStudentPct": [
+      null,
+      10
+    ],
+    "intlUndergradPct": [
+      null,
+      5
+    ],
+    "ipedsTuitionInState": [
+      null,
+      33586
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      33586
+    ],
+    "ipedsName": [
+      null,
+      "Oklahoma City University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "bellevue-mens": {
@@ -31911,6 +42929,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       21
+    ],
+    "enrollmentTotal": [
+      null,
+      14476
+    ],
+    "enrollmentUndergrad": [
+      null,
+      11096
+    ],
+    "intlStudentPct": [
+      null,
+      0
+    ],
+    "intlUndergradPct": [
+      null,
+      0
+    ],
+    "ipedsTuitionInState": [
+      null,
+      8886
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      8886
+    ],
+    "ipedsName": [
+      null,
+      "Bellevue University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "benedictine-mens": {
@@ -31953,6 +43003,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       32
+    ],
+    "enrollmentTotal": [
+      null,
+      2465
+    ],
+    "enrollmentUndergrad": [
+      null,
+      2391
+    ],
+    "intlStudentPct": [
+      null,
+      1
+    ],
+    "intlUndergradPct": [
+      null,
+      1
+    ],
+    "ipedsTuitionInState": [
+      null,
+      34800
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      34800
+    ],
+    "ipedsName": [
+      null,
+      "Benedictine College"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "baker-mens": {
@@ -31995,6 +43077,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       42
+    ],
+    "enrollmentTotal": [
+      null,
+      1945
+    ],
+    "enrollmentUndergrad": [
+      null,
+      1457
+    ],
+    "intlStudentPct": [
+      null,
+      2
+    ],
+    "intlUndergradPct": [
+      null,
+      2
+    ],
+    "ipedsTuitionInState": [
+      null,
+      33900
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      33900
+    ],
+    "ipedsName": [
+      null,
+      "Baker University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "avila-mens": {
@@ -32059,6 +43173,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       11
+    ],
+    "enrollmentTotal": [
+      null,
+      1733
+    ],
+    "enrollmentUndergrad": [
+      null,
+      1196
+    ],
+    "intlStudentPct": [
+      null,
+      12
+    ],
+    "intlUndergradPct": [
+      null,
+      2
+    ],
+    "ipedsTuitionInState": [
+      null,
+      38672
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      38672
+    ],
+    "ipedsName": [
+      null,
+      "Avila University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "columbiacollegemo-mens": {
@@ -32105,6 +43251,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       12
+    ],
+    "enrollmentTotal": [
+      null,
+      6046
+    ],
+    "enrollmentUndergrad": [
+      null,
+      5633
+    ],
+    "intlStudentPct": [
+      null,
+      4
+    ],
+    "intlUndergradPct": [
+      null,
+      3
+    ],
+    "ipedsTuitionInState": [
+      null,
+      24326
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      24326
+    ],
+    "ipedsName": [
+      null,
+      "Columbia College"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "indianawesleyan-mens": {
@@ -32143,6 +43321,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       32
+    ],
+    "enrollmentTotal": [
+      null,
+      2207
+    ],
+    "enrollmentUndergrad": [
+      null,
+      2079
+    ],
+    "intlStudentPct": [
+      null,
+      1
+    ],
+    "intlUndergradPct": [
+      null,
+      1
+    ],
+    "ipedsTuitionInState": [
+      null,
+      31168
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      31168
+    ],
+    "ipedsName": [
+      null,
+      "Indiana Wesleyan University-Marion"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "pikeville-mens": {
@@ -32203,6 +43413,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       33
+    ],
+    "enrollmentTotal": [
+      null,
+      2610
+    ],
+    "enrollmentUndergrad": [
+      null,
+      1596
+    ],
+    "intlStudentPct": [
+      null,
+      2
+    ],
+    "intlUndergradPct": [
+      null,
+      3
+    ],
+    "ipedsTuitionInState": [
+      null,
+      24150
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      24150
+    ],
+    "ipedsName": [
+      null,
+      "University of Pikeville"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "shawneestate-mens": {
@@ -32283,6 +43525,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "TOEFL iBT 60 minimum (Nursing needs 84). No GPA found."
+    ],
+    "enrollmentTotal": [
+      null,
+      3206
+    ],
+    "enrollmentUndergrad": [
+      null,
+      2982
+    ],
+    "intlStudentPct": [
+      null,
+      2
+    ],
+    "intlUndergradPct": [
+      null,
+      2
+    ],
+    "ipedsTuitionInState": [
+      null,
+      9622
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      16157
+    ],
+    "ipedsName": [
+      null,
+      "Shawnee State University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "westmont-mens": {
@@ -32363,6 +43637,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "TOEFL/IELTS minimums stated; no admitted GPA found"
+    ],
+    "enrollmentTotal": [
+      null,
+      1310
+    ],
+    "enrollmentUndergrad": [
+      null,
+      1310
+    ],
+    "intlStudentPct": [
+      null,
+      2
+    ],
+    "intlUndergradPct": [
+      null,
+      2
+    ],
+    "ipedsTuitionInState": [
+      null,
+      51790
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      51790
+    ],
+    "ipedsName": [
+      null,
+      "Westmont College"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "vanguard-mens": {
@@ -32439,6 +43745,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       12
+    ],
+    "enrollmentTotal": [
+      null,
+      2219
+    ],
+    "enrollmentUndergrad": [
+      null,
+      1987
+    ],
+    "intlStudentPct": [
+      null,
+      0
+    ],
+    "intlUndergradPct": [
+      null,
+      0
+    ],
+    "ipedsTuitionInState": [
+      null,
+      39950
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      39950
+    ],
+    "ipedsName": [
+      null,
+      "Vanguard University of Southern California"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "corban-mens": {
@@ -32489,6 +43827,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       12
+    ],
+    "enrollmentTotal": [
+      null,
+      866
+    ],
+    "enrollmentUndergrad": [
+      null,
+      785
+    ],
+    "intlStudentPct": [
+      null,
+      0
+    ],
+    "intlUndergradPct": [
+      null,
+      1
+    ],
+    "ipedsTuitionInState": [
+      null,
+      37208
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      37208
+    ],
+    "ipedsName": [
+      null,
+      "Corban University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "saintleo-mens": {
@@ -32563,6 +43933,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "Page states undergraduate GPA minimum 2.0/4.0 (holistic review); direct-entry TOEFL iBT 71, IELTS 6.0. No admitted-average GPA found."
+    ],
+    "enrollmentTotal": [
+      null,
+      10231
+    ],
+    "enrollmentUndergrad": [
+      null,
+      7603
+    ],
+    "intlStudentPct": [
+      null,
+      8
+    ],
+    "intlUndergradPct": [
+      null,
+      4
+    ],
+    "ipedsTuitionInState": [
+      null,
+      28360
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      28360
+    ],
+    "ipedsName": [
+      null,
+      "Saint Leo University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "novasoutheastern-mens": {
@@ -32601,6 +44003,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       21
+    ],
+    "enrollmentTotal": [
+      null,
+      20877
+    ],
+    "enrollmentUndergrad": [
+      null,
+      7219
+    ],
+    "intlStudentPct": [
+      null,
+      5
+    ],
+    "intlUndergradPct": [
+      null,
+      6
+    ],
+    "ipedsTuitionInState": [
+      null,
+      37080
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      37080
+    ],
+    "ipedsName": [
+      null,
+      "Nova Southeastern University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "floridasouthern-mens": {
@@ -32643,6 +44077,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       12
+    ],
+    "enrollmentTotal": [
+      null,
+      3194
+    ],
+    "enrollmentUndergrad": [
+      null,
+      2626
+    ],
+    "intlStudentPct": [
+      null,
+      4
+    ],
+    "intlUndergradPct": [
+      null,
+      4
+    ],
+    "ipedsTuitionInState": [
+      null,
+      42360
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      42360
+    ],
+    "ipedsName": [
+      null,
+      "Florida Southern College"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "eckerd-mens": {
@@ -32693,6 +44159,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "TOEFL iBT 79 or 4.0 on new scale; no GPA found"
+    ],
+    "enrollmentTotal": [
+      null,
+      1986
+    ],
+    "enrollmentUndergrad": [
+      null,
+      1986
+    ],
+    "intlStudentPct": [
+      null,
+      4
+    ],
+    "intlUndergradPct": [
+      null,
+      4
+    ],
+    "ipedsTuitionInState": [
+      null,
+      50374
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      50374
+    ],
+    "ipedsName": [
+      null,
+      "Eckerd College"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "flagler-mens": {
@@ -32757,6 +44255,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       23
+    ],
+    "enrollmentTotal": [
+      null,
+      2441
+    ],
+    "enrollmentUndergrad": [
+      null,
+      2432
+    ],
+    "intlStudentPct": [
+      null,
+      4
+    ],
+    "intlUndergradPct": [
+      null,
+      4
+    ],
+    "ipedsTuitionInState": [
+      null,
+      26610
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      26610
+    ],
+    "ipedsName": [
+      null,
+      "Flagler College"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "westflorida-mens": {
@@ -32853,6 +44383,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "CDS C12 average HS GPA 3.65 of enrolled first-time first-year students (4.0 scale; enrolled not admitted). Transfer min 2.00 college GPA overall and at last institution; international freshman min 2.50 HS GPA. TOEFL 79 for exams before Jan 21 2026 (4.5 on new scale after); IELTS 6.0; UWF holistic review."
+    ],
+    "enrollmentTotal": [
+      null,
+      14371
+    ],
+    "enrollmentUndergrad": [
+      null,
+      9661
+    ],
+    "intlStudentPct": [
+      null,
+      4
+    ],
+    "intlUndergradPct": [
+      null,
+      2
+    ],
+    "ipedsTuitionInState": [
+      null,
+      6360
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      19241
+    ],
+    "ipedsName": [
+      null,
+      "University of West Florida"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "leeuniversity-mens": {
@@ -32895,6 +44457,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "Intl booklet FA25: TOEFL iBT 45+ (PBT 450), IELTS 6, Duolingo 80. Alternative: SAT/ACT accepted per web page. No admitted-GPA found."
+    ],
+    "enrollmentTotal": [
+      null,
+      3680
+    ],
+    "enrollmentUndergrad": [
+      null,
+      3253
+    ],
+    "intlStudentPct": [
+      null,
+      3
+    ],
+    "intlUndergradPct": [
+      null,
+      2
+    ],
+    "ipedsTuitionInState": [
+      null,
+      22690
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      22690
+    ],
+    "ipedsName": [
+      null,
+      "Lee University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "unionuniversity-mens": {
@@ -32933,6 +44527,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       13
+    ],
+    "enrollmentTotal": [
+      null,
+      2674
+    ],
+    "enrollmentUndergrad": [
+      null,
+      1891
+    ],
+    "intlStudentPct": [
+      null,
+      1
+    ],
+    "intlUndergradPct": [
+      null,
+      2
+    ],
+    "ipedsTuitionInState": [
+      null,
+      38450
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      38450
+    ],
+    "ipedsName": [
+      null,
+      "Union University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "valdostastate-mens": {
@@ -32979,6 +44605,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "CDS Fall 2024 C12 avg HS GPA 3.43. Transfer min 2.0 cumulative. TOEFL iBT 69, IELTS 6.0."
+    ],
+    "enrollmentTotal": [
+      null,
+      10151
+    ],
+    "enrollmentUndergrad": [
+      null,
+      7230
+    ],
+    "intlStudentPct": [
+      null,
+      1
+    ],
+    "intlUndergradPct": [
+      null,
+      1
+    ],
+    "ipedsTuitionInState": [
+      null,
+      6007
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      17062
+    ],
+    "ipedsName": [
+      null,
+      "Valdosta State University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "columbusstate-mens": {
@@ -33025,6 +44683,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "CDS C12 avg HS GPA 3.18 (enrolled first-years). Transfer min college GPA 2.0 (intl transfer page); intl freshman min GPA 2.5 w/ evaluation. TOEFL 69 (iBT; Essentials not accepted), IELTS 6.0."
+    ],
+    "enrollmentTotal": [
+      null,
+      7610
+    ],
+    "enrollmentUndergrad": [
+      null,
+      6008
+    ],
+    "intlStudentPct": [
+      null,
+      2
+    ],
+    "intlUndergradPct": [
+      null,
+      1
+    ],
+    "ipedsTuitionInState": [
+      null,
+      5751
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      16805
+    ],
+    "ipedsName": [
+      null,
+      "Columbus State University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "northgeorgia-mens": {
@@ -33107,6 +44797,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "CDS C12 avg HS GPA 3.4. Transfer min 2.0. Bachelor pathway TOEFL iBT 79 if taken before 2026 (new scale 4.0); associate pathway 69 (3.5 new); IELTS 6.5 bachelor (6.0 associate)."
+    ],
+    "enrollmentTotal": [
+      null,
+      18074
+    ],
+    "enrollmentUndergrad": [
+      null,
+      17242
+    ],
+    "intlStudentPct": [
+      null,
+      1
+    ],
+    "intlUndergradPct": [
+      null,
+      1
+    ],
+    "ipedsTuitionInState": [
+      null,
+      5009
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      15441
+    ],
+    "ipedsName": [
+      null,
+      "University of North Georgia"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "uscaiken-mens": {
@@ -33165,6 +44887,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "TOEFL iBT 80+ regular admission (61-79 provisional); IELTS 6.0 regular (5.5-6.0 provisional). Transfer min 2.0 GPA on 12+ transferable hours. No admitted-GPA average found."
+    ],
+    "enrollmentTotal": [
+      null,
+      3855
+    ],
+    "enrollmentUndergrad": [
+      null,
+      3109
+    ],
+    "intlStudentPct": [
+      null,
+      2
+    ],
+    "intlUndergradPct": [
+      null,
+      1
+    ],
+    "ipedsTuitionInState": [
+      null,
+      10760
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      21218
+    ],
+    "ipedsName": [
+      null,
+      "University of South Carolina Aiken"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "francismarion-mens": {
@@ -33229,6 +44983,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       41
+    ],
+    "enrollmentTotal": [
+      null,
+      4017
+    ],
+    "enrollmentUndergrad": [
+      null,
+      3623
+    ],
+    "intlStudentPct": [
+      null,
+      3
+    ],
+    "intlUndergradPct": [
+      null,
+      2
+    ],
+    "ipedsTuitionInState": [
+      null,
+      11160
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      21544
+    ],
+    "ipedsName": [
+      null,
+      "Francis Marion University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "uncpembroke-mens": {
@@ -33267,6 +45053,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "Transfer minimum 2.0 cumulative GPA; freshman minimum 2.5 weighted HS GPA; international page lists no TOEFL/IELTS minimum"
+    ],
+    "enrollmentTotal": [
+      null,
+      7630
+    ],
+    "enrollmentUndergrad": [
+      null,
+      5485
+    ],
+    "intlStudentPct": [
+      null,
+      2
+    ],
+    "intlUndergradPct": [
+      null,
+      3
+    ],
+    "ipedsTuitionInState": [
+      null,
+      3571
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      7571
+    ],
+    "ipedsName": [
+      null,
+      "University of North Carolina at Pembroke"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "belmontabbey-mens": {
@@ -33305,6 +45123,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       22
+    ],
+    "enrollmentTotal": [
+      null,
+      1650
+    ],
+    "enrollmentUndergrad": [
+      null,
+      1549
+    ],
+    "intlStudentPct": [
+      null,
+      4
+    ],
+    "intlUndergradPct": [
+      null,
+      4
+    ],
+    "ipedsTuitionInState": [
+      null,
+      19500
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      19500
+    ],
+    "ipedsName": [
+      null,
+      "Belmont Abbey College"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "mountolive-mens": {
@@ -33343,6 +45193,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       42
+    ],
+    "enrollmentTotal": [
+      null,
+      2128
+    ],
+    "enrollmentUndergrad": [
+      null,
+      1937
+    ],
+    "intlStudentPct": [
+      null,
+      3
+    ],
+    "intlUndergradPct": [
+      null,
+      4
+    ],
+    "ipedsTuitionInState": [
+      null,
+      25950
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      25950
+    ],
+    "ipedsName": [
+      null,
+      "University of Mount Olive"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "catawba-mens": {
@@ -33417,6 +45299,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "TOEFL iBT 79/IELTS 6.0 listed as English proficiency options; transfer requires cumulative college GPA 2.0+; no admitted GPA found"
+    ],
+    "enrollmentTotal": [
+      null,
+      1241
+    ],
+    "enrollmentUndergrad": [
+      null,
+      1153
+    ],
+    "intlStudentPct": [
+      null,
+      6
+    ],
+    "intlUndergradPct": [
+      null,
+      6
+    ],
+    "ipedsTuitionInState": [
+      null,
+      33400
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      33400
+    ],
+    "ipedsName": [
+      null,
+      "Catawba College"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "carsonnewman-mens": {
@@ -33459,6 +45373,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "Undergrad min TOEFL iBT 74, IELTS 6.0 (Duolingo 90). Transfer page gives no minimum GPA number. No admitted-GPA average found."
+    ],
+    "enrollmentTotal": [
+      null,
+      2735
+    ],
+    "enrollmentUndergrad": [
+      null,
+      1669
+    ],
+    "intlStudentPct": [
+      null,
+      4
+    ],
+    "intlUndergradPct": [
+      null,
+      5
+    ],
+    "ipedsTuitionInState": [
+      null,
+      34700
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      34700
+    ],
+    "ipedsName": [
+      null,
+      "Carson-Newman University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "marshill-mens": {
@@ -33497,6 +45443,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "Minimum TOEFL stated as 61 internet-based (500 paper, 173 computer); no GPA stated"
+    ],
+    "enrollmentTotal": [
+      null,
+      1049
+    ],
+    "enrollmentUndergrad": [
+      null,
+      1002
+    ],
+    "intlStudentPct": [
+      null,
+      5
+    ],
+    "intlUndergradPct": [
+      null,
+      4
+    ],
+    "ipedsTuitionInState": [
+      null,
+      37270
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      37270
+    ],
+    "ipedsName": [
+      null,
+      "Mars Hill University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "newberry-mens": {
@@ -33523,6 +45501,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       32
+    ],
+    "enrollmentTotal": [
+      null,
+      1507
+    ],
+    "enrollmentUndergrad": [
+      null,
+      1462
+    ],
+    "intlStudentPct": [
+      null,
+      4
+    ],
+    "intlUndergradPct": [
+      null,
+      4
+    ],
+    "ipedsTuitionInState": [
+      null,
+      30050
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      30050
+    ],
+    "ipedsName": [
+      null,
+      "Newberry College"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "tusculum-mens": {
@@ -33541,6 +45551,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       32
+    ],
+    "enrollmentTotal": [
+      null,
+      1200
+    ],
+    "enrollmentUndergrad": [
+      null,
+      1022
+    ],
+    "intlStudentPct": [
+      null,
+      6
+    ],
+    "intlUndergradPct": [
+      null,
+      7
+    ],
+    "ipedsTuitionInState": [
+      null,
+      28500
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      28500
+    ],
+    "ipedsName": [
+      null,
+      "Tusculum University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "lincolnmemorial-mens": {
@@ -33611,6 +45653,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "Min iBT 61, IELTS 5.5 for admission. Transfer page states no minimum GPA (3.0 only for a scholarship). No admitted-GPA average found."
+    ],
+    "enrollmentTotal": [
+      null,
+      5805
+    ],
+    "enrollmentUndergrad": [
+      null,
+      1605
+    ],
+    "intlStudentPct": [
+      null,
+      2
+    ],
+    "intlUndergradPct": [
+      null,
+      7
+    ],
+    "ipedsTuitionInState": [
+      null,
+      26150
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      26150
+    ],
+    "ipedsName": [
+      null,
+      "Lincoln Memorial University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "lewisuniversity-mens": {
@@ -33673,6 +45747,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "TOEFL iBT min 79, IELTS min 6.5 (PTE 52, Duolingo 105). No GPA data found."
+    ],
+    "enrollmentTotal": [
+      null,
+      6636
+    ],
+    "enrollmentUndergrad": [
+      null,
+      3948
+    ],
+    "intlStudentPct": [
+      null,
+      21
+    ],
+    "intlUndergradPct": [
+      null,
+      3
+    ],
+    "ipedsTuitionInState": [
+      null,
+      37882
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      37882
+    ],
+    "ipedsName": [
+      null,
+      "Lewis University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "drury-mens": {
@@ -33711,6 +45817,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       12
+    ],
+    "enrollmentTotal": [
+      null,
+      1596
+    ],
+    "enrollmentUndergrad": [
+      null,
+      1368
+    ],
+    "intlStudentPct": [
+      null,
+      8
+    ],
+    "intlUndergradPct": [
+      null,
+      8
+    ],
+    "ipedsTuitionInState": [
+      null,
+      35235
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      35235
+    ],
+    "ipedsName": [
+      null,
+      "Drury University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "rockhurst-mens": {
@@ -33749,6 +45887,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       11
+    ],
+    "enrollmentTotal": [
+      null,
+      3496
+    ],
+    "enrollmentUndergrad": [
+      null,
+      2430
+    ],
+    "intlStudentPct": [
+      null,
+      2
+    ],
+    "intlUndergradPct": [
+      null,
+      2
+    ],
+    "ipedsTuitionInState": [
+      null,
+      43420
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      43420
+    ],
+    "ipedsName": [
+      null,
+      "Rockhurst University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "quincy-mens": {
@@ -33787,6 +45957,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       33
+    ],
+    "enrollmentTotal": [
+      null,
+      1280
+    ],
+    "enrollmentUndergrad": [
+      null,
+      1130
+    ],
+    "intlStudentPct": [
+      null,
+      6
+    ],
+    "intlUndergradPct": [
+      null,
+      6
+    ],
+    "ipedsTuitionInState": [
+      null,
+      35740
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      35740
+    ],
+    "ipedsName": [
+      null,
+      "Quincy University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "trumanstate-mens": {
@@ -33841,6 +46043,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "Min TOEFL iBT 81 (new scale 4.5); IELTS 6.5 (7.0 nursing). Test-optional if HS GPA 3.0+ (freshman). No admitted avg GPA found."
+    ],
+    "enrollmentTotal": [
+      null,
+      3636
+    ],
+    "enrollmentUndergrad": [
+      null,
+      3302
+    ],
+    "intlStudentPct": [
+      null,
+      7
+    ],
+    "intlUndergradPct": [
+      null,
+      8
+    ],
+    "ipedsTuitionInState": [
+      null,
+      9470
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      17870
+    ],
+    "ipedsName": [
+      null,
+      "Truman State University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "missouriST-mens": {
@@ -33899,6 +46133,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "Full admission TOEFL iBT 80 for tests before 1/1/2026 (new scale 4.5); IELTS 6.5. Transfer min cum GPA 2.5 (futurestudents.mst.edu/admissions/international/transfer/). Freshmen with core GPA below 3.2 may need extra documents."
+    ],
+    "enrollmentTotal": [
+      null,
+      7156
+    ],
+    "enrollmentUndergrad": [
+      null,
+      5510
+    ],
+    "intlStudentPct": [
+      null,
+      14
+    ],
+    "intlUndergradPct": [
+      null,
+      3
+    ],
+    "ipedsTuitionInState": [
+      null,
+      14278
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      31678
+    ],
+    "ipedsName": [
+      null,
+      "Missouri University of Science and Technology"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "kentuckywesleyan-mens": {
@@ -33983,6 +46249,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "Min TOEFL iBT 70, IELTS 6.0, Duolingo 105. No GPA stated."
+    ],
+    "enrollmentTotal": [
+      null,
+      834
+    ],
+    "enrollmentUndergrad": [
+      null,
+      834
+    ],
+    "intlStudentPct": [
+      null,
+      4
+    ],
+    "intlUndergradPct": [
+      null,
+      4
+    ],
+    "ipedsTuitionInState": [
+      null,
+      33393
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      33393
+    ],
+    "ipedsName": [
+      null,
+      "Kentucky Wesleyan College"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "uwparkside-mens": {
@@ -34047,6 +46345,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "TOEFL iBT 71, IELTS 6.0. Admit GPA not found."
+    ],
+    "enrollmentTotal": [
+      null,
+      4008
+    ],
+    "enrollmentUndergrad": [
+      null,
+      3263
+    ],
+    "intlStudentPct": [
+      null,
+      3
+    ],
+    "intlUndergradPct": [
+      null,
+      3
+    ],
+    "ipedsTuitionInState": [
+      null,
+      7855
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      16497
+    ],
+    "ipedsName": [
+      null,
+      "University of Wisconsin-Parkside"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "illinoisspringfield-mens": {
@@ -34089,6 +46419,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "TOEFL iBT 75 undergrad min (new TOEFL scale 4.0 from Jan 2026); IELTS 6.0. No admitted-GPA found."
+    ],
+    "enrollmentTotal": [
+      null,
+      4661
+    ],
+    "enrollmentUndergrad": [
+      null,
+      2342
+    ],
+    "intlStudentPct": [
+      null,
+      22
+    ],
+    "intlUndergradPct": [
+      null,
+      4
+    ],
+    "ipedsTuitionInState": [
+      null,
+      12252
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      22017
+    ],
+    "ipedsName": [
+      null,
+      "University of Illinois Springfield"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "walsh-mens": {
@@ -34155,6 +46517,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "Transfers with 2.0+ GPA automatically accepted; international freshmen/transfer min 2.0 on 4.0 scale. No typical admitted GPA found."
+    ],
+    "enrollmentTotal": [
+      null,
+      2160
+    ],
+    "enrollmentUndergrad": [
+      null,
+      1423
+    ],
+    "intlStudentPct": [
+      null,
+      6
+    ],
+    "intlUndergradPct": [
+      null,
+      9
+    ],
+    "ipedsTuitionInState": [
+      null,
+      34595
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      34595
+    ],
+    "ipedsName": [
+      null,
+      "Walsh University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "findlay-mens": {
@@ -34201,6 +46595,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       32
+    ],
+    "enrollmentTotal": [
+      null,
+      5057
+    ],
+    "enrollmentUndergrad": [
+      null,
+      3954
+    ],
+    "intlStudentPct": [
+      null,
+      9
+    ],
+    "intlUndergradPct": [
+      null,
+      2
+    ],
+    "ipedsTuitionInState": [
+      null,
+      39646
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      39646
+    ],
+    "ipedsName": [
+      null,
+      "The University of Findlay"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "malone-mens": {
@@ -34263,6 +46689,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "Stated: typically look for GPA 2.5+ and ACT 15+ (first-year); test-optional requires 2.8. International requires TOEFL/IELTS/DET but no minimum published. Transfer min not stated."
+    ],
+    "enrollmentTotal": [
+      null,
+      1205
+    ],
+    "enrollmentUndergrad": [
+      null,
+      987
+    ],
+    "intlStudentPct": [
+      null,
+      1
+    ],
+    "intlUndergradPct": [
+      null,
+      2
+    ],
+    "ipedsTuitionInState": [
+      null,
+      36120
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      36120
+    ],
+    "ipedsName": [
+      null,
+      "Malone University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "waynestate-mens": {
@@ -34301,6 +46759,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "TOEFL iBT 79 for exams before 1/21/2026 (new scale 4.5 after); IELTS 6.5. Transfer min cumulative GPA 2.5 (wayne.edu/admissions/international/deadlines)."
+    ],
+    "enrollmentTotal": [
+      null,
+      23553
+    ],
+    "enrollmentUndergrad": [
+      null,
+      16117
+    ],
+    "intlStudentPct": [
+      null,
+      6
+    ],
+    "intlUndergradPct": [
+      null,
+      2
+    ],
+    "ipedsTuitionInState": [
+      null,
+      14297
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      30419
+    ],
+    "ipedsName": [
+      null,
+      "Wayne State University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "northwood-mens": {
@@ -34365,6 +46855,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "Undergrad min TOEFL iBT 61 (new scale 4); IELTS 6.0. Northwood requires min 2.0 GPA for admission (freshman, www.northwood.edu/admissions/). No admitted avg GPA found."
+    ],
+    "enrollmentTotal": [
+      null,
+      2360
+    ],
+    "enrollmentUndergrad": [
+      null,
+      1989
+    ],
+    "intlStudentPct": [
+      null,
+      5
+    ],
+    "intlUndergradPct": [
+      null,
+      2
+    ],
+    "ipedsTuitionInState": [
+      null,
+      33000
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      33000
+    ],
+    "ipedsName": [
+      null,
+      "Northwood University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "adelphi-mens": {
@@ -34427,6 +46949,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "TOEFL iBT 80+, IELTS 6.5+, Duolingo 110+; no admitted GPA found"
+    ],
+    "enrollmentTotal": [
+      null,
+      7406
+    ],
+    "enrollmentUndergrad": [
+      null,
+      5124
+    ],
+    "intlStudentPct": [
+      null,
+      8
+    ],
+    "intlUndergradPct": [
+      null,
+      5
+    ],
+    "ipedsTuitionInState": [
+      null,
+      47290
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      47290
+    ],
+    "ipedsName": [
+      null,
+      "Adelphi University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "bentley-mens": {
@@ -34489,6 +47043,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "Preferred overall TOEFL iBT 90 (min sub-score 20) for tests before 1/21/26; new scale 4.5. IELTS preferred 7 (sub 6.5). Preferred score, not hard minimum. No admitted GPA found."
+    ],
+    "enrollmentTotal": [
+      null,
+      5264
+    ],
+    "enrollmentUndergrad": [
+      null,
+      4350
+    ],
+    "intlStudentPct": [
+      null,
+      16
+    ],
+    "intlUndergradPct": [
+      null,
+      15
+    ],
+    "ipedsTuitionInState": [
+      null,
+      58150
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      58150
+    ],
+    "ipedsName": [
+      null,
+      "Bentley University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "saintanselm-mens": {
@@ -34511,6 +47097,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       22
+    ],
+    "enrollmentTotal": [
+      null,
+      2078
+    ],
+    "enrollmentUndergrad": [
+      null,
+      2052
+    ],
+    "intlStudentPct": [
+      null,
+      1
+    ],
+    "intlUndergradPct": [
+      null,
+      1
+    ],
+    "ipedsTuitionInState": [
+      null,
+      46810
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      46810
+    ],
+    "ipedsName": [
+      null,
+      "Saint Anselm College"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "southernct-mens": {
@@ -34565,6 +47183,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "TOEFL 72 iBT (pre-2026), new scale 4.0 from 1/1/2026; no admitted GPA found"
+    ],
+    "enrollmentTotal": [
+      null,
+      8820
+    ],
+    "enrollmentUndergrad": [
+      null,
+      6781
+    ],
+    "intlStudentPct": [
+      null,
+      1
+    ],
+    "intlUndergradPct": [
+      null,
+      1
+    ],
+    "ipedsTuitionInState": [
+      null,
+      12828
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      26104
+    ],
+    "ipedsName": [
+      null,
+      "Southern Connecticut State University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "newhaven-mens": {
@@ -34665,6 +47315,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "Min TOEFL iBT 75, IELTS 6.0 (also Duolingo 105, PTE 53, SAT ERW 450). Typical admitted GPA not found."
+    ],
+    "enrollmentTotal": [
+      null,
+      9830
+    ],
+    "enrollmentUndergrad": [
+      null,
+      4865
+    ],
+    "intlStudentPct": [
+      null,
+      37
+    ],
+    "intlUndergradPct": [
+      null,
+      3
+    ],
+    "ipedsTuitionInState": [
+      null,
+      45730
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      45730
+    ],
+    "ipedsName": [
+      null,
+      "University of New Haven"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "assumption-mens": {
@@ -34691,6 +47373,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       12
+    ],
+    "enrollmentTotal": [
+      null,
+      2046
+    ],
+    "enrollmentUndergrad": [
+      null,
+      1688
+    ],
+    "intlStudentPct": [
+      null,
+      2
+    ],
+    "intlUndergradPct": [
+      null,
+      3
+    ],
+    "ipedsTuitionInState": [
+      null,
+      49414
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      49414
+    ],
+    "ipedsName": [
+      null,
+      "Assumption University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "pace-mens": {
@@ -34729,6 +47443,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       11
+    ],
+    "enrollmentTotal": [
+      null,
+      14092
+    ],
+    "enrollmentUndergrad": [
+      null,
+      8176
+    ],
+    "intlStudentPct": [
+      null,
+      22
+    ],
+    "intlUndergradPct": [
+      null,
+      10
+    ],
+    "ipedsTuitionInState": [
+      null,
+      51424
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      51424
+    ],
+    "ipedsName": [
+      null,
+      "Pace University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "saintmichaels-mens": {
@@ -34791,6 +47537,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "Duolingo min 110. GPA not found on official pages."
+    ],
+    "enrollmentTotal": [
+      null,
+      1370
+    ],
+    "enrollmentUndergrad": [
+      null,
+      1178
+    ],
+    "intlStudentPct": [
+      null,
+      4
+    ],
+    "intlUndergradPct": [
+      null,
+      4
+    ],
+    "ipedsTuitionInState": [
+      null,
+      50040
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      50040
+    ],
+    "ipedsName": [
+      null,
+      "Saint Michael's College"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "nyit-mens": {
@@ -34833,6 +47611,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "Page lists TOEFL iBT 79 (old scale) / 4.0 (new scale) for full admission. No GPA found."
+    ],
+    "enrollmentTotal": [
+      null,
+      6757
+    ],
+    "enrollmentUndergrad": [
+      null,
+      3355
+    ],
+    "intlStudentPct": [
+      null,
+      17
+    ],
+    "intlUndergradPct": [
+      null,
+      8
+    ],
+    "ipedsTuitionInState": [
+      null,
+      44360
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      44360
+    ],
+    "ipedsName": [
+      null,
+      "New York Institute of Technology"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "molloy-mens": {
@@ -34899,6 +47709,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "Stated first-year HS GPA requirement of 3.0 (Molloy-recalculated, 100-pt scale noted); transfer minimum 2.0 cumulative for most majors (gpaMin left null as program-specific); TOEFL not found"
+    ],
+    "enrollmentTotal": [
+      null,
+      4970
+    ],
+    "enrollmentUndergrad": [
+      null,
+      3259
+    ],
+    "intlStudentPct": [
+      null,
+      1
+    ],
+    "intlUndergradPct": [
+      null,
+      1
+    ],
+    "ipedsTuitionInState": [
+      null,
+      37840
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      37840
+    ],
+    "ipedsName": [
+      null,
+      "Molloy College"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "westchester-mens": {
@@ -34953,6 +47795,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "TOEFL iBT 80 min (4.5 on new scale). No GPA found."
+    ],
+    "enrollmentTotal": [
+      null,
+      17076
+    ],
+    "enrollmentUndergrad": [
+      null,
+      14344
+    ],
+    "intlStudentPct": [
+      null,
+      1
+    ],
+    "intlUndergradPct": [
+      null,
+      0
+    ],
+    "ipedsTuitionInState": [
+      null,
+      10687
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      22511
+    ],
+    "ipedsName": [
+      null,
+      "West Chester University of Pennsylvania"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "iup-mens": {
@@ -34987,6 +47861,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "TOEFL iBT 61 min undergrad. No GPA found."
+    ],
+    "enrollmentTotal": [
+      null,
+      9246
+    ],
+    "enrollmentUndergrad": [
+      null,
+      7432
+    ],
+    "intlStudentPct": [
+      null,
+      5
+    ],
+    "intlUndergradPct": [
+      null,
+      2
+    ],
+    "ipedsTuitionInState": [
+      null,
+      11380
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      16297
+    ],
+    "ipedsName": [
+      null,
+      "Indiana University of Pennsylvania-Main Campus"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "eaststroudsburg-mens": {
@@ -35041,6 +47947,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "TOEFL iBT 79 min. No GPA found."
+    ],
+    "enrollmentTotal": [
+      null,
+      5460
+    ],
+    "enrollmentUndergrad": [
+      null,
+      4697
+    ],
+    "intlStudentPct": [
+      null,
+      1
+    ],
+    "intlUndergradPct": [
+      null,
+      1
+    ],
+    "ipedsTuitionInState": [
+      null,
+      11036
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      19002
+    ],
+    "ipedsName": [
+      null,
+      "East Stroudsburg University of Pennsylvania"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "millersville-mens": {
@@ -35099,6 +48037,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "Transfer: typically need 2.0 min cumulative GPA. TOEFL iBT 70 undergrad; IELTS 6.0 no subscore below 5. No typical admitted GPA found."
+    ],
+    "enrollmentTotal": [
+      null,
+      6732
+    ],
+    "enrollmentUndergrad": [
+      null,
+      5724
+    ],
+    "intlStudentPct": [
+      null,
+      1
+    ],
+    "intlUndergradPct": [
+      null,
+      2
+    ],
+    "ipedsTuitionInState": [
+      null,
+      12262
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      16232
+    ],
+    "ipedsName": [
+      null,
+      "Millersville University of Pennsylvania"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "setonhill-mens": {
@@ -35133,6 +48103,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       21
+    ],
+    "enrollmentTotal": [
+      null,
+      1984
+    ],
+    "enrollmentUndergrad": [
+      null,
+      1597
+    ],
+    "intlStudentPct": [
+      null,
+      0
+    ],
+    "intlUndergradPct": [
+      null,
+      0
+    ],
+    "ipedsTuitionInState": [
+      null,
+      41414
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      41414
+    ],
+    "ipedsName": [
+      null,
+      "Seton Hill University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "wvwesleyan-mens": {
@@ -35151,6 +48153,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       33
+    ],
+    "enrollmentTotal": [
+      null,
+      991
+    ],
+    "enrollmentUndergrad": [
+      null,
+      938
+    ],
+    "intlStudentPct": [
+      null,
+      8
+    ],
+    "intlUndergradPct": [
+      null,
+      8
+    ],
+    "ipedsTuitionInState": [
+      null,
+      33494
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      33494
+    ],
+    "ipedsName": [
+      null,
+      "West Virginia Wesleyan College"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "wheeling-mens": {
@@ -35197,6 +48231,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "TOEFL iBT 80, IELTS 6.0; intl secondary school GPA 2.75; transfer min 2.0 college GPA. Admit GPA not found."
+    ],
+    "enrollmentTotal": [
+      null,
+      748
+    ],
+    "enrollmentUndergrad": [
+      null,
+      588
+    ],
+    "intlStudentPct": [
+      null,
+      2
+    ],
+    "intlUndergradPct": [
+      null,
+      3
+    ],
+    "ipedsTuitionInState": [
+      null,
+      29475
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      29475
+    ],
+    "ipedsName": [
+      null,
+      "Wheeling University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "concordwv-mens": {
@@ -35251,6 +48317,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "TOEFL stated only on new scale: iBT 4.0 composite (sections 3.5). IELTS 6.0. Transfer min 2.0 cumulative college GPA. CDS PDF form fields not extractable."
+    ],
+    "enrollmentTotal": [
+      null,
+      1798
+    ],
+    "enrollmentUndergrad": [
+      null,
+      1472
+    ],
+    "intlStudentPct": [
+      null,
+      4
+    ],
+    "intlUndergradPct": [
+      null,
+      4
+    ],
+    "ipedsTuitionInState": [
+      null,
+      9700
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      20600
+    ],
+    "ipedsName": [
+      null,
+      "Concord University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "hawaiipacific-mens": {
@@ -35281,6 +48379,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       11
+    ],
+    "enrollmentTotal": [
+      null,
+      4748
+    ],
+    "enrollmentUndergrad": [
+      null,
+      3814
+    ],
+    "intlStudentPct": [
+      null,
+      8
+    ],
+    "intlUndergradPct": [
+      null,
+      9
+    ],
+    "ipedsTuitionInState": [
+      null,
+      33020
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      33020
+    ],
+    "ipedsName": [
+      null,
+      "Hawaii Pacific University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "chaminade-mens": {
@@ -35299,6 +48429,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       11
+    ],
+    "enrollmentTotal": [
+      null,
+      2602
+    ],
+    "enrollmentUndergrad": [
+      null,
+      1764
+    ],
+    "intlStudentPct": [
+      null,
+      0
+    ],
+    "intlUndergradPct": [
+      null,
+      0
+    ],
+    "ipedsTuitionInState": [
+      null,
+      29970
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      29970
+    ],
+    "ipedsName": [
+      null,
+      "Chaminade University of Honolulu"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "fresnopacific-mens": {
@@ -35391,6 +48553,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "TOEFL iBT 61 overall (PBT 500; section minimums 13/15/15), IELTS 6.0. No GPA info found on admissions pages."
+    ],
+    "enrollmentTotal": [
+      null,
+      2921
+    ],
+    "enrollmentUndergrad": [
+      null,
+      1616
+    ],
+    "intlStudentPct": [
+      null,
+      3
+    ],
+    "intlUndergradPct": [
+      null,
+      3
+    ],
+    "ipedsTuitionInState": [
+      null,
+      35558
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      35558
+    ],
+    "ipedsName": [
+      null,
+      "Fresno Pacific University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "dominicanca-mens": {
@@ -35473,6 +48667,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "TOEFL iBT 80 (PBT 550), IELTS 6.5. No admitted GPA or general minimum found; Penguin Path guaranteed transfer admission requires 2.5 cumulative GPA (program criterion only)."
+    ],
+    "enrollmentTotal": [
+      null,
+      2026
+    ],
+    "enrollmentUndergrad": [
+      null,
+      1182
+    ],
+    "intlStudentPct": [
+      null,
+      15
+    ],
+    "intlUndergradPct": [
+      null,
+      3
+    ],
+    "ipedsTuitionInState": [
+      null,
+      50666
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      50666
+    ],
+    "ipedsName": [
+      null,
+      "Dominican University of California"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "csudh-mens": {
@@ -35547,6 +48773,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "Undergrad TOEFL iBT 61, IELTS 5.5 (graduate: 80/6.5). Transfer min 2.00 GPA in transferable units. No admitted-student average GPA found."
+    ],
+    "enrollmentTotal": [
+      null,
+      15181
+    ],
+    "enrollmentUndergrad": [
+      null,
+      12730
+    ],
+    "intlStudentPct": [
+      null,
+      2
+    ],
+    "intlUndergradPct": [
+      null,
+      1
+    ],
+    "ipedsTuitionInState": [
+      null,
+      7064
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      18944
+    ],
+    "ipedsName": [
+      null,
+      "California State University-Dominguez Hills"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "csueastbay-mens": {
@@ -35597,6 +48855,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       21
+    ],
+    "enrollmentTotal": [
+      null,
+      13333
+    ],
+    "enrollmentUndergrad": [
+      null,
+      10562
+    ],
+    "intlStudentPct": [
+      null,
+      8
+    ],
+    "intlUndergradPct": [
+      null,
+      2
+    ],
+    "ipedsTuitionInState": [
+      null,
+      7055
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      18935
+    ],
+    "ipedsName": [
+      null,
+      "California State University-East Bay"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "csusanmarcos-mens": {
@@ -35667,6 +48957,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "Transfer min 2.0 cumulative GPA. Intl freshman requires equivalent of 2.5 GPA. English proficiency page did not display a numeric TOEFL minimum (conditional admission available without a passing score). No admitted-average GPA found."
+    ],
+    "enrollmentTotal": [
+      null,
+      15431
+    ],
+    "enrollmentUndergrad": [
+      null,
+      14246
+    ],
+    "intlStudentPct": [
+      null,
+      1
+    ],
+    "intlUndergradPct": [
+      null,
+      1
+    ],
+    "ipedsTuitionInState": [
+      null,
+      7739
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      19619
+    ],
+    "ipedsName": [
+      null,
+      "California State University-San Marcos"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "sfstate-mens": {
@@ -35705,6 +49027,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "Undergrad TOEFL iBT 61, IELTS 6.0. Transfer min 2.00 GPA in transferable courses; intl freshman (non-US HS) min 2.50. No admitted-average GPA published on these pages."
+    ],
+    "enrollmentTotal": [
+      null,
+      23908
+    ],
+    "enrollmentUndergrad": [
+      null,
+      20756
+    ],
+    "intlStudentPct": [
+      null,
+      5
+    ],
+    "intlUndergradPct": [
+      null,
+      4
+    ],
+    "ipedsTuitionInState": [
+      null,
+      7424
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      19304
+    ],
+    "ipedsName": [
+      null,
+      "San Francisco State University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "westernwashington-mens": {
@@ -35775,6 +49129,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "TOEFL iBT 79 prior to Jan 21 2026; from Jan 21 2026 new scale 4.0 or higher. IELTS 6.0, Duolingo 105. Admit GPA not found."
+    ],
+    "enrollmentTotal": [
+      null,
+      14651
+    ],
+    "enrollmentUndergrad": [
+      null,
+      13704
+    ],
+    "intlStudentPct": [
+      null,
+      1
+    ],
+    "intlUndergradPct": [
+      null,
+      1
+    ],
+    "ipedsTuitionInState": [
+      null,
+      9286
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      27853
+    ],
+    "ipedsName": [
+      null,
+      "Western Washington University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "saintmartins-mens": {
@@ -35849,6 +49235,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "Full undergraduate admission: TOEFL iBT 71, IELTS 6.0, Duolingo 100. Trustee scholarship transfers need 3.5 (not admit GPA). Admit GPA not found."
+    ],
+    "enrollmentTotal": [
+      null,
+      1505
+    ],
+    "enrollmentUndergrad": [
+      null,
+      1267
+    ],
+    "intlStudentPct": [
+      null,
+      4
+    ],
+    "intlUndergradPct": [
+      null,
+      2
+    ],
+    "ipedsTuitionInState": [
+      null,
+      44210
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      44210
+    ],
+    "ipedsName": [
+      null,
+      "Saint Martin's University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "coloradomesa-mens": {
@@ -35899,6 +49317,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "Min cumulative transfer GPA 2.40 generally required; no TOEFL minimum found on international page"
+    ],
+    "enrollmentTotal": [
+      null,
+      8995
+    ],
+    "enrollmentUndergrad": [
+      null,
+      8711
+    ],
+    "intlStudentPct": [
+      null,
+      1
+    ],
+    "intlUndergradPct": [
+      null,
+      1
+    ],
+    "ipedsTuitionInState": [
+      null,
+      9712
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      24312
+    ],
+    "ipedsName": [
+      null,
+      "Colorado Mesa University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "regis-mens": {
@@ -35973,6 +49423,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "TOEFL iBT 78+, IELTS 6.0+; no GPA found"
+    ],
+    "enrollmentTotal": [
+      null,
+      4631
+    ],
+    "enrollmentUndergrad": [
+      null,
+      2680
+    ],
+    "intlStudentPct": [
+      null,
+      2
+    ],
+    "intlUndergradPct": [
+      null,
+      1
+    ],
+    "ipedsTuitionInState": [
+      null,
+      43980
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      43980
+    ],
+    "ipedsName": [
+      null,
+      "Regis University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "metrostatedenver-mens": {
@@ -35983,6 +49465,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       11
+    ],
+    "enrollmentTotal": [
+      null,
+      17593
+    ],
+    "enrollmentUndergrad": [
+      null,
+      16430
+    ],
+    "intlStudentPct": [
+      null,
+      1
+    ],
+    "intlUndergradPct": [
+      null,
+      1
+    ],
+    "ipedsTuitionInState": [
+      null,
+      10780
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      29503
+    ],
+    "ipedsName": [
+      null,
+      "Metropolitan State University of Denver"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "coloradochristian-mens": {
@@ -36009,6 +49523,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       21
+    ],
+    "enrollmentTotal": [
+      null,
+      8254
+    ],
+    "enrollmentUndergrad": [
+      null,
+      6730
+    ],
+    "intlStudentPct": [
+      null,
+      0
+    ],
+    "intlUndergradPct": [
+      null,
+      0
+    ],
+    "ipedsTuitionInState": [
+      null,
+      39266
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      39266
+    ],
+    "ipedsName": [
+      null,
+      "Colorado Christian University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "stedwards-mens": {
@@ -36075,6 +49621,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "TOEFL 79/IELTS 6.0 from international-student page (context partly dual-degree/exchange; admission page lists TOEFL without a number). Transfer: applicants encouraged to have cumulative college GPA of at least 2.5."
+    ],
+    "enrollmentTotal": [
+      null,
+      3309
+    ],
+    "enrollmentUndergrad": [
+      null,
+      2731
+    ],
+    "intlStudentPct": [
+      null,
+      6
+    ],
+    "intlUndergradPct": [
+      null,
+      7
+    ],
+    "ipedsTuitionInState": [
+      null,
+      51384
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      51384
+    ],
+    "ipedsName": [
+      null,
+      "Saint Edward's University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "stmarystx-mens": {
@@ -36121,6 +49699,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "TOEFL iBT 80, IELTS 6.0, Duolingo 110+. Transfer: cumulative 2.5 on 4.0 is a good starting point (not hard minimum). No admitted-GPA average found."
+    ],
+    "enrollmentTotal": [
+      null,
+      3411
+    ],
+    "enrollmentUndergrad": [
+      null,
+      2147
+    ],
+    "intlStudentPct": [
+      null,
+      6
+    ],
+    "intlUndergradPct": [
+      null,
+      8
+    ],
+    "ipedsTuitionInState": [
+      null,
+      36242
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      36242
+    ],
+    "ipedsName": [
+      null,
+      "St. Mary's University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "uttyler-mens": {
@@ -36167,6 +49777,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "Transfer min 2.0 cumulative GPA (30+ hrs); freshman min 2.75 GPA if not top quartile. Typical admitted GPA not found."
+    ],
+    "enrollmentTotal": [
+      null,
+      9678
+    ],
+    "enrollmentUndergrad": [
+      null,
+      7287
+    ],
+    "intlStudentPct": [
+      null,
+      3
+    ],
+    "intlUndergradPct": [
+      null,
+      2
+    ],
+    "ipedsTuitionInState": [
+      null,
+      9920
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      25198
+    ],
+    "ipedsName": [
+      null,
+      "The University of Texas at Tyler"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "utpb-mens": {
@@ -36205,6 +49847,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "TOEFL iBT 79 (pBT 550); IELTS 6.5 with 6.0 each subscore. Transfer min 2.0 GPA. Freshman automatic admission at 3.0 GPA (threshold, not average), so gpa left null."
+    ],
+    "enrollmentTotal": [
+      null,
+      5899
+    ],
+    "enrollmentUndergrad": [
+      null,
+      4654
+    ],
+    "intlStudentPct": [
+      null,
+      7
+    ],
+    "intlUndergradPct": [
+      null,
+      6
+    ],
+    "ipedsTuitionInState": [
+      null,
+      10904
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      23212
+    ],
+    "ipedsName": [
+      null,
+      "The University of Texas Permian Basin"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "lubbockchristian-mens": {
@@ -36243,6 +49917,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       11
+    ],
+    "enrollmentTotal": [
+      null,
+      1589
+    ],
+    "enrollmentUndergrad": [
+      null,
+      1320
+    ],
+    "intlStudentPct": [
+      null,
+      3
+    ],
+    "intlUndergradPct": [
+      null,
+      4
+    ],
+    "ipedsTuitionInState": [
+      null,
+      27298
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      27298
+    ],
+    "ipedsName": [
+      null,
+      "Lubbock Christian University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "barry-mens": {
@@ -36313,6 +50019,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "Entering first-year cohort avg HS GPA 3.50 (middle 50% 3.05-3.92), enrolled not admitted; weighting unknown. Transfer TAG guarantee at 2.8 AA GPA (not a minimum)"
+    ],
+    "enrollmentTotal": [
+      null,
+      6836
+    ],
+    "enrollmentUndergrad": [
+      null,
+      3150
+    ],
+    "intlStudentPct": [
+      null,
+      7
+    ],
+    "intlUndergradPct": [
+      null,
+      9
+    ],
+    "ipedsTuitionInState": [
+      null,
+      33450
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      33450
+    ],
+    "ipedsName": [
+      null,
+      "Barry University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "calpolypomona-mens": {
@@ -36379,6 +50117,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "TOEFL iBT 71 (old scale; new 1-6 scale: 4.0). IELTS 6.0. Transfer min 2.00 GPA in transferable coursework. No admitted-student average GPA published; freshman min A-G GPA 2.5 CA / 3.0 non-CA (floor, not typical)."
+    ],
+    "enrollmentTotal": [
+      null,
+      26848
+    ],
+    "enrollmentUndergrad": [
+      null,
+      24455
+    ],
+    "intlStudentPct": [
+      null,
+      2
+    ],
+    "intlUndergradPct": [
+      null,
+      1
+    ],
+    "ipedsTuitionInState": [
+      null,
+      7439
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      19319
+    ],
+    "ipedsName": [
+      null,
+      "California State Polytechnic University-Pomona"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "chicostate-mens": {
@@ -36445,6 +50215,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "Undergrad TOEFL iBT 61, IELTS 6.0. Transfer min 2.0 GPA in transferable coursework (overseas transfer 2.40; intl freshman 3.0 GPA). Conditional admission without test available. No admitted-average GPA found."
+    ],
+    "enrollmentTotal": [
+      null,
+      14523
+    ],
+    "enrollmentUndergrad": [
+      null,
+      13160
+    ],
+    "intlStudentPct": [
+      null,
+      2
+    ],
+    "intlUndergradPct": [
+      null,
+      1
+    ],
+    "ipedsTuitionInState": [
+      null,
+      8064
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      19944
+    ],
+    "ipedsName": [
+      null,
+      "California State University-Chico"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "csumontereybay-mens": {
@@ -36507,6 +50309,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "Undergrad TOEFL iBT 61 (PBT 500), IELTS 6.0. Transfer min 2.0 GPA. Intl freshman min 2.5 HS GPA. No admitted-average GPA found."
+    ],
+    "enrollmentTotal": [
+      null,
+      6742
+    ],
+    "enrollmentUndergrad": [
+      null,
+      5909
+    ],
+    "intlStudentPct": [
+      null,
+      2
+    ],
+    "intlUndergradPct": [
+      null,
+      2
+    ],
+    "ipedsTuitionInState": [
+      null,
+      7437
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      19317
+    ],
+    "ipedsName": [
+      null,
+      "California State University-Monterey Bay"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "csupueblo-mens": {
@@ -36565,6 +50399,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "Min 2.3 cumulative transfer GPA (4.0); first-year min 2.3 weighted. TOEFL score requirement not stated numerically"
+    ],
+    "enrollmentTotal": [
+      null,
+      6691
+    ],
+    "enrollmentUndergrad": [
+      null,
+      4816
+    ],
+    "intlStudentPct": [
+      null,
+      1
+    ],
+    "intlUndergradPct": [
+      null,
+      1
+    ],
+    "ipedsTuitionInState": [
+      null,
+      9401
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      17242
+    ],
+    "ipedsName": [
+      null,
+      "Colorado State University Pueblo"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "csusb-mens": {
@@ -36639,6 +50505,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "Undergrad TOEFL iBT 61 (before 1/21/2026); new scale 3.5. IELTS 5.5. Transfer min 2.0 GPA (higher for Pre-Nursing/Social Work). No admitted-average GPA found."
+    ],
+    "enrollmentTotal": [
+      null,
+      18925
+    ],
+    "enrollmentUndergrad": [
+      null,
+      16067
+    ],
+    "intlStudentPct": [
+      null,
+      3
+    ],
+    "intlUndergradPct": [
+      null,
+      1
+    ],
+    "ipedsTuitionInState": [
+      null,
+      7675
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      19555
+    ],
+    "ipedsName": [
+      null,
+      "California State University-San Bernardino"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "floridatech-mens": {
@@ -36705,6 +50603,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "Transfer min cumulative GPA 2.50 (general). TOEFL iBT 80 for tests before 2026-01-01; new 1-6 scale min 4.0 after. English proficiency required for enrollment. No admitted-GPA average found."
+    ],
+    "enrollmentTotal": [
+      null,
+      8516
+    ],
+    "enrollmentUndergrad": [
+      null,
+      3458
+    ],
+    "intlStudentPct": [
+      null,
+      19
+    ],
+    "intlUndergradPct": [
+      null,
+      19
+    ],
+    "ipedsTuitionInState": [
+      null,
+      44360
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      44360
+    ],
+    "ipedsName": [
+      null,
+      "Florida Institute of Technology"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "fortlewis-mens": {
@@ -36751,6 +50681,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "TOEFL min given only on new 1-6 scale: 3.5; Duolingo 95, PTE 44"
+    ],
+    "enrollmentTotal": [
+      null,
+      3413
+    ],
+    "enrollmentUndergrad": [
+      null,
+      3313
+    ],
+    "intlStudentPct": [
+      null,
+      1
+    ],
+    "intlUndergradPct": [
+      null,
+      1
+    ],
+    "ipedsTuitionInState": [
+      null,
+      9670
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      20798
+    ],
+    "ipedsName": [
+      null,
+      "Fort Lewis College"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "gannon-mens": {
@@ -36813,6 +50775,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "TOEFL iBT 79 (below requires ESL). GPA requirements vary by program; none found."
+    ],
+    "enrollmentTotal": [
+      null,
+      4548
+    ],
+    "enrollmentUndergrad": [
+      null,
+      2920
+    ],
+    "intlStudentPct": [
+      null,
+      24
+    ],
+    "intlUndergradPct": [
+      null,
+      12
+    ],
+    "ipedsTuitionInState": [
+      null,
+      37951
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      37951
+    ],
+    "ipedsName": [
+      null,
+      "Gannon University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "lander-mens": {
@@ -36871,6 +50865,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "TOEFL min 70 (IELTS 6.0, no subscore <5.0). Transfer min 2.0 cumulative GPA (12+ hrs). No admitted-GPA average found; CDS not located."
+    ],
+    "enrollmentTotal": [
+      null,
+      4363
+    ],
+    "enrollmentUndergrad": [
+      null,
+      3669
+    ],
+    "intlStudentPct": [
+      null,
+      3
+    ],
+    "intlUndergradPct": [
+      null,
+      3
+    ],
+    "ipedsTuitionInState": [
+      null,
+      11700
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      21300
+    ],
+    "ipedsName": [
+      null,
+      "Lander University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "lenoirrhyne-mens": {
@@ -36909,6 +50935,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       13
+    ],
+    "enrollmentTotal": [
+      null,
+      2230
+    ],
+    "enrollmentUndergrad": [
+      null,
+      1477
+    ],
+    "intlStudentPct": [
+      null,
+      6
+    ],
+    "intlUndergradPct": [
+      null,
+      7
+    ],
+    "ipedsTuitionInState": [
+      null,
+      30900
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      30900
+    ],
+    "ipedsName": [
+      null,
+      "Lenoir-Rhyne University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "maryville-mens": {
@@ -36955,6 +51013,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       21
+    ],
+    "enrollmentTotal": [
+      null,
+      9883
+    ],
+    "enrollmentUndergrad": [
+      null,
+      6062
+    ],
+    "intlStudentPct": [
+      null,
+      3
+    ],
+    "intlUndergradPct": [
+      null,
+      3
+    ],
+    "ipedsTuitionInState": [
+      null,
+      27166
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      27166
+    ],
+    "ipedsName": [
+      null,
+      "Maryville University of Saint Louis"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "pba-mens": {
@@ -36993,6 +51083,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       12
+    ],
+    "enrollmentTotal": [
+      null,
+      3875
+    ],
+    "enrollmentUndergrad": [
+      null,
+      3094
+    ],
+    "intlStudentPct": [
+      null,
+      9
+    ],
+    "intlUndergradPct": [
+      null,
+      7
+    ],
+    "ipedsTuitionInState": [
+      null,
+      37990
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      37990
+    ],
+    "ipedsName": [
+      null,
+      "Palm Beach Atlantic University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "rollins-mens": {
@@ -37023,6 +51145,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       21
+    ],
+    "enrollmentTotal": [
+      null,
+      3013
+    ],
+    "enrollmentUndergrad": [
+      null,
+      2595
+    ],
+    "intlStudentPct": [
+      null,
+      8
+    ],
+    "intlUndergradPct": [
+      null,
+      8
+    ],
+    "ipedsTuitionInState": [
+      null,
+      58300
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      58300
+    ],
+    "ipedsName": [
+      null,
+      "Rollins College"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "saginawvalley-mens": {
@@ -37081,6 +51235,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "Transfer min 2.5 GPA (also 2.5 for first-year intl; below may be probationary). TOEFL iBT 61 (sum of highest section scores) per transfer page; first-year page lists new-scale 4.0. IELTS 5.5."
+    ],
+    "enrollmentTotal": [
+      null,
+      6889
+    ],
+    "enrollmentUndergrad": [
+      null,
+      6184
+    ],
+    "intlStudentPct": [
+      null,
+      3
+    ],
+    "intlUndergradPct": [
+      null,
+      3
+    ],
+    "ipedsTuitionInState": [
+      null,
+      12240
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      28752
+    ],
+    "ipedsName": [
+      null,
+      "Saginaw Valley State University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "simonfraser-mens": {
@@ -37177,6 +51363,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       22
+    ],
+    "enrollmentTotal": [
+      null,
+      184099
+    ],
+    "enrollmentUndergrad": [
+      null,
+      159653
+    ],
+    "intlStudentPct": [
+      null,
+      1
+    ],
+    "intlUndergradPct": [
+      null,
+      1
+    ],
+    "ipedsTuitionInState": [
+      null,
+      16450
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      16450
+    ],
+    "ipedsName": [
+      null,
+      "Southern New Hampshire University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "tiffin-mens": {
@@ -37203,6 +51421,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       32
+    ],
+    "enrollmentTotal": [
+      null,
+      3598
+    ],
+    "enrollmentUndergrad": [
+      null,
+      2669
+    ],
+    "intlStudentPct": [
+      null,
+      6
+    ],
+    "intlUndergradPct": [
+      null,
+      4
+    ],
+    "ipedsTuitionInState": [
+      null,
+      32400
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      32400
+    ],
+    "ipedsName": [
+      null,
+      "Tiffin University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "uindy-mens": {
@@ -37257,6 +51507,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "Transfer: 12+ college credits and 2.0 cumulative GPA for full-time admission. No admitted avg GPA or TOEFL minimum found on official pages."
+    ],
+    "enrollmentTotal": [
+      null,
+      5447
+    ],
+    "enrollmentUndergrad": [
+      null,
+      3957
+    ],
+    "intlStudentPct": [
+      null,
+      9
+    ],
+    "intlUndergradPct": [
+      null,
+      10
+    ],
+    "ipedsTuitionInState": [
+      null,
+      36136
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      36136
+    ],
+    "ipedsName": [
+      null,
+      "University of Indianapolis"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "wingate-mens": {
@@ -37291,6 +51573,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       21
+    ],
+    "enrollmentTotal": [
+      null,
+      3322
+    ],
+    "enrollmentUndergrad": [
+      null,
+      2464
+    ],
+    "intlStudentPct": [
+      null,
+      8
+    ],
+    "intlUndergradPct": [
+      null,
+      10
+    ],
+    "ipedsTuitionInState": [
+      null,
+      40196
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      40196
+    ],
+    "ipedsName": [
+      null,
+      "Wingate University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "youngharris-mens": {
@@ -37325,6 +51639,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       43
+    ],
+    "enrollmentTotal": [
+      null,
+      1420
+    ],
+    "enrollmentUndergrad": [
+      null,
+      1403
+    ],
+    "intlStudentPct": [
+      null,
+      4
+    ],
+    "intlUndergradPct": [
+      null,
+      4
+    ],
+    "ipedsTuitionInState": [
+      null,
+      32305
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      32305
+    ],
+    "ipedsName": [
+      null,
+      "Young Harris College"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "midwesternstate-mens": {
@@ -37375,6 +51721,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "Min TOEFL 79, IELTS 6.0, PTE 53, Duolingo 100. No GPA figures found."
+    ],
+    "enrollmentTotal": [
+      null,
+      5573
+    ],
+    "enrollmentUndergrad": [
+      null,
+      4508
+    ],
+    "intlStudentPct": [
+      null,
+      7
+    ],
+    "intlUndergradPct": [
+      null,
+      4
+    ],
+    "ipedsTuitionInState": [
+      null,
+      10310
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      12260
+    ],
+    "ipedsName": [
+      null,
+      "Midwestern State University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "seattlepacific-mens": {
@@ -37453,6 +51831,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "Transfer: typically min 2.5 GPA for general admission. TOEFL iBT 79 for tests before 2026; post-Jan-2026 new-scale min 4 (1-6 scale). English waiver for transfer GPA 3.0+. Admit GPA not found."
+    ],
+    "enrollmentTotal": [
+      null,
+      2659
+    ],
+    "enrollmentUndergrad": [
+      null,
+      2082
+    ],
+    "intlStudentPct": [
+      null,
+      7
+    ],
+    "intlUndergradPct": [
+      null,
+      6
+    ],
+    "ipedsTuitionInState": [
+      null,
+      38814
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      38814
+    ],
+    "ipedsName": [
+      null,
+      "Seattle Pacific University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "calstatela-mens": {
@@ -37519,6 +51929,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "Undergrad TOEFL iBT 61 (exam before 1/21/2026); new 1-6 scale 3.5. IELTS 5.5. Transfer min 2.0 GPA. Intl freshman min 3.00 GPA last 3 yrs. No admitted-average GPA found."
+    ],
+    "enrollmentTotal": [
+      null,
+      25080
+    ],
+    "enrollmentUndergrad": [
+      null,
+      21527
+    ],
+    "intlStudentPct": [
+      null,
+      2
+    ],
+    "intlUndergradPct": [
+      null,
+      1
+    ],
+    "ipedsTuitionInState": [
+      null,
+      6818
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      18698
+    ],
+    "ipedsName": [
+      null,
+      "California State University-Los Angeles"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "pointloma-mens": {
@@ -37557,6 +51999,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       11
+    ],
+    "enrollmentTotal": [
+      null,
+      4494
+    ],
+    "enrollmentUndergrad": [
+      null,
+      3158
+    ],
+    "intlStudentPct": [
+      null,
+      1
+    ],
+    "intlUndergradPct": [
+      null,
+      1
+    ],
+    "ipedsTuitionInState": [
+      null,
+      43550
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      43550
+    ],
+    "ipedsName": [
+      null,
+      "Point Loma Nazarene University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "ucla-mens": {
@@ -37627,6 +52101,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "Transfer GPA median 3.91, middle 50% 3.77-4.00 (midpoint used). UCLA page lists UC-transferable GPA 3.2+ in transfer requirements list (not clearly a stated minimum; gpaMin left null). TOEFL 80 = UC system minimum; UCLA recommends competitive TOEFL above 100 (old scale) / 5.0 on revised scale, IELTS 7.5."
+    ],
+    "enrollmentTotal": [
+      null,
+      46678
+    ],
+    "enrollmentUndergrad": [
+      null,
+      33040
+    ],
+    "intlStudentPct": [
+      null,
+      14
+    ],
+    "intlUndergradPct": [
+      null,
+      8
+    ],
+    "ipedsTuitionInState": [
+      null,
+      13747
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      44524
+    ],
+    "ipedsName": [
+      null,
+      "University of California-Los Angeles"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "stanforduniversity-mens": {
@@ -37669,6 +52175,38 @@ const COLLEGE_DATA_FIXES = {
     "minTOEFL": [
       100,
       null
+    ],
+    "enrollmentTotal": [
+      null,
+      18446
+    ],
+    "enrollmentUndergrad": [
+      null,
+      8054
+    ],
+    "intlStudentPct": [
+      null,
+      25
+    ],
+    "intlUndergradPct": [
+      null,
+      11
+    ],
+    "ipedsTuitionInState": [
+      null,
+      62484
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      62484
+    ],
+    "ipedsName": [
+      null,
+      "Stanford University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "tampa-mens": {
@@ -37691,6 +52229,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       11
+    ],
+    "enrollmentTotal": [
+      null,
+      11054
+    ],
+    "enrollmentUndergrad": [
+      null,
+      10111
+    ],
+    "intlStudentPct": [
+      null,
+      7
+    ],
+    "intlUndergradPct": [
+      null,
+      5
+    ],
+    "ipedsTuitionInState": [
+      null,
+      33424
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      33424
+    ],
+    "ipedsName": [
+      null,
+      "The University of Tampa"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "madisoncollege-mens": {
@@ -37756,6 +52326,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       11
+    ],
+    "enrollmentTotal": [
+      null,
+      13281
+    ],
+    "enrollmentUndergrad": [
+      null,
+      13238
+    ],
+    "intlStudentPct": [
+      null,
+      1
+    ],
+    "intlUndergradPct": [
+      null,
+      1
+    ],
+    "ipedsTuitionInState": [
+      null,
+      4780
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      7027
+    ],
+    "ipedsName": [
+      null,
+      "Madison Area Technical College"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "neosho-mens": {
@@ -37822,6 +52424,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       33
+    ],
+    "enrollmentTotal": [
+      null,
+      1783
+    ],
+    "enrollmentUndergrad": [
+      null,
+      1783
+    ],
+    "intlStudentPct": [
+      null,
+      4
+    ],
+    "intlUndergradPct": [
+      null,
+      4
+    ],
+    "ipedsTuitionInState": [
+      null,
+      5644
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      5644
+    ],
+    "ipedsName": [
+      null,
+      "Neosho County Community College"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "northeastcc-mens": {
@@ -37895,6 +52529,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       33
+    ],
+    "enrollmentTotal": [
+      null,
+      5595
+    ],
+    "enrollmentUndergrad": [
+      null,
+      5595
+    ],
+    "intlStudentPct": [
+      null,
+      2
+    ],
+    "intlUndergradPct": [
+      null,
+      2
+    ],
+    "ipedsTuitionInState": [
+      null,
+      3840
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      5130
+    ],
+    "ipedsName": [
+      null,
+      "Northeast Community College"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "phoenixcollege-mens": {
@@ -37945,6 +52611,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       11
+    ],
+    "enrollmentTotal": [
+      null,
+      10384
+    ],
+    "enrollmentUndergrad": [
+      null,
+      10384
+    ],
+    "intlStudentPct": [
+      null,
+      1
+    ],
+    "intlUndergradPct": [
+      null,
+      1
+    ],
+    "ipedsTuitionInState": [
+      null,
+      2358
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      8958
+    ],
+    "ipedsName": [
+      null,
+      "Phoenix College"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "ccbcessex-mens": {
@@ -38003,6 +52701,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       21
+    ],
+    "enrollmentTotal": [
+      null,
+      15803
+    ],
+    "enrollmentUndergrad": [
+      null,
+      15803
+    ],
+    "intlStudentPct": [
+      null,
+      8
+    ],
+    "intlUndergradPct": [
+      null,
+      8
+    ],
+    "ipedsTuitionInState": [
+      null,
+      7474
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      10880
+    ],
+    "ipedsName": [
+      null,
+      "Community College of Baltimore County"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "cowley-mens": {
@@ -38049,6 +52779,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       32
+    ],
+    "enrollmentTotal": [
+      null,
+      2158
+    ],
+    "enrollmentUndergrad": [
+      null,
+      2158
+    ],
+    "intlStudentPct": [
+      null,
+      6
+    ],
+    "intlUndergradPct": [
+      null,
+      6
+    ],
+    "ipedsTuitionInState": [
+      null,
+      4650
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      6150
+    ],
+    "ipedsName": [
+      null,
+      "Cowley County Community College"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "daytonastate-mens": {
@@ -38083,6 +52845,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       13
+    ],
+    "enrollmentTotal": [
+      null,
+      11807
+    ],
+    "enrollmentUndergrad": [
+      null,
+      11807
+    ],
+    "intlStudentPct": [
+      null,
+      1
+    ],
+    "intlUndergradPct": [
+      null,
+      1
+    ],
+    "ipedsTuitionInState": [
+      null,
+      3106
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      11994
+    ],
+    "ipedsName": [
+      null,
+      "Daytona State College"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "easternflorida-mens": {
@@ -38117,6 +52911,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       13
+    ],
+    "enrollmentTotal": [
+      null,
+      13601
+    ],
+    "enrollmentUndergrad": [
+      null,
+      13601
+    ],
+    "intlStudentPct": [
+      null,
+      1
+    ],
+    "intlUndergradPct": [
+      null,
+      1
+    ],
+    "ipedsTuitionInState": [
+      null,
+      2496
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      9739
+    ],
+    "ipedsName": [
+      null,
+      "Eastern Florida State College"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "arizonawestern-mens": {
@@ -38162,6 +52988,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       13
+    ],
+    "enrollmentTotal": [
+      null,
+      8038
+    ],
+    "enrollmentUndergrad": [
+      null,
+      8038
+    ],
+    "intlStudentPct": [
+      null,
+      1
+    ],
+    "intlUndergradPct": [
+      null,
+      1
+    ],
+    "ipedsTuitionInState": [
+      null,
+      3020
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      9830
+    ],
+    "ipedsName": [
+      null,
+      "Arizona Western College"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "lewisandclark-mens": {
@@ -38192,6 +53050,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       23
+    ],
+    "enrollmentTotal": [
+      null,
+      4196
+    ],
+    "enrollmentUndergrad": [
+      null,
+      4196
+    ],
+    "intlStudentPct": [
+      null,
+      0
+    ],
+    "intlUndergradPct": [
+      null,
+      0
+    ],
+    "ipedsTuitionInState": [
+      null,
+      9552
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      12552
+    ],
+    "ipedsName": [
+      null,
+      "Lewis and Clark Community College"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "northidaho-mens": {
@@ -38226,6 +53116,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       13
+    ],
+    "enrollmentTotal": [
+      null,
+      3979
+    ],
+    "enrollmentUndergrad": [
+      null,
+      3979
+    ],
+    "intlStudentPct": [
+      null,
+      0
+    ],
+    "intlUndergradPct": [
+      null,
+      0
+    ],
+    "ipedsTuitionInState": [
+      null,
+      4960
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      8736
+    ],
+    "ipedsName": [
+      null,
+      "North Idaho College"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "gardencity-mens": {
@@ -38260,6 +53182,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       33
+    ],
+    "enrollmentTotal": [
+      null,
+      1904
+    ],
+    "enrollmentUndergrad": [
+      null,
+      1904
+    ],
+    "intlStudentPct": [
+      null,
+      4
+    ],
+    "intlUndergradPct": [
+      null,
+      4
+    ],
+    "ipedsTuitionInState": [
+      null,
+      3630
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      4200
+    ],
+    "ipedsName": [
+      null,
+      "Garden City Community College"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "northwest-mens": {
@@ -38294,6 +53248,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       33
+    ],
+    "enrollmentTotal": [
+      null,
+      1379
+    ],
+    "enrollmentUndergrad": [
+      null,
+      1379
+    ],
+    "intlStudentPct": [
+      null,
+      7
+    ],
+    "intlUndergradPct": [
+      null,
+      7
+    ],
+    "ipedsTuitionInState": [
+      null,
+      4935
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      11235
+    ],
+    "ipedsName": [
+      null,
+      "Northwest College"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "hill-mens": {
@@ -38328,6 +53314,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       32
+    ],
+    "enrollmentTotal": [
+      null,
+      4000
+    ],
+    "enrollmentUndergrad": [
+      null,
+      4000
+    ],
+    "intlStudentPct": [
+      null,
+      1
+    ],
+    "intlUndergradPct": [
+      null,
+      1
+    ],
+    "ipedsTuitionInState": [
+      null,
+      4320
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      4720
+    ],
+    "ipedsName": [
+      null,
+      "Hill College"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "iowalakes-mens": {
@@ -38362,6 +53380,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       33
+    ],
+    "enrollmentTotal": [
+      null,
+      2024
+    ],
+    "enrollmentUndergrad": [
+      null,
+      2024
+    ],
+    "intlStudentPct": [
+      null,
+      4
+    ],
+    "intlUndergradPct": [
+      null,
+      4
+    ],
+    "ipedsTuitionInState": [
+      null,
+      7196
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      7644
+    ],
+    "ipedsName": [
+      null,
+      "Iowa Lakes Community College"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "pearlriver-mens": {
@@ -38384,6 +53434,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       43
+    ],
+    "enrollmentTotal": [
+      null,
+      5620
+    ],
+    "enrollmentUndergrad": [
+      null,
+      5620
+    ],
+    "intlStudentPct": [
+      null,
+      0
+    ],
+    "intlUndergradPct": [
+      null,
+      0
+    ],
+    "ipedsTuitionInState": [
+      null,
+      3650
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      5650
+    ],
+    "ipedsName": [
+      null,
+      "Pearl River Community College"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "glendaleaz-mens": {
@@ -38406,6 +53488,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       21
+    ],
+    "enrollmentTotal": [
+      null,
+      13480
+    ],
+    "enrollmentUndergrad": [
+      null,
+      13480
+    ],
+    "intlStudentPct": [
+      null,
+      1
+    ],
+    "intlUndergradPct": [
+      null,
+      1
+    ],
+    "ipedsTuitionInState": [
+      null,
+      2358
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      8958
+    ],
+    "ipedsName": [
+      null,
+      "Glendale Community College"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "pima-mens": {
@@ -38428,6 +53542,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       11
+    ],
+    "enrollmentTotal": [
+      null,
+      15819
+    ],
+    "enrollmentUndergrad": [
+      null,
+      15819
+    ],
+    "intlStudentPct": [
+      null,
+      1
+    ],
+    "intlUndergradPct": [
+      null,
+      1
+    ],
+    "ipedsTuitionInState": [
+      null,
+      2370
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      7686
+    ],
+    "ipedsName": [
+      null,
+      "Pima Community College"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "wallacestate-mens": {
@@ -38450,6 +53596,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       42
+    ],
+    "enrollmentTotal": [
+      null,
+      6023
+    ],
+    "enrollmentUndergrad": [
+      null,
+      6023
+    ],
+    "intlStudentPct": [
+      null,
+      0
+    ],
+    "intlUndergradPct": [
+      null,
+      0
+    ],
+    "ipedsTuitionInState": [
+      null,
+      4980
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      8790
+    ],
+    "ipedsName": [
+      null,
+      "George C Wallace State Community College-Hanceville"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "schoolcraft-mens": {
@@ -38472,6 +53650,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       13
+    ],
+    "enrollmentTotal": [
+      null,
+      7596
+    ],
+    "enrollmentUndergrad": [
+      null,
+      7596
+    ],
+    "intlStudentPct": [
+      null,
+      3
+    ],
+    "intlUndergradPct": [
+      null,
+      3
+    ],
+    "ipedsTuitionInState": [
+      null,
+      5982
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      7906
+    ],
+    "ipedsName": [
+      null,
+      "Schoolcraft Community College District"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "heartland-mens": {
@@ -38494,6 +53704,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       22
+    ],
+    "enrollmentTotal": [
+      null,
+      4795
+    ],
+    "enrollmentUndergrad": [
+      null,
+      4795
+    ],
+    "intlStudentPct": [
+      null,
+      1
+    ],
+    "intlUndergradPct": [
+      null,
+      1
+    ],
+    "ipedsTuitionInState": [
+      null,
+      10440
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      15420
+    ],
+    "ipedsName": [
+      null,
+      "Heartland Community College"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "bethelind-mens": {
@@ -38508,6 +53750,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       13
+    ],
+    "enrollmentTotal": [
+      null,
+      1222
+    ],
+    "enrollmentUndergrad": [
+      null,
+      1107
+    ],
+    "intlStudentPct": [
+      null,
+      8
+    ],
+    "intlUndergradPct": [
+      null,
+      9
+    ],
+    "ipedsTuitionInState": [
+      null,
+      33320
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      33320
+    ],
+    "ipedsName": [
+      null,
+      "Bethel University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "bethelten-mens": {
@@ -38522,6 +53796,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       32
+    ],
+    "enrollmentTotal": [
+      null,
+      2974
+    ],
+    "enrollmentUndergrad": [
+      null,
+      2719
+    ],
+    "intlStudentPct": [
+      null,
+      3
+    ],
+    "intlUndergradPct": [
+      null,
+      3
+    ],
+    "ipedsTuitionInState": [
+      null,
+      18168
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      18168
+    ],
+    "ipedsName": [
+      null,
+      "Bethel University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "carrollmt-mens": {
@@ -38558,6 +53864,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       13
+    ],
+    "enrollmentTotal": [
+      null,
+      1103
+    ],
+    "enrollmentUndergrad": [
+      null,
+      1062
+    ],
+    "intlStudentPct": [
+      null,
+      0
+    ],
+    "intlUndergradPct": [
+      null,
+      0
+    ],
+    "ipedsTuitionInState": [
+      null,
+      40352
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      40352
+    ],
+    "ipedsName": [
+      null,
+      "Carroll College"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "indianatech-mens": {
@@ -38584,6 +53922,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       11
+    ],
+    "enrollmentTotal": [
+      null,
+      2862
+    ],
+    "enrollmentUndergrad": [
+      null,
+      1642
+    ],
+    "intlStudentPct": [
+      null,
+      22
+    ],
+    "intlUndergradPct": [
+      null,
+      8
+    ],
+    "ipedsTuitionInState": [
+      null,
+      30446
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      30446
+    ],
+    "ipedsName": [
+      null,
+      "Indiana Institute of Technology"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "johnbrown-mens": {
@@ -38598,6 +53968,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       32
+    ],
+    "enrollmentTotal": [
+      null,
+      2341
+    ],
+    "enrollmentUndergrad": [
+      null,
+      1882
+    ],
+    "intlStudentPct": [
+      null,
+      6
+    ],
+    "intlUndergradPct": [
+      null,
+      7
+    ],
+    "ipedsTuitionInState": [
+      null,
+      30832
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      30832
+    ],
+    "ipedsName": [
+      null,
+      "John Brown University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "lasierra-mens": {
@@ -38624,6 +54026,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       11
+    ],
+    "enrollmentTotal": [
+      null,
+      1611
+    ],
+    "enrollmentUndergrad": [
+      null,
+      1244
+    ],
+    "intlStudentPct": [
+      null,
+      9
+    ],
+    "intlUndergradPct": [
+      null,
+      8
+    ],
+    "ipedsTuitionInState": [
+      null,
+      35910
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      35910
+    ],
+    "ipedsName": [
+      null,
+      "La Sierra University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "life-mens": {
@@ -38650,6 +54084,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       13
+    ],
+    "enrollmentTotal": [
+      null,
+      2711
+    ],
+    "enrollmentUndergrad": [
+      null,
+      873
+    ],
+    "intlStudentPct": [
+      null,
+      8
+    ],
+    "intlUndergradPct": [
+      null,
+      16
+    ],
+    "ipedsTuitionInState": [
+      null,
+      15036
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      15036
+    ],
+    "ipedsName": [
+      null,
+      "Life University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "madonna-mens": {
@@ -38672,6 +54138,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       13
+    ],
+    "enrollmentTotal": [
+      null,
+      2054
+    ],
+    "enrollmentUndergrad": [
+      null,
+      1740
+    ],
+    "intlStudentPct": [
+      null,
+      10
+    ],
+    "intlUndergradPct": [
+      null,
+      10
+    ],
+    "ipedsTuitionInState": [
+      null,
+      27360
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      27360
+    ],
+    "ipedsName": [
+      null,
+      "Madonna University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "milligan-mens": {
@@ -38686,6 +54184,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       22
+    ],
+    "enrollmentTotal": [
+      null,
+      1200
+    ],
+    "enrollmentUndergrad": [
+      null,
+      834
+    ],
+    "intlStudentPct": [
+      null,
+      7
+    ],
+    "intlUndergradPct": [
+      null,
+      8
+    ],
+    "ipedsTuitionInState": [
+      null,
+      39350
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      39350
+    ],
+    "ipedsName": [
+      null,
+      "Milligan University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "olivetnazarene-mens": {
@@ -38712,6 +54242,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       23
+    ],
+    "enrollmentTotal": [
+      null,
+      3275
+    ],
+    "enrollmentUndergrad": [
+      null,
+      2569
+    ],
+    "intlStudentPct": [
+      null,
+      2
+    ],
+    "intlUndergradPct": [
+      null,
+      2
+    ],
+    "ipedsTuitionInState": [
+      null,
+      37940
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      37940
+    ],
+    "ipedsName": [
+      null,
+      "Olivet Nazarene University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "rockymountain-mens": {
@@ -38748,6 +54310,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       12
+    ],
+    "enrollmentTotal": [
+      null,
+      991
+    ],
+    "enrollmentUndergrad": [
+      null,
+      794
+    ],
+    "intlStudentPct": [
+      null,
+      5
+    ],
+    "intlUndergradPct": [
+      null,
+      6
+    ],
+    "ipedsTuitionInState": [
+      null,
+      33252
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      33252
+    ],
+    "ipedsName": [
+      null,
+      "Rocky Mountain College"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "warnerpacific-mens": {
@@ -38774,6 +54368,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       11
+    ],
+    "enrollmentTotal": [
+      null,
+      350
+    ],
+    "enrollmentUndergrad": [
+      null,
+      350
+    ],
+    "intlStudentPct": [
+      null,
+      0
+    ],
+    "intlUndergradPct": [
+      null,
+      0
+    ],
+    "ipedsTuitionInState": [
+      null,
+      21010
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      21010
+    ],
+    "ipedsName": [
+      null,
+      "Warner Pacific University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "wiley-mens": {
@@ -38800,6 +54426,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       32
+    ],
+    "enrollmentTotal": [
+      null,
+      636
+    ],
+    "enrollmentUndergrad": [
+      null,
+      636
+    ],
+    "intlStudentPct": [
+      null,
+      2
+    ],
+    "intlUndergradPct": [
+      null,
+      2
+    ],
+    "ipedsTuitionInState": [
+      null,
+      12500
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      12500
+    ],
+    "ipedsName": [
+      null,
+      "Wiley University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "williampenn-mens": {
@@ -38838,6 +54496,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       33
+    ],
+    "enrollmentTotal": [
+      null,
+      1536
+    ],
+    "enrollmentUndergrad": [
+      null,
+      1449
+    ],
+    "intlStudentPct": [
+      null,
+      7
+    ],
+    "intlUndergradPct": [
+      null,
+      6
+    ],
+    "ipedsTuitionInState": [
+      null,
+      28750
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      28750
+    ],
+    "ipedsName": [
+      null,
+      "William Penn University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "xavierla-mens": {
@@ -38874,6 +54564,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       11
+    ],
+    "enrollmentTotal": [
+      null,
+      3181
+    ],
+    "enrollmentUndergrad": [
+      null,
+      2591
+    ],
+    "intlStudentPct": [
+      null,
+      3
+    ],
+    "intlUndergradPct": [
+      null,
+      3
+    ],
+    "ipedsTuitionInState": [
+      null,
+      27868
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      27868
+    ],
+    "ipedsName": [
+      null,
+      "Xavier University of Louisiana"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "concordianeb-mens": {
@@ -38888,6 +54610,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       32
+    ],
+    "enrollmentTotal": [
+      null,
+      3423
+    ],
+    "enrollmentUndergrad": [
+      null,
+      2934
+    ],
+    "intlStudentPct": [
+      null,
+      4
+    ],
+    "intlUndergradPct": [
+      null,
+      4
+    ],
+    "ipedsTuitionInState": [
+      null,
+      39330
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      39330
+    ],
+    "ipedsName": [
+      null,
+      "Concordia University-Nebraska"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "grace-mens": {
@@ -38902,6 +54656,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       32
+    ],
+    "enrollmentTotal": [
+      null,
+      2271
+    ],
+    "enrollmentUndergrad": [
+      null,
+      1817
+    ],
+    "intlStudentPct": [
+      null,
+      4
+    ],
+    "intlUndergradPct": [
+      null,
+      3
+    ],
+    "ipedsTuitionInState": [
+      null,
+      30034
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      30034
+    ],
+    "ipedsName": [
+      null,
+      "Grace College and Theological Seminary"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "ottawa-mens": {
@@ -38916,6 +54702,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       32
+    ],
+    "enrollmentTotal": [
+      null,
+      1055
+    ],
+    "enrollmentUndergrad": [
+      null,
+      936
+    ],
+    "intlStudentPct": [
+      null,
+      6
+    ],
+    "intlUndergradPct": [
+      null,
+      5
+    ],
+    "ipedsTuitionInState": [
+      null,
+      35300
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      35300
+    ],
+    "ipedsName": [
+      null,
+      "Ottawa University-Ottawa"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "lsushreveport-mens": {
@@ -38942,6 +54760,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       12
+    ],
+    "enrollmentTotal": [
+      null,
+      9736
+    ],
+    "enrollmentUndergrad": [
+      null,
+      2548
+    ],
+    "intlStudentPct": [
+      null,
+      4
+    ],
+    "intlUndergradPct": [
+      null,
+      4
+    ],
+    "ipedsTuitionInState": [
+      null,
+      7327
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      20481
+    ],
+    "ipedsName": [
+      null,
+      "Louisiana State University-Shreveport"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "unioncommonwealth-mens": {
@@ -38960,6 +54810,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       33
+    ],
+    "enrollmentTotal": [
+      null,
+      1129
+    ],
+    "enrollmentUndergrad": [
+      null,
+      737
+    ],
+    "intlStudentPct": [
+      null,
+      28
+    ],
+    "intlUndergradPct": [
+      null,
+      15
+    ],
+    "ipedsTuitionInState": [
+      null,
+      30946
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      30946
+    ],
+    "ipedsName": [
+      null,
+      "Union College"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "easternoregon-mens": {
@@ -38978,6 +54860,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       33
+    ],
+    "enrollmentTotal": [
+      null,
+      2798
+    ],
+    "enrollmentUndergrad": [
+      null,
+      2515
+    ],
+    "intlStudentPct": [
+      null,
+      1
+    ],
+    "intlUndergradPct": [
+      null,
+      1
+    ],
+    "ipedsTuitionInState": [
+      null,
+      10671
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      24621
+    ],
+    "ipedsName": [
+      null,
+      "Eastern Oregon University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "westcliff-mens": {
@@ -38992,6 +54906,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       11
+    ],
+    "enrollmentTotal": [
+      null,
+      6532
+    ],
+    "enrollmentUndergrad": [
+      null,
+      2037
+    ],
+    "intlStudentPct": [
+      null,
+      58
+    ],
+    "intlUndergradPct": [
+      null,
+      10
+    ],
+    "ipedsTuitionInState": [
+      null,
+      21000
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      21000
+    ],
+    "ipedsName": [
+      null,
+      "Westcliff University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "loyolauniversitychic-mens": {
@@ -39054,6 +55000,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "TOEFL min 79 (4.5 on new scale for tests after Jan 1 2026), IELTS 6.5, PTE 53, Duolingo 110. No admitted-student GPA found. The 3.0 transfer GPA seen applies only to the Engineering program, so not recorded as gpaMin."
+    ],
+    "enrollmentTotal": [
+      null,
+      17397
+    ],
+    "enrollmentUndergrad": [
+      null,
+      12487
+    ],
+    "intlStudentPct": [
+      null,
+      3
+    ],
+    "intlUndergradPct": [
+      null,
+      2
+    ],
+    "ipedsTuitionInState": [
+      null,
+      51716
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      51716
+    ],
+    "ipedsName": [
+      null,
+      "Loyola University Chicago"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "northwesternuniversi-mens": {
@@ -39092,6 +55070,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       13
+    ],
+    "enrollmentTotal": [
+      null,
+      23203
+    ],
+    "enrollmentUndergrad": [
+      null,
+      9157
+    ],
+    "intlStudentPct": [
+      null,
+      21
+    ],
+    "intlUndergradPct": [
+      null,
+      10
+    ],
+    "ipedsTuitionInState": [
+      null,
+      65997
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      65997
+    ],
+    "ipedsName": [
+      null,
+      "Northwestern University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "merrimackcollege-mens": {
@@ -39154,6 +55164,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "TOEFL iBT 79 (no subscore under 18); IELTS 6.5. No GPA published."
+    ],
+    "enrollmentTotal": [
+      null,
+      5688
+    ],
+    "enrollmentUndergrad": [
+      null,
+      4199
+    ],
+    "intlStudentPct": [
+      null,
+      2
+    ],
+    "intlUndergradPct": [
+      null,
+      2
+    ],
+    "ipedsTuitionInState": [
+      null,
+      51786
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      51786
+    ],
+    "ipedsName": [
+      null,
+      "Merrimack College"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "iuindy-mens": {
@@ -39208,6 +55250,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "Average HS GPA 3.53, middle 50% 3.22-3.92. TOEFL not found."
+    ],
+    "enrollmentTotal": [
+      null,
+      25497
+    ],
+    "enrollmentUndergrad": [
+      null,
+      17037
+    ],
+    "intlStudentPct": [
+      null,
+      7
+    ],
+    "intlUndergradPct": [
+      null,
+      2
+    ],
+    "ipedsTuitionInState": [
+      null,
+      10449
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      33717
+    ],
+    "ipedsName": [
+      null,
+      "Indiana University-Indianapolis"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "loyolamarymountunive-mens": {
@@ -39274,6 +55348,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "Transfer min cumulative 3.00 (may not suffice). TOEFL iBT 90 for tests before 2026-01-21 (4.5 on new scale). Typical admit GPA not found."
+    ],
+    "enrollmentTotal": [
+      null,
+      10256
+    ],
+    "enrollmentUndergrad": [
+      null,
+      7336
+    ],
+    "intlStudentPct": [
+      null,
+      9
+    ],
+    "intlUndergradPct": [
+      null,
+      10
+    ],
+    "ipedsTuitionInState": [
+      null,
+      58974
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      58974
+    ],
+    "ipedsName": [
+      null,
+      "Loyola Marymount University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "lsualexandria-mens": {
@@ -39292,6 +55398,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       41
+    ],
+    "enrollmentTotal": [
+      null,
+      5330
+    ],
+    "enrollmentUndergrad": [
+      null,
+      5330
+    ],
+    "intlStudentPct": [
+      null,
+      1
+    ],
+    "intlUndergradPct": [
+      null,
+      1
+    ],
+    "ipedsTuitionInState": [
+      null,
+      7050
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      14650
+    ],
+    "ipedsName": [
+      null,
+      "Louisiana State University-Alexandria"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "indianhills-mens": {
@@ -39302,6 +55440,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       33
+    ],
+    "enrollmentTotal": [
+      null,
+      3236
+    ],
+    "enrollmentUndergrad": [
+      null,
+      3236
+    ],
+    "intlStudentPct": [
+      null,
+      4
+    ],
+    "intlUndergradPct": [
+      null,
+      4
+    ],
+    "ipedsTuitionInState": [
+      null,
+      4872
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      6120
+    ],
+    "ipedsName": [
+      null,
+      "Indian Hills Community College"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "otero-mens": {
@@ -39312,6 +55482,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       33
+    ],
+    "enrollmentTotal": [
+      null,
+      972
+    ],
+    "enrollmentUndergrad": [
+      null,
+      972
+    ],
+    "intlStudentPct": [
+      null,
+      5
+    ],
+    "intlUndergradPct": [
+      null,
+      5
+    ],
+    "ipedsTuitionInState": [
+      null,
+      4418
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      7048
+    ],
+    "ipedsName": [
+      null,
+      "Otero College"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "chowan-mens": {
@@ -39322,6 +55524,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       43
+    ],
+    "enrollmentTotal": [
+      null,
+      708
+    ],
+    "enrollmentUndergrad": [
+      null,
+      638
+    ],
+    "intlStudentPct": [
+      null,
+      7
+    ],
+    "intlUndergradPct": [
+      null,
+      7
+    ],
+    "ipedsTuitionInState": [
+      null,
+      27110
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      27110
+    ],
+    "ipedsName": [
+      null,
+      "Chowan University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "southernnazarene-mens": {
@@ -39332,6 +55566,38 @@ const COLLEGE_DATA_FIXES = {
     "localeCode": [
       null,
       21
+    ],
+    "enrollmentTotal": [
+      null,
+      2165
+    ],
+    "enrollmentUndergrad": [
+      null,
+      1465
+    ],
+    "intlStudentPct": [
+      null,
+      2
+    ],
+    "intlUndergradPct": [
+      null,
+      2
+    ],
+    "ipedsTuitionInState": [
+      null,
+      29600
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      29600
+    ],
+    "ipedsName": [
+      null,
+      "Southern Nazarene University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "caldwell-mens": {
@@ -39362,24 +55628,152 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "Undergrad minimum TOEFL 70 (or 4 on new scale), IELTS 6.0; graduate requires TOEFL 83/IELTS 6.5; no GPA found"
+    ],
+    "enrollmentTotal": [
+      null,
+      1864
+    ],
+    "enrollmentUndergrad": [
+      null,
+      1448
+    ],
+    "intlStudentPct": [
+      null,
+      13
+    ],
+    "intlUndergradPct": [
+      null,
+      17
+    ],
+    "ipedsTuitionInState": [
+      null,
+      39450
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      39450
+    ],
+    "ipedsName": [
+      null,
+      "Caldwell University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "daltonstate-mens": {
     "localeCode": [
       null,
       13
+    ],
+    "enrollmentTotal": [
+      null,
+      4902
+    ],
+    "enrollmentUndergrad": [
+      null,
+      4902
+    ],
+    "intlStudentPct": [
+      null,
+      1
+    ],
+    "intlUndergradPct": [
+      null,
+      1
+    ],
+    "ipedsTuitionInState": [
+      null,
+      3283
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      10189
+    ],
+    "ipedsName": [
+      null,
+      "Dalton State College"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "harrisstowe-mens": {
     "localeCode": [
       null,
       11
+    ],
+    "enrollmentTotal": [
+      null,
+      1098
+    ],
+    "enrollmentUndergrad": [
+      null,
+      1098
+    ],
+    "intlStudentPct": [
+      null,
+      5
+    ],
+    "intlUndergradPct": [
+      null,
+      5
+    ],
+    "ipedsTuitionInState": [
+      null,
+      6442
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      11074
+    ],
+    "ipedsName": [
+      null,
+      "Harris-Stowe State University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "wvutech-mens": {
     "localeCode": [
       null,
       13
+    ],
+    "enrollmentTotal": [
+      null,
+      1448
+    ],
+    "enrollmentUndergrad": [
+      null,
+      1448
+    ],
+    "intlStudentPct": [
+      null,
+      7
+    ],
+    "intlUndergradPct": [
+      null,
+      7
+    ],
+    "ipedsTuitionInState": [
+      null,
+      8064
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      20120
+    ],
+    "ipedsName": [
+      null,
+      "West Virginia University Institute of Technology"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "utahtechuniversity-mens": {
@@ -39410,72 +55804,456 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "TOEFL iBT overall 68+ with Reading 22+ and Writing 24+ (before Dec 2025); new scale overall 4+ (Reading 4.0+, Writing 4.5+). IELTS 6.0 (R and W 6.0+). Open-enrollment; no GPA stated; only old CDS (to 2017-18) posted."
+    ],
+    "enrollmentTotal": [
+      null,
+      12567
+    ],
+    "enrollmentUndergrad": [
+      null,
+      12481
+    ],
+    "intlStudentPct": [
+      null,
+      1
+    ],
+    "intlUndergradPct": [
+      null,
+      1
+    ],
+    "ipedsTuitionInState": [
+      null,
+      6074
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      17644
+    ],
+    "ipedsName": [
+      null,
+      "Utah Tech University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "montgomery-mens": {
     "localeCode": [
       null,
       13
+    ],
+    "enrollmentTotal": [
+      null,
+      17780
+    ],
+    "enrollmentUndergrad": [
+      null,
+      17780
+    ],
+    "intlStudentPct": [
+      null,
+      9
+    ],
+    "intlUndergradPct": [
+      null,
+      9
+    ],
+    "ipedsTuitionInState": [
+      null,
+      10398
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      14250
+    ],
+    "ipedsName": [
+      null,
+      "Montgomery College"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "mohave-mens": {
     "localeCode": [
       null,
       41
+    ],
+    "enrollmentTotal": [
+      null,
+      3693
+    ],
+    "enrollmentUndergrad": [
+      null,
+      3693
+    ],
+    "intlStudentPct": [
+      null,
+      0
+    ],
+    "intlUndergradPct": [
+      null,
+      0
+    ],
+    "ipedsTuitionInState": [
+      null,
+      2136
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      7248
+    ],
+    "ipedsName": [
+      null,
+      "Mohave Community College"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "murraystate-mens": {
     "localeCode": [
       null,
       43
+    ],
+    "enrollmentTotal": [
+      null,
+      2686
+    ],
+    "enrollmentUndergrad": [
+      null,
+      2686
+    ],
+    "intlStudentPct": [
+      null,
+      0
+    ],
+    "intlUndergradPct": [
+      null,
+      0
+    ],
+    "ipedsTuitionInState": [
+      null,
+      6630
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      10830
+    ],
+    "ipedsName": [
+      null,
+      "Murray State College"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "blinn-mens": {
     "localeCode": [
       null,
       32
+    ],
+    "enrollmentTotal": [
+      null,
+      18545
+    ],
+    "enrollmentUndergrad": [
+      null,
+      18545
+    ],
+    "intlStudentPct": [
+      null,
+      1
+    ],
+    "intlUndergradPct": [
+      null,
+      1
+    ],
+    "ipedsTuitionInState": [
+      null,
+      6350
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      11030
+    ],
+    "ipedsName": [
+      null,
+      "Blinn College District"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "angelina-mens": {
     "localeCode": [
       null,
       33
+    ],
+    "enrollmentTotal": [
+      null,
+      3896
+    ],
+    "enrollmentUndergrad": [
+      null,
+      3896
+    ],
+    "intlStudentPct": [
+      null,
+      2
+    ],
+    "intlUndergradPct": [
+      null,
+      2
+    ],
+    "ipedsTuitionInState": [
+      null,
+      4740
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      6150
+    ],
+    "ipedsName": [
+      null,
+      "Angelina College"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "coloradoschoolofmines-mens": {
     "localeCode": [
       null,
       21
+    ],
+    "enrollmentTotal": [
+      null,
+      7599
+    ],
+    "enrollmentUndergrad": [
+      null,
+      5839
+    ],
+    "intlStudentPct": [
+      null,
+      8
+    ],
+    "intlUndergradPct": [
+      null,
+      3
+    ],
+    "ipedsTuitionInState": [
+      null,
+      21186
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      44376
+    ],
+    "ipedsName": [
+      null,
+      "Colorado School of Mines"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "tennesseesouthern-mens": {
     "localeCode": [
       null,
       32
+    ],
+    "enrollmentTotal": [
+      null,
+      978
+    ],
+    "enrollmentUndergrad": [
+      null,
+      946
+    ],
+    "intlStudentPct": [
+      null,
+      7
+    ],
+    "intlUndergradPct": [
+      null,
+      7
+    ],
+    "ipedsTuitionInState": [
+      null,
+      10506
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      10506
+    ],
+    "ipedsName": [
+      null,
+      "The University of Tennessee Southern"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "utrgv-discontinued-mens": {
     "localeCode": [
       null,
       12
+    ],
+    "enrollmentTotal": [
+      null,
+      31931
+    ],
+    "enrollmentUndergrad": [
+      null,
+      27040
+    ],
+    "intlStudentPct": [
+      null,
+      2
+    ],
+    "intlUndergradPct": [
+      null,
+      2
+    ],
+    "ipedsTuitionInState": [
+      null,
+      9859
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      19939
+    ],
+    "ipedsName": [
+      null,
+      "The University of Texas Rio Grande Valley"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "marianuniversity-indy-mens": {
     "localeCode": [
       null,
       11
+    ],
+    "enrollmentTotal": [
+      null,
+      3586
+    ],
+    "enrollmentUndergrad": [
+      null,
+      2492
+    ],
+    "intlStudentPct": [
+      null,
+      2
+    ],
+    "intlUndergradPct": [
+      null,
+      3
+    ],
+    "ipedsTuitionInState": [
+      null,
+      39100
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      39100
+    ],
+    "ipedsName": [
+      null,
+      "Marian University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "forthaysstate-mens": {
     "localeCode": [
       null,
       33
+    ],
+    "enrollmentTotal": [
+      null,
+      12843
+    ],
+    "enrollmentUndergrad": [
+      null,
+      10206
+    ],
+    "intlStudentPct": [
+      null,
+      2
+    ],
+    "intlUndergradPct": [
+      null,
+      2
+    ],
+    "ipedsTuitionInState": [
+      null,
+      5633
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      16811
+    ],
+    "ipedsName": [
+      null,
+      "Fort Hays State University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "lincolnuniversitymo-mens": {
     "localeCode": [
       null,
       13
+    ],
+    "enrollmentTotal": [
+      null,
+      1799
+    ],
+    "enrollmentUndergrad": [
+      null,
+      1707
+    ],
+    "intlStudentPct": [
+      null,
+      7
+    ],
+    "intlUndergradPct": [
+      null,
+      5
+    ],
+    "ipedsTuitionInState": [
+      null,
+      9290
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      16882
+    ],
+    "ipedsName": [
+      null,
+      "Lincoln University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "daviselkinscollege-mens": {
@@ -39510,6 +56288,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "TOEFL iBT min 63 (paper 500), IELTS 5.0. Transfer min 2.5 GPA (12+ credits). Admit GPA not found."
+    ],
+    "enrollmentTotal": [
+      null,
+      683
+    ],
+    "enrollmentUndergrad": [
+      null,
+      683
+    ],
+    "intlStudentPct": [
+      null,
+      13
+    ],
+    "intlUndergradPct": [
+      null,
+      13
+    ],
+    "ipedsTuitionInState": [
+      null,
+      31270
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      31270
+    ],
+    "ipedsName": [
+      null,
+      "Davis & Elkins College"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "emoryhenry-mens": {
@@ -39548,6 +56358,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "Admission FAQ: average GPA for new students First-Year 3.5, Transfer 3.3 (weighting unstated). TOEFL min 60 (41-59 admitted with ELL support)."
+    ],
+    "enrollmentTotal": [
+      null,
+      1364
+    ],
+    "enrollmentUndergrad": [
+      null,
+      1107
+    ],
+    "intlStudentPct": [
+      null,
+      3
+    ],
+    "intlUndergradPct": [
+      null,
+      3
+    ],
+    "ipedsTuitionInState": [
+      null,
+      35280
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      35280
+    ],
+    "ipedsName": [
+      null,
+      "Emory & Henry University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "treveccanazarene-mens": {
@@ -39578,12 +56420,76 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "Trevecca requires TOEFL 79, IELTS 6.5, Duolingo 110. No GPA figures found."
+    ],
+    "enrollmentTotal": [
+      null,
+      3196
+    ],
+    "enrollmentUndergrad": [
+      null,
+      1825
+    ],
+    "intlStudentPct": [
+      null,
+      7
+    ],
+    "intlUndergradPct": [
+      null,
+      11
+    ],
+    "ipedsTuitionInState": [
+      null,
+      29790
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      29790
+    ],
+    "ipedsName": [
+      null,
+      "Trevecca Nazarene University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "uccs-mens": {
     "localeCode": [
       null,
       11
+    ],
+    "enrollmentTotal": [
+      null,
+      11213
+    ],
+    "enrollmentUndergrad": [
+      null,
+      9398
+    ],
+    "intlStudentPct": [
+      null,
+      2
+    ],
+    "intlUndergradPct": [
+      null,
+      1
+    ],
+    "ipedsTuitionInState": [
+      null,
+      9712
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      20492
+    ],
+    "ipedsName": [
+      null,
+      "University of Colorado Colorado Springs"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "leesmcrae-mens": {
@@ -39614,6 +56520,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "TOEFL iBT 80, IELTS 6.5, Duolingo 110; transfer needs 2.0 GPA at Lees-McRae for graduation only; no admitted GPA found"
+    ],
+    "enrollmentTotal": [
+      null,
+      839
+    ],
+    "enrollmentUndergrad": [
+      null,
+      818
+    ],
+    "intlStudentPct": [
+      null,
+      4
+    ],
+    "intlUndergradPct": [
+      null,
+      4
+    ],
+    "ipedsTuitionInState": [
+      null,
+      31140
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      31140
+    ],
+    "ipedsName": [
+      null,
+      "Lees-McRae College"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   },
   "westernoregon-mens": {
@@ -39648,6 +56586,38 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "Min 2.75 unweighted HS GPA (freshman); transfer min 2.25 cumulative (2.0 for Oregon transfer module/associate). TOEFL iBT 60 undergrad (3.5 new scale). No typical admitted GPA found."
+    ],
+    "enrollmentTotal": [
+      null,
+      3857
+    ],
+    "enrollmentUndergrad": [
+      null,
+      3249
+    ],
+    "intlStudentPct": [
+      null,
+      1
+    ],
+    "intlUndergradPct": [
+      null,
+      1
+    ],
+    "ipedsTuitionInState": [
+      null,
+      11025
+    ],
+    "ipedsTuitionOutState": [
+      null,
+      30735
+    ],
+    "ipedsName": [
+      null,
+      "Western Oregon University"
+    ],
+    "ipedsYear": [
+      null,
+      "2023-24"
     ]
   }
 };

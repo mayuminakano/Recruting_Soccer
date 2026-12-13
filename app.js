@@ -80,12 +80,12 @@ function mfInfo(col) {
 const GPA_BASIS_LABEL = { transfer: "編入合格者の平均", "freshman-avg": "1年生入学者の平均", stated: "学校が書く目安" };
 
 // Campus setting: NCES/IPEDS "locale" code stored as col.localeCode (11-13 city, 21-23 suburb, 31-33 town, 41-43 rural).
-// Shown as 都心 / 郊外 / 田舎 / ド田舎. null = not classified.
+// Shown as 都市 / 郊外 / 田舎 / ド田舎. null = not classified.
 const SETTING_INFO = {
-  1: { text: "🏙 都心", cls: "bg-fuchsia-500/15 text-fuchsia-300 border-fuchsia-500/40", desc: "都市部（City）: 人口の多い市の中、またはすぐ近く" },
-  2: { text: "🏘 郊外", cls: "bg-sky-500/15 text-sky-300 border-sky-500/40", desc: "郊外（Suburb）: 大都市圏のベッドタウン" },
-  3: { text: "🌳 田舎", cls: "bg-lime-500/15 text-lime-300 border-lime-500/40", desc: "田舎（Town）: 都市部から離れた小さな町" },
-  4: { text: "🌾 ド田舎", cls: "bg-amber-500/15 text-amber-300 border-amber-500/40", desc: "ド田舎（Rural）: 都市からかなり離れた農村地帯" },
+  1: { text: "🏙 都市", cls: "bg-fuchsia-500/15 text-fuchsia-300 border-fuchsia-500/40", desc: "City:" },
+  2: { text: "🏘 郊外", cls: "bg-sky-500/15 text-sky-300 border-sky-500/40", desc: "Suburb: 大都市圏のベッドタウン" },
+  3: { text: "🌳 田舎", cls: "bg-lime-500/15 text-lime-300 border-lime-500/40", desc: "Town: 都市部から離れた小さな町" },
+  4: { text: "🌾 ド田舎", cls: "bg-amber-500/15 text-amber-300 border-amber-500/40", desc: "Rural: 都市からかなり離れた農村地帯" },
 };
 function settingInfo(col) {
   const code = Number(col.localeCode);
@@ -94,8 +94,13 @@ function settingInfo(col) {
   const size = { 1: "大", 2: "中", 3: "小" }[code % 10];
   const base = SETTING_INFO[group];
   if (!base) return null;
-  const sizeText = group === 4 ? ["", "（都市部に近い）", "（やや離れている）", "（かなり離れている）"][code % 10] : size ? `（規模: ${size}）` : "";
-  return { group, text: base.text, cls: base.cls, desc: `${base.desc} ${sizeText} NCES コード ${code}` };
+  if (group === 1) {
+    const cityText = { 1: "人口25万人以上の大都市の中、またはすぐ近く", 2: "人口10〜25万人の中規模な都市", 3: "人口10万人未満の小さな市（大学町など）" }[code % 10];
+    const cityLabel = { 1: "🏙 大都市", 2: "🏙 中都市", 3: "🏙 小都市" }[code % 10] ?? base.text;
+    return { group, text: cityLabel, cls: base.cls, desc: `${base.desc} ${cityText}`.trim() };
+  }
+  const sizeText = group === 4 ?["", "（都市部に近い）", "（やや離れている）", "（かなり離れている）"][code % 10] : size ? `（規模: ${size}）` : "";
+  return { group, text: base.text, cls: base.cls, desc: `${base.desc} ${sizeText}`.trim() };
 }
 const CHANCE_HIGH = 6;
 const CHANCE_MID = 4;
@@ -1612,7 +1617,7 @@ function renderExplorer() {
       const ch = mfChance(col);
       if (!ch || ch.level < Number(state.filters.chance)) return false;
     }
-    // Campus setting: "1,2" style list of groups (1 都心 / 2 郊外 / 3 田舎 / 4 ド田舎); unclassified colleges are excluded while active
+    // Campus setting: "1,2" style list of groups (1 都市 / 2 郊外 / 3 田舎 / 4 ド田舎); unclassified colleges are excluded while active
     if (state.filters.setting !== "ALL") {
       const si = settingInfo(col);
       if (!si || !state.filters.setting.split(",").includes(String(si.group))) return false;
@@ -1655,6 +1660,9 @@ function renderExplorer() {
     TOTAL_ASC: { val: c => (c.annualTuitionUSD > 0 ? c.annualTuitionUSD + (c.roomAndBoardUSD || 0) : null), dir: 1 },
     TOTAL_DESC: { val: c => (c.annualTuitionUSD > 0 ? c.annualTuitionUSD + (c.roomAndBoardUSD || 0) : null), dir: -1 },
     STRENGTH_DESC: { val: c => (Number.isFinite(c.strengthLevel) ? c.strengthLevel : null), dir: -1 },
+    ENROLL_DESC: { val: c => (Number.isFinite(c.enrollmentTotal) ? c.enrollmentTotal : null), dir: -1 },
+    ENROLL_ASC: { val: c => (Number.isFinite(c.enrollmentTotal) ? c.enrollmentTotal : null), dir: 1 },
+    INTL_ALL_DESC: { val: c => (Number.isFinite(c.intlStudentPct) ? c.intlStudentPct : null), dir: -1 },
     // Sr・Gr MF count, most first (ties: more MF seniors as a share of the MF group); unverified rosters go last
     CHANCE_DESC: { val: c => { const ch = mfChance(c); return ch ? ch.sr * 1000 + ch.pct : null; }, dir: -1 },
     INTL_PCT_DESC: { val: c => (intlOf(c) ? intlOf(c).pct : null), dir: -1 },
@@ -1768,6 +1776,16 @@ function renderExplorer() {
             <div>
               <span class="text-slate-500 block">学費＋寮費 合計</span>
               <span class="font-semibold text-emerald-300">${col.annualTuitionUSD ? "$" + (col.annualTuitionUSD + (col.roomAndBoardUSD || 0)).toLocaleString() + "/yr" + (col.roomAndBoardUSD ? "" : " <span class=\"text-slate-500 font-normal\">(寮費除く)</span>") : "要確認"}</span>
+            </div>
+            <div class="col-span-2">
+              <span class="text-slate-500 block" title="米教育省 IPEDS (2023年秋) の公式統計。大学全体の人数で、サッカー部の人数ではありません">大学の規模 (学生数) / 留学生の割合</span>
+              ${(() => {
+                const t = col.enrollmentTotal, u = col.enrollmentUndergrad, p = col.intlStudentPct, up = col.intlUndergradPct;
+                if (!Number.isFinite(t)) return `<span class="font-semibold text-slate-500">不明</span>`;
+                const size = t >= 20000 ? "大規模" : t >= 8000 ? "中〜大規模" : t >= 3000 ? "中規模" : t >= 1000 ? "小規模" : "超小規模";
+                return `<span class="font-bold text-teal-300">${t.toLocaleString()}名</span> <span class="text-slate-400">(${size}${Number.isFinite(u) ? " / 学部生 " + u.toLocaleString() + "名" : ""})</span>
+                  <span class="text-slate-500">|</span> 留学生 <span class="font-bold text-sky-300">${Number.isFinite(p) ? p + "%" : "不明"}</span>${Number.isFinite(up) && up !== p ? ` <span class="text-slate-400">(学部生 ${up}%)</span>` : ""}`;
+              })()}
             </div>
             <div>
               <span class="text-slate-500 block">Target GPA / TOEFL</span>
@@ -2001,6 +2019,8 @@ function openCompareModal() {
     { label: "合格者の目安GPA", text: c => (c.targetGPA ?? "未確認"), val: c => num(c.targetGPA), best: "min" },
     { label: "編入の最低GPA", text: c => (c.transferMinGPA ?? "未確認"), val: c => num(c.transferMinGPA), best: "min" },
     { label: "最低TOEFL", text: c => (c.minTOEFL ?? "未確認"), val: c => num(c.minTOEFL), best: "min" },
+    { label: "学生数 (大学全体)", text: c => (Number.isFinite(c.enrollmentTotal) ? c.enrollmentTotal.toLocaleString() + "名" : "不明") },
+    { label: "留学生の割合 (大学全体)", text: c => (Number.isFinite(c.intlStudentPct) ? c.intlStudentPct + "%" : "不明"), val: c => num(c.intlStudentPct), best: "max" },
     { label: "留学生受入度", text: c => `${c.intlFriendlyRating || "-"} (${c.intlRosterPct || "-"})` },
     { label: "留学生比率 (ロスター)", text: c => { const p = intlPct(c); return p === null ? "要確認" : p + "%"; }, val: intlPct, best: "max" },
     { label: "日本人選手", text: c => c.japanesePlayers || c.japaneseRosterInfo || "-" },
@@ -2092,6 +2112,9 @@ function openCollegeDetailModal(collegeId) {
         </div>
         <div class="p-3 bg-slate-800 rounded-xl border border-slate-700 space-y-1">
           <span class="text-xs font-bold text-slate-400 uppercase">Academic & Admission</span>
+          <p class="text-xs text-slate-300">• 学生数 (全体): <strong class="text-white">${Number.isFinite(col.enrollmentTotal) ? col.enrollmentTotal.toLocaleString() + "名" + (Number.isFinite(col.enrollmentUndergrad) ? " (学部生 " + col.enrollmentUndergrad.toLocaleString() + "名)" : "") : '<span class="text-slate-500">不明</span>'}</strong></p>
+          <p class="text-xs text-slate-300">• 留学生の割合 (大学全体): <strong class="text-white">${Number.isFinite(col.intlStudentPct) ? col.intlStudentPct + "%" : '<span class="text-slate-500">不明</span>'}</strong>${Number.isFinite(col.intlUndergradPct) ? ` <span class="text-slate-400">(学部生 ${col.intlUndergradPct}%)</span>` : ""}</p>
+          ${Number.isFinite(col.ipedsTuitionOutState) ? `<p class="text-xs text-slate-300">• 公式統計の授業料+必須費用: <strong class="text-white">$${col.ipedsTuitionOutState.toLocaleString()}</strong>${Number.isFinite(col.ipedsTuitionInState) && col.ipedsTuitionInState !== col.ipedsTuitionOutState ? ` <span class="text-slate-400">(州内 $${col.ipedsTuitionInState.toLocaleString()})</span>` : ""} <span class="text-slate-500">(${esc(col.ipedsYear || "")}・IPEDS)</span></p>` : ""}
           <p class="text-xs text-slate-300">• 合格者の目安GPA: <strong class="text-white">${Number.isFinite(col.targetGPA) ? esc(col.targetGPA) : '<span class="text-slate-500">未確認</span>'}</strong>${col.gpaBasis ? ` <span class="text-slate-400">(${esc(GPA_BASIS_LABEL[col.gpaBasis] || col.gpaBasis)})</span>` : ""}</p>
           <p class="text-xs text-slate-300">• 編入の最低GPA: <strong class="text-white">${Number.isFinite(col.transferMinGPA) ? esc(col.transferMinGPA) : '<span class="text-slate-500">未確認</span>'}</strong></p>
           <p class="text-xs text-slate-300">• 最低TOEFL (iBT): <strong class="text-white">${Number.isFinite(col.minTOEFL) ? esc(col.minTOEFL) : '<span class="text-slate-500">未確認</span>'}</strong>${Number.isFinite(col.minIELTS) ? ` <span class="text-slate-400">/ IELTS ${esc(col.minIELTS)}</span>` : ""}</p>

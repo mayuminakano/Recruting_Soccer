@@ -701,11 +701,11 @@
                 <label class="text-[11px] font-bold text-slate-400 block mb-1" title="NCES (米教育省) の立地分類をもとにしています">学校の立地</label>
                 <select id="filter-setting" class="w-full bg-slate-800 border border-slate-700 rounded-lg p-2 text-xs text-white">
                   <option value="ALL">指定なし</option>
-                  <option value="1">🏙 都心</option>
+                  <option value="1">🏙 都市</option>
                   <option value="2">🏘 郊外</option>
                   <option value="3">🌳 田舎</option>
                   <option value="4">🌾 ド田舎</option>
-                  <option value="1,2">都心 + 郊外 (都会寄り)</option>
+                  <option value="1,2">都市 + 郊外 (都会寄り)</option>
                   <option value="3,4">田舎 + ド田舎 (自然・静か)</option>
                 </select>
               </div>
@@ -733,7 +733,10 @@
                   <option value="TOTAL_DESC">学費＋寮費・食費 高い順</option>
                   <option value="STRENGTH_DESC">強豪度 高い順 (★5 → ★1)</option>
                   <option value="CHANCE_DESC">卒業予定MF(Sr・Gr)が多い順 = リクルートチャンス</option>
-                  <option value="INTL_PCT_DESC">留学生比率 高い順</option>
+                  <option value="ENROLL_DESC">学生数 多い順 (大学の規模)</option>
+                  <option value="ENROLL_ASC">学生数 少ない順 (小さな大学)</option>
+                  <option value="INTL_ALL_DESC">留学生の割合 高い順 (大学全体)</option>
+                  <option value="INTL_PCT_DESC">留学生比率 高い順 (サッカー部)</option>
                   <option value="INTL_PCT_ASC">留学生比率 低い順</option>
                   <option value="JP_PRESENT">日本人選手 いる順 (不明も「いる」扱い)</option>
                 </select>
@@ -1236,7 +1239,7 @@
   </div>
 
   <!-- Scripts -->
-  <script src="data.js?v=20261212a"></script>
-  <script src="app.js?v=20261212a"></script>
+  <script src="data.js?v=20261212b"></script>
+  <script src="app.js?v=20261212b"></script>
 </body>
 </html>
