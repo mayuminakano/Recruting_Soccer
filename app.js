@@ -1900,9 +1900,9 @@ function renderExplorer() {
               <a href="${esc(col.questionnaireUrl)}" target="_blank" rel="noopener noreferrer" class="px-2 py-1.5 text-[11px] font-semibold ${sent ? 'text-emerald-300 bg-emerald-950/60 border-emerald-600/60' : 'text-amber-300 hover:text-white bg-amber-950/60 hover:bg-amber-800 border-amber-600/50'} border rounded-lg transition flex items-center gap-1" title="${sent ? "提出済 " + esc(qp.questionnaireSubmittedAt) + " (もう一度開く)" : "オンライン質問票を開く"}">
                 <i data-lucide="file-text" class="w-3 h-3"></i> ${sent ? "✅ 質問票 提出済" : "質問票"}
               </a>` : (sent ? `<span class="px-2 py-1.5 text-[11px] font-semibold text-emerald-300 bg-emerald-950/60 border border-emerald-600/60 rounded-lg">✅ 質問票 提出済</span>` : "");
-              // The submitted flag lives on the pipeline entry, so the toggle is offered only for colleges already managed there
-              const toggle = qp ? `
-              <button onclick="toggleQuestionnaireSubmitted(${jsArg(qp.id)})" class="px-1.5 py-1.5 text-[11px] rounded-lg bg-slate-700/80 hover:bg-slate-600 text-slate-100" title="${sent ? "提出済を取り消す (" + esc(qp.questionnaireSubmittedAt) + ")" : "質問票を提出したら押す"}">${sent ? "取消" : "提出済にする"}</button>` : "";
+              // The submitted flag lives on the pipeline entry; for a college not managed yet, pressing it adds the college first
+              const toggle = `
+              <button onclick="toggleQuestionnaireByCollege(${jsArg(col.id)})" class="px-1.5 py-1.5 text-[11px] rounded-lg bg-slate-700/80 hover:bg-slate-600 text-slate-100" title="${sent ? "提出済を取り消す (" + esc(qp.questionnaireSubmittedAt) + ")" : (qp ? "質問票を提出したら押す" : "質問票を提出したら押す（この大学を管理に追加します）")}">${sent ? "取消" : "提出済にする"}</button>`;
               return link + toggle;
             })()}
             ${col.campUrl ? `
@@ -1912,10 +1912,19 @@ function renderExplorer() {
             ` : ''}
           </div>
 
-          <div class="flex items-center gap-1.5">
+          <div class="flex flex-wrap items-center gap-1.5">
             <button onclick="prepareEmailForCollege(${jsArg(col.id)})" class="px-2.5 py-1.5 text-xs font-medium text-sky-300 hover:text-white bg-sky-950 hover:bg-sky-700 border border-sky-700 rounded-lg transition flex items-center gap-1" title="この大学向けにメールを作成">
               <i data-lucide="mail" class="w-3.5 h-3.5"></i>
             </button>
+            ${(!inPipeline || inPipeline.status === "Prospect") ? `
+              <button onclick="setStatusFromExplorer(${jsArg(col.id)}, 'Contacted')" class="px-2 py-1.5 text-[11px] font-semibold text-blue-200 hover:text-white bg-blue-950/70 hover:bg-blue-800 border border-blue-700/70 rounded-lg transition flex items-center gap-1 whitespace-nowrap" title="メールを送ったら押す（${inPipeline ? "" : "この大学を管理に追加し、"}ステータスを「メール送付済」にして${FOLLOW_UP_DAYS}日後のフォローアップを設定します）">
+                <i data-lucide="send" class="w-3 h-3"></i> メール送付済
+              </button>
+            ` : ""}
+            <select onchange="setStatusFromExplorer(${jsArg(col.id)}, this.value)" aria-label="ステータスを変更" title="ステータスを変更（未追加の大学は選ぶと管理に追加されます）" class="bg-slate-900 text-[11px] text-slate-300 rounded-lg px-1.5 py-1.5 border border-slate-700 focus:outline-none max-w-[150px]">
+              ${inPipeline ? "" : `<option value="" selected>ステータス…</option>`}
+              ${PIPELINE_STATUSES.filter(st => inPipeline || st.id !== "Closed").map(st => `<option value="${st.id}" ${inPipeline && st.id === inPipeline.status ? "selected" : ""}>${esc(st.label)}</option>`).join("")}
+            </select>
             ${inPipeline ? `
               <button onclick="switchTab('pipeline')" class="px-2.5 py-1.5 text-xs font-semibold text-emerald-400 bg-emerald-950/80 border border-emerald-700/80 rounded-lg flex items-center gap-1">
                 <i data-lucide="check" class="w-3.5 h-3.5"></i> 管理中
@@ -2642,6 +2651,53 @@ function closeCollegeDirect(collegeId, fromModal = false) {
   showToast(`${col.name} を見送りにしました（「見送り・不合格」タブで確認・戻せます）`);
 }
 
+function newPipelineItem(col) {
+  return {
+    id: "pipe-" + Date.now(),
+    collegeId: col.id,
+    status: "Prospect",
+    addedDate: new Date().toISOString().split("T")[0],
+    lastContactDate: "",
+    offerType: "None",
+    offerAmountUSD: 0,
+    coachContacted: col.headCoach || "",
+    notes: "",
+    nextAction: "初回アプローチメールを準備して送信する",
+    nextActionDate: ""
+  };
+}
+
+// Status change straight from the search list. A college that is not in the pipeline yet is added first.
+function setStatusFromExplorer(collegeId, newStatus) {
+  const col = state.colleges.find(c => c.id === collegeId);
+  if (!col || !PIPELINE_STATUSES.some(st => st.id === newStatus)) { renderExplorer(); return; }
+
+  let item = state.pipeline.find(p => p.collegeId === collegeId);
+  const added = !item;
+  if (!item) {
+    if (newStatus === "Closed") { closeCollegeDirect(collegeId); renderExplorer(); return; }
+    if (!requireProfileFor("ステータスを変更", col.name)) { renderExplorer(); return; }
+    item = newPipelineItem(col);
+    state.pipeline.push(item);
+  }
+
+  const previous = item.status;
+  item.status = newStatus;
+  const scheduled = applyFollowUpOnContacted(item, previous);
+  saveState("pipeline");
+  renderPipeline();
+  renderDashboard();
+  renderExplorer();
+
+  const label = (PIPELINE_STATUSES.find(st => st.id === newStatus) || {}).label || newStatus;
+  const prefix = added ? `${col.name} を管理に追加し、` : "";
+  showToast(newStatus === "Closed"
+    ? `${prefix}${col.name} を見送りにしました（「見送り・不合格」タブで確認・戻せます）`
+    : scheduled
+      ? `${prefix}ステータスを「${label}」にし、${FOLLOW_UP_DAYS}日後（${item.nextActionDate}）にフォローアップメールを設定しました`
+      : `${prefix}ステータスを「${label}」にしました`);
+}
+
 function addToPipelinePrompt(collegeId) {
   const col = state.colleges.find(c => c.id === collegeId);
   if (!col) return;
@@ -2653,19 +2709,7 @@ function addToPipelinePrompt(collegeId) {
     return;
   }
 
-  const newPipe = {
-    id: "pipe-" + Date.now(),
-    collegeId: collegeId,
-    status: "Prospect",
-    addedDate: new Date().toISOString().split("T")[0],
-    lastContactDate: "",
-    offerType: "None",
-    offerAmountUSD: 0,
-    coachContacted: col.headCoach || "",
-    notes: "",
-    nextAction: "初回アプローチメールを準備して送信する",
-    nextActionDate: ""
-  };
+  const newPipe = newPipelineItem(col);
 
   state.pipeline.push(newPipe);
   saveState("pipeline");
@@ -2849,6 +2893,19 @@ function savePipelineEdit(pipeId) {
 function localDateString() {
   const d = new Date();
   return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+}
+
+// Same toggle from the search list; a college that is not in the pipeline yet is added first
+function toggleQuestionnaireByCollege(collegeId) {
+  const col = state.colleges.find(c => c.id === collegeId);
+  if (!col) return;
+  let item = state.pipeline.find(p => p.collegeId === collegeId);
+  if (!item) {
+    if (!requireProfileFor("質問票を提出済に", col.name)) return;
+    item = newPipelineItem(col);
+    state.pipeline.push(item);
+  }
+  toggleQuestionnaireSubmitted(item.id);
 }
 
 // Questionnaire tracking: one click on the kanban card sets today's date as the submission date; click again to undo

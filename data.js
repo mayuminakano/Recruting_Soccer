@@ -1,6 +1,6 @@
 // ==========================================
 // US College Soccer Database & Knowledge Base
-// (Complete Dataset: 426 Men's Colleges across NCAA D1, D2, D3, NAIA, NJCAA, Discontinued)
+// (Complete Dataset: 431 Men's Colleges across NCAA D1, D2, D3, NAIA, NJCAA, Discontinued)
 // ==========================================
 
 const INITIAL_COLLEGES = [
@@ -73,7 +73,7 @@ const INITIAL_COLLEGES = [
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
     "intlFriendlyRating": "High",
     "intlRosterPct": "30% (9/30名)",
-    "notes": "Top 5 national rank. High technical possession.",
+    "notes": "【2026 NCAA D1】ノーシードでベスト16。1回戦でLongwoodに4-1、第2ラウンドで第4シードAkronに2-1で勝利。第3ラウンド(ベスト16)でMarshallに0-0からPK戦7-8で敗退(Marshallはそのまま準優勝)。High technical possession.",
     "tags": [
       "ACC",
       "South",
@@ -263,7 +263,7 @@ const INITIAL_COLLEGES = [
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
     "intlFriendlyRating": "High",
     "intlRosterPct": "19% (6/32名)",
-    "notes": "Texas powerhouse. Multi-million stadium & pro draft output.",
+    "notes": "【2026 NCAA D1】第2シードでCollege Cup(ベスト4)進出。第2ラウンドでBryantに2-0、第3ラウンド(ベスト16)でWisconsinに2-1、準々決勝でSouth Carolinaに3-1で勝利。準決勝でOregon Stateに1-1からPK戦3-5で敗退。Texas powerhouse. Multi-million stadium & pro draft output.",
     "tags": [
       "ACC",
       "South",
@@ -316,7 +316,7 @@ const INITIAL_COLLEGES = [
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
     "intlFriendlyRating": "High",
     "intlRosterPct": "45% (14/31名)",
-    "notes": "2x National Champions (2001, 2011). Dorrance Field.",
+    "notes": "【2026 NCAA D1】第7シードでベスト16。第2ラウンドでUNC Wilmingtonに3-1で勝利。第3ラウンド(ベスト16)で第10シードSouth Carolinaに0-1で敗退。2x National Champions (2001, 2011). Dorrance Field.",
     "tags": [
       "ACC",
       "South",
@@ -619,7 +619,7 @@ const INITIAL_COLLEGES = [
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
     "intlFriendlyRating": "High",
     "intlRosterPct": "48% (15/31名)",
-    "notes": "New era under national champion coach Marc Hubbard.",
+    "notes": "【2026 NCAA D1】ノーシードでベスト16。1回戦でCharlestonに2-1、第2ラウンドで第6シードMarylandに2-1で勝利。第3ラウンド(ベスト16)で第22シードOregon Stateに1-1からPK戦5-6で敗退(Oregon Stateはそのまま優勝)。New era under national champion coach Marc Hubbard.",
     "tags": [
       "ACC",
       "South",
@@ -767,7 +767,7 @@ const INITIAL_COLLEGES = [
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
     "intlFriendlyRating": "High",
     "intlRosterPct": "17% (5/30名)",
-    "notes": "8x NCAA Champions. Iconic soccer tradition.",
+    "notes": "【2026 NCAA D1】第3シードでベスト8。第2ラウンドでMissouri Stateに0-0からPK戦5-4、第3ラウンド(ベスト16)でディフェンディングチャンピオンのWashingtonに3-2で勝利。準々決勝で第22シードOregon Stateに0-2で敗退(Oregon Stateはそのまま優勝)。8x NCAA Champions. Iconic soccer tradition.",
     "tags": [
       "Big Ten",
       "Midwest",
@@ -868,7 +868,7 @@ const INITIAL_COLLEGES = [
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
     "intlFriendlyRating": "High",
     "intlRosterPct": "53% (16/30名)",
-    "notes": "全米王者4回。2024年秋よりBig Ten所属。ロサンゼルス・ウェストウッドの最高峰環境。 【費用】公式2026-27年度 新入生・非居住者(On-Campus)。学費=学費$15,588+キャンパス諸費$842+非居住者追加$39,270+健康保険$3,885。寮費=住居$12,299+食費$7,568。出典 financialaid.ucla.edu/how-aid-works/cost-of-attendance",
+    "notes": "【2026 NCAA D1】第16シードでベスト8。第2ラウンドでOmahaに2-0、第3ラウンド(ベスト16)で第1シードGeorgetownに2-2からPK戦3-2で勝利。準々決勝で第24シードCornellに0-1で敗退。全米王者4回。2024年秋よりBig Ten所属。ロサンゼルス・ウェストウッドの最高峰環境。 【費用】公式2026-27年度 新入生・非居住者(On-Campus)。学費=学費$15,588+キャンパス諸費$842+非居住者追加$39,270+健康保険$3,885。寮費=住居$12,299+食費$7,568。出典 financialaid.ucla.edu/how-aid-works/cost-of-attendance",
     "tags": [
       "Big Ten",
       "West",
@@ -919,7 +919,7 @@ const INITIAL_COLLEGES = [
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
     "intlFriendlyRating": "High",
     "intlRosterPct": "0% (0/30名)",
-    "notes": "2021 National Runner-up. Top West Coast powerhouse. 【費用】公式2026-27年度 Seattleキャンパス非居住者(公式に『留学生は非居住者授業料』と明記)。学費=非居住者授業料・諸費$45,789(U-Pass $210含む)。寮費=Housing & food $18,858(On/Off campus共通の公式額)。留学生手数料・保険は公式表に記載なし(別途かかる可能性)。出典 admit.washington.edu/costs/coa",
+    "notes": "【2026 NCAA D1】第19シード。ディフェンディングチャンピオンとして出場し、1回戦でCleveland Stateに3-0、第2ラウンドでWest Virginiaに延長1-0で勝利。第3ラウンド(ベスト16)で第3シードIndianaに2-3で敗れ、連覇ならず。2021 National Runner-up. Top West Coast powerhouse. 【費用】公式2026-27年度 Seattleキャンパス非居住者(公式に『留学生は非居住者授業料』と明記)。学費=非居住者授業料・諸費$45,789(U-Pass $210含む)。寮費=Housing & food $18,858(On/Off campus共通の公式額)。留学生手数料・保険は公式表に記載なし(別途かかる可能性)。出典 admit.washington.edu/costs/coa",
     "tags": [
       "Big Ten",
       "West",
@@ -1163,7 +1163,7 @@ const INITIAL_COLLEGES = [
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
     "intlFriendlyRating": "High",
     "intlRosterPct": "19% (5/27名)",
-    "notes": "1995 Champions. McClimon Track/Soccer Complex.",
+    "notes": "【2026 NCAA D1】第15シードでベスト16。第2ラウンドで第18シードCharlotteに2-0で勝利。第3ラウンド(ベスト16)で第2シードSMUに1-2で敗退。1995 Champions. McClimon Track/Soccer Complex.",
     "tags": [
       "Big Ten",
       "Midwest",
@@ -1260,7 +1260,7 @@ const INITIAL_COLLEGES = [
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール) + 100% Need-based Aid",
     "intlFriendlyRating": "High",
     "intlRosterPct": "29% (8/28名)",
-    "notes": "2019 National Champions. Exceptional possession soccer.",
+    "notes": "【2026 NCAA D1】第1シードでベスト16。第2ラウンドでSyracuseに3-1で勝利。第3ラウンド(ベスト16)で第16シードUCLAに2-2からPK戦2-3で敗退。2019 National Champions. Exceptional possession soccer.",
     "tags": [
       "Big East",
       "Northeast",
@@ -1860,7 +1860,7 @@ const INITIAL_COLLEGES = [
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
     "intlFriendlyRating": "Extremely High",
     "intlRosterPct": "81% (22/27名)",
-    "notes": "2020 National Champions. International heavy recruiting.",
+    "notes": "【2026 NCAA D1】第20シードで全米準優勝(決勝進出)。1回戦でBowling Greenに4-0、第2ラウンドで第13シードMichigan Stateに0-0からPK戦5-3、第3ラウンド(ベスト16)でWake Forestに0-0からPK戦8-7、準々決勝で第12シードKansas Cityに2-2からPK戦3-1、準決勝で第24シードCornellに1-0で勝利。決勝でOregon Stateに0-1で惜敗。2020 National Champions. International heavy recruiting.",
     "tags": [
       "Sun Belt",
       "Midwest",
@@ -2105,7 +2105,7 @@ const INITIAL_COLLEGES = [
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
     "intlFriendlyRating": "High",
     "intlRosterPct": "63% (17/27名)",
-    "notes": "Stone Stadium (The Graveyard). Top SEC soccer tradition.",
+    "notes": "【2026 NCAA D1】第10シードでベスト8。第2ラウンドでPortlandに0-0からPK戦5-3、第3ラウンド(ベスト16)で第7シードUNCに1-0で勝利。準々決勝で第2シードSMUに1-3で敗退。Stone Stadium (The Graveyard). Top SEC soccer tradition.",
     "tags": [
       "Sun Belt",
       "South",
@@ -2827,7 +2827,7 @@ const INITIAL_COLLEGES = [
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール) + 100% Need-based Aid",
     "intlFriendlyRating": "High",
     "intlRosterPct": "13% (4/30名)",
-    "notes": "Berman Field. Consistent Ivy title contender & NCAA sweet 16.",
+    "notes": "【2026 NCAA D1】第24シードでCollege Cup(ベスト4)進出。1回戦でFairleigh Dickinsonに6-0、第2ラウンドで第9シードRutgersに延長2-1、第3ラウンド(ベスト16)でGrand Canyonに5-0、準々決勝でUCLAに1-0で勝利。準決勝でMarshallに0-1で敗退。Berman Field. Consistent Ivy title contender.",
     "tags": [
       "Ivy League",
       "Northeast",
@@ -3731,7 +3731,7 @@ const INITIAL_COLLEGES = [
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
     "intlFriendlyRating": "High",
     "intlRosterPct": "24% (7/29名)",
-    "notes": "Paul Lorenz Field. #1 Overall NCAA Seed in 2021 & elite MLS picks. 【費用】公式2026-27年度 Corvallis Campus 非居住者学部生(15単位×3学期)。学費=授業料・諸費$42,459。寮費=Living Expenses(食費・住居)$18,066。留学生手数料・保険は公式表に記載なし(別途かかる可能性)。出典 financialaid.oregonstate.edu/cost-attendance",
+    "notes": "【2026 NCAA D1】第22シードから初の全米優勝！1回戦でCal State Bakersfieldに4-0、第2ラウンドで第11シードLouisvilleに1-0、第3ラウンド(ベスト16)でNC Stateに1-1からPK戦6-5、準々決勝で第3シードIndianaに2-0、準決勝で第2シードSMUに1-1からPK戦5-3、決勝でMarshallに1-0で勝利。Paul Lorenz Field. #1 Overall NCAA Seed in 2021 & elite MLS picks. 【費用】公式2026-27年度 Corvallis Campus 非居住者学部生(15単位×3学期)。学費=授業料・諸費$42,459。寮費=Living Expenses(食費・住居)$18,066。留学生手数料・保険は公式表に記載なし(別途かかる可能性)。出典 financialaid.oregonstate.edu/cost-attendance",
     "tags": [
       "Pac-12",
       "West",
@@ -5228,7 +5228,7 @@ const INITIAL_COLLEGES = [
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
     "intlFriendlyRating": "High",
     "intlRosterPct": "53% (16/30名)",
-    "notes": "Virtue Field. 2022 NCAA National Quarterfinalists (Elite 8).",
+    "notes": "【2026 NCAA D1】ノーシードでベスト16。1回戦でNorth Floridaに2-1、第2ラウンドで第5シードClemsonに0-0からPK戦6-5で勝利。第3ラウンド(ベスト16)で第12シードKansas Cityに0-1で敗退。Virtue Field. 2022 NCAA National Quarterfinalists (Elite 8).",
     "tags": [
       "America East",
       "Northeast",
@@ -6079,7 +6079,7 @@ const INITIAL_COLLEGES = [
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
     "intlFriendlyRating": "High",
     "intlRosterPct": "63% (19/30名)",
-    "notes": "GCU Stadium (top soccer stadium in US with 6,000+ fans).",
+    "notes": "【2026 NCAA D1】ノーシードでベスト16。1回戦でSan Diegoに延長3-2、第2ラウンドで第8シードPittsburghに延長1-0で勝利。第3ラウンド(ベスト16)でCornellに0-5で敗退。GCU Stadium (top soccer stadium in US with 6,000+ fans).",
     "tags": [
       "Mountain West",
       "West",
@@ -6673,7 +6673,7 @@ const INITIAL_COLLEGES = [
     "scholarshipMax": "Max 28 (Roster Limit: 28 / 新ルール)",
     "intlFriendlyRating": "High",
     "intlRosterPct": "59% (19/32名)",
-    "notes": "Durwood Soccer Stadium in heart of Kansas City soccer capital.",
+    "notes": "【2026 NCAA D1】第12シードでベスト8。第2ラウンドで第21シードStanfordに3-3からPK戦3-0、第3ラウンド(ベスト16)でVermontに1-0で勝利。準々決勝で第20シードMarshallに2-2からPK戦1-3で敗退(Marshallはそのまま準優勝)。Durwood Soccer Stadium in heart of Kansas City soccer capital.",
     "tags": [
       "Summit League",
       "Midwest",
@@ -13525,14 +13525,14 @@ const INITIAL_COLLEGES = [
     "conference": "Sunshine State",
     "gender": "Men",
     "mascot": "Tritons",
-    "headCoach": "",
-    "coachEmail": "",
+    "headCoach": "Joe Ilett",
+    "coachEmail": "ilettjp1@eckerd.edu",
     "annualTuitionUSD": 55000,
     "roomAndBoardUSD": 16000,
     "scholarshipMax": "Max 9.0 scholarships (D2)",
     "intlFriendlyRating": "High",
     "intlRosterPct": "38% (15/40名)",
-    "notes": "NCAA D2 / Sunshine State。学費・寮費は概算。ヘッドコーチ・コーチ連絡先・ロースター(日本人在籍)は公式サイトで要確認。",
+    "notes": "NCAA D2 / Sunshine State。学費・寮費は概算。ヘッドコーチは公式サイトのコーチ一覧(2026年版)で確認済み。ロースター(日本人在籍)は公式サイトで要確認。",
     "tags": [
       "NCAA D2",
       "Sunshine State",
@@ -13559,7 +13559,9 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 50374,
     "ipedsTuitionOutState": 50374,
     "ipedsName": "Eckerd College",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "siteUrl": "https://eckerdtritons.com/sports/mens-soccer",
+    "coachVerified": true
   },
   {
     "id": "flagler-mens",
@@ -13835,7 +13837,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 5751,
     "ipedsTuitionOutState": 16805,
     "ipedsName": "Columbus State University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "siteUrl": "https://csucougars.com/sports/mens-soccer"
   },
   {
     "id": "northgeorgia-mens",
@@ -14021,7 +14024,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 3571,
     "ipedsTuitionOutState": 7571,
     "ipedsName": "University of North Carolina at Pembroke",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "siteUrl": "https://uncpbraves.com/sports/mens-soccer"
   },
   {
     "id": "belmontabbey-mens",
@@ -14168,14 +14172,14 @@ const INITIAL_COLLEGES = [
     "conference": "South Atlantic",
     "gender": "Men",
     "mascot": "Eagles",
-    "headCoach": "",
+    "headCoach": "Stephen Lyons",
     "coachEmail": "",
     "annualTuitionUSD": 36000,
     "roomAndBoardUSD": 10000,
     "scholarshipMax": "Max 9.0 scholarships (D2)",
     "intlFriendlyRating": "High",
     "intlRosterPct": "要確認",
-    "notes": "NCAA D2 / South Atlantic。学費・寮費は概算。ヘッドコーチ・コーチ連絡先・ロースター(日本人在籍)は公式サイトで要確認。",
+    "notes": "NCAA D2 / South Atlantic。学費・寮費は概算。ヘッドコーチは公式サイトのコーチ一覧(2026年版)で確認済み。ヘッドコーチ本人のメールは公式ページに載っておらず未登録。ロースター(日本人在籍)は公式サイトで要確認。",
     "tags": [
       "NCAA D2",
       "South Atlantic",
@@ -14186,7 +14190,7 @@ const INITIAL_COLLEGES = [
     "rosterStats": "要確認",
     "questionnaireUrl": "https://www.google.com/search?q=Carson-Newman+University+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=Carson-Newman+University+Soccer+ID+Camp",
-    "siteUrl": "https://www.cn.edu/event/mens-soccer-at-anderson-s-c",
+    "siteUrl": "https://cneagles.com/sports/m-soccer",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2020-21～2022-23",
     "localeCode": 23,
@@ -14203,7 +14207,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 34700,
     "ipedsTuitionOutState": 34700,
     "ipedsName": "Carson-Newman University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "coachVerified": true
   },
   {
     "id": "marshill-mens",
@@ -14302,14 +14307,14 @@ const INITIAL_COLLEGES = [
     "conference": "South Atlantic",
     "gender": "Men",
     "mascot": "Pioneers",
-    "headCoach": "",
-    "coachEmail": "",
+    "headCoach": "Kyle Hughes",
+    "coachEmail": "khughes@tusculum.edu",
     "annualTuitionUSD": 32000,
     "roomAndBoardUSD": 11000,
     "scholarshipMax": "Max 9.0 scholarships (D2)",
     "intlFriendlyRating": "High",
     "intlRosterPct": "要確認",
-    "notes": "NCAA D2 / South Atlantic。学費・寮費は概算。ヘッドコーチ・コーチ連絡先・ロースター(日本人在籍)は公式サイトで要確認。",
+    "notes": "NCAA D2 / South Atlantic。学費・寮費は概算。ヘッドコーチは公式サイトのコーチ一覧(2026年版)で確認済み。ロースター(日本人在籍)は公式サイトで要確認。",
     "tags": [
       "NCAA D2",
       "South Atlantic",
@@ -14330,7 +14335,9 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 28500,
     "ipedsTuitionOutState": 28500,
     "ipedsName": "Tusculum University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "siteUrl": "https://tusculumpioneers.com/sports/msoc",
+    "coachVerified": true
   },
   {
     "id": "lincolnmemorial-mens",
@@ -14706,14 +14713,14 @@ const INITIAL_COLLEGES = [
     "conference": "GLIAC",
     "gender": "Men",
     "mascot": "Rangers",
-    "headCoach": "",
-    "coachEmail": "",
+    "headCoach": "Jason Zitzke",
+    "coachEmail": "zitzke@uwp.edu",
     "annualTuitionUSD": 15000,
     "roomAndBoardUSD": 9500,
     "scholarshipMax": "Max 9.0 scholarships (D2)",
     "intlFriendlyRating": "High",
     "intlRosterPct": "29% (10/34名)",
-    "notes": "NCAA D2 / GLIAC。学費・寮費は概算。ヘッドコーチ・コーチ連絡先・ロースター(日本人在籍)は公式サイトで要確認。 【所属変更】GLVCからGLIACへ（NCAA D2一覧に基づく。加盟時期は未確認）。",
+    "notes": "NCAA D2 / GLIAC。学費・寮費は概算。ヘッドコーチは公式サイトのコーチ一覧(2026年版)で確認済み。ロースター(日本人在籍)は公式サイトで要確認。 【所属変更】GLVCからGLIACへ（NCAA D2一覧に基づく。加盟時期は未確認）。",
     "tags": [
       "NCAA D2",
       "GLIAC",
@@ -14738,7 +14745,9 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 7855,
     "ipedsTuitionOutState": 16497,
     "ipedsName": "University of Wisconsin-Parkside",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "siteUrl": "https://parksiderangers.com/sports/mens-soccer",
+    "coachVerified": true
   },
   {
     "id": "illinoisspringfield-mens",
@@ -14750,14 +14759,14 @@ const INITIAL_COLLEGES = [
     "conference": "GLVC",
     "gender": "Men",
     "mascot": "Prairie Stars",
-    "headCoach": "",
+    "headCoach": "Graham Shaw",
     "coachEmail": "",
     "annualTuitionUSD": 17000,
     "roomAndBoardUSD": 10000,
     "scholarshipMax": "Max 9.0 scholarships (D2)",
     "intlFriendlyRating": "High",
     "intlRosterPct": "37% (11/30名)",
-    "notes": "NCAA D2 / GLVC。学費・寮費は概算。ヘッドコーチ・コーチ連絡先・ロースター(日本人在籍)は公式サイトで要確認。",
+    "notes": "NCAA D2 / GLVC。学費・寮費は概算。ヘッドコーチは公式サイトのコーチ一覧(2026年版)で確認済み。ヘッドコーチ本人のメールは公式ページに載っておらず未登録。ロースター(日本人在籍)は公式サイトで要確認。",
     "tags": [
       "NCAA D2",
       "GLVC",
@@ -14782,7 +14791,9 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 12252,
     "ipedsTuitionOutState": 22017,
     "ipedsName": "University of Illinois Springfield",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "siteUrl": "https://uisprairiestars.com/sports/mens-soccer",
+    "coachVerified": true
   },
   {
     "id": "walsh-mens",
@@ -15259,14 +15270,14 @@ const INITIAL_COLLEGES = [
     "conference": "NE-10",
     "gender": "Men",
     "mascot": "Greyhounds",
-    "headCoach": "",
-    "coachEmail": "",
+    "headCoach": "Tom Heimreid",
+    "coachEmail": "tb.heimreid@assumption.edu",
     "annualTuitionUSD": 45000,
     "roomAndBoardUSD": 15000,
     "scholarshipMax": "Max 9.0 scholarships (D2)",
     "intlFriendlyRating": "High",
     "intlRosterPct": "16% (7/44名)",
-    "notes": "NCAA D2 / NE-10。学費・寮費は概算。ヘッドコーチ・コーチ連絡先・ロースター(日本人在籍)は公式サイトで要確認。",
+    "notes": "NCAA D2 / NE-10。学費・寮費は概算。ヘッドコーチは公式サイトのコーチ一覧(2026年版)で確認済み。ロースター(日本人在籍)は公式サイトで要確認。",
     "tags": [
       "NCAA D2",
       "NE-10",
@@ -15287,7 +15298,9 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 49414,
     "ipedsTuitionOutState": 49414,
     "ipedsName": "Assumption University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "siteUrl": "https://assumptiongreyhounds.com/sports/mens-soccer",
+    "coachVerified": true
   },
   {
     "id": "pace-mens",
@@ -15886,14 +15899,14 @@ const INITIAL_COLLEGES = [
     "conference": "PacWest",
     "gender": "Men",
     "mascot": "Silverswords",
-    "headCoach": "",
-    "coachEmail": "",
+    "headCoach": "Joshua Woodard",
+    "coachEmail": "msoccer@chaminade.edu",
     "annualTuitionUSD": 32000,
     "roomAndBoardUSD": 17000,
     "scholarshipMax": "Max 9.0 scholarships (D2)",
     "intlFriendlyRating": "High",
     "intlRosterPct": "要確認",
-    "notes": "NCAA D2 / PacWest。学費・寮費は概算。ヘッドコーチ・コーチ連絡先・ロースター(日本人在籍)は公式サイトで要確認。",
+    "notes": "NCAA D2 / PacWest。学費・寮費は概算。ヘッドコーチは公式サイトのコーチ一覧(2026年版)で確認済み。ロースター(日本人在籍)は公式サイトで要確認。",
     "tags": [
       "NCAA D2",
       "PacWest",
@@ -15914,7 +15927,9 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 29970,
     "ipedsTuitionOutState": 29970,
     "ipedsName": "Chaminade University of Honolulu",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "siteUrl": "https://goswords.com/sports/mens-soccer",
+    "coachVerified": true
   },
   {
     "id": "fresnopacific-mens",
@@ -16194,7 +16209,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 7424,
     "ipedsTuitionOutState": 19304,
     "ipedsName": "San Francisco State University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "siteUrl": "https://sfstategators.com/sports/mens-soccer"
   },
   {
     "id": "westernwashington-mens",
@@ -16435,14 +16451,14 @@ const INITIAL_COLLEGES = [
     "conference": "RMAC",
     "gender": "Men",
     "mascot": "Cougars",
-    "headCoach": "",
-    "coachEmail": "",
+    "headCoach": "Caleb Cole",
+    "coachEmail": "cacole@ccu.edu",
     "annualTuitionUSD": 33000,
     "roomAndBoardUSD": 11000,
     "scholarshipMax": "Max 9.0 scholarships (D2)",
     "intlFriendlyRating": "High",
     "intlRosterPct": "16% (5/32名)",
-    "notes": "NCAA D2 / RMAC。学費・寮費は概算。ヘッドコーチ・コーチ連絡先・ロースター(日本人在籍)は公式サイトで要確認。",
+    "notes": "NCAA D2 / RMAC。学費・寮費は概算。ヘッドコーチは公式サイトのコーチ一覧(2026年版)で確認済み。ロースター(日本人在籍)は公式サイトで要確認。",
     "tags": [
       "NCAA D2",
       "RMAC",
@@ -16463,7 +16479,9 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 39266,
     "ipedsTuitionOutState": 39266,
     "ipedsName": "Colorado Christian University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "siteUrl": "https://ccucougars.com/sports/mens-soccer",
+    "coachVerified": true
   },
   {
     "id": "stedwards-mens",
@@ -16571,14 +16589,14 @@ const INITIAL_COLLEGES = [
     "conference": "Lone Star",
     "gender": "Men",
     "mascot": "Patriots",
-    "headCoach": "",
-    "coachEmail": "",
+    "headCoach": "Kenny Jones",
+    "coachEmail": "menssoccer@uttyler.edu",
     "annualTuitionUSD": 22000,
     "roomAndBoardUSD": 10000,
     "scholarshipMax": "Max 9.0 scholarships (D2)",
     "intlFriendlyRating": "High",
     "intlRosterPct": "37% (13/35名)",
-    "notes": "NCAA D2 / Lone Star。学費・寮費は概算。ヘッドコーチ・コーチ連絡先・ロースター(日本人在籍)は公式サイトで要確認。",
+    "notes": "NCAA D2 / Lone Star。学費・寮費は概算。ヘッドコーチは公式サイトのコーチ一覧(2026年版)で確認済み。ロースター(日本人在籍)は公式サイトで要確認。",
     "tags": [
       "NCAA D2",
       "Lone Star",
@@ -16604,7 +16622,9 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 9920,
     "ipedsTuitionOutState": 25198,
     "ipedsName": "The University of Texas at Tyler",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "siteUrl": "https://uttylerpatriots.com/sports/mens-soccer",
+    "coachVerified": true
   },
   {
     "id": "utpb-mens",
@@ -16634,7 +16654,7 @@ const INITIAL_COLLEGES = [
     "rosterStats": "要確認",
     "questionnaireUrl": "https://www.google.com/search?q=UT+Permian+Basin+Men's+Soccer+Recruiting+Questionnaire",
     "campUrl": "https://www.google.com/search?q=UT+Permian+Basin+Soccer+ID+Camp",
-    "siteUrl": "https://www.utpb.edu/sports/mens-soccer",
+    "siteUrl": "https://utpbfalcons.com/sports/mens-soccer",
     "localeCode": 12,
     "minTOEFL": 79,
     "transferMinGPA": 2,
@@ -19998,6 +20018,211 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionOutState": 30735,
     "ipedsName": "Western Oregon University",
     "ipedsYear": "2023-24"
+  },
+  {
+    "id": "utdallas-mens",
+    "name": "University of Texas at Dallas (UT Dallas)",
+    "location": "Richardson, Texas",
+    "state": "TX",
+    "region": "South",
+    "division": "NCAA D2",
+    "conference": "Lone Star",
+    "gender": "Men",
+    "mascot": "Comets",
+    "headCoach": "Jason Hirsch",
+    "coachEmail": "jason.hirsch@utdallas.edu",
+    "annualTuitionUSD": 40064,
+    "roomAndBoardUSD": 13832,
+    "scholarshipMax": "Max 9.0 scholarships (D2)",
+    "intlFriendlyRating": "Medium",
+    "intlRosterPct": "8% (3/36名)",
+    "notes": "NCAA D2 / Lone Star。2025-07 に D3(American Southwest)から Lone Star に加盟し D2 へ移行中で、NCAA ポストシーズン出場資格は 2026-27 シーズンから(Wikipedia UT Dallas Comets)。United Soccer Coaches D2 ポール外のため強度は未評価。【費用】IPEDS 2023-24年度 州外学生の授業料+諸費$40,064(CHG3AY3)、寮費+食費$13,832(CHG5AY3)。最新の公式額は要確認。留学生の区分・保険料は未確認。ロスターは公式サイト(2026)で確認、守備位置は兼任を含む。出典 https://utdcomets.com/sports/mens-soccer/coaches ; https://utdcomets.com/sports/mens-soccer/roster",
+    "tags": [
+      "D2",
+      "Lone Star",
+      "TX"
+    ],
+    "japanesePlayers": "0名 (公式ロスター確認)",
+    "rosterStats": "公式ロスター全36名 / 留学生3名 / MF 22名 (Sr・Gr 4名) / MFは兼任を含む",
+    "questionnaireUrl": "https://questionnaires.armssoftware.com/d665579a189a",
+    "campUrl": "https://utdcomets.com/sports/2014/3/26/NEWS_0326143810.aspx",
+    "assistantCoach": "Jude Anuwe (Assistant Coach); Jack Peel (Volunteer Assistant Coach); Kevin White (Volunteer Assistant Coach)",
+    "assistantCoachEmail": "jude.anuwe@utdallas.edu",
+    "coachVerified": true,
+    "siteUrl": "https://utdcomets.com/sports/mens-soccer",
+    "localeCode": 12,
+    "enrollmentTotal": 30884,
+    "enrollmentUndergrad": 21329,
+    "intlStudentPct": 3,
+    "intlUndergradPct": 4,
+    "ipedsTuitionInState": 14564,
+    "ipedsTuitionOutState": 40064,
+    "ipedsName": "The University of Texas at Dallas",
+    "ipedsYear": "2023-24"
+  },
+  {
+    "id": "westtexasam-mens",
+    "name": "West Texas A&M University",
+    "location": "Canyon, Texas",
+    "state": "TX",
+    "region": "South",
+    "division": "NCAA D2",
+    "conference": "Lone Star",
+    "gender": "Men",
+    "mascot": "Buffaloes",
+    "headCoach": "Butch Lauffer",
+    "coachEmail": "robert.lauffer@wtamu.edu",
+    "annualTuitionUSD": 10996,
+    "roomAndBoardUSD": 9449,
+    "scholarshipMax": "Max 9.0 scholarships (D2)",
+    "intlFriendlyRating": "High",
+    "intlRosterPct": "27% (12/45名)",
+    "notes": "NCAA D2 / Lone Star。男子サッカーは Lone Star の正式種目ではない時期があり、2016 年に Heartland のアフィリエイトとして参加(Wikipedia Lone Star Conference)。現在の男子サッカーの所属は要確認。United Soccer Coaches D2 ポール外のため強度は未評価。【費用】IPEDS 2023-24年度 州外学生の授業料+諸費$10,996(CHG3AY3)、寮費+食費$9,449(CHG5AY3)。最新の公式額は要確認。公式ロスター(2026)は4名の守備位置・出身地が未掲載のため、MFと留学生の人数は少なめの可能性あり。athletics ドメインは gobuffsgo.com(gobuffs.com ではない)。キャンプページは2025年版。入学時の要件は要確認。出典 https://gobuffsgo.com/sports/mens-soccer/coaches ; https://gobuffsgo.com/sports/mens-soccer/roster ; https://gobuffsgo.com/sports/2025/1/23/2025-camps.aspx",
+    "tags": [
+      "D2",
+      "Lone Star",
+      "TX"
+    ],
+    "japanesePlayers": "0名 (公式ロスター確認 / 出身地不明4名)",
+    "rosterStats": "公式ロスター全45名 / 留学生12名 / MF 11名 (Sr・Gr 4名) / 出身地不明4名",
+    "questionnaireUrl": "https://www.google.com/search?q=West+Texas+A%26M+University+Men's+Soccer+Recruiting+Questionnaire",
+    "campUrl": "https://gobuffsgo.com/sports/2025/1/23/2025-camps.aspx",
+    "assistantCoach": "James Crowder (Associate Head Men's Soccer Coach)",
+    "assistantCoachEmail": "jcrowder@wtamu.edu",
+    "coachVerified": true,
+    "siteUrl": "https://gobuffsgo.com/sports/mens-soccer",
+    "localeCode": 31,
+    "enrollmentTotal": 9034,
+    "enrollmentUndergrad": 6864,
+    "intlStudentPct": 2,
+    "intlUndergradPct": 3,
+    "ipedsTuitionInState": 9101,
+    "ipedsTuitionOutState": 10996,
+    "ipedsName": "West Texas A & M University",
+    "ipedsYear": "2023-24"
+  },
+  {
+    "id": "ucmerced-mens",
+    "name": "UC Merced",
+    "location": "Merced, California",
+    "state": "CA",
+    "region": "West",
+    "division": "NCAA D2",
+    "conference": "CCAA",
+    "gender": "Men",
+    "mascot": "Bobcats",
+    "headCoach": "Albert Martins",
+    "coachEmail": "amartins@ucmerced.edu",
+    "annualTuitionUSD": 44944,
+    "roomAndBoardUSD": 20293,
+    "scholarshipMax": "Max 9.0 scholarships (D2)",
+    "intlFriendlyRating": "Medium",
+    "intlRosterPct": "0% (0/41名)",
+    "notes": "NCAA D2 / CCAA。United Soccer Coaches D2 ポール外のため強度は未評価。所属は Wikipedia で確認(公式ページでの再確認が望ましい)。【費用】IPEDS 2023-24年度 州外学生の授業料+諸費$44,944(CHG3AY3)、寮費+食費$20,293(CHG5AY3)。最新の公式額は要確認。留学生の区分・保険料は未確認。MFは兼任なしの表記(M)のみ数えた。出典 https://ucmercedbobcats.com/sports/mens-soccer/coaches ; https://ucmercedbobcats.com/sports/mens-soccer/roster",
+    "tags": [
+      "D2",
+      "CCAA",
+      "CA"
+    ],
+    "japanesePlayers": "0名 (公式ロスター確認)",
+    "rosterStats": "公式ロスター全41名 / 留学生0名 / MF 18名 (Sr・Gr 6名)",
+    "questionnaireUrl": "https://ucmercedbobcats.com/sports/2023/3/15/recruiting.aspx",
+    "campUrl": "https://ucmercedbobcats.com/sports/2023/2/25/12385_133218164750339127.aspx",
+    "assistantCoach": "Manuel Romero (Assistant Coach); Ricky Rosas (Assistant Coach); Brycen Miller (Assistant Coach)",
+    "assistantCoachEmail": "mromero35@ucmerced.edu, rrosas3@ucmerced.edu, bmiller39@ucmerced.edu",
+    "coachVerified": true,
+    "siteUrl": "https://ucmercedbobcats.com/sports/mens-soccer",
+    "localeCode": 22,
+    "enrollmentTotal": 9147,
+    "enrollmentUndergrad": 8372,
+    "intlStudentPct": 4,
+    "intlUndergradPct": 4,
+    "ipedsTuitionInState": 14167,
+    "ipedsTuitionOutState": 44944,
+    "ipedsName": "University of California-Merced",
+    "ipedsYear": "2023-24"
+  },
+  {
+    "id": "biola-mens",
+    "name": "Biola University",
+    "location": "La Mirada, California",
+    "state": "CA",
+    "region": "West",
+    "division": "NCAA D2",
+    "conference": "PacWest",
+    "gender": "Men",
+    "mascot": "Eagles",
+    "headCoach": "Malik Shaheed",
+    "coachEmail": "bu.men.soccer@biola.edu",
+    "annualTuitionUSD": 46704,
+    "roomAndBoardUSD": 11234,
+    "scholarshipMax": "Max 9.0 scholarships (D2)",
+    "intlFriendlyRating": "High",
+    "intlRosterPct": "19% (6/31名)",
+    "notes": "NCAA D2 / PacWest(2017-18から。それ以前は NAIA の GSAC)。私立(キリスト教系)。United Soccer Coaches D2 ポール外のため強度は未評価。所属は Wikipedia で確認(公式ページでの再確認が望ましい)。【費用】IPEDS 2023-24年度 授業料+諸費$46,704(私立のため留学生も同額、CHG3AY3)、寮費+食費$11,234(CHG5AY3)。最新の公式額は要確認。ヘッドコーチ・アシスタントのメールはチーム共通アドレス(bu.men.soccer@biola.edu)で、個人アドレスは公式ページに載っていない(Dylan Memory のみ個人)。公式サイトは athletics.biola.edu(biolaeagles.com ではない)。守備位置の兼任(D/M、F/M)はMFに数えた。出典 https://athletics.biola.edu/sports/mens-soccer/coaches ; https://athletics.biola.edu/sports/mens-soccer/roster",
+    "tags": [
+      "D2",
+      "PacWest",
+      "CA"
+    ],
+    "japanesePlayers": "0名 (公式ロスター確認)",
+    "rosterStats": "公式ロスター全31名 / 留学生6名 / MF 10名 (Sr・Gr 6名) / MFは兼任を含む",
+    "questionnaireUrl": "https://athletics.biola.edu/sports/2006/11/12/recruiting.aspx",
+    "campUrl": "https://biolamenssoccer.totalcamps.com/About%20Us",
+    "assistantCoach": "Tomislav Jozinovic (Associate Head Coach); Bryan Price (Assistant Coach); Dylan Memory (Assistant Coach); Matthew White (Assistant Coach)",
+    "assistantCoachEmail": "bu.men.soccer@biola.edu, dylan.memory@biola.edu",
+    "coachVerified": true,
+    "siteUrl": "https://athletics.biola.edu/sports/mens-soccer",
+    "localeCode": 21,
+    "enrollmentTotal": 5296,
+    "enrollmentUndergrad": 3395,
+    "intlStudentPct": 7,
+    "intlUndergradPct": 9,
+    "ipedsTuitionInState": 46704,
+    "ipedsTuitionOutState": 46704,
+    "ipedsName": "Biola University",
+    "ipedsYear": "2023-24"
+  },
+  {
+    "id": "thomasjefferson-mens",
+    "name": "Thomas Jefferson University",
+    "location": "Philadelphia, Pennsylvania",
+    "state": "PA",
+    "region": "Northeast",
+    "division": "NCAA D2",
+    "conference": "CACC",
+    "gender": "Men",
+    "mascot": "Rams",
+    "headCoach": "Jason Rocha",
+    "coachEmail": "jason.rocha@jefferson.edu",
+    "annualTuitionUSD": 45683,
+    "roomAndBoardUSD": 17246,
+    "scholarshipMax": "Max 9.0 scholarships (D2)",
+    "intlFriendlyRating": "High",
+    "intlRosterPct": "17% (6/35名)",
+    "notes": "NCAA D2 / CACC(2005-06から)。私立。United Soccer Coaches D2 ポール外のため強度は未評価。所属は Wikipedia で確認(公式ページでの再確認が望ましい)。【費用】IPEDS 2023-24年度 授業料+諸費$45,683(私立のため留学生も同額、CHG3AY3)、寮費+食費$17,246(CHG5AY3)。最新の公式額は要確認。公式サイトは jeffersonrams.com。守備位置の兼任(D/M、F/M)はMFに数えた。出典 https://jeffersonrams.com/sports/mens-soccer/coaches ; https://jeffersonrams.com/sports/mens-soccer/roster",
+    "tags": [
+      "D2",
+      "CACC",
+      "PA"
+    ],
+    "japanesePlayers": "0名 (公式ロスター確認)",
+    "rosterStats": "公式ロスター全35名 / 留学生6名 / MF 17名 (Sr・Gr 5名) / MFは兼任を含む",
+    "questionnaireUrl": "https://questionnaires.armssoftware.com/2bc360af58e1",
+    "campUrl": "https://thomasjeffersonmenssoccer.totalcamps.com/",
+    "assistantCoach": "Alexei King (Assistant Coach/Goalkeepers); Tom Stackhouse (Volunteer Assistant Coach)",
+    "assistantCoachEmail": "alexei.king@jefferson.edu, thomas.stackhouse@jefferson.edu",
+    "coachVerified": true,
+    "siteUrl": "https://jeffersonrams.com/sports/mens-soccer",
+    "localeCode": 11,
+    "enrollmentTotal": 8315,
+    "enrollmentUndergrad": 3731,
+    "intlStudentPct": 4,
+    "intlUndergradPct": 5,
+    "ipedsTuitionInState": 45683,
+    "ipedsTuitionOutState": 45683,
+    "ipedsName": "Thomas Jefferson University",
+    "ipedsYear": "2023-24"
   }
 ];
 
@@ -20170,6 +20395,10 @@ const COLLEGE_DATA_FIXES = {
     "ipedsYear": [
       null,
       "2023-24"
+    ],
+    "notes": [
+      "Top 5 national rank. High technical possession.",
+      "【2026 NCAA D1】ノーシードでベスト16。1回戦でLongwoodに4-1、第2ラウンドで第4シードAkronに2-1で勝利。第3ラウンド(ベスト16)でMarshallに0-0からPK戦7-8で敗退(Marshallはそのまま準優勝)。High technical possession."
     ]
   },
   "universityofvirginia-mens": {
@@ -20448,6 +20677,10 @@ const COLLEGE_DATA_FIXES = {
     "ipedsYear": [
       null,
       "2023-24"
+    ],
+    "notes": [
+      "Texas powerhouse. Multi-million stadium & pro draft output.",
+      "【2026 NCAA D1】第2シードでCollege Cup(ベスト4)進出。第2ラウンドでBryantに2-0、第3ラウンド(ベスト16)でWisconsinに2-1、準々決勝でSouth Carolinaに3-1で勝利。準決勝でOregon Stateに1-1からPK戦3-5で敗退。Texas powerhouse. Multi-million stadium & pro draft output."
     ]
   },
   "uncchapelhill-mens": {
@@ -20522,6 +20755,10 @@ const COLLEGE_DATA_FIXES = {
     "ipedsYear": [
       null,
       "2023-24"
+    ],
+    "notes": [
+      "2x National Champions (2001, 2011). Dorrance Field.",
+      "【2026 NCAA D1】第7シードでベスト16。第2ラウンドでUNC Wilmingtonに3-1で勝利。第3ラウンド(ベスト16)で第10シードSouth Carolinaに0-1で敗退。2x National Champions (2001, 2011). Dorrance Field."
     ]
   },
   "universityofnotredam-mens": {
@@ -21106,6 +21343,10 @@ const COLLEGE_DATA_FIXES = {
     "ipedsYear": [
       null,
       "2023-24"
+    ],
+    "notes": [
+      "New era under national champion coach Marc Hubbard.",
+      "【2026 NCAA D1】ノーシードでベスト16。1回戦でCharlestonに2-1、第2ラウンドで第6シードMarylandに2-1で勝利。第3ラウンド(ベスト16)で第22シードOregon Stateに1-1からPK戦5-6で敗退(Oregon Stateはそのまま優勝)。New era under national champion coach Marc Hubbard."
     ]
   },
   "virginiatech-mens": {
@@ -21404,6 +21645,10 @@ const COLLEGE_DATA_FIXES = {
     "ipedsYear": [
       null,
       "2023-24"
+    ],
+    "notes": [
+      "8x NCAA Champions. Iconic soccer tradition.",
+      "【2026 NCAA D1】第3シードでベスト8。第2ラウンドでMissouri Stateに0-0からPK戦5-4、第3ラウンド(ベスト16)でディフェンディングチャンピオンのWashingtonに3-2で勝利。準々決勝で第22シードOregon Stateに0-2で敗退(Oregon Stateはそのまま優勝)。8x NCAA Champions. Iconic soccer tradition."
     ]
   },
   "universityofmaryland-mens": {
@@ -21530,8 +21775,8 @@ const COLLEGE_DATA_FIXES = {
       18858
     ],
     "notes": [
-      "2021 National Runner-up. Top West Coast powerhouse.",
-      "2021 National Runner-up. Top West Coast powerhouse. 【費用】公式2026-27年度 Seattleキャンパス非居住者(公式に『留学生は非居住者授業料』と明記)。学費=非居住者授業料・諸費$45,789(U-Pass $210含む)。寮費=Housing & food $18,858(On/Off campus共通の公式額)。留学生手数料・保険は公式表に記載なし(別途かかる可能性)。出典 admit.washington.edu/costs/coa"
+      "2021 National Runner-up. Top West Coast powerhouse. 【費用】公式2026-27年度 Seattleキャンパス非居住者(公式に『留学生は非居住者授業料』と明記)。学費=非居住者授業料・諸費$45,789(U-Pass $210含む)。寮費=Housing & food $18,858(On/Off campus共通の公式額)。留学生手数料・保険は公式表に記載なし(別途かかる可能性)。出典 admit.washington.edu/costs/coa",
+      "【2026 NCAA D1】第19シード。ディフェンディングチャンピオンとして出場し、1回戦でCleveland Stateに3-0、第2ラウンドでWest Virginiaに延長1-0で勝利。第3ラウンド(ベスト16)で第3シードIndianaに2-3で敗れ、連覇ならず。2021 National Runner-up. Top West Coast powerhouse. 【費用】公式2026-27年度 Seattleキャンパス非居住者(公式に『留学生は非居住者授業料』と明記)。学費=非居住者授業料・諸費$45,789(U-Pass $210含む)。寮費=Housing & food $18,858(On/Off campus共通の公式額)。留学生手数料・保険は公式表に記載なし(別途かかる可能性)。出典 admit.washington.edu/costs/coa"
     ],
     "localeCode": [
       null,
@@ -22034,6 +22279,10 @@ const COLLEGE_DATA_FIXES = {
     "ipedsYear": [
       null,
       "2023-24"
+    ],
+    "notes": [
+      "1995 Champions. McClimon Track/Soccer Complex.",
+      "【2026 NCAA D1】第15シードでベスト16。第2ラウンドで第18シードCharlotteに2-0で勝利。第3ラウンド(ベスト16)で第2シードSMUに1-2で敗退。1995 Champions. McClimon Track/Soccer Complex."
     ]
   },
   "rutgersuniversity-mens": {
@@ -22206,6 +22455,10 @@ const COLLEGE_DATA_FIXES = {
     "ipedsYear": [
       null,
       "2023-24"
+    ],
+    "notes": [
+      "2019 National Champions. Exceptional possession soccer.",
+      "【2026 NCAA D1】第1シードでベスト16。第2ラウンドでSyracuseに3-1で勝利。第3ラウンド(ベスト16)で第16シードUCLAに2-2からPK戦2-3で敗退。2019 National Champions. Exceptional possession soccer."
     ]
   },
   "universityofakron-mens": {
@@ -23378,6 +23631,10 @@ const COLLEGE_DATA_FIXES = {
     "ipedsYear": [
       null,
       "2023-24"
+    ],
+    "notes": [
+      "2020 National Champions. International heavy recruiting.",
+      "【2026 NCAA D1】第20シードで全米準優勝(決勝進出)。1回戦でBowling Greenに4-0、第2ラウンドで第13シードMichigan Stateに0-0からPK戦5-3、第3ラウンド(ベスト16)でWake Forestに0-0からPK戦8-7、準々決勝で第12シードKansas Cityに2-2からPK戦3-1、準決勝で第24シードCornellに1-0で勝利。決勝でOregon Stateに0-1で惜敗。2020 National Champions. International heavy recruiting."
     ]
   },
   "westvirginiauniversi-mens": {
@@ -23796,6 +24053,10 @@ const COLLEGE_DATA_FIXES = {
     "ipedsYear": [
       null,
       "2023-24"
+    ],
+    "notes": [
+      "Stone Stadium (The Graveyard). Top SEC soccer tradition.",
+      "【2026 NCAA D1】第10シードでベスト8。第2ラウンドでPortlandに0-0からPK戦5-3、第3ラウンド(ベスト16)で第7シードUNCに1-0で勝利。準々決勝で第2シードSMUに1-3で敗退。Stone Stadium (The Graveyard). Top SEC soccer tradition."
     ]
   },
   "coastalcarolinaunive-mens": {
@@ -25190,6 +25451,10 @@ const COLLEGE_DATA_FIXES = {
     "ipedsYear": [
       null,
       "2023-24"
+    ],
+    "notes": [
+      "Berman Field. Consistent Ivy title contender & NCAA sweet 16.",
+      "【2026 NCAA D1】第24シードでCollege Cup(ベスト4)進出。1回戦でFairleigh Dickinsonに6-0、第2ラウンドで第9シードRutgersに延長2-1、第3ラウンド(ベスト16)でGrand Canyonに5-0、準々決勝でUCLAに1-0で勝利。準決勝でMarshallに0-1で敗退。Berman Field. Consistent Ivy title contender."
     ]
   },
   "harvarduniversity-mens": {
@@ -27020,8 +27285,8 @@ const COLLEGE_DATA_FIXES = {
       18066
     ],
     "notes": [
-      "Paul Lorenz Field. #1 Overall NCAA Seed in 2021 & elite MLS picks.",
-      "Paul Lorenz Field. #1 Overall NCAA Seed in 2021 & elite MLS picks. 【費用】公式2026-27年度 Corvallis Campus 非居住者学部生(15単位×3学期)。学費=授業料・諸費$42,459。寮費=Living Expenses(食費・住居)$18,066。留学生手数料・保険は公式表に記載なし(別途かかる可能性)。出典 financialaid.oregonstate.edu/cost-attendance"
+      "Paul Lorenz Field. #1 Overall NCAA Seed in 2021 & elite MLS picks. 【費用】公式2026-27年度 Corvallis Campus 非居住者学部生(15単位×3学期)。学費=授業料・諸費$42,459。寮費=Living Expenses(食費・住居)$18,066。留学生手数料・保険は公式表に記載なし(別途かかる可能性)。出典 financialaid.oregonstate.edu/cost-attendance",
+      "【2026 NCAA D1】第22シードから初の全米優勝！1回戦でCal State Bakersfieldに4-0、第2ラウンドで第11シードLouisvilleに1-0、第3ラウンド(ベスト16)でNC Stateに1-1からPK戦6-5、準々決勝で第3シードIndianaに2-0、準決勝で第2シードSMUに1-1からPK戦5-3、決勝でMarshallに1-0で勝利。Paul Lorenz Field. #1 Overall NCAA Seed in 2021 & elite MLS picks. 【費用】公式2026-27年度 Corvallis Campus 非居住者学部生(15単位×3学期)。学費=授業料・諸費$42,459。寮費=Living Expenses(食費・住居)$18,066。留学生手数料・保険は公式表に記載なし(別途かかる可能性)。出典 financialaid.oregonstate.edu/cost-attendance"
     ],
     "conference": [
       "WCC",
@@ -30116,6 +30381,10 @@ const COLLEGE_DATA_FIXES = {
     "ipedsYear": [
       null,
       "2023-24"
+    ],
+    "notes": [
+      "Virtue Field. 2022 NCAA National Quarterfinalists (Elite 8).",
+      "【2026 NCAA D1】ノーシードでベスト16。1回戦でNorth Floridaに2-1、第2ラウンドで第5シードClemsonに0-0からPK戦6-5で勝利。第3ラウンド(ベスト16)で第12シードKansas Cityに0-1で敗退。Virtue Field. 2022 NCAA National Quarterfinalists (Elite 8)."
     ]
   },
   "umbc-mens": {
@@ -31862,6 +32131,10 @@ const COLLEGE_DATA_FIXES = {
     "ipedsYear": [
       null,
       "2023-24"
+    ],
+    "notes": [
+      "GCU Stadium (top soccer stadium in US with 6,000+ fans).",
+      "【2026 NCAA D1】ノーシードでベスト16。1回戦でSan Diegoに延長3-2、第2ラウンドで第8シードPittsburghに延長1-0で勝利。第3ラウンド(ベスト16)でCornellに0-5で敗退。GCU Stadium (top soccer stadium in US with 6,000+ fans)."
     ]
   },
   "californiabaptistcbu-mens": {
@@ -33176,6 +33449,10 @@ const COLLEGE_DATA_FIXES = {
     "ipedsYear": [
       null,
       "2023-24"
+    ],
+    "notes": [
+      "Durwood Soccer Stadium in heart of Kansas City soccer capital.",
+      "【2026 NCAA D1】第12シードでベスト8。第2ラウンドで第21シードStanfordに3-3からPK戦3-0、第3ラウンド(ベスト16)でVermontに1-0で勝利。準々決勝で第20シードMarshallに2-2からPK戦1-3で敗退(Marshallはそのまま準優勝)。Durwood Soccer Stadium in heart of Kansas City soccer capital."
     ]
   },
   "stthomasminnesota-mens": {
@@ -52055,8 +52332,8 @@ const COLLEGE_DATA_FIXES = {
       19867
     ],
     "notes": [
-      "全米王者4回。2024年秋よりBig Ten所属。ロサンゼルス・ウェストウッドの最高峰環境。",
-      "全米王者4回。2024年秋よりBig Ten所属。ロサンゼルス・ウェストウッドの最高峰環境。 【費用】公式2026-27年度 新入生・非居住者(On-Campus)。学費=学費$15,588+キャンパス諸費$842+非居住者追加$39,270+健康保険$3,885。寮費=住居$12,299+食費$7,568。出典 financialaid.ucla.edu/how-aid-works/cost-of-attendance"
+      "全米王者4回。2024年秋よりBig Ten所属。ロサンゼルス・ウェストウッドの最高峰環境。 【費用】公式2026-27年度 新入生・非居住者(On-Campus)。学費=学費$15,588+キャンパス諸費$842+非居住者追加$39,270+健康保険$3,885。寮費=住居$12,299+食費$7,568。出典 financialaid.ucla.edu/how-aid-works/cost-of-attendance",
+      "【2026 NCAA D1】第16シードでベスト8。第2ラウンドでOmahaに2-0、第3ラウンド(ベスト16)で第1シードGeorgetownに2-2からPK戦3-2で勝利。準々決勝で第24シードCornellに0-1で敗退。全米王者4回。2024年秋よりBig Ten所属。ロサンゼルス・ウェストウッドの最高峰環境。 【費用】公式2026-27年度 新入生・非居住者(On-Campus)。学費=学費$15,588+キャンパス諸費$842+非居住者追加$39,270+健康保険$3,885。寮費=住居$12,299+食費$7,568。出典 financialaid.ucla.edu/how-aid-works/cost-of-attendance"
     ],
     "assistantCoach": [
       "Paul Snape / Nick Howard",
