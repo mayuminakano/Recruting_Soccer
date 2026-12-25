@@ -1,6 +1,6 @@
 // ==========================================
 // US College Soccer Database & Knowledge Base
-// (Complete Dataset: 431 Men's Colleges across NCAA D1, D2, D3, NAIA, NJCAA, Discontinued)
+// (Complete Dataset: 441 Men's Colleges across NCAA D1, D2, D3, NAIA, NJCAA, Discontinued)
 // ==========================================
 
 const INITIAL_COLLEGES = [
@@ -10131,7 +10131,9 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 44963,
     "ipedsTuitionOutState": 44963,
     "ipedsName": "Franklin Pierce University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "strengthLevel": 3,
+    "strengthNote": "NCAA D2トーナメント2026出場(ポール25位圏外) / Super Region 1・8位、1回戦でMercyに1-2で敗退(2022・2023年全米優勝校)"
   },
   {
     "id": "charleston-mens",
@@ -11502,7 +11504,9 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 9670,
     "ipedsTuitionOutState": 20798,
     "ipedsName": "Fort Lewis College",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "strengthLevel": 3,
+    "strengthNote": "NCAA D2トーナメント2026出場(ポール25位圏外) / Super Region 4・9位、1回戦でWestern Oregonに敗退"
   },
   {
     "id": "csumontereybay-mens",
@@ -13294,7 +13298,9 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 51790,
     "ipedsTuitionOutState": 51790,
     "ipedsName": "Westmont College",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "strengthLevel": 3,
+    "strengthNote": "NCAA D2トーナメント2026出場(ポール25位圏外) / Super Region 4・10位、1回戦でUCCSに1-1からPK戦で敗退"
   },
   {
     "id": "vanguard-mens",
@@ -14477,7 +14483,9 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 35235,
     "ipedsTuitionOutState": 35235,
     "ipedsName": "Drury University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "strengthLevel": 3,
+    "strengthNote": "NCAA D2トーナメント2026出場(ポール25位圏外) / Super Region 3・10位、1回戦でMaryville(MO)に1-3で敗退"
   },
   {
     "id": "rockhurst-mens",
@@ -15669,7 +15677,9 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 12262,
     "ipedsTuitionOutState": 16232,
     "ipedsName": "Millersville University of Pennsylvania",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "strengthLevel": 3,
+    "strengthNote": "NCAA D2トーナメント2026出場(ポール25位圏外) / Super Region 1・7位、1回戦でGeorgian Courtに0-2で敗退"
   },
   {
     "id": "setonhill-mens",
@@ -15845,7 +15855,9 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 9700,
     "ipedsTuitionOutState": 20600,
     "ipedsName": "Concord University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "strengthLevel": 3,
+    "strengthNote": "NCAA D2トーナメント2026出場(ポール25位圏外) / Super Region 1・5位、2回戦でGannonに1-5で敗退"
   },
   {
     "id": "hawaiipacific-mens",
@@ -20222,6 +20234,418 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 45683,
     "ipedsTuitionOutState": 45683,
     "ipedsName": "Thomas Jefferson University",
+    "ipedsYear": "2023-24"
+  },
+  {
+    "id": "mckendree-mens",
+    "name": "McKendree University",
+    "location": "Lebanon, Illinois",
+    "state": "IL",
+    "region": "Midwest",
+    "division": "NCAA D2",
+    "conference": "GLVC",
+    "gender": "Men",
+    "mascot": "Bearcats",
+    "headCoach": "Scott Gyllenborg",
+    "coachEmail": "stgyllenborg@mckendree.edu",
+    "annualTuitionUSD": 34070,
+    "roomAndBoardUSD": 12270,
+    "scholarshipMax": "Max 9.0 scholarships (D2)",
+    "intlFriendlyRating": "Extremely High",
+    "intlRosterPct": "78% (28/36名)",
+    "notes": "NCAA D2 / GLVC。公式ロスターの留学生比率が高く(78%)、留学生の受入れ実績の目安になる。奨学金の実際の額・出やすさは公開データがないため、各校コーチに要確認(D2 の男子サッカーは上限9.0人分を分割して支給)。United Soccer Coaches D2 ポール外のため強度は未評価。【費用】IPEDS 2023-24年度 授業料+諸費$34,070(私立のため留学生も同額、CHG3AY3)、寮費+食費$12,270(CHG5AY3)。最新の公式額は要確認。出身地が空欄の選手が1名いるため、留学生数は28名以上。出典 https://mckbearcats.com/sports/mens-soccer/coaches ; https://mckbearcats.com/sports/mens-soccer/roster",
+    "tags": [
+      "D2",
+      "GLVC",
+      "IL"
+    ],
+    "japanesePlayers": "0名 (公式ロスター確認)",
+    "rosterStats": "公式ロスター全36名 / 留学生28名 / MF 14名 (Sr・Gr 1名)",
+    "questionnaireUrl": "",
+    "campUrl": "https://menssoccer.mckendreecamps.com",
+    "assistantCoach": "Erik Rajoy (Associate Head Coach); Sam Gomez (Assistant Coach/Goalkeeper Coach); Michael Bayer (Assistant Coach)",
+    "assistantCoachEmail": "emrajoypujol@mckendree.edu",
+    "coachVerified": true,
+    "siteUrl": "https://mckbearcats.com/sports/mens-soccer",
+    "localeCode": 21,
+    "enrollmentTotal": 2075,
+    "enrollmentUndergrad": 1605,
+    "intlStudentPct": 6,
+    "intlUndergradPct": 6,
+    "ipedsTuitionInState": 34070,
+    "ipedsTuitionOutState": 34070,
+    "ipedsName": "McKendree University",
+    "ipedsYear": "2023-24"
+  },
+  {
+    "id": "mercy-mens",
+    "name": "Mercy University",
+    "location": "Dobbs Ferry, New York",
+    "state": "NY",
+    "region": "Northeast",
+    "division": "NCAA D2",
+    "conference": "ECC",
+    "gender": "Men",
+    "mascot": "Mavericks",
+    "headCoach": "Pedro Velazquez",
+    "coachEmail": "pvelazquez@mercy.edu",
+    "annualTuitionUSD": 22106,
+    "roomAndBoardUSD": 14700,
+    "scholarshipMax": "Max 9.0 scholarships (D2)",
+    "intlFriendlyRating": "Extremely High",
+    "intlRosterPct": "71% (22/31名)",
+    "notes": "NCAA D2 / ECC。公式ロスターの留学生比率が高く(71%)、留学生の受入れ実績の目安になる。奨学金の実際の額・出やすさは公開データがないため、各校コーチに要確認(D2 の男子サッカーは上限9.0人分を分割して支給)。質問票は専用フォームが見つからず(公式の Prospective Student-Athletes ページはあるが男子サッカー専用ではない)未登録。United Soccer Coaches D2 ポール25位圏外だが、2026年 NCAA D2トーナメントに出場したため強度は★3。【費用】IPEDS 2023-24年度 授業料+諸費$22,106(私立のため留学生も同額、CHG3AY3)、寮費+食費$14,700(CHG5AY3)。最新の公式額は要確認。出典 https://mercyathletics.com/sports/mens-soccer/coaches ; https://mercyathletics.com/sports/mens-soccer/roster",
+    "tags": [
+      "D2",
+      "ECC",
+      "NY"
+    ],
+    "japanesePlayers": "0名 (公式ロスター確認)",
+    "rosterStats": "公式ロスター全31名 / 留学生22名 / MF 11名 (Sr・Gr 3名)",
+    "questionnaireUrl": "",
+    "campUrl": "",
+    "assistantCoach": "Juan Gatti (Assistant Coach); Marko Loncar (Assistant Coach); Brian Simpson (Assistant Coach)",
+    "assistantCoachEmail": "jgatti@mercy.edu, mloncar@mercy.edu, bsimpson4@mercy.edu",
+    "coachVerified": true,
+    "siteUrl": "https://mercyathletics.com/sports/mens-soccer",
+    "localeCode": 21,
+    "enrollmentTotal": 8774,
+    "enrollmentUndergrad": 6482,
+    "intlStudentPct": 2,
+    "intlUndergradPct": 2,
+    "ipedsTuitionInState": 22106,
+    "ipedsTuitionOutState": 22106,
+    "ipedsName": "Mercy University",
+    "ipedsYear": "2023-24",
+    "strengthLevel": 3,
+    "strengthNote": "NCAA D2トーナメント2026出場(ポール25位圏外) / Super Region 1・9位、1回戦でFranklin Pierceに2-1で勝利、2回戦でCharleston(WV)に1-2で敗退"
+  },
+  {
+    "id": "jamestown-mens",
+    "name": "University of Jamestown",
+    "location": "Jamestown, North Dakota",
+    "state": "ND",
+    "region": "Midwest",
+    "division": "NCAA D2",
+    "conference": "Independent",
+    "gender": "Men",
+    "mascot": "Jimmies",
+    "headCoach": "Justin Gilfert",
+    "coachEmail": "Justin.Gilfert@uj.edu",
+    "annualTuitionUSD": 24820,
+    "roomAndBoardUSD": 8920,
+    "scholarshipMax": "Max 9.0 scholarships (D2)",
+    "intlFriendlyRating": "Extremely High",
+    "intlRosterPct": "65% (26/40名)",
+    "notes": "NCAA D2 / Independent。公式ロスターの留学生比率が高く(65%)、留学生の受入れ実績の目安になる。奨学金の実際の額・出やすさは公開データがないため、各校コーチに要確認(D2 の男子サッカーは上限9.0人分を分割して支給)。所属は Wikipedia 上 Independent(主に Northern Sun、2027年から GNAC の男子サッカー準会員予定)。United Soccer Coaches D2 ポール外のため強度は未評価。【費用】IPEDS 2023-24年度 授業料+諸費$24,820(私立のため留学生も同額、CHG3AY3)、寮費+食費$8,920(CHG5AY3)。最新の公式額は要確認。出典 https://jimmiepride.com/sports/mens-soccer/coaches ; https://jimmiepride.com/sports/mens-soccer/roster",
+    "tags": [
+      "D2",
+      "Independent",
+      "ND"
+    ],
+    "japanesePlayers": "2名 (公式ロスター確認: Kai Yoshida, Toura Yamada)",
+    "rosterStats": "公式ロスター全40名 / 留学生26名 / MF 17名 (Sr・Gr 4名)",
+    "questionnaireUrl": "https://www.frontrush.com/FR_Web_App/Player/PlayerSubmit.aspx?sid=MjM0MzQ=-lpbXS1xX/4c=&ptype=Recruit",
+    "campUrl": "",
+    "assistantCoach": "Marko Madaras (Graduate Assistant)",
+    "assistantCoachEmail": "Marko.Madaras@uj.edu",
+    "coachVerified": true,
+    "siteUrl": "https://jimmiepride.com/sports/mens-soccer",
+    "localeCode": 33,
+    "enrollmentTotal": 1215,
+    "enrollmentUndergrad": 964,
+    "intlStudentPct": 3,
+    "intlUndergradPct": 3,
+    "ipedsTuitionInState": 24820,
+    "ipedsTuitionOutState": 24820,
+    "ipedsName": "University of Jamestown",
+    "ipedsYear": "2023-24"
+  },
+  {
+    "id": "newman-mens",
+    "name": "Newman University",
+    "location": "Wichita, Kansas",
+    "state": "KS",
+    "region": "Midwest",
+    "division": "NCAA D2",
+    "conference": "GAC",
+    "gender": "Men",
+    "mascot": "Jets",
+    "headCoach": "Victor Domingues",
+    "coachEmail": "dominguesv@newmanu.edu",
+    "annualTuitionUSD": 35500,
+    "roomAndBoardUSD": 10279,
+    "scholarshipMax": "Max 9.0 scholarships (D2)",
+    "intlFriendlyRating": "Extremely High",
+    "intlRosterPct": "64% (25/39名)",
+    "notes": "NCAA D2 / GAC。公式ロスターの留学生比率が高く(64%)、留学生の受入れ実績の目安になる。奨学金の実際の額・出やすさは公開データがないため、各校コーチに要確認(D2 の男子サッカーは上限9.0人分を分割して支給)。所属は GAC(男子サッカーは GAC 準会員、本籍は MIAA。公式サイトの日程は MIAA/GAC 表記)。United Soccer Coaches D2 ポール外のため強度は未評価。【費用】IPEDS 2023-24年度 授業料+諸費$35,500(私立のため留学生も同額、CHG3AY3)、寮費+食費$10,279(CHG5AY3)。最新の公式額は要確認。出身地が空欄の選手が1名いるため、留学生数は25名以上。出典 https://newmanjets.com/sports/mens-soccer/coaches ; https://newmanjets.com/sports/mens-soccer/roster",
+    "tags": [
+      "D2",
+      "GAC",
+      "KS"
+    ],
+    "japanesePlayers": "4名 (公式ロスター確認: Daiki Okada, Yohsuke Ono, Kaisei Nagayoshi, Io Shono)",
+    "rosterStats": "公式ロスター全39名 / 留学生25名 / MF 18名 (Sr・Gr 6名)",
+    "questionnaireUrl": "",
+    "campUrl": "https://www.jetssoccercamps.com/",
+    "assistantCoach": "Parker Beumer (Assistant Coach)",
+    "assistantCoachEmail": "beumerp@newmanu.edu",
+    "coachVerified": true,
+    "siteUrl": "https://newmanjets.com/sports/mens-soccer",
+    "localeCode": 11,
+    "enrollmentTotal": 2787,
+    "enrollmentUndergrad": 2398,
+    "intlStudentPct": 5,
+    "intlUndergradPct": 5,
+    "ipedsTuitionInState": 35500,
+    "ipedsTuitionOutState": 35500,
+    "ipedsName": "Newman University",
+    "ipedsYear": "2023-24"
+  },
+  {
+    "id": "rogersstate-mens",
+    "name": "Rogers State University",
+    "location": "Claremore, Oklahoma",
+    "state": "OK",
+    "region": "South",
+    "division": "NCAA D2",
+    "conference": "GAC",
+    "gender": "Men",
+    "mascot": "Hillcats",
+    "headCoach": "Jake Simpson",
+    "coachEmail": "jsimpson@rsu.edu",
+    "annualTuitionUSD": 15176,
+    "roomAndBoardUSD": 10722,
+    "scholarshipMax": "Max 9.0 scholarships (D2)",
+    "intlFriendlyRating": "Extremely High",
+    "intlRosterPct": "56% (22/39名)",
+    "notes": "NCAA D2 / GAC。公式ロスターの留学生比率が高く(56%)、留学生の受入れ実績の目安になる。奨学金の実際の額・出やすさは公開データがないため、各校コーチに要確認(D2 の男子サッカーは上限9.0人分を分割して支給)。所属は GAC(男子サッカーは GAC 準会員、本籍は MIAA)。質問票・キャンプのページは2014年作成で、現行かは要確認。United Soccer Coaches D2 ポール外のため強度は未評価。【費用】IPEDS 2023-24年度 州外学生の授業料+諸費$15,176(CHG3AY3、州内は$7,392)、寮費+食費$10,722(CHG5AY3)。最新の公式額は要確認。出典 https://rsuhillcats.com/sports/mens-soccer/coaches ; https://rsuhillcats.com/sports/mens-soccer/roster",
+    "tags": [
+      "D2",
+      "GAC",
+      "OK"
+    ],
+    "japanesePlayers": "0名 (公式ロスター確認)",
+    "rosterStats": "公式ロスター全39名 / 留学生22名 / MF 10名 (Sr・Gr 1名)",
+    "questionnaireUrl": "https://rsuhillcats.com/sports/2014/7/1/RecruitingQuestionnaire.aspx",
+    "campUrl": "https://rsuhillcats.com/sports/2014/5/9/Camps.aspx",
+    "assistantCoach": "Jason Rogers (Assistant Coach); Grainger Scott (Assistant Coach)",
+    "assistantCoachEmail": "jrogers@rsu.edu",
+    "coachVerified": true,
+    "siteUrl": "https://rsuhillcats.com/sports/mens-soccer",
+    "localeCode": 31,
+    "enrollmentTotal": 3206,
+    "enrollmentUndergrad": 3094,
+    "intlStudentPct": 13,
+    "intlUndergradPct": 13,
+    "ipedsTuitionInState": 7392,
+    "ipedsTuitionOutState": 15176,
+    "ipedsName": "Rogers State University",
+    "ipedsYear": "2023-24"
+  },
+  {
+    "id": "felician-mens",
+    "name": "Felician University",
+    "location": "Lodi, New Jersey",
+    "state": "NJ",
+    "region": "Northeast",
+    "division": "NCAA D2",
+    "conference": "CACC",
+    "gender": "Men",
+    "mascot": "Golden Falcons",
+    "headCoach": "Brandon Levine",
+    "coachEmail": "LevineB@felician.edu",
+    "annualTuitionUSD": 37830,
+    "roomAndBoardUSD": 14190,
+    "scholarshipMax": "Max 9.0 scholarships (D2)",
+    "intlFriendlyRating": "Extremely High",
+    "intlRosterPct": "56% (31/55名)",
+    "notes": "NCAA D2 / CACC。公式ロスターの留学生比率が高く(56%)、留学生の受入れ実績の目安になる。奨学金の実際の額・出やすさは公開データがないため、各校コーチに要確認(D2 の男子サッカーは上限9.0人分を分割して支給)。ロスターは全55名と大所帯。United Soccer Coaches D2 ポール外のため強度は未評価。【費用】IPEDS 2023-24年度 授業料+諸費$37,830(私立のため留学生も同額、CHG3AY3)、寮費+食費$14,190(CHG5AY3)。最新の公式額は要確認。出身地が空欄の選手が1名いるため、留学生数は31名以上。出典 https://felicianuathletics.com/sports/mens-soccer/coaches ; https://felicianuathletics.com/sports/mens-soccer/roster",
+    "tags": [
+      "D2",
+      "CACC",
+      "NJ"
+    ],
+    "japanesePlayers": "1名 (公式ロスター確認: Haruto Horii)",
+    "rosterStats": "公式ロスター全55名 / 留学生31名 / MF 19名 (Sr・Gr 2名)",
+    "questionnaireUrl": "https://questionnaires.armssoftware.com/1d2be191611a",
+    "campUrl": "",
+    "assistantCoach": "Christopher Coridon (Assistant Coach); Felix Davies (Assistant Coach)",
+    "assistantCoachEmail": "CoridonC@felician.edu, DaviesF@felician.edu",
+    "coachVerified": true,
+    "siteUrl": "https://felicianuathletics.com/sports/mens-soccer",
+    "localeCode": 21,
+    "enrollmentTotal": 2236,
+    "enrollmentUndergrad": 1833,
+    "intlStudentPct": 2,
+    "intlUndergradPct": 2,
+    "ipedsTuitionInState": 37830,
+    "ipedsTuitionOutState": 37830,
+    "ipedsName": "Felician University",
+    "ipedsYear": "2023-24"
+  },
+  {
+    "id": "robertswesleyan-mens",
+    "name": "Roberts Wesleyan University",
+    "location": "Rochester, New York",
+    "state": "NY",
+    "region": "Northeast",
+    "division": "NCAA D2",
+    "conference": "ECC",
+    "gender": "Men",
+    "mascot": "Redhawks",
+    "headCoach": "Scott Reber",
+    "coachEmail": "reber_scott@roberts.edu",
+    "annualTuitionUSD": 37504,
+    "roomAndBoardUSD": 12996,
+    "scholarshipMax": "Max 9.0 scholarships (D2)",
+    "intlFriendlyRating": "Extremely High",
+    "intlRosterPct": "56% (14/25名)",
+    "notes": "NCAA D2 / ECC。公式ロスターの留学生比率が高く(56%)、留学生の受入れ実績の目安になる。奨学金の実際の額・出やすさは公開データがないため、各校コーチに要確認(D2 の男子サッカーは上限9.0人分を分割して支給)。キリスト教系の私立。United Soccer Coaches D2 ポール外のため強度は未評価。【費用】IPEDS 2023-24年度 授業料+諸費$37,504(私立のため留学生も同額、CHG3AY3)、寮費+食費$12,996(CHG5AY3)。最新の公式額は要確認。出典 https://robertsredhawks.com/sports/mens-soccer/coaches ; https://robertsredhawks.com/sports/mens-soccer/roster",
+    "tags": [
+      "D2",
+      "ECC",
+      "NY"
+    ],
+    "japanesePlayers": "0名 (公式ロスター確認)",
+    "rosterStats": "公式ロスター全25名 / 留学生14名 / MF 8名 (Sr・Gr 2名)",
+    "questionnaireUrl": "",
+    "campUrl": "https://portal.roberts.edu/AthleticsSummerCampRegistration",
+    "assistantCoach": "Kenny Aderounmu (Assistant Coach); Josh Jones (Assistant Coach); Ollie Ardle (Assistant Coach); Joe McNulty (Goalie Coach); Toby Balaam (Graduate Assistant Coach); Dylan Baker (Assistant Coach)",
+    "assistantCoachEmail": "balaam_toby@roberts.edu, baker_dylan@roberts.edu",
+    "coachVerified": true,
+    "siteUrl": "https://robertsredhawks.com/sports/mens-soccer",
+    "localeCode": 21,
+    "enrollmentTotal": 1619,
+    "enrollmentUndergrad": 1092,
+    "intlStudentPct": 3,
+    "intlUndergradPct": 4,
+    "ipedsTuitionInState": 37504,
+    "ipedsTuitionOutState": 37504,
+    "ipedsName": "Roberts Wesleyan University",
+    "ipedsYear": "2023-24"
+  },
+  {
+    "id": "andersonsc-mens",
+    "name": "Anderson University (SC)",
+    "location": "Anderson, South Carolina",
+    "state": "SC",
+    "region": "South",
+    "division": "NCAA D2",
+    "conference": "SAC",
+    "gender": "Men",
+    "mascot": "Trojans",
+    "headCoach": "Michael Zion",
+    "coachEmail": "mzion@andersonuniversity.edu",
+    "annualTuitionUSD": 33580,
+    "roomAndBoardUSD": 12290,
+    "scholarshipMax": "Max 9.0 scholarships (D2)",
+    "intlFriendlyRating": "Extremely High",
+    "intlRosterPct": "53% (18/34名)",
+    "notes": "NCAA D2 / SAC。公式ロスターの留学生比率が高く(53%)、留学生の受入れ実績の目安になる。奨学金の実際の額・出やすさは公開データがないため、各校コーチに要確認(D2 の男子サッカーは上限9.0人分を分割して支給)。サウスカロライナ州の Anderson University。インディアナ州の同名校とは別。United Soccer Coaches D2 ポール外のため強度は未評価。【費用】IPEDS 2023-24年度 授業料+諸費$33,580(私立のため留学生も同額、CHG3AY3)、寮費+食費$12,290(CHG5AY3)。最新の公式額は要確認。出典 https://autrojans.com/sports/mens-soccer/coaches ; https://autrojans.com/sports/mens-soccer/roster",
+    "tags": [
+      "D2",
+      "SAC",
+      "SC"
+    ],
+    "japanesePlayers": "1名 (公式ロスター確認: Kenta Yagi)",
+    "rosterStats": "公式ロスター全34名 / 留学生18名 / MF 12名 (Sr・Gr 5名)",
+    "questionnaireUrl": "",
+    "campUrl": "",
+    "assistantCoach": "Sergio Tapia (Associate Head Coach); Paul Christensen (Goalkeeper Coach)",
+    "assistantCoachEmail": "stapia@andersonuniversity.edu",
+    "coachVerified": true,
+    "siteUrl": "https://autrojans.com/sports/mens-soccer",
+    "localeCode": 13,
+    "enrollmentTotal": 4325,
+    "enrollmentUndergrad": 3413,
+    "intlStudentPct": 3,
+    "intlUndergradPct": 3,
+    "ipedsTuitionInState": 33580,
+    "ipedsTuitionOutState": 33580,
+    "ipedsName": "Anderson University",
+    "ipedsYear": "2023-24"
+  },
+  {
+    "id": "bartoncollege-mens",
+    "name": "Barton College",
+    "location": "Wilson, North Carolina",
+    "state": "NC",
+    "region": "South",
+    "division": "NCAA D2",
+    "conference": "Conference Carolinas",
+    "gender": "Men",
+    "mascot": "Bulldogs",
+    "headCoach": "Lorran Antonelli",
+    "coachEmail": "lquaiattiantonelli@barton.edu",
+    "annualTuitionUSD": 35600,
+    "roomAndBoardUSD": 13050,
+    "scholarshipMax": "Max 9.0 scholarships (D2)",
+    "intlFriendlyRating": "Extremely High",
+    "intlRosterPct": "50% (14/28名)",
+    "notes": "NCAA D2 / Conference Carolinas。公式ロスターの留学生比率が高く(50%)、留学生の受入れ実績の目安になる。奨学金の実際の額・出やすさは公開データがないため、各校コーチに要確認(D2 の男子サッカーは上限9.0人分を分割して支給)。NJCAA の Barton Community College(id: barton-mens)とは別校。United Soccer Coaches D2 ポール外のため強度は未評価。【費用】IPEDS 2023-24年度 授業料+諸費$35,600(私立のため留学生も同額、CHG3AY3)、寮費+食費$13,050(CHG5AY3)。最新の公式額は要確認。出典 https://bartonbulldogs.com/sports/mens-soccer/coaches ; https://bartonbulldogs.com/sports/mens-soccer/roster",
+    "tags": [
+      "D2",
+      "Conf Carolinas",
+      "NC"
+    ],
+    "japanesePlayers": "1名 (公式ロスター確認: Sora Watanabe)",
+    "rosterStats": "公式ロスター全28名 / 留学生14名 / MF 6名 (Sr・Gr 4名)",
+    "questionnaireUrl": "",
+    "campUrl": "",
+    "assistantCoach": "Rafa Ribeiro (Associate Head Coach)",
+    "assistantCoachEmail": "rcribeiro@barton.edu",
+    "coachVerified": true,
+    "siteUrl": "https://bartonbulldogs.com/sports/mens-soccer",
+    "localeCode": 31,
+    "enrollmentTotal": 1259,
+    "enrollmentUndergrad": 1163,
+    "intlStudentPct": 1,
+    "intlUndergradPct": 1,
+    "ipedsTuitionInState": 35600,
+    "ipedsTuitionOutState": 35600,
+    "ipedsName": "Barton College",
+    "ipedsYear": "2023-24"
+  },
+  {
+    "id": "montevallo-mens",
+    "name": "University of Montevallo",
+    "location": "Montevallo, Alabama",
+    "state": "AL",
+    "region": "South",
+    "division": "NCAA D2",
+    "conference": "GSC",
+    "gender": "Men",
+    "mascot": "Falcons",
+    "headCoach": "Bruce Dietterle",
+    "coachEmail": "bdietterle@montevallo.edu",
+    "annualTuitionUSD": 26730,
+    "roomAndBoardUSD": 10768,
+    "scholarshipMax": "Max 9.0 scholarships (D2)",
+    "intlFriendlyRating": "Extremely High",
+    "intlRosterPct": "50% (17/34名)",
+    "notes": "NCAA D2 / GSC。公式ロスターの留学生比率が高く(50%)、留学生の受入れ実績の目安になる。奨学金の実際の額・出やすさは公開データがないため、各校コーチに要確認(D2 の男子サッカーは上限9.0人分を分割して支給)。United Soccer Coaches D2 ポール外のため強度は未評価。【費用】IPEDS 2023-24年度 州外学生の授業料+諸費$26,730(CHG3AY3、州内は$13,710)、寮費+食費$10,768(CHG5AY3)。最新の公式額は要確認。出身地が空欄の選手が1名いるため、留学生数は17名以上。出典 https://montevallofalcons.com/sports/mens-soccer/coaches ; https://montevallofalcons.com/sports/mens-soccer/roster",
+    "tags": [
+      "D2",
+      "GSC",
+      "AL"
+    ],
+    "japanesePlayers": "0名 (公式ロスター確認)",
+    "rosterStats": "公式ロスター全34名 / 留学生17名 / MF 12名 (Sr・Gr 2名)",
+    "questionnaireUrl": "",
+    "campUrl": "https://montevallosportscamps.com/",
+    "assistantCoach": "Hector Rivera (Assistant Coach); David Esser (Assistant Coach); Dominic Kienzle (Assistant Coach); Diogo Mazzaco (Assistant Coach)",
+    "assistantCoachEmail": "hrivera2@montevallo.edu",
+    "coachVerified": true,
+    "siteUrl": "https://montevallofalcons.com/sports/mens-soccer",
+    "localeCode": 31,
+    "enrollmentTotal": 2942,
+    "enrollmentUndergrad": 2545,
+    "intlStudentPct": 3,
+    "intlUndergradPct": 3,
+    "ipedsTuitionInState": 13710,
+    "ipedsTuitionOutState": 26730,
+    "ipedsName": "University of Montevallo",
     "ipedsYear": "2023-24"
   }
 ];
@@ -40451,12 +40875,12 @@ const COLLEGE_DATA_FIXES = {
       "指標上は問題なし / IPEDS 2020-21～2022-23"
     ],
     "strengthLevel": [
-      4,
-      null
+      null,
+      3
     ],
     "strengthNote": [
-      "United Soccer Coaches D2ポール 22位 (2026-11-10)",
-      null
+      null,
+      "NCAA D2トーナメント2026出場(ポール25位圏外) / Super Region 1・8位、1回戦でMercyに1-2で敗退(2022・2023年全米優勝校)"
     ],
     "localeCode": [
       null,
@@ -43946,6 +44370,14 @@ const COLLEGE_DATA_FIXES = {
     "ipedsYear": [
       null,
       "2023-24"
+    ],
+    "strengthLevel": [
+      null,
+      3
+    ],
+    "strengthNote": [
+      null,
+      "NCAA D2トーナメント2026出場(ポール25位圏外) / Super Region 4・10位、1回戦でUCCSに1-1からPK戦で敗退"
     ]
   },
   "vanguard-mens": {
@@ -46126,6 +46558,14 @@ const COLLEGE_DATA_FIXES = {
     "ipedsYear": [
       null,
       "2023-24"
+    ],
+    "strengthLevel": [
+      null,
+      3
+    ],
+    "strengthNote": [
+      null,
+      "NCAA D2トーナメント2026出場(ポール25位圏外) / Super Region 3・10位、1回戦でMaryville(MO)に1-3で敗退"
     ]
   },
   "rockhurst-mens": {
@@ -48346,6 +48786,14 @@ const COLLEGE_DATA_FIXES = {
     "ipedsYear": [
       null,
       "2023-24"
+    ],
+    "strengthLevel": [
+      null,
+      3
+    ],
+    "strengthNote": [
+      null,
+      "NCAA D2トーナメント2026出場(ポール25位圏外) / Super Region 1・7位、1回戦でGeorgian Courtに0-2で敗退"
     ]
   },
   "setonhill-mens": {
@@ -48626,6 +49074,14 @@ const COLLEGE_DATA_FIXES = {
     "ipedsYear": [
       null,
       "2023-24"
+    ],
+    "strengthLevel": [
+      null,
+      3
+    ],
+    "strengthNote": [
+      null,
+      "NCAA D2トーナメント2026出場(ポール25位圏外) / Super Region 1・5位、2回戦でGannonに1-5で敗退"
     ]
   },
   "hawaiipacific-mens": {
@@ -50990,6 +51446,14 @@ const COLLEGE_DATA_FIXES = {
     "ipedsYear": [
       null,
       "2023-24"
+    ],
+    "strengthLevel": [
+      null,
+      3
+    ],
+    "strengthNote": [
+      null,
+      "NCAA D2トーナメント2026出場(ポール25位圏外) / Super Region 4・9位、1回戦でWestern Oregonに敗退"
     ]
   },
   "gannon-mens": {
