@@ -36,6 +36,7 @@ let state = {
     pipeline: "ALL",
     chance: "ALL",
     setting: "ALL",
+    beach: "ALL",
     gender: "ALL",
     search: "",
     sort: "DEFAULT"
@@ -101,6 +102,19 @@ function settingInfo(col) {
   }
   const sizeText = group === 4 ?["", "（都市部に近い）", "（やや離れている）", "（かなり離れている）"][code % 10] : size ? `（規模: ${size}）` : "";
   return { group, text: base.text, cls: base.cls, desc: `${base.desc} ${sizeText}`.trim() };
+}
+// Beach / sea access: col.beachMiles = straight-line miles from the campus to the nearest ocean coastline
+// (Natural Earth 10m coastline; includes bays and inlets, excludes the Great Lakes). null = not calculated.
+function beachInfo(col) {
+  const mi = Number(col.beachMiles);
+  if (col.beachMiles === null || col.beachMiles === undefined || !Number.isFinite(mi) || mi < 0) return null;
+  const km = Math.round(mi * 1.609);
+  const base = { miles: mi, desc: `海岸線まで直線で約${mi}マイル (約${km}km)` };
+  if (mi <= 5) return { ...base, text: "🏖 ビーチすぐ近く", cls: "bg-cyan-500/15 text-cyan-300 border-cyan-500/40" };
+  if (mi <= 15) return { ...base, text: "🌊 海まで車で近い", cls: "bg-sky-500/15 text-sky-300 border-sky-500/40" };
+  if (mi <= 30) return { ...base, text: "🚗 海まで車で30〜60分", cls: "bg-indigo-500/15 text-indigo-300 border-indigo-500/40" };
+  if (mi <= 60) return { ...base, text: "🚗 海は日帰り圏", cls: "bg-slate-500/15 text-slate-300 border-slate-500/40" };
+  return { ...base, text: "内陸", cls: "bg-slate-800 text-slate-400 border-slate-600" };
 }
 const CHANCE_HIGH = 6;
 const CHANCE_MID = 4;
@@ -454,6 +468,7 @@ function loadState() {
       } else {
         if (!existing.stadium && initCol.stadium) existing.stadium = initCol.stadium;
         if (!existing.siteUrl && initCol.siteUrl) existing.siteUrl = initCol.siteUrl;
+        if (existing.beachMiles === undefined && initCol.beachMiles !== undefined) existing.beachMiles = initCol.beachMiles;
       }
     });
     migrateCollegeData(savedColleges);
@@ -738,6 +753,14 @@ function setupEventListeners() {
     });
   }
 
+  const beachFilter = document.getElementById("filter-beach");
+  if (beachFilter) {
+    beachFilter.addEventListener("change", (e) => {
+      state.filters.beach = e.target.value;
+      renderExplorer();
+    });
+  }
+
   const pipelineFilter = document.getElementById("filter-pipeline");
   if (pipelineFilter) {
     pipelineFilter.addEventListener("change", (e) => {
@@ -840,6 +863,7 @@ const EXPLORER_FILTER_CONTROLS = {
   pipeline: "filter-pipeline",
   chance: "filter-chance",
   setting: "filter-setting",
+  beach: "filter-beach",
   sort: "sort-college"
 };
 
@@ -1618,9 +1642,18 @@ function renderExplorer() {
       if (!ch || ch.level < Number(state.filters.chance)) return false;
     }
     // Campus setting: "1,2" style list of groups (1 都市 / 2 郊外 / 3 田舎 / 4 ド田舎); unclassified colleges are excluded while active
-    if (state.filters.setting !== "ALL") {
+    if (state.filters.setting === "BEACH") {
+      // "ビーチに近い" shortcut: within 15 miles of the ocean coast
+      const bi = beachInfo(col);
+      if (!bi || bi.miles > 15) return false;
+    } else if (state.filters.setting !== "ALL") {
       const si = settingInfo(col);
       if (!si || !state.filters.setting.split(",").includes(String(si.group))) return false;
+    }
+    // Beach access: keep colleges within N miles of the ocean coast; colleges without a distance are excluded while active
+    if (state.filters.beach !== "ALL") {
+      const bi = beachInfo(col);
+      if (!bi || bi.miles > Number(state.filters.beach)) return false;
     }
     if (gender !== "ALL" && col.gender !== gender) return false;
     if (search) {
@@ -1663,6 +1696,7 @@ function renderExplorer() {
     ENROLL_DESC: { val: c => (Number.isFinite(c.enrollmentTotal) ? c.enrollmentTotal : null), dir: -1 },
     ENROLL_ASC: { val: c => (Number.isFinite(c.enrollmentTotal) ? c.enrollmentTotal : null), dir: 1 },
     INTL_ALL_DESC: { val: c => (Number.isFinite(c.intlStudentPct) ? c.intlStudentPct : null), dir: -1 },
+    BEACH_ASC: { val: c => { const b = beachInfo(c); return b ? b.miles : null; }, dir: 1 },
     // Sr・Gr MF count, most first (ties: more MF seniors as a share of the MF group); unverified rosters go last
     CHANCE_DESC: { val: c => { const ch = mfChance(c); return ch ? ch.sr * 1000 + ch.pct : null; }, dir: -1 },
     INTL_PCT_DESC: { val: c => (intlOf(c) ? intlOf(c).pct : null), dir: -1 },
@@ -1817,6 +1851,14 @@ function renderExplorer() {
                 const si = settingInfo(col);
                 if (!si) return `<span class="font-semibold text-slate-500">不明</span>`;
                 return `<span class="px-2 py-0.5 text-[11px] font-bold rounded border ${si.cls}" title="${esc(si.desc)}">${si.text}</span> <span class="text-slate-500 text-[11px]">${esc(si.desc)}</span>`;
+              })()}
+            </div>
+            <div class="col-span-2">
+              <span class="text-slate-500 block" title="キャンパスから海岸線までの直線距離の目安です。湾や入り江も海岸線に含むため、泳げるビーチとは限りません。五大湖は含みません。">ビーチ・海までの距離</span>
+              ${(() => {
+                const bi = beachInfo(col);
+                if (!bi) return `<span class="font-semibold text-slate-500">不明</span>`;
+                return `<span class="px-2 py-0.5 text-[11px] font-bold rounded border ${bi.cls}" title="${esc(bi.desc)}">${bi.text}</span> <span class="text-slate-500 text-[11px]">${esc(bi.desc)}</span>`;
               })()}
             </div>
             <div class="col-span-2">
@@ -2030,6 +2072,7 @@ function openCompareModal() {
     { label: "最低TOEFL", text: c => (c.minTOEFL ?? "未確認"), val: c => num(c.minTOEFL), best: "min" },
     { label: "学生数 (大学全体)", text: c => (Number.isFinite(c.enrollmentTotal) ? c.enrollmentTotal.toLocaleString() + "名" : "不明") },
     { label: "留学生の割合 (大学全体)", text: c => (Number.isFinite(c.intlStudentPct) ? c.intlStudentPct + "%" : "不明"), val: c => num(c.intlStudentPct), best: "max" },
+    { label: "ビーチ・海までの距離", text: c => { const b = beachInfo(c); return b ? `${b.miles}マイル (${b.text.replace(/^\S+\s/, "")})` : "不明"; }, val: c => { const b = beachInfo(c); return b ? b.miles : null; }, best: "min" },
     { label: "留学生受入度", text: c => `${c.intlFriendlyRating || "-"} (${c.intlRosterPct || "-"})` },
     { label: "留学生比率 (ロスター)", text: c => { const p = intlPct(c); return p === null ? "要確認" : p + "%"; }, val: intlPct, best: "max" },
     { label: "日本人選手", text: c => c.japanesePlayers || c.japaneseRosterInfo || "-" },

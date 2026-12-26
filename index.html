@@ -707,6 +707,19 @@
                   <option value="4">🌾 ド田舎</option>
                   <option value="1,2">都市 + 郊外 (都会寄り)</option>
                   <option value="3,4">田舎 + ド田舎 (自然・静か)</option>
+                  <option value="BEACH">🏖 ビーチに近い (海まで15マイル / 約24km 以内)</option>
+                </select>
+              </div>
+
+              <!-- Beach / sea access (straight-line miles to the ocean coast) -->
+              <div>
+                <label class="text-[11px] font-bold text-slate-400 block mb-1" title="キャンパスから海岸線までの直線距離の目安です。湾や入り江も含むため、泳げるビーチとは限りません。五大湖は含みません。">ビーチ・海までの距離</label>
+                <select id="filter-beach" class="w-full bg-slate-800 border border-slate-700 rounded-lg p-2 text-xs text-white">
+                  <option value="ALL">指定なし</option>
+                  <option value="5">🏖 すぐ近く (5マイル / 約8km 以内)</option>
+                  <option value="15">🌊 車で近い (15マイル / 約24km 以内)</option>
+                  <option value="30">🚗 車で30〜60分 (30マイル / 約48km 以内)</option>
+                  <option value="60">🚗 日帰り圏 (60マイル / 約97km 以内)</option>
                 </select>
               </div>
 
@@ -732,6 +745,7 @@
                   <option value="TOTAL_ASC">学費＋寮費・食費 安い順</option>
                   <option value="TOTAL_DESC">学費＋寮費・食費 高い順</option>
                   <option value="STRENGTH_DESC">強豪度 高い順 (★5 → ★1)</option>
+                  <option value="BEACH_ASC">ビーチ・海に近い順</option>
                   <option value="CHANCE_DESC">卒業予定MF(Sr・Gr)が多い順 = リクルートチャンス</option>
                   <option value="ENROLL_DESC">学生数 多い順 (大学の規模)</option>
                   <option value="ENROLL_ASC">学生数 少ない順 (小さな大学)</option>
@@ -1239,7 +1253,7 @@
   </div>
 
   <!-- Scripts -->
-  <script src="data.js?v=20261220f"></script>
-  <script src="app.js?v=20261220f"></script>
+  <script src="data.js?v=20261220i"></script>
+  <script src="app.js?v=20261220i"></script>
 </body>
 </html>

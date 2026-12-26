@@ -53,7 +53,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 15554,
     "ipedsTuitionOutState": 39498,
     "ipedsName": "Clemson University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 186
   },
   {
     "id": "wakeforestuniversity-mens",
@@ -100,7 +101,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 64758,
     "ipedsTuitionOutState": 64758,
     "ipedsName": "Wake Forest University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 182
   },
   {
     "id": "universityofvirginia-mens",
@@ -144,7 +146,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 20986,
     "ipedsTuitionOutState": 58014,
     "ipedsName": "University of Virginia-Main Campus",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 67
   },
   {
     "id": "stanforduniversity-mens",
@@ -190,7 +193,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 62484,
     "ipedsTuitionOutState": 62484,
     "ipedsName": "Stanford University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 4
   },
   {
     "id": "syracuseuniversity-mens",
@@ -243,7 +247,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 63061,
     "ipedsTuitionOutState": 63061,
     "ipedsName": "Syracuse University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 153
   },
   {
     "id": "southernmethodistuni-mens",
@@ -296,7 +301,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 64460,
     "ipedsTuitionOutState": 64460,
     "ipedsName": "Southern Methodist University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 236
   },
   {
     "id": "uncchapelhill-mens",
@@ -341,7 +347,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 8989,
     "ipedsTuitionOutState": 39330,
     "ipedsName": "University of North Carolina at Chapel Hill",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 115
   },
   {
     "id": "universityofnotredam-mens",
@@ -391,7 +398,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 62693,
     "ipedsTuitionOutState": 62693,
     "ipedsName": "University of Notre Dame",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 510
   },
   {
     "id": "universityofpittsbur-mens",
@@ -442,7 +450,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 21524,
     "ipedsTuitionOutState": 39890,
     "ipedsName": "University of Pittsburgh-Pittsburgh Campus",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 185
   },
   {
     "id": "dukeuniversity-mens",
@@ -497,7 +506,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 65805,
     "ipedsTuitionOutState": 65805,
     "ipedsName": "Duke University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 110
   },
   {
     "id": "ucberkeleycal-mens",
@@ -549,7 +559,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 14850,
     "ipedsTuitionOutState": 45627,
     "ipedsName": "University of California-Berkeley",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 2
   },
   {
     "id": "universityoflouisvil-mens",
@@ -599,7 +610,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 12828,
     "ipedsTuitionOutState": 29174,
     "ipedsName": "University of Louisville",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 456
   },
   {
     "id": "ncstateuniversity-mens",
@@ -646,7 +658,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 8895,
     "ipedsTuitionOutState": 31767,
     "ipedsName": "North Carolina State University at Raleigh",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 93
   },
   {
     "id": "virginiatech-mens",
@@ -695,7 +708,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 15478,
     "ipedsTuitionOutState": 36694,
     "ipedsName": "Virginia Polytechnic Institute and State University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 173
   },
   {
     "id": "bostoncollege-mens",
@@ -746,7 +760,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 67680,
     "ipedsTuitionOutState": 67680,
     "ipedsName": "Boston College",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 6
   },
   {
     "id": "indianauniversityblo-mens",
@@ -798,7 +813,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 11790,
     "ipedsTuitionOutState": 40482,
     "ipedsName": "Indiana University-Bloomington",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 494
   },
   {
     "id": "universityofmaryland-mens",
@@ -846,7 +862,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 11505,
     "ipedsTuitionOutState": 40306,
     "ipedsName": "University of Maryland-College Park",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 20
   },
   {
     "id": "ucla-mens",
@@ -898,7 +915,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 13747,
     "ipedsTuitionOutState": 44524,
     "ipedsName": "University of California-Los Angeles",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 5
   },
   {
     "id": "universityofwashingt-mens",
@@ -950,7 +968,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 12643,
     "ipedsTuitionOutState": 41997,
     "ipedsName": "University of Washington-Seattle Campus",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 3
   },
   {
     "id": "ohiostateuniversity-mens",
@@ -995,7 +1014,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 12859,
     "ipedsTuitionOutState": 38365,
     "ipedsName": "Ohio State University-Main Campus",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 318
   },
   {
     "id": "pennstateuniversity-mens",
@@ -1045,7 +1065,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 20234,
     "ipedsTuitionOutState": 40188,
     "ipedsName": "Pennsylvania State University-Main Campus",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 124
   },
   {
     "id": "universityofmichigan-mens",
@@ -1090,7 +1111,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 17228,
     "ipedsTuitionOutState": 58072,
     "ipedsName": "University of Michigan-Ann Arbor",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 413
   },
   {
     "id": "michiganstateunivers-mens",
@@ -1143,7 +1165,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 15988,
     "ipedsTuitionOutState": 43372,
     "ipedsName": "Michigan State University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 460
   },
   {
     "id": "universityofwisconsi-mens",
@@ -1191,7 +1214,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 11205,
     "ipedsTuitionOutState": 40603,
     "ipedsName": "University of Wisconsin-Madison",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 686
   },
   {
     "id": "rutgersuniversity-mens",
@@ -1240,7 +1264,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 17239,
     "ipedsTuitionOutState": 36001,
     "ipedsName": "Rutgers University-New Brunswick",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 9
   },
   {
     "id": "georgetownuniversity-mens",
@@ -1287,7 +1312,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 65081,
     "ipedsTuitionOutState": 65081,
     "ipedsName": "Georgetown University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 0
   },
   {
     "id": "universityofakron-mens",
@@ -1338,7 +1364,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 12799,
     "ipedsTuitionOutState": 17239,
     "ipedsName": "University of Akron Main Campus",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 276
   },
   {
     "id": "creightonuniversity-mens",
@@ -1391,7 +1418,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 47000,
     "ipedsTuitionOutState": 47000,
     "ipedsName": "Creighton University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 787
   },
   {
     "id": "providencecollege-mens",
@@ -1444,7 +1472,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 60848,
     "ipedsTuitionOutState": 60848,
     "ipedsName": "Providence College",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 3
   },
   {
     "id": "stjohnsuniversity-mens",
@@ -1493,7 +1522,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 50110,
     "ipedsTuitionOutState": 50110,
     "ipedsName": "St. John's University-New York",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 4
   },
   {
     "id": "uconnuniversityofcon-mens",
@@ -1544,7 +1574,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 20366,
     "ipedsTuitionOutState": 43034,
     "ipedsName": "University of Connecticut",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 31
   },
   {
     "id": "butleruniversity-mens",
@@ -1594,7 +1625,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 45980,
     "ipedsTuitionOutState": 45980,
     "ipedsName": "Butler University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 478
   },
   {
     "id": "xavieruniversity-mens",
@@ -1643,7 +1675,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 48125,
     "ipedsTuitionOutState": 48125,
     "ipedsName": "Xavier University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 384
   },
   {
     "id": "setonhalluniversity-mens",
@@ -1697,7 +1730,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 51370,
     "ipedsTuitionOutState": 51370,
     "ipedsName": "Seton Hall University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 7
   },
   {
     "id": "marquetteuniversity-mens",
@@ -1741,7 +1775,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 48700,
     "ipedsTuitionOutState": 48700,
     "ipedsName": "Marquette University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 618
   },
   {
     "id": "villanovauniversity-mens",
@@ -1793,7 +1828,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 64701,
     "ipedsTuitionOutState": 64701,
     "ipedsName": "Villanova University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 12
   },
   {
     "id": "depauluniversity-mens",
@@ -1839,7 +1875,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 44460,
     "ipedsTuitionOutState": 44460,
     "ipedsName": "DePaul University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 579
   },
   {
     "id": "marshalluniversity-mens",
@@ -1891,7 +1928,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 8942,
     "ipedsTuitionOutState": 20294,
     "ipedsName": "Marshall University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 274
   },
   {
     "id": "westvirginiauniversi-mens",
@@ -1936,7 +1974,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 9648,
     "ipedsTuitionOutState": 27360,
     "ipedsName": "West Virginia University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 160
   },
   {
     "id": "universityofkentucky-mens",
@@ -1978,7 +2017,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 13212,
     "ipedsTuitionOutState": 33406,
     "ipedsName": "University of Kentucky",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 390
   },
   {
     "id": "ucfunivofcentralflor-mens",
@@ -2030,7 +2070,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 6368,
     "ipedsTuitionOutState": 22467,
     "ipedsName": "University of Central Florida",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 23
   },
   {
     "id": "jamesmadisonuniversi-mens",
@@ -2083,7 +2124,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 13576,
     "ipedsTuitionOutState": 30790,
     "ipedsName": "James Madison University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 82
   },
   {
     "id": "universityofsouthcar-mens",
@@ -2135,7 +2177,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 12688,
     "ipedsTuitionOutState": 34934,
     "ipedsName": "University of South Carolina-Columbia",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 101
   },
   {
     "id": "coastalcarolinaunive-mens",
@@ -2188,7 +2231,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 11640,
     "ipedsTuitionOutState": 29628,
     "ipedsName": "Coastal Carolina University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 10
   },
   {
     "id": "olddominionuniversit-mens",
@@ -2237,7 +2281,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 12262,
     "ipedsTuitionOutState": 32662,
     "ipedsName": "Old Dominion University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 1
   },
   {
     "id": "georgiastateuniversi-mens",
@@ -2278,7 +2323,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 8478,
     "ipedsTuitionOutState": 23709,
     "ipedsName": "Georgia State University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 220
   },
   {
     "id": "georgiasouthernunive-mens",
@@ -2327,7 +2373,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 5905,
     "ipedsTuitionOutState": 16959,
     "ipedsName": "Georgia Southern University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 53
   },
   {
     "id": "fiufloridainternatio-mens",
@@ -2371,7 +2418,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 6565,
     "ipedsTuitionOutState": 18963,
     "ipedsName": "Florida International University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 8
   },
   {
     "id": "unccharlotte-mens",
@@ -2424,7 +2472,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 7214,
     "ipedsTuitionOutState": 21876,
     "ipedsName": "University of North Carolina at Charlotte",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 153
   },
   {
     "id": "universityoftulsa-mens",
@@ -2473,7 +2522,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 48602,
     "ipedsTuitionOutState": 48602,
     "ipedsName": "University of Tulsa",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 442
   },
   {
     "id": "usfunivofsouthflorid-mens",
@@ -2522,7 +2572,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 6410,
     "ipedsTuitionOutState": 17324,
     "ipedsName": "University of South Florida",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 9
   },
   {
     "id": "universityofmemphis-mens",
@@ -2570,7 +2621,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 10344,
     "ipedsTuitionOutState": 14784,
     "ipedsName": "University of Memphis",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 321
   },
   {
     "id": "floridaatlanticfau-mens",
@@ -2616,7 +2668,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 4879,
     "ipedsTuitionOutState": 17324,
     "ipedsName": "Florida Atlantic University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 2
   },
   {
     "id": "templeuniversity-mens",
@@ -2668,7 +2721,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 22082,
     "ipedsTuitionOutState": 37462,
     "ipedsName": "Temple University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 2
   },
   {
     "id": "uabunivofalabamabirm-mens",
@@ -2715,7 +2769,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 8832,
     "ipedsTuitionOutState": 21864,
     "ipedsName": "University of Alabama at Birmingham",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 201
   },
   {
     "id": "princetonuniversity-mens",
@@ -2761,7 +2816,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 59710,
     "ipedsTuitionOutState": 59710,
     "ipedsName": "Princeton University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 22
   },
   {
     "id": "pennuniversityofpenn-mens",
@@ -2806,7 +2862,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 66104,
     "ipedsTuitionOutState": 66104,
     "ipedsName": "University of Pennsylvania",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 3
   },
   {
     "id": "cornelluniversity-mens",
@@ -2858,7 +2915,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 66014,
     "ipedsTuitionOutState": 66014,
     "ipedsName": "Cornell University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 151
   },
   {
     "id": "harvarduniversity-mens",
@@ -2910,7 +2968,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 59076,
     "ipedsTuitionOutState": 59076,
     "ipedsName": "Harvard University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 4
   },
   {
     "id": "yaleuniversity-mens",
@@ -2955,7 +3014,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 64700,
     "ipedsTuitionOutState": 64700,
     "ipedsName": "Yale University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 1
   },
   {
     "id": "dartmouthcollege-mens",
@@ -3001,7 +3061,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 65739,
     "ipedsTuitionOutState": 65739,
     "ipedsName": "Dartmouth College",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 88
   },
   {
     "id": "brownuniversity-mens",
@@ -3051,7 +3112,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 68230,
     "ipedsTuitionOutState": 68230,
     "ipedsName": "Brown University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 1
   },
   {
     "id": "columbiauniversity-mens",
@@ -3097,7 +3159,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 69045,
     "ipedsTuitionOutState": 69045,
     "ipedsName": "Columbia University in the City of New York",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 0
   },
   {
     "id": "ucsantabarbaraucsb-mens",
@@ -3151,7 +3214,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 14965,
     "ipedsTuitionOutState": 45742,
     "ipedsName": "University of California-Santa Barbara",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 0
   },
   {
     "id": "calpolysanluisobispo-mens",
@@ -3204,7 +3268,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 11075,
     "ipedsTuitionOutState": 30995,
     "ipedsName": "California Polytechnic State University-San Luis Obispo",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 9
   },
   {
     "id": "ucirvine-mens",
@@ -3257,7 +3322,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 14237,
     "ipedsTuitionOutState": 45014,
     "ipedsName": "University of California-Irvine",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 4
   },
   {
     "id": "calstatefullerton-mens",
@@ -3301,7 +3367,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 7073,
     "ipedsTuitionOutState": 18953,
     "ipedsName": "California State University-Fullerton",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 16
   },
   {
     "id": "ucdavis-mens",
@@ -3354,7 +3421,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 15247,
     "ipedsTuitionOutState": 46024,
     "ipedsName": "University of California-Davis",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 27
   },
   {
     "id": "calstatenorthridgecs-mens",
@@ -3405,7 +3473,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 7095,
     "ipedsTuitionOutState": 18975,
     "ipedsName": "California State University-Northridge",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 14
   },
   {
     "id": "ucriverside-mens",
@@ -3455,7 +3524,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 14170,
     "ipedsTuitionOutState": 44947,
     "ipedsName": "University of California-Riverside",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 40
   },
   {
     "id": "ucsandiegoucsd-mens",
@@ -3507,7 +3577,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 15265,
     "ipedsTuitionOutState": 46042,
     "ipedsName": "University of California-San Diego",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 1
   },
   {
     "id": "sacramentostate-mens",
@@ -3558,7 +3629,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 7602,
     "ipedsTuitionOutState": 19482,
     "ipedsName": "California State University-Sacramento",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 32
   },
   {
     "id": "calstatebakersfield-mens",
@@ -3607,7 +3679,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 7696,
     "ipedsTuitionOutState": 19576,
     "ipedsName": "California State University-Bakersfield",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 70
   },
   {
     "id": "universityofportland-mens",
@@ -3659,7 +3732,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 54900,
     "ipedsTuitionOutState": 54900,
     "ipedsName": "University of Portland",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 46
   },
   {
     "id": "universityofsandiego-mens",
@@ -3711,7 +3785,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 56444,
     "ipedsTuitionOutState": 56444,
     "ipedsName": "University of San Diego",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 3
   },
   {
     "id": "oregonstateuniversit-mens",
@@ -3761,7 +3836,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 13494,
     "ipedsTuitionOutState": 35664,
     "ipedsName": "Oregon State University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 36
   },
   {
     "id": "santaclarauniversity-mens",
@@ -3815,7 +3891,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 59241,
     "ipedsTuitionOutState": 59241,
     "ipedsName": "Santa Clara University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 26
   },
   {
     "id": "saintmaryscollegeca-mens",
@@ -3861,7 +3938,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 56134,
     "ipedsTuitionOutState": 56134,
     "ipedsName": "Saint Mary's College of California",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 8
   },
   {
     "id": "sanfranciscousf-mens",
@@ -3914,7 +3992,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 58222,
     "ipedsTuitionOutState": 58222,
     "ipedsName": "University of San Francisco",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 2
   },
   {
     "id": "gonzagauniversity-mens",
@@ -3960,7 +4039,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 53500,
     "ipedsTuitionOutState": 53500,
     "ipedsName": "Gonzaga University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 224
   },
   {
     "id": "universityofthepacif-mens",
@@ -4012,7 +4092,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 55340,
     "ipedsTuitionOutState": 55340,
     "ipedsName": "University of the Pacific",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 7
   },
   {
     "id": "saintlouisuniversity-mens",
@@ -4065,7 +4146,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 53244,
     "ipedsTuitionOutState": 53244,
     "ipedsName": "Saint Louis University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 559
   },
   {
     "id": "universityofdayton-mens",
@@ -4110,7 +4192,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 47600,
     "ipedsTuitionOutState": 47600,
     "ipedsName": "University of Dayton",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 373
   },
   {
     "id": "vcu-mens",
@@ -4160,7 +4243,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 16458,
     "ipedsTuitionOutState": 39042,
     "ipedsName": "Virginia Commonwealth University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 18
   },
   {
     "id": "fordhamuniversity-mens",
@@ -4212,7 +4296,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 61992,
     "ipedsTuitionOutState": 61992,
     "ipedsName": "Fordham University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 2
   },
   {
     "id": "umassamherst-mens",
@@ -4254,7 +4339,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 17357,
     "ipedsTuitionOutState": 39293,
     "ipedsName": "University of Massachusetts-Amherst",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 70
   },
   {
     "id": "davidsoncollege-mens",
@@ -4298,7 +4384,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 60300,
     "ipedsTuitionOutState": 60300,
     "ipedsName": "Davidson College",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 167
   },
   {
     "id": "duquesneuniversity-mens",
@@ -4343,7 +4430,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 47146,
     "ipedsTuitionOutState": 47146,
     "ipedsName": "Duquesne University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 187
   },
   {
     "id": "georgemasonuniversit-mens",
@@ -4392,7 +4480,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 13815,
     "ipedsTuitionOutState": 39397,
     "ipedsName": "George Mason University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 12
   },
   {
     "id": "georgewashingtongw-mens",
@@ -4438,7 +4527,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 64990,
     "ipedsTuitionOutState": 64990,
     "ipedsName": "George Washington University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 0
   },
   {
     "id": "lasalleuniversity-mens",
@@ -4490,7 +4580,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 35570,
     "ipedsTuitionOutState": 35570,
     "ipedsName": "La Salle University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 5
   },
   {
     "id": "rhodeislanduri-mens",
@@ -4537,7 +4628,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 16408,
     "ipedsTuitionOutState": 35804,
     "ipedsName": "University of Rhode Island",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 5
   },
   {
     "id": "saintjosephsuniversi-mens",
@@ -4586,7 +4678,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 51340,
     "ipedsTuitionOutState": 51340,
     "ipedsName": "Saint Joseph's University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 6
   },
   {
     "id": "stbonaventureunivers-mens",
@@ -4638,7 +4731,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 40150,
     "ipedsTuitionOutState": 40150,
     "ipedsName": "St Bonaventure University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 213
   },
   {
     "id": "hofstrauniversity-mens",
@@ -4684,7 +4778,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 55450,
     "ipedsTuitionOutState": 55450,
     "ipedsName": "Hofstra University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 6
   },
   {
     "id": "uncwilmingtonuncw-mens",
@@ -4733,7 +4828,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 7317,
     "ipedsTuitionOutState": 22985,
     "ipedsName": "University of North Carolina Wilmington",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 3
   },
   {
     "id": "elonuniversity-mens",
@@ -4778,7 +4874,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 44536,
     "ipedsTuitionOutState": 44536,
     "ipedsName": "Elon University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 142
   },
   {
     "id": "drexeluniversity-mens",
@@ -4824,7 +4921,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 60663,
     "ipedsTuitionOutState": 60663,
     "ipedsName": "Drexel University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 3
   },
   {
     "id": "campbelluniversity-mens",
@@ -4874,7 +4972,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 40410,
     "ipedsTuitionOutState": 40410,
     "ipedsName": "Campbell University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 86
   },
   {
     "id": "universityofdelaware-mens",
@@ -4923,7 +5022,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 16080,
     "ipedsTuitionOutState": 39720,
     "ipedsName": "University of Delaware",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 8
   },
   {
     "id": "william&mary-mens",
@@ -4966,7 +5066,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 25040,
     "ipedsTuitionOutState": 49412,
     "ipedsName": "William & Mary",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 3
   },
   {
     "id": "collegeofcharleston-mens",
@@ -5007,7 +5108,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 12978,
     "ipedsTuitionOutState": 36858,
     "ipedsName": "College of Charleston",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 0
   },
   {
     "id": "monmouthuniversity-mens",
@@ -5057,7 +5159,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 44850,
     "ipedsTuitionOutState": 44850,
     "ipedsName": "Monmouth University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 1
   },
   {
     "id": "stonybrookuniversity-mens",
@@ -5108,7 +5211,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 10560,
     "ipedsTuitionOutState": 30350,
     "ipedsName": "Stony Brook University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 2
   },
   {
     "id": "northeasternuniversi-mens",
@@ -5158,7 +5262,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 63141,
     "ipedsTuitionOutState": 63141,
     "ipedsName": "Northeastern University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 2
   },
   {
     "id": "newhampshireunh-mens",
@@ -5207,7 +5312,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 19112,
     "ipedsTuitionOutState": 38882,
     "ipedsName": "University of New Hampshire-Main Campus",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 10
   },
   {
     "id": "vermontuvm-mens",
@@ -5259,7 +5365,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 18890,
     "ipedsTuitionOutState": 43890,
     "ipedsName": "University of Vermont",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 66
   },
   {
     "id": "umbc-mens",
@@ -5308,7 +5415,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 12952,
     "ipedsTuitionOutState": 30308,
     "ipedsName": "University of Maryland-Baltimore County",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 5
   },
   {
     "id": "bryantuniversity-mens",
@@ -5361,7 +5469,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 51169,
     "ipedsTuitionOutState": 51169,
     "ipedsName": "Bryant University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 10
   },
   {
     "id": "njit-mens",
@@ -5411,7 +5520,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 19022,
     "ipedsTuitionOutState": 35934,
     "ipedsName": "New Jersey Institute of Technology",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 4
   },
   {
     "id": "binghamtonuniversity-mens",
@@ -5461,7 +5571,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 10363,
     "ipedsTuitionOutState": 29453,
     "ipedsName": "Binghamton University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 116
   },
   {
     "id": "ualbany-mens",
@@ -5512,7 +5623,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 10408,
     "ipedsTuitionOutState": 28998,
     "ipedsName": "University at Albany",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 95
   },
   {
     "id": "umasslowell-mens",
@@ -5556,7 +5668,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 16570,
     "ipedsTuitionOutState": 35396,
     "ipedsName": "University of Massachusetts-Lowell",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 24
   },
   {
     "id": "westernmichigan-mens",
@@ -5607,7 +5720,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 15298,
     "ipedsTuitionOutState": 19098,
     "ipedsName": "Western Michigan University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 495
   },
   {
     "id": "missouristate-mens",
@@ -5658,7 +5772,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 9024,
     "ipedsTuitionOutState": 17928,
     "ipedsName": "Missouri State University-Springfield",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 499
   },
   {
     "id": "uicunivofillinoischi-mens",
@@ -5708,7 +5823,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 14338,
     "ipedsTuitionOutState": 29360,
     "ipedsName": "University of Illinois Chicago",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 580
   },
   {
     "id": "bowlinggreenbgsu-mens",
@@ -5755,7 +5871,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 14081,
     "ipedsTuitionOutState": 22070,
     "ipedsName": "Bowling Green State University-Main Campus",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 381
   },
   {
     "id": "drakeuniversity-mens",
@@ -5806,7 +5923,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 49944,
     "ipedsTuitionOutState": 49944,
     "ipedsName": "Drake University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 795
   },
   {
     "id": "universityofevansvil-mens",
@@ -5859,7 +5977,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 42676,
     "ipedsTuitionOutState": 42676,
     "ipedsName": "University of Evansville",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 501
   },
   {
     "id": "belmontuniversity-mens",
@@ -5911,7 +6030,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 41320,
     "ipedsTuitionOutState": 41320,
     "ipedsName": "Belmont University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 379
   },
   {
     "id": "bradleyuniversity-mens",
@@ -5960,7 +6080,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 39680,
     "ipedsTuitionOutState": 39680,
     "ipedsName": "Bradley University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 661
   },
   {
     "id": "northernillinoisniu-mens",
@@ -6008,7 +6129,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 12700,
     "ipedsTuitionOutState": 12700,
     "ipedsName": "Northern Illinois University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 634
   },
   {
     "id": "seattleuniversity-mens",
@@ -6059,7 +6181,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 54285,
     "ipedsTuitionOutState": 54285,
     "ipedsName": "Seattle University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 1
   },
   {
     "id": "grandcanyongcu-mens",
@@ -6106,7 +6229,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 17450,
     "ipedsTuitionOutState": 17450,
     "ipedsName": "Grand Canyon University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 164
   },
   {
     "id": "californiabaptistcbu-mens",
@@ -6158,7 +6282,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 39720,
     "ipedsTuitionOutState": 39720,
     "ipedsName": "California Baptist University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 34
   },
   {
     "id": "sanjosestatesjsu-mens",
@@ -6209,7 +6334,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 7992,
     "ipedsTuitionOutState": 19872,
     "ipedsName": "San Jose State University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 25
   },
   {
     "id": "unlv-mens",
@@ -6259,7 +6385,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 9142,
     "ipedsTuitionOutState": 26098,
     "ipedsName": "University of Nevada-Las Vegas",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 231
   },
   {
     "id": "airforceacademy-mens",
@@ -6298,7 +6425,8 @@ const INITIAL_COLLEGES = [
     "intlStudentPct": 1,
     "intlUndergradPct": 1,
     "ipedsName": "United States Air Force Academy",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 696
   },
   {
     "id": "utahvalleyuvu-mens",
@@ -6348,7 +6476,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 6270,
     "ipedsTuitionOutState": 17830,
     "ipedsName": "Utah Valley University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 536
   },
   {
     "id": "utrgv-mens",
@@ -6396,7 +6525,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 9859,
     "ipedsTuitionOutState": 19939,
     "ipedsName": "The University of Texas Rio Grande Valley",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 45
   },
   {
     "id": "incarnateworduiw-mens",
@@ -6451,7 +6581,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 35660,
     "ipedsTuitionOutState": 35660,
     "ipedsName": "University of the Incarnate Word",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 119
   },
   {
     "id": "houstonchristian-mens",
@@ -6503,7 +6634,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 38100,
     "ipedsTuitionOutState": 38100,
     "ipedsName": "Houston Christian University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 27
   },
   {
     "id": "universityofdenver-mens",
@@ -6558,7 +6690,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 59340,
     "ipedsTuitionOutState": 59340,
     "ipedsName": "University of Denver",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 728
   },
   {
     "id": "oralrobertsoru-mens",
@@ -6607,7 +6740,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 34100,
     "ipedsTuitionOutState": 34100,
     "ipedsName": "Oral Roberts University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 435
   },
   {
     "id": "omahanebraskaomaha-mens",
@@ -6654,7 +6788,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 8370,
     "ipedsTuitionOutState": 22358,
     "ipedsName": "University of Nebraska at Omaha",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 787
   },
   {
     "id": "kansascityumkc-mens",
@@ -6695,7 +6830,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 11988,
     "ipedsTuitionOutState": 28788,
     "ipedsName": "University of Missouri-Kansas City",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 626
   },
   {
     "id": "stthomasminnesota-mens",
@@ -6744,7 +6880,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 52284,
     "ipedsTuitionOutState": 52284,
     "ipedsName": "University of St Thomas",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 729
   },
   {
     "id": "westernillinoiswiu-mens",
@@ -6792,7 +6929,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 14952,
     "ipedsTuitionOutState": 14952,
     "ipedsName": "Western Illinois University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 687
   },
   {
     "id": "bostonuniversitybu-mens",
@@ -6841,7 +6979,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 65168,
     "ipedsTuitionOutState": 65168,
     "ipedsName": "Boston University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 3
   },
   {
     "id": "loyolauniversitymary-mens",
@@ -6892,7 +7031,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 55480,
     "ipedsTuitionOutState": 55480,
     "ipedsName": "Loyola University Maryland",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 6
   },
   {
     "id": "colgateuniversity-mens",
@@ -6943,7 +7083,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 67024,
     "ipedsTuitionOutState": 67024,
     "ipedsName": "Colgate University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 132
   },
   {
     "id": "americanuniversity-mens",
@@ -6996,7 +7137,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 56543,
     "ipedsTuitionOutState": 56543,
     "ipedsName": "American University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 3
   },
   {
     "id": "lafayettecollege-mens",
@@ -7047,7 +7189,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 62574,
     "ipedsTuitionOutState": 62574,
     "ipedsName": "Lafayette College",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 48
   },
   {
     "id": "lehighuniversity-mens",
@@ -7093,7 +7236,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 62180,
     "ipedsTuitionOutState": 62180,
     "ipedsName": "Lehigh University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 45
   },
   {
     "id": "collegeoftheholycros-mens",
@@ -7136,7 +7280,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 60850,
     "ipedsTuitionOutState": 60850,
     "ipedsName": "College of the Holy Cross",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 36
   },
   {
     "id": "bucknelluniversity-mens",
@@ -7190,7 +7335,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 64772,
     "ipedsTuitionOutState": 64772,
     "ipedsName": "Bucknell University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 105
   },
   {
     "id": "armywestpoint-mens",
@@ -7229,7 +7375,8 @@ const INITIAL_COLLEGES = [
     "intlStudentPct": 1,
     "intlUndergradPct": 1,
     "ipedsName": "United States Military Academy",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 5
   },
   {
     "id": "navyusnavalacademy-mens",
@@ -7270,7 +7417,8 @@ const INITIAL_COLLEGES = [
     "intlStudentPct": 1,
     "intlUndergradPct": 1,
     "ipedsName": "United States Naval Academy",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 0
   },
   {
     "id": "oaklanduniversity-mens",
@@ -7323,7 +7471,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 14694,
     "ipedsTuitionOutState": 23188,
     "ipedsName": "Oakland University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 407
   },
   {
     "id": "clevelandstate-mens",
@@ -7373,7 +7522,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 12613,
     "ipedsTuitionOutState": 17973,
     "ipedsName": "Cleveland State University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 298
   },
   {
     "id": "wrightstateuniversit-mens",
@@ -7421,7 +7571,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 11188,
     "ipedsTuitionOutState": 20606,
     "ipedsName": "Wright State University-Main Campus",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 368
   },
   {
     "id": "detroitmercy-mens",
@@ -7471,7 +7622,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 32300,
     "ipedsTuitionOutState": 32300,
     "ipedsName": "University of Detroit Mercy",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 393
   },
   {
     "id": "uw-greenbay-mens",
@@ -7518,7 +7670,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 8342,
     "ipedsTuitionOutState": 16929,
     "ipedsName": "University of Wisconsin-Green Bay",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 564
   },
   {
     "id": "uw-milwaukee-mens",
@@ -7565,7 +7718,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 10020,
     "ipedsTuitionOutState": 22020,
     "ipedsName": "University of Wisconsin-Milwaukee",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 617
   },
   {
     "id": "northernkentuckynku-mens",
@@ -7606,7 +7760,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 10896,
     "ipedsTuitionOutState": 21480,
     "ipedsName": "Northern Kentucky University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 384
   },
   {
     "id": "purduefortwaynepfw-mens",
@@ -7652,7 +7807,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 9254,
     "ipedsTuitionOutState": 22220,
     "ipedsName": "Purdue University Fort Wayne",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 444
   },
   {
     "id": "robertmorrisuniversi-mens",
@@ -7703,7 +7859,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 34940,
     "ipedsTuitionOutState": 34940,
     "ipedsName": "Robert Morris University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 199
   },
   {
     "id": "uncgreensborouncg-mens",
@@ -7754,7 +7911,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 7593,
     "ipedsTuitionOutState": 23339,
     "ipedsName": "University of North Carolina at Greensboro",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 158
   },
   {
     "id": "furmanuniversity-mens",
@@ -7806,7 +7964,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 58312,
     "ipedsTuitionOutState": 58312,
     "ipedsName": "Furman University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 188
   },
   {
     "id": "merceruniversity-mens",
@@ -7858,7 +8017,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 40890,
     "ipedsTuitionOutState": 40890,
     "ipedsName": "Mercer University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 156
   },
   {
     "id": "easttennesseestateet-mens",
@@ -7907,7 +8067,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 9950,
     "ipedsTuitionOutState": 13790,
     "ipedsName": "East Tennessee State University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 265
   },
   {
     "id": "woffordcollege-mens",
@@ -7959,7 +8120,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 54100,
     "ipedsTuitionOutState": 54100,
     "ipedsName": "Wofford College",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 178
   },
   {
     "id": "vmi-mens",
@@ -8003,7 +8165,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 20484,
     "ipedsTuitionOutState": 51186,
     "ipedsName": "Virginia Military Institute",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 121
   },
   {
     "id": "lipscombuniversity-mens",
@@ -8055,7 +8218,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 38824,
     "ipedsTuitionOutState": 38824,
     "ipedsName": "Lipscomb University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 377
   },
   {
     "id": "stetsonuniversity-mens",
@@ -8101,7 +8265,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 55220,
     "ipedsTuitionOutState": 55220,
     "ipedsName": "Stetson University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 22
   },
   {
     "id": "fgcufloridagulfcoast-mens",
@@ -8149,7 +8314,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 6118,
     "ipedsTuitionOutState": 25162,
     "ipedsName": "Florida Gulf Coast University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 5
   },
   {
     "id": "bellarmineuniversity-mens",
@@ -8198,7 +8364,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 47180,
     "ipedsTuitionOutState": 47180,
     "ipedsName": "Bellarmine University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 453
   },
   {
     "id": "centralarkansasuca-mens",
@@ -8246,7 +8413,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 10118,
     "ipedsTuitionOutState": 17258,
     "ipedsName": "University of Central Arkansas",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 348
   },
   {
     "id": "jacksonvilleuniversi-mens",
@@ -8296,7 +8464,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 46180,
     "ipedsTuitionOutState": 46180,
     "ipedsName": "Jacksonville University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 12
   },
   {
     "id": "northfloridaunf-mens",
@@ -8343,7 +8512,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 6389,
     "ipedsTuitionOutState": 20793,
     "ipedsName": "University of North Florida",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 7
   },
   {
     "id": "queensuniversityofch-mens",
@@ -8386,7 +8556,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 43285,
     "ipedsTuitionOutState": 43285,
     "ipedsName": "Queens University of Charlotte",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 151
   },
   {
     "id": "ionauniversity-mens",
@@ -8437,7 +8608,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 45880,
     "ipedsTuitionOutState": 45880,
     "ipedsName": "Iona University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 2
   },
   {
     "id": "quinnipiacuniversity-mens",
@@ -8491,7 +8663,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 53090,
     "ipedsTuitionOutState": 53090,
     "ipedsName": "Quinnipiac University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 8
   },
   {
     "id": "rideruniversity-mens",
@@ -8537,7 +8710,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 38900,
     "ipedsTuitionOutState": 38900,
     "ipedsName": "Rider University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 28
   },
   {
     "id": "maristcollege-mens",
@@ -8588,7 +8762,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 46140,
     "ipedsTuitionOutState": 46140,
     "ipedsName": "Marist College",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 28
   },
   {
     "id": "sienacollege-mens",
@@ -8639,7 +8814,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 44405,
     "ipedsTuitionOutState": 44405,
     "ipedsName": "Siena College",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 98
   },
   {
     "id": "fairfielduniversity-mens",
@@ -8691,7 +8867,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 56360,
     "ipedsTuitionOutState": 56360,
     "ipedsName": "Fairfield University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 2
   },
   {
     "id": "manhattanuniversity-mens",
@@ -8746,7 +8923,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 50850,
     "ipedsTuitionOutState": 50850,
     "ipedsName": "Manhattan College",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 1
   },
   {
     "id": "mountstmarys-mens",
@@ -8797,7 +8975,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 47240,
     "ipedsTuitionOutState": 47240,
     "ipedsName": "Mount St. Mary's University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 48
   },
   {
     "id": "niagarauniversity-mens",
@@ -8851,7 +9030,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 38135,
     "ipedsTuitionOutState": 38135,
     "ipedsName": "Niagara University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 253
   },
   {
     "id": "canisiusuniversity-mens",
@@ -8894,7 +9074,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 32720,
     "ipedsTuitionOutState": 32720,
     "ipedsName": "Canisius University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 254
   },
   {
     "id": "saintpetersuniversit-mens",
@@ -8945,7 +9126,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 41054,
     "ipedsTuitionOutState": 41054,
     "ipedsName": "Saint Peter's University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 2
   },
   {
     "id": "saintfrancisuniversi-mens",
@@ -8989,7 +9171,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 41720,
     "ipedsTuitionOutState": 41720,
     "ipedsName": "Saint Francis University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 136
   },
   {
     "id": "liulongislandunivers-mens",
@@ -9034,7 +9217,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 41642,
     "ipedsTuitionOutState": 41642,
     "ipedsName": "Long Island University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 3
   },
   {
     "id": "fairleighdickinsonfd-mens",
@@ -9084,7 +9268,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 35822,
     "ipedsTuitionOutState": 35822,
     "ipedsName": "Fairleigh Dickinson University-Metropolitan Campus",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 5
   },
   {
     "id": "sacredheartuniversit-mens",
@@ -9136,7 +9321,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 48460,
     "ipedsTuitionOutState": 48460,
     "ipedsName": "Sacred Heart University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 4
   },
   {
     "id": "centralconnecticutst-mens",
@@ -9184,7 +9370,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 12460,
     "ipedsTuitionOutState": 25736,
     "ipedsName": "Central Connecticut State University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 28
   },
   {
     "id": "lemoynecollege-mens",
@@ -9236,7 +9423,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 38970,
     "ipedsTuitionOutState": 38970,
     "ipedsName": "Le Moyne College",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 152
   },
   {
     "id": "stonehillcollege-mens",
@@ -9279,7 +9467,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 54500,
     "ipedsTuitionOutState": 54500,
     "ipedsName": "Stonehill College",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 14
   },
   {
     "id": "howarduniversity-mens",
@@ -9325,7 +9514,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 33344,
     "ipedsTuitionOutState": 33344,
     "ipedsName": "Howard University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 3
   },
   {
     "id": "mercyhurstuniversity-mens",
@@ -9376,7 +9566,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 44510,
     "ipedsTuitionOutState": 44510,
     "ipedsName": "Mercyhurst University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 264
   },
   {
     "id": "chicagostateuniversi-mens",
@@ -9423,7 +9614,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 12754,
     "ipedsTuitionOutState": 12754,
     "ipedsName": "Chicago State University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 575
   },
   {
     "id": "siuedwardsvillesiue-mens",
@@ -9470,7 +9662,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 12922,
     "ipedsTuitionOutState": 12922,
     "ipedsName": "Southern Illinois University-Edwardsville",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 567
   },
   {
     "id": "libertyuniversity-mens",
@@ -9521,7 +9714,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 21222,
     "ipedsTuitionOutState": 21222,
     "ipedsName": "Liberty University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 105
   },
   {
     "id": "lindenwooduniversity-mens",
@@ -9564,7 +9758,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 21100,
     "ipedsTuitionOutState": 21100,
     "ipedsName": "Lindenwood University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 572
   },
   {
     "id": "easternillinoisunive-mens",
@@ -9608,7 +9803,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 13403,
     "ipedsTuitionOutState": 15879,
     "ipedsName": "Eastern Illinois University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 581
   },
   {
     "id": "southernindianausi-mens",
@@ -9654,7 +9850,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 10136,
     "ipedsTuitionOutState": 22573,
     "ipedsName": "University of Southern Indiana",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 500
   },
   {
     "id": "highpointuniversity-mens",
@@ -9699,7 +9896,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 44208,
     "ipedsTuitionOutState": 44208,
     "ipedsName": "High Point University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 164
   },
   {
     "id": "winthropuniversity-mens",
@@ -9747,7 +9945,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 15956,
     "ipedsTuitionOutState": 30286,
     "ipedsName": "Winthrop University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 147
   },
   {
     "id": "gardner-webbuniversi-mens",
@@ -9793,7 +9992,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 33450,
     "ipedsTuitionOutState": 33450,
     "ipedsName": "Gardner-Webb University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 187
   },
   {
     "id": "longwooduniversity-mens",
@@ -9843,7 +10043,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 15200,
     "ipedsTuitionOutState": 27410,
     "ipedsName": "Longwood University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 62
   },
   {
     "id": "presbyteriancollege-mens",
@@ -9889,7 +10090,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 43300,
     "ipedsTuitionOutState": 43300,
     "ipedsName": "Presbyterian College",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 145
   },
   {
     "id": "uncasheville-mens",
@@ -9939,7 +10141,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 7461,
     "ipedsTuitionOutState": 24809,
     "ipedsName": "University of North Carolina Asheville",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 233
   },
   {
     "id": "radforduniversity-mens",
@@ -9992,7 +10195,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 12286,
     "ipedsTuitionOutState": 25185,
     "ipedsName": "Radford University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 181
   },
   {
     "id": "uscupstate-mens",
@@ -10039,7 +10243,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 11583,
     "ipedsTuitionOutState": 22545,
     "ipedsName": "University of South Carolina-Upstate",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 181
   },
   {
     "id": "sdsu-mens",
@@ -10087,7 +10292,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 8290,
     "ipedsTuitionOutState": 20170,
     "ipedsName": "San Diego State University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 7
   },
   {
     "id": "franklinpierce-mens",
@@ -10132,8 +10338,9 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionOutState": 44963,
     "ipedsName": "Franklin Pierce University",
     "ipedsYear": "2023-24",
-    "strengthLevel": 3,
-    "strengthNote": "NCAA D2トーナメント2026出場(ポール25位圏外) / Super Region 1・8位、1回戦でMercyに1-2で敗退(2022・2023年全米優勝校)"
+    "strengthLevel": 4,
+    "strengthNote": "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 25位以内11回(最高3位) / 投票対象2回。NCAA D2トーナメント2026出場(最終ポール25位圏外) / Super Region 1・8位、1回戦でMercyに1-2で敗退(2022・2023年全米優勝校)",
+    "beachMiles": 59
   },
   {
     "id": "charleston-mens",
@@ -10185,7 +10392,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 32842,
     "ipedsTuitionOutState": 32842,
     "ipedsName": "University of Charleston",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 231
   },
   {
     "id": "calpolypomona-mens",
@@ -10234,7 +10442,10 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 7439,
     "ipedsTuitionOutState": 19319,
     "ipedsName": "California State Polytechnic University-Pomona",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "strengthLevel": 1,
+    "strengthNote": "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 名前なし。NCAA D2トーナメント2026にも不出場",
+    "beachMiles": 27
   },
   {
     "id": "lynn-mens",
@@ -10279,7 +10490,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 42950,
     "ipedsTuitionOutState": 42950,
     "ipedsName": "Lynn University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 3
   },
   {
     "id": "tampa-mens",
@@ -10322,7 +10534,10 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 33424,
     "ipedsTuitionOutState": 33424,
     "ipedsName": "The University of Tampa",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "strengthLevel": 2,
+    "strengthNote": "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 投票対象1回。最終ポール(2026-12-08)は圏外",
+    "beachMiles": 2
   },
   {
     "id": "wingate-mens",
@@ -10366,7 +10581,10 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 40196,
     "ipedsTuitionOutState": 40196,
     "ipedsName": "Wingate University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "strengthLevel": 1,
+    "strengthNote": "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 名前なし。NCAA D2トーナメント2026にも不出場",
+    "beachMiles": 126
   },
   {
     "id": "tufts-mens",
@@ -10406,7 +10624,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 67844,
     "ipedsTuitionOutState": 67844,
     "ipedsName": "Tufts University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 5
   },
   {
     "id": "chicago-mens",
@@ -10447,7 +10666,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 66939,
     "ipedsTuitionOutState": 66939,
     "ipedsName": "University of Chicago",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 576
   },
   {
     "id": "messiah-mens",
@@ -10487,7 +10707,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 40640,
     "ipedsTuitionOutState": 40640,
     "ipedsName": "Messiah University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 61
   },
   {
     "id": "williams-mens",
@@ -10526,7 +10747,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 64860,
     "ipedsTuitionOutState": 64860,
     "ipedsName": "Williams College",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 98
   },
   {
     "id": "grandview-mens",
@@ -10574,7 +10796,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 33450,
     "ipedsTuitionOutState": 33450,
     "ipedsName": "Grand View University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 796
   },
   {
     "id": "keiser-mens",
@@ -10621,7 +10844,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 24136,
     "ipedsTuitionOutState": 24136,
     "ipedsName": "Keiser University-Ft Lauderdale",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 4
   },
   {
     "id": "lindseywilson-mens",
@@ -10667,7 +10891,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 27274,
     "ipedsTuitionOutState": 27274,
     "ipedsName": "Lindsey Wilson College",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 399
   },
   {
     "id": "midamerica-mens",
@@ -10713,7 +10938,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 36120,
     "ipedsTuitionOutState": 36120,
     "ipedsName": "MidAmerica Nazarene University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 616
   },
   {
     "id": "oklahomawesleyan-mens",
@@ -10756,7 +10982,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 31466,
     "ipedsTuitionOutState": 31466,
     "ipedsName": "Oklahoma Wesleyan University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 479
   },
   {
     "id": "riogrande-mens",
@@ -10800,7 +11027,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 20560,
     "ipedsTuitionOutState": 20560,
     "ipedsName": "University of Rio Grande",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 272
   },
   {
     "id": "iowawestern-mens",
@@ -10844,7 +11072,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 6780,
     "ipedsTuitionOutState": 6930,
     "ipedsName": "Iowa Western Community College",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 786
   },
   {
     "id": "tylerjc-mens",
@@ -10888,7 +11117,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 5002,
     "ipedsTuitionOutState": 5752,
     "ipedsName": "Tyler Junior College",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 179
   },
   {
     "id": "monroe-mens",
@@ -10934,7 +11164,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 17922,
     "ipedsTuitionOutState": 17922,
     "ipedsName": "Monroe College",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 0
   },
   {
     "id": "caldwell-mens",
@@ -10987,7 +11218,10 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 39450,
     "ipedsTuitionOutState": 39450,
     "ipedsName": "Caldwell University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "strengthLevel": 1,
+    "strengthNote": "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 名前なし。NCAA D2トーナメント2026にも不出場",
+    "beachMiles": 12
   },
   {
     "id": "saltlake-mens",
@@ -11031,7 +11265,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 4257,
     "ipedsTuitionOutState": 13701,
     "ipedsName": "Salt Lake Community College",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 531
   },
   {
     "id": "barton-mens",
@@ -11075,7 +11310,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 3904,
     "ipedsTuitionOutState": 4832,
     "ipedsName": "Barton County Community College",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 630
   },
   {
     "id": "calstatela-mens",
@@ -11126,7 +11362,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 6818,
     "ipedsTuitionOutState": 18698,
     "ipedsName": "California State University-Los Angeles",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 18
   },
   {
     "id": "barry-mens",
@@ -11178,7 +11415,10 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 33450,
     "ipedsTuitionOutState": 33450,
     "ipedsName": "Barry University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "strengthLevel": 1,
+    "strengthNote": "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 名前なし。NCAA D2トーナメント2026にも不出場",
+    "beachMiles": 2
   },
   {
     "id": "midwesternstate-mens",
@@ -11228,7 +11468,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 10310,
     "ipedsTuitionOutState": 12260,
     "ipedsName": "Midwestern State University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 348
   },
   {
     "id": "csupueblo-mens",
@@ -11277,7 +11518,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 9401,
     "ipedsTuitionOutState": 17242,
     "ipedsName": "Colorado State University Pueblo",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 674
   },
   {
     "id": "gannon-mens",
@@ -11329,7 +11571,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 37951,
     "ipedsTuitionOutState": 37951,
     "ipedsName": "Gannon University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 266
   },
   {
     "id": "simonfraser-mens",
@@ -11369,7 +11612,10 @@ const INITIAL_COLLEGES = [
     "admissionsSource": "https://www.sfu.ca/students/admission/admission-requirements/english-language-requirement.html ; https://www.sfu.ca/students/admission/admission-requirements/transfer.html",
     "admissionsYear": "2025-26",
     "admissionsConfidence": "high",
-    "admissionsNote": "TOEFL iBT 88 overall, no part below 20 (tests prior to Jan 21 2026; new-scale requirement not captured). Transfer min 2.00 GPA (60%). Admit GPA not published (see Historical Admission Grade Ranges)."
+    "admissionsNote": "TOEFL iBT 88 overall, no part below 20 (tests prior to Jan 21 2026; new-scale requirement not captured). Transfer min 2.00 GPA (60%). Admit GPA not published (see Historical Admission Grade Ranges).",
+    "strengthLevel": 1,
+    "strengthNote": "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 名前なし。NCAA D2トーナメント2026にも不出場",
+    "beachMiles": 1
   },
   {
     "id": "lenoirrhyne-mens",
@@ -11413,7 +11659,10 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 30900,
     "ipedsTuitionOutState": 30900,
     "ipedsName": "Lenoir-Rhyne University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "strengthLevel": 1,
+    "strengthNote": "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 名前なし。NCAA D2トーナメント2026にも不出場",
+    "beachMiles": 197
   },
   {
     "id": "rollins-mens",
@@ -11457,7 +11706,10 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 58300,
     "ipedsTuitionOutState": 58300,
     "ipedsName": "Rollins College",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "strengthLevel": 3,
+    "strengthNote": "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 25位以内3回(最高1位)。最終ポール(2026-12-08)は圏外",
+    "beachMiles": 32
   },
   {
     "id": "fortlewis-mens",
@@ -11506,7 +11758,8 @@ const INITIAL_COLLEGES = [
     "ipedsName": "Fort Lewis College",
     "ipedsYear": "2023-24",
     "strengthLevel": 3,
-    "strengthNote": "NCAA D2トーナメント2026出場(ポール25位圏外) / Super Region 4・9位、1回戦でWestern Oregonに敗退"
+    "strengthNote": "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 25位以内2回(最高12位) / 投票対象6回。NCAA D2トーナメント2026出場(最終ポール25位圏外) / Super Region 4・9位、1回戦でWestern Oregonに敗退",
+    "beachMiles": 508
   },
   {
     "id": "csumontereybay-mens",
@@ -11555,7 +11808,10 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 7437,
     "ipedsTuitionOutState": 19317,
     "ipedsName": "California State University-Monterey Bay",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "strengthLevel": 3,
+    "strengthNote": "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 25位以内2回(最高13位) / 投票対象3回。最終ポール(2026-12-08)は圏外",
+    "beachMiles": 2
   },
   {
     "id": "chicostate-mens",
@@ -11604,7 +11860,10 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 8064,
     "ipedsTuitionOutState": 19944,
     "ipedsName": "California State University-Chico",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "strengthLevel": 1,
+    "strengthNote": "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 名前なし。NCAA D2トーナメント2026にも不出場",
+    "beachMiles": 103
   },
   {
     "id": "csusb-mens",
@@ -11655,7 +11914,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 7675,
     "ipedsTuitionOutState": 19555,
     "ipedsName": "California State University-San Bernardino",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 52
   },
   {
     "id": "pba-mens",
@@ -11699,7 +11959,10 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 37990,
     "ipedsTuitionOutState": 37990,
     "ipedsName": "Palm Beach Atlantic University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "strengthLevel": 3,
+    "strengthNote": "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 25位以内2回(最高12位)。最終ポール(2026-12-08)は圏外",
+    "beachMiles": 1
   },
   {
     "id": "floridatech-mens",
@@ -11750,7 +12013,10 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 44360,
     "ipedsTuitionOutState": 44360,
     "ipedsName": "Florida Institute of Technology",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "strengthLevel": 3,
+    "strengthNote": "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 25位以内4回(最高19位) / 投票対象3回。最終ポール(2026-12-08)は圏外",
+    "beachMiles": 2
   },
   {
     "id": "pointloma-mens",
@@ -11794,7 +12060,10 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 43550,
     "ipedsTuitionOutState": 43550,
     "ipedsName": "Point Loma Nazarene University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "strengthLevel": 3,
+    "strengthNote": "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 25位以内2回(最高4位) / 投票対象1回。最終ポール(2026-12-08)は圏外",
+    "beachMiles": 0
   },
   {
     "id": "saginawvalley-mens",
@@ -11845,7 +12114,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 12240,
     "ipedsTuitionOutState": 28752,
     "ipedsName": "Saginaw Valley State University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 470
   },
   {
     "id": "uindy-mens",
@@ -11894,7 +12164,10 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 36136,
     "ipedsTuitionOutState": 36136,
     "ipedsName": "University of Indianapolis",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "strengthLevel": 2,
+    "strengthNote": "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 投票対象1回。最終ポール(2026-12-08)は圏外",
+    "beachMiles": 475
   },
   {
     "id": "lander-mens",
@@ -11943,7 +12216,10 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 11700,
     "ipedsTuitionOutState": 21300,
     "ipedsName": "Lander University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "strengthLevel": 1,
+    "strengthNote": "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 名前なし。NCAA D2トーナメント2026にも不出場",
+    "beachMiles": 137
   },
   {
     "id": "youngharris-mens",
@@ -11987,7 +12263,10 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 32305,
     "ipedsTuitionOutState": 32305,
     "ipedsName": "Young Harris College",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "strengthLevel": 3,
+    "strengthNote": "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 25位以内1回(最高23位) / 投票対象1回。最終ポール(2026-12-08)は圏外",
+    "beachMiles": 237
   },
   {
     "id": "snhu-mens",
@@ -12033,7 +12312,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 16450,
     "ipedsTuitionOutState": 16450,
     "ipedsName": "Southern New Hampshire University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 33
   },
   {
     "id": "maryville-mens",
@@ -12079,7 +12359,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 27166,
     "ipedsTuitionOutState": 27166,
     "ipedsName": "Maryville University of Saint Louis",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 562
   },
   {
     "id": "tiffin-mens",
@@ -12122,7 +12403,10 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 32400,
     "ipedsTuitionOutState": 32400,
     "ipedsName": "Tiffin University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "strengthLevel": 4,
+    "strengthNote": "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 25位以内5回(最高16位)。最終ポール(2026-12-08)は圏外",
+    "beachMiles": 353
   },
   {
     "id": "seattlepacific-mens",
@@ -12174,7 +12458,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 38814,
     "ipedsTuitionOutState": 38814,
     "ipedsName": "Seattle Pacific University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 2
   },
   {
     "id": "southeastern-mens",
@@ -12216,7 +12501,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 31732,
     "ipedsTuitionOutState": 31732,
     "ipedsName": "Southeastern University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 32
   },
   {
     "id": "warner-mens",
@@ -12258,7 +12544,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 28160,
     "ipedsTuitionOutState": 28160,
     "ipedsName": "Warner University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 48
   },
   {
     "id": "avemaria-mens",
@@ -12300,7 +12587,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 28222,
     "ipedsTuitionOutState": 28222,
     "ipedsName": "Ave Maria University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 24
   },
   {
     "id": "floridamemorial-mens",
@@ -12342,7 +12630,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 19110,
     "ipedsTuitionOutState": 19110,
     "ipedsName": "Florida Memorial University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 7
   },
   {
     "id": "georgiagwinnett-mens",
@@ -12385,7 +12674,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 4458,
     "ipedsTuitionOutState": 13244,
     "ipedsName": "Georgia Gwinnett College",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 206
   },
   {
     "id": "thomasuniversity-mens",
@@ -12427,7 +12717,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 11640,
     "ipedsTuitionOutState": 11640,
     "ipedsName": "Thomas University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 49
   },
   {
     "id": "pointuniversity-mens",
@@ -12467,7 +12758,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 22300,
     "ipedsTuitionOutState": 22300,
     "ipedsName": "Point University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 174
   },
   {
     "id": "cumberlands-mens",
@@ -12512,7 +12804,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 9875,
     "ipedsTuitionOutState": 9875,
     "ipedsName": "University of the Cumberlands",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 343
   },
   {
     "id": "cumberlanduniversity-mens",
@@ -12557,7 +12850,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 27840,
     "ipedsTuitionOutState": 27840,
     "ipedsName": "Cumberland University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 389
   },
   {
     "id": "campbellsville-mens",
@@ -12599,7 +12893,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 26990,
     "ipedsTuitionOutState": 26990,
     "ipedsName": "Campbellsville University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 414
   },
   {
     "id": "georgetowncollege-mens",
@@ -12641,7 +12936,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 42010,
     "ipedsTuitionOutState": 42010,
     "ipedsName": "Georgetown College",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 391
   },
   {
     "id": "faulkner-mens",
@@ -12688,7 +12984,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 23920,
     "ipedsTuitionOutState": 23920,
     "ipedsName": "Faulkner University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 130
   },
   {
     "id": "williamcarey-mens",
@@ -12733,7 +13030,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 14685,
     "ipedsTuitionOutState": 14685,
     "ipedsName": "William Carey University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 63
   },
   {
     "id": "tennesseewesleyan-mens",
@@ -12775,7 +13073,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 29264,
     "ipedsTuitionOutState": 29264,
     "ipedsName": "Tennessee Wesleyan University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 291
   },
   {
     "id": "reinhardt-mens",
@@ -12817,7 +13116,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 28420,
     "ipedsTuitionOutState": 28420,
     "ipedsName": "Reinhardt University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 244
   },
   {
     "id": "texaswesleyan-mens",
@@ -12859,7 +13159,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 37934,
     "ipedsTuitionOutState": 37934,
     "ipedsName": "Texas Wesleyan University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 243
   },
   {
     "id": "oklahomacity-mens",
@@ -12906,7 +13207,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 33586,
     "ipedsTuitionOutState": 33586,
     "ipedsName": "Oklahoma City University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 421
   },
   {
     "id": "bellevue-mens",
@@ -12948,7 +13250,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 8886,
     "ipedsTuitionOutState": 8886,
     "ipedsName": "Bellevue University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 779
   },
   {
     "id": "benedictine-mens",
@@ -12990,7 +13293,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 34800,
     "ipedsTuitionOutState": 34800,
     "ipedsName": "Benedictine College",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 666
   },
   {
     "id": "baker-mens",
@@ -13035,7 +13339,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 33900,
     "ipedsTuitionOutState": 33900,
     "ipedsName": "Baker University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 612
   },
   {
     "id": "avila-mens",
@@ -13077,7 +13382,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 38672,
     "ipedsTuitionOutState": 38672,
     "ipedsName": "Avila University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 618
   },
   {
     "id": "columbiacollegemo-mens",
@@ -13119,7 +13425,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 24326,
     "ipedsTuitionOutState": 24326,
     "ipedsName": "Columbia College",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 603
   },
   {
     "id": "indianawesleyan-mens",
@@ -13164,7 +13471,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 31168,
     "ipedsTuitionOutState": 31168,
     "ipedsName": "Indiana Wesleyan University-Marion",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 460
   },
   {
     "id": "pikeville-mens",
@@ -13206,7 +13514,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 24150,
     "ipedsTuitionOutState": 24150,
     "ipedsName": "University of Pikeville",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 288
   },
   {
     "id": "shawneestate-mens",
@@ -13252,7 +13561,10 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 9622,
     "ipedsTuitionOutState": 16157,
     "ipedsName": "Shawnee State University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "strengthLevel": 1,
+    "strengthNote": "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 名前なし。NCAA D2トーナメント2026にも不出場",
+    "beachMiles": 304
   },
   {
     "id": "westmont-mens",
@@ -13300,7 +13612,8 @@ const INITIAL_COLLEGES = [
     "ipedsName": "Westmont College",
     "ipedsYear": "2023-24",
     "strengthLevel": 3,
-    "strengthNote": "NCAA D2トーナメント2026出場(ポール25位圏外) / Super Region 4・10位、1回戦でUCCSに1-1からPK戦で敗退"
+    "strengthNote": "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 投票対象2回。NCAA D2トーナメント2026出場(最終ポール25位圏外) / Super Region 4・10位、1回戦でUCCSに1-1からPK戦で敗退",
+    "beachMiles": 2
   },
   {
     "id": "vanguard-mens",
@@ -13342,7 +13655,10 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 39950,
     "ipedsTuitionOutState": 39950,
     "ipedsName": "Vanguard University of Southern California",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "strengthLevel": 1,
+    "strengthNote": "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 名前なし。NCAA D2トーナメント2026にも不出場",
+    "beachMiles": 4
   },
   {
     "id": "corban-mens",
@@ -13384,7 +13700,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 37208,
     "ipedsTuitionOutState": 37208,
     "ipedsName": "Corban University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 52
   },
   {
     "id": "saintleo-mens",
@@ -13435,7 +13752,10 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 28360,
     "ipedsTuitionOutState": 28360,
     "ipedsName": "Saint Leo University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "strengthLevel": 2,
+    "strengthNote": "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 投票対象1回。最終ポール(2026-12-08)は圏外",
+    "beachMiles": 26
   },
   {
     "id": "novasoutheastern-mens",
@@ -13477,7 +13797,10 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 37080,
     "ipedsTuitionOutState": 37080,
     "ipedsName": "Nova Southeastern University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "strengthLevel": 1,
+    "strengthNote": "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 名前なし。NCAA D2トーナメント2026にも不出場",
+    "beachMiles": 8
   },
   {
     "id": "floridasouthern-mens",
@@ -13519,7 +13842,10 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 42360,
     "ipedsTuitionOutState": 42360,
     "ipedsName": "Florida Southern College",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "strengthLevel": 4,
+    "strengthNote": "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 25位以内9回(最高4位) / 投票対象2回。最終ポール(2026-12-08)は圏外",
+    "beachMiles": 30
   },
   {
     "id": "eckerd-mens",
@@ -13567,7 +13893,10 @@ const INITIAL_COLLEGES = [
     "ipedsName": "Eckerd College",
     "ipedsYear": "2023-24",
     "siteUrl": "https://eckerdtritons.com/sports/mens-soccer",
-    "coachVerified": true
+    "coachVerified": true,
+    "strengthLevel": 1,
+    "strengthNote": "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 名前なし。NCAA D2トーナメント2026にも不出場",
+    "beachMiles": 0
   },
   {
     "id": "flagler-mens",
@@ -13611,7 +13940,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 26610,
     "ipedsTuitionOutState": 26610,
     "ipedsName": "Flagler College",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 1
   },
   {
     "id": "westflorida-mens",
@@ -13660,7 +13990,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 6360,
     "ipedsTuitionOutState": 19241,
     "ipedsName": "University of West Florida",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 2
   },
   {
     "id": "leeuniversity-mens",
@@ -13706,7 +14037,10 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 22690,
     "ipedsTuitionOutState": 22690,
     "ipedsName": "Lee University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "strengthLevel": 1,
+    "strengthNote": "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 名前なし。NCAA D2トーナメント2026にも不出場",
+    "beachMiles": 290
   },
   {
     "id": "unionuniversity-mens",
@@ -13748,7 +14082,10 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 38450,
     "ipedsTuitionOutState": 38450,
     "ipedsName": "Union University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "strengthLevel": 1,
+    "strengthNote": "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 名前なし。NCAA D2トーナメント2026にも不出場",
+    "beachMiles": 344
   },
   {
     "id": "valdostastate-mens",
@@ -13796,7 +14133,10 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 6007,
     "ipedsTuitionOutState": 17062,
     "ipedsName": "Valdosta State University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "strengthLevel": 1,
+    "strengthNote": "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 名前なし。NCAA D2トーナメント2026にも不出場",
+    "beachMiles": 66
   },
   {
     "id": "columbusstate-mens",
@@ -13844,7 +14184,10 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionOutState": 16805,
     "ipedsName": "Columbus State University",
     "ipedsYear": "2023-24",
-    "siteUrl": "https://csucougars.com/sports/mens-soccer"
+    "siteUrl": "https://csucougars.com/sports/mens-soccer",
+    "strengthLevel": 1,
+    "strengthNote": "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 名前なし。NCAA D2トーナメント2026にも不出場",
+    "beachMiles": 155
   },
   {
     "id": "northgeorgia-mens",
@@ -13897,7 +14240,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 5009,
     "ipedsTuitionOutState": 15441,
     "ipedsName": "University of North Georgia",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 225
   },
   {
     "id": "uscaiken-mens",
@@ -13943,7 +14287,10 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 10760,
     "ipedsTuitionOutState": 21218,
     "ipedsName": "University of South Carolina Aiken",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "strengthLevel": 1,
+    "strengthNote": "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 名前なし。NCAA D2トーナメント2026にも不出場",
+    "beachMiles": 89
   },
   {
     "id": "francismarion-mens",
@@ -13987,7 +14334,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 11160,
     "ipedsTuitionOutState": 21544,
     "ipedsName": "Francis Marion University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 56
   },
   {
     "id": "uncpembroke-mens",
@@ -14031,7 +14379,10 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionOutState": 7571,
     "ipedsName": "University of North Carolina at Pembroke",
     "ipedsYear": "2023-24",
-    "siteUrl": "https://uncpbraves.com/sports/mens-soccer"
+    "siteUrl": "https://uncpbraves.com/sports/mens-soccer",
+    "strengthLevel": 1,
+    "strengthNote": "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 名前なし。NCAA D2トーナメント2026にも不出場",
+    "beachMiles": 66
   },
   {
     "id": "belmontabbey-mens",
@@ -14073,7 +14424,10 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 19500,
     "ipedsTuitionOutState": 19500,
     "ipedsName": "Belmont Abbey College",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "strengthLevel": 1,
+    "strengthNote": "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 名前なし。NCAA D2トーナメント2026にも不出場",
+    "beachMiles": 163
   },
   {
     "id": "mountolive-mens",
@@ -14115,7 +14469,10 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 25950,
     "ipedsTuitionOutState": 25950,
     "ipedsName": "University of Mount Olive",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "strengthLevel": 1,
+    "strengthNote": "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 名前なし。NCAA D2トーナメント2026にも不出場",
+    "beachMiles": 48
   },
   {
     "id": "catawba-mens",
@@ -14166,7 +14523,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 33400,
     "ipedsTuitionOutState": 33400,
     "ipedsName": "Catawba College",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 164
   },
   {
     "id": "carsonnewman-mens",
@@ -14214,7 +14572,10 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionOutState": 34700,
     "ipedsName": "Carson-Newman University",
     "ipedsYear": "2023-24",
-    "coachVerified": true
+    "coachVerified": true,
+    "strengthLevel": 3,
+    "strengthNote": "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 25位以内1回(最高19位)。最終ポール(2026-12-08)は圏外",
+    "beachMiles": 288
   },
   {
     "id": "marshill-mens",
@@ -14260,7 +14621,10 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 37270,
     "ipedsTuitionOutState": 37270,
     "ipedsName": "Mars Hill University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "strengthLevel": 1,
+    "strengthNote": "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 名前なし。NCAA D2トーナメント2026にも不出場",
+    "beachMiles": 246
   },
   {
     "id": "newberry-mens",
@@ -14301,7 +14665,10 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 30050,
     "ipedsTuitionOutState": 30050,
     "ipedsName": "Newberry College",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "strengthLevel": 1,
+    "strengthNote": "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 名前なし。NCAA D2トーナメント2026にも不出場",
+    "beachMiles": 128
   },
   {
     "id": "tusculum-mens",
@@ -14343,7 +14710,10 @@ const INITIAL_COLLEGES = [
     "ipedsName": "Tusculum University",
     "ipedsYear": "2023-24",
     "siteUrl": "https://tusculumpioneers.com/sports/msoc",
-    "coachVerified": true
+    "coachVerified": true,
+    "strengthLevel": 1,
+    "strengthNote": "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 名前なし。NCAA D2トーナメント2026にも不出場",
+    "beachMiles": 273
   },
   {
     "id": "lincolnmemorial-mens",
@@ -14393,7 +14763,10 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 26150,
     "ipedsTuitionOutState": 26150,
     "ipedsName": "Lincoln Memorial University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "strengthLevel": 2,
+    "strengthNote": "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 投票対象3回。最終ポール(2026-12-08)は圏外",
+    "beachMiles": 320
   },
   {
     "id": "lewisuniversity-mens",
@@ -14441,7 +14814,10 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 37882,
     "ipedsTuitionOutState": 37882,
     "ipedsName": "Lewis University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "strengthLevel": 1,
+    "strengthNote": "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 名前なし。NCAA D2トーナメント2026にも不出場",
+    "beachMiles": 596
   },
   {
     "id": "drury-mens",
@@ -14484,8 +14860,9 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionOutState": 35235,
     "ipedsName": "Drury University",
     "ipedsYear": "2023-24",
-    "strengthLevel": 3,
-    "strengthNote": "NCAA D2トーナメント2026出場(ポール25位圏外) / Super Region 3・10位、1回戦でMaryville(MO)に1-3で敗退"
+    "strengthLevel": 4,
+    "strengthNote": "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 25位以内7回(最高8位) / 投票対象1回。NCAA D2トーナメント2026出場(最終ポール25位圏外) / Super Region 3・10位、1回戦でMaryville(MO)に1-3で敗退",
+    "beachMiles": 501
   },
   {
     "id": "rockhurst-mens",
@@ -14527,7 +14904,10 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 43420,
     "ipedsTuitionOutState": 43420,
     "ipedsName": "Rockhurst University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "strengthLevel": 3,
+    "strengthNote": "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 25位以内1回(最高13位)。最終ポール(2026-12-08)は圏外",
+    "beachMiles": 626
   },
   {
     "id": "quincy-mens",
@@ -14569,7 +14949,10 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 35740,
     "ipedsTuitionOutState": 35740,
     "ipedsName": "Quincy University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "strengthLevel": 1,
+    "strengthNote": "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 名前なし。NCAA D2トーナメント2026にも不出場",
+    "beachMiles": 660
   },
   {
     "id": "trumanstate-mens",
@@ -14615,7 +14998,10 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 9470,
     "ipedsTuitionOutState": 17870,
     "ipedsName": "Truman State University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "strengthLevel": 1,
+    "strengthNote": "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 名前なし。NCAA D2トーナメント2026にも不出場",
+    "beachMiles": 688
   },
   {
     "id": "missouriST-mens",
@@ -14661,7 +15047,10 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 14278,
     "ipedsTuitionOutState": 31678,
     "ipedsName": "Missouri University of Science and Technology",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "strengthLevel": 3,
+    "strengthNote": "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 25位以内2回(最高13位) / 投票対象1回。最終ポール(2026-12-08)は圏外",
+    "beachMiles": 530
   },
   {
     "id": "kentuckywesleyan-mens",
@@ -14709,7 +15098,10 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 33393,
     "ipedsTuitionOutState": 33393,
     "ipedsName": "Kentucky Wesleyan College",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "strengthLevel": 1,
+    "strengthNote": "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 名前なし。NCAA D2トーナメント2026にも不出場",
+    "beachMiles": 487
   },
   {
     "id": "uwparkside-mens",
@@ -14755,7 +15147,10 @@ const INITIAL_COLLEGES = [
     "ipedsName": "University of Wisconsin-Parkside",
     "ipedsYear": "2023-24",
     "siteUrl": "https://parksiderangers.com/sports/mens-soccer",
-    "coachVerified": true
+    "coachVerified": true,
+    "strengthLevel": 1,
+    "strengthNote": "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 名前なし。NCAA D2トーナメント2026にも不出場",
+    "beachMiles": 606
   },
   {
     "id": "illinoisspringfield-mens",
@@ -14801,7 +15196,10 @@ const INITIAL_COLLEGES = [
     "ipedsName": "University of Illinois Springfield",
     "ipedsYear": "2023-24",
     "siteUrl": "https://uisprairiestars.com/sports/mens-soccer",
-    "coachVerified": true
+    "coachVerified": true,
+    "strengthLevel": 1,
+    "strengthNote": "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 名前なし。NCAA D2トーナメント2026にも不出場",
+    "beachMiles": 627
   },
   {
     "id": "walsh-mens",
@@ -14850,7 +15248,10 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 34595,
     "ipedsTuitionOutState": 34595,
     "ipedsName": "Walsh University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "strengthLevel": 1,
+    "strengthNote": "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 名前なし。NCAA D2トーナメント2026にも不出場",
+    "beachMiles": 263
   },
   {
     "id": "findlay-mens",
@@ -14894,7 +15295,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 39646,
     "ipedsTuitionOutState": 39646,
     "ipedsName": "The University of Findlay",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 373
   },
   {
     "id": "malone-mens",
@@ -14942,7 +15344,10 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 36120,
     "ipedsTuitionOutState": 36120,
     "ipedsName": "Malone University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "strengthLevel": 1,
+    "strengthNote": "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 名前なし。NCAA D2トーナメント2026にも不出場",
+    "beachMiles": 262
   },
   {
     "id": "waynestate-mens",
@@ -14988,7 +15393,10 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 14297,
     "ipedsTuitionOutState": 30419,
     "ipedsName": "Wayne State University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "strengthLevel": 1,
+    "strengthNote": "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 名前なし。NCAA D2トーナメント2026にも不出場",
+    "beachMiles": 388
   },
   {
     "id": "northwood-mens",
@@ -15034,7 +15442,10 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 33000,
     "ipedsTuitionOutState": 33000,
     "ipedsName": "Northwood University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "strengthLevel": 1,
+    "strengthNote": "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 名前なし。NCAA D2トーナメント2026にも不出場",
+    "beachMiles": 486
   },
   {
     "id": "adelphi-mens",
@@ -15082,7 +15493,10 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 47290,
     "ipedsTuitionOutState": 47290,
     "ipedsName": "Adelphi University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "strengthLevel": 2,
+    "strengthNote": "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 投票対象1回。最終ポール(2026-12-08)は圏外",
+    "beachMiles": 6
   },
   {
     "id": "bentley-mens",
@@ -15130,7 +15544,10 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 58150,
     "ipedsTuitionOutState": 58150,
     "ipedsName": "Bentley University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "strengthLevel": 3,
+    "strengthNote": "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 25位以内1回(最高19位)。最終ポール(2026-12-08)は圏外",
+    "beachMiles": 9
   },
   {
     "id": "saintanselm-mens",
@@ -15170,7 +15587,10 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 46810,
     "ipedsTuitionOutState": 46810,
     "ipedsName": "Saint Anselm College",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "strengthLevel": 1,
+    "strengthNote": "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 名前なし。NCAA D2トーナメント2026にも不出場",
+    "beachMiles": 34
   },
   {
     "id": "southernct-mens",
@@ -15216,7 +15636,10 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 12828,
     "ipedsTuitionOutState": 26104,
     "ipedsName": "Southern Connecticut State University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "strengthLevel": 1,
+    "strengthNote": "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 名前なし。NCAA D2トーナメント2026にも不出場",
+    "beachMiles": 3
   },
   {
     "id": "newhaven-mens",
@@ -15266,7 +15689,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 45730,
     "ipedsTuitionOutState": 45730,
     "ipedsName": "University of New Haven",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 2
   },
   {
     "id": "assumption-mens",
@@ -15308,7 +15732,10 @@ const INITIAL_COLLEGES = [
     "ipedsName": "Assumption University",
     "ipedsYear": "2023-24",
     "siteUrl": "https://assumptiongreyhounds.com/sports/mens-soccer",
-    "coachVerified": true
+    "coachVerified": true,
+    "strengthLevel": 1,
+    "strengthNote": "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 名前なし。NCAA D2トーナメント2026にも不出場",
+    "beachMiles": 40
   },
   {
     "id": "pace-mens",
@@ -15350,7 +15777,10 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 51424,
     "ipedsTuitionOutState": 51424,
     "ipedsName": "Pace University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "strengthLevel": 1,
+    "strengthNote": "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 名前なし。NCAA D2トーナメント2026にも不出場",
+    "beachMiles": 0
   },
   {
     "id": "saintmichaels-mens",
@@ -15398,7 +15828,10 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 50040,
     "ipedsTuitionOutState": 50040,
     "ipedsName": "Saint Michael's College",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "strengthLevel": 1,
+    "strengthNote": "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 名前なし。NCAA D2トーナメント2026にも不出場",
+    "beachMiles": 66
   },
   {
     "id": "nyit-mens",
@@ -15444,7 +15877,10 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 44360,
     "ipedsTuitionOutState": 44360,
     "ipedsName": "New York Institute of Technology",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "strengthLevel": 1,
+    "strengthNote": "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 名前なし。NCAA D2トーナメント2026にも不出場",
+    "beachMiles": 2
   },
   {
     "id": "molloy-mens",
@@ -15493,7 +15929,10 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 37840,
     "ipedsTuitionOutState": 37840,
     "ipedsName": "Molloy College",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "strengthLevel": 1,
+    "strengthNote": "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 名前なし。NCAA D2トーナメント2026にも不出場",
+    "beachMiles": 4
   },
   {
     "id": "westchester-mens",
@@ -15539,7 +15978,10 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 10687,
     "ipedsTuitionOutState": 22511,
     "ipedsName": "West Chester University of Pennsylvania",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "strengthLevel": 1,
+    "strengthNote": "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 名前なし。NCAA D2トーナメント2026にも不出場",
+    "beachMiles": 14
   },
   {
     "id": "iup-mens",
@@ -15584,7 +16026,10 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 11380,
     "ipedsTuitionOutState": 16297,
     "ipedsName": "Indiana University of Pennsylvania-Main Campus",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "strengthLevel": 1,
+    "strengthNote": "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 名前なし。NCAA D2トーナメント2026にも不出場",
+    "beachMiles": 162
   },
   {
     "id": "eaststroudsburg-mens",
@@ -15630,7 +16075,10 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 11036,
     "ipedsTuitionOutState": 19002,
     "ipedsName": "East Stroudsburg University of Pennsylvania",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "strengthLevel": 1,
+    "strengthNote": "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 名前なし。NCAA D2トーナメント2026にも不出場",
+    "beachMiles": 56
   },
   {
     "id": "millersville-mens",
@@ -15679,7 +16127,8 @@ const INITIAL_COLLEGES = [
     "ipedsName": "Millersville University of Pennsylvania",
     "ipedsYear": "2023-24",
     "strengthLevel": 3,
-    "strengthNote": "NCAA D2トーナメント2026出場(ポール25位圏外) / Super Region 1・7位、1回戦でGeorgian Courtに0-2で敗退"
+    "strengthNote": "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 25位以内1回(最高23位) / 投票対象7回。NCAA D2トーナメント2026出場(最終ポール25位圏外) / Super Region 1・7位、1回戦でGeorgian Courtに0-2で敗退",
+    "beachMiles": 34
   },
   {
     "id": "setonhill-mens",
@@ -15721,7 +16170,10 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 41414,
     "ipedsTuitionOutState": 41414,
     "ipedsName": "Seton Hill University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "strengthLevel": 1,
+    "strengthNote": "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 名前なし。NCAA D2トーナメント2026にも不出場",
+    "beachMiles": 163
   },
   {
     "id": "wvwesleyan-mens",
@@ -15762,7 +16214,10 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 33494,
     "ipedsTuitionOutState": 33494,
     "ipedsName": "West Virginia Wesleyan College",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "strengthLevel": 1,
+    "strengthNote": "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 名前なし。NCAA D2トーナメント2026にも不出場",
+    "beachMiles": 158
   },
   {
     "id": "wheeling-mens",
@@ -15809,7 +16264,10 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 29475,
     "ipedsTuitionOutState": 29475,
     "ipedsName": "Wheeling University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "strengthLevel": 1,
+    "strengthNote": "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 名前なし。NCAA D2トーナメント2026にも不出場",
+    "beachMiles": 207
   },
   {
     "id": "concordwv-mens",
@@ -15857,7 +16315,8 @@ const INITIAL_COLLEGES = [
     "ipedsName": "Concord University",
     "ipedsYear": "2023-24",
     "strengthLevel": 3,
-    "strengthNote": "NCAA D2トーナメント2026出場(ポール25位圏外) / Super Region 1・5位、2回戦でGannonに1-5で敗退"
+    "strengthNote": "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 25位以内4回(最高18位) / 投票対象3回。NCAA D2トーナメント2026出場(最終ポール25位圏外) / Super Region 1・5位、2回戦でGannonに1-5で敗退",
+    "beachMiles": 205
   },
   {
     "id": "hawaiipacific-mens",
@@ -15899,7 +16358,10 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 33020,
     "ipedsTuitionOutState": 33020,
     "ipedsName": "Hawaii Pacific University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "strengthLevel": 1,
+    "strengthNote": "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 名前なし。NCAA D2トーナメント2026にも不出場",
+    "beachMiles": 1
   },
   {
     "id": "chaminade-mens",
@@ -15941,7 +16403,10 @@ const INITIAL_COLLEGES = [
     "ipedsName": "Chaminade University of Honolulu",
     "ipedsYear": "2023-24",
     "siteUrl": "https://goswords.com/sports/mens-soccer",
-    "coachVerified": true
+    "coachVerified": true,
+    "strengthLevel": 1,
+    "strengthNote": "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 名前なし。NCAA D2トーナメント2026にも不出場",
+    "beachMiles": 2
   },
   {
     "id": "fresnopacific-mens",
@@ -15989,7 +16454,10 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 35558,
     "ipedsTuitionOutState": 35558,
     "ipedsName": "Fresno Pacific University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "strengthLevel": 1,
+    "strengthNote": "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 名前なし。NCAA D2トーナメント2026にも不出場",
+    "beachMiles": 109
   },
   {
     "id": "dominicanca-mens",
@@ -16039,7 +16507,10 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 50666,
     "ipedsTuitionOutState": 50666,
     "ipedsName": "Dominican University of California",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "strengthLevel": 1,
+    "strengthNote": "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 名前なし。NCAA D2トーナメント2026にも不出場",
+    "beachMiles": 1
   },
   {
     "id": "csudh-mens",
@@ -16088,7 +16559,10 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 7064,
     "ipedsTuitionOutState": 18944,
     "ipedsName": "California State University-Dominguez Hills",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "strengthLevel": 3,
+    "strengthNote": "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 25位以内1回(最高20位)。最終ポール(2026-12-08)は圏外",
+    "beachMiles": 7
   },
   {
     "id": "csueastbay-mens",
@@ -16129,7 +16603,10 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 7055,
     "ipedsTuitionOutState": 18935,
     "ipedsName": "California State University-East Bay",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "strengthLevel": 1,
+    "strengthNote": "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 名前なし。NCAA D2トーナメント2026にも不出場",
+    "beachMiles": 6
   },
   {
     "id": "csusanmarcos-mens",
@@ -16176,7 +16653,10 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 7739,
     "ipedsTuitionOutState": 19619,
     "ipedsName": "California State University-San Marcos",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "strengthLevel": 3,
+    "strengthNote": "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 25位以内1回(最高25位)。最終ポール(2026-12-08)は圏外",
+    "beachMiles": 10
   },
   {
     "id": "sfstate-mens",
@@ -16222,7 +16702,10 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionOutState": 19304,
     "ipedsName": "San Francisco State University",
     "ipedsYear": "2023-24",
-    "siteUrl": "https://sfstategators.com/sports/mens-soccer"
+    "siteUrl": "https://sfstategators.com/sports/mens-soccer",
+    "strengthLevel": 1,
+    "strengthNote": "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 名前なし。NCAA D2トーナメント2026にも不出場",
+    "beachMiles": 2
   },
   {
     "id": "westernwashington-mens",
@@ -16268,7 +16751,10 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 9286,
     "ipedsTuitionOutState": 27853,
     "ipedsName": "Western Washington University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "strengthLevel": 3,
+    "strengthNote": "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 25位以内2回(最高14位) / 投票対象1回。最終ポール(2026-12-08)は圏外",
+    "beachMiles": 1
   },
   {
     "id": "saintmartins-mens",
@@ -16316,7 +16802,10 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 44210,
     "ipedsTuitionOutState": 44210,
     "ipedsName": "Saint Martin's University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "strengthLevel": 1,
+    "strengthNote": "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 名前なし。NCAA D2トーナメント2026にも不出場",
+    "beachMiles": 4
   },
   {
     "id": "coloradomesa-mens",
@@ -16361,7 +16850,10 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 9712,
     "ipedsTuitionOutState": 24312,
     "ipedsName": "Colorado Mesa University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "strengthLevel": 2,
+    "strengthNote": "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 投票対象1回。最終ポール(2026-12-08)は圏外",
+    "beachMiles": 589
   },
   {
     "id": "regis-mens",
@@ -16413,7 +16905,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 43980,
     "ipedsTuitionOutState": 43980,
     "ipedsName": "Regis University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 731
   },
   {
     "id": "metrostatedenver-mens",
@@ -16451,7 +16944,10 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 10780,
     "ipedsTuitionOutState": 29503,
     "ipedsName": "Metropolitan State University of Denver",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "strengthLevel": 2,
+    "strengthNote": "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 投票対象1回。最終ポール(2026-12-08)は圏外",
+    "beachMiles": 730
   },
   {
     "id": "coloradochristian-mens",
@@ -16493,7 +16989,10 @@ const INITIAL_COLLEGES = [
     "ipedsName": "Colorado Christian University",
     "ipedsYear": "2023-24",
     "siteUrl": "https://ccucougars.com/sports/mens-soccer",
-    "coachVerified": true
+    "coachVerified": true,
+    "strengthLevel": 1,
+    "strengthNote": "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 名前なし。NCAA D2トーナメント2026にも不出場",
+    "beachMiles": 725
   },
   {
     "id": "stedwards-mens",
@@ -16542,7 +17041,10 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 51384,
     "ipedsTuitionOutState": 51384,
     "ipedsName": "Saint Edward's University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "strengthLevel": 1,
+    "strengthNote": "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 名前なし。NCAA D2トーナメント2026にも不出場",
+    "beachMiles": 123
   },
   {
     "id": "stmarystx-mens",
@@ -16589,7 +17091,10 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 36242,
     "ipedsTuitionOutState": 36242,
     "ipedsName": "St. Mary's University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "strengthLevel": 1,
+    "strengthNote": "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 名前なし。NCAA D2トーナメント2026にも不出場",
+    "beachMiles": 122
   },
   {
     "id": "uttyler-mens",
@@ -16636,7 +17141,10 @@ const INITIAL_COLLEGES = [
     "ipedsName": "The University of Texas at Tyler",
     "ipedsYear": "2023-24",
     "siteUrl": "https://uttylerpatriots.com/sports/mens-soccer",
-    "coachVerified": true
+    "coachVerified": true,
+    "strengthLevel": 1,
+    "strengthNote": "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 名前なし。NCAA D2トーナメント2026にも不出場",
+    "beachMiles": 177
   },
   {
     "id": "utpb-mens",
@@ -16682,7 +17190,10 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 10904,
     "ipedsTuitionOutState": 23212,
     "ipedsName": "The University of Texas Permian Basin",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "strengthLevel": 1,
+    "strengthNote": "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 名前なし。NCAA D2トーナメント2026にも不出場",
+    "beachMiles": 396
   },
   {
     "id": "lubbockchristian-mens",
@@ -16724,7 +17235,10 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 27298,
     "ipedsTuitionOutState": 27298,
     "ipedsName": "Lubbock Christian University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "strengthLevel": 1,
+    "strengthNote": "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 名前なし。NCAA D2トーナメント2026にも不出場",
+    "beachMiles": 452
   },
   {
     "id": "daytonastate-mens",
@@ -16768,7 +17282,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 3106,
     "ipedsTuitionOutState": 11994,
     "ipedsName": "Daytona State College",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 3
   },
   {
     "id": "easternflorida-mens",
@@ -16812,7 +17327,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 2496,
     "ipedsTuitionOutState": 9739,
     "ipedsName": "Eastern Florida State College",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 2
   },
   {
     "id": "arizonawestern-mens",
@@ -16857,7 +17373,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 3020,
     "ipedsTuitionOutState": 9830,
     "ipedsName": "Arizona Western College",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 58
   },
   {
     "id": "lewisandclark-mens",
@@ -16901,7 +17418,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 9552,
     "ipedsTuitionOutState": 12552,
     "ipedsName": "Lewis and Clark Community College",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 579
   },
   {
     "id": "cowley-mens",
@@ -16945,7 +17463,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 4650,
     "ipedsTuitionOutState": 6150,
     "ipedsName": "Cowley County Community College",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 517
   },
   {
     "id": "northidaho-mens",
@@ -16989,7 +17508,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 4960,
     "ipedsTuitionOutState": 8736,
     "ipedsName": "North Idaho College",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 252
   },
   {
     "id": "gardencity-mens",
@@ -17033,7 +17553,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 3630,
     "ipedsTuitionOutState": 4200,
     "ipedsName": "Garden City Community College",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 650
   },
   {
     "id": "northwest-mens",
@@ -17077,7 +17598,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 4935,
     "ipedsTuitionOutState": 11235,
     "ipedsName": "Northwest College",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 689
   },
   {
     "id": "hill-mens",
@@ -17121,7 +17643,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 4320,
     "ipedsTuitionOutState": 4720,
     "ipedsName": "Hill College",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 197
   },
   {
     "id": "ccbcessex-mens",
@@ -17163,7 +17686,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 7474,
     "ipedsTuitionOutState": 10880,
     "ipedsName": "Community College of Baltimore County",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 3
   },
   {
     "id": "phoenixcollege-mens",
@@ -17205,7 +17729,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 2358,
     "ipedsTuitionOutState": 8958,
     "ipedsName": "Phoenix College",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 164
   },
   {
     "id": "northeastcc-mens",
@@ -17248,7 +17773,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 3840,
     "ipedsTuitionOutState": 5130,
     "ipedsName": "Northeast Community College",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 853
   },
   {
     "id": "iowalakes-mens",
@@ -17292,7 +17818,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 7196,
     "ipedsTuitionOutState": 7644,
     "ipedsName": "Iowa Lakes Community College",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 872
   },
   {
     "id": "madisoncollege-mens",
@@ -17335,7 +17862,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 4780,
     "ipedsTuitionOutState": 7027,
     "ipedsName": "Madison Area Technical College",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 684
   },
   {
     "id": "pearlriver-mens",
@@ -17379,7 +17907,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 3650,
     "ipedsTuitionOutState": 5650,
     "ipedsName": "Pearl River Community College",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 35
   },
   {
     "id": "neosho-mens",
@@ -17421,7 +17950,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 5644,
     "ipedsTuitionOutState": 5644,
     "ipedsName": "Neosho County Community College",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 538
   },
   {
     "id": "glendaleaz-mens",
@@ -17461,7 +17991,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 2358,
     "ipedsTuitionOutState": 8958,
     "ipedsName": "Glendale Community College",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 166
   },
   {
     "id": "pima-mens",
@@ -17505,7 +18036,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 2370,
     "ipedsTuitionOutState": 7686,
     "ipedsName": "Pima Community College",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 146
   },
   {
     "id": "wallacestate-mens",
@@ -17547,7 +18079,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 4980,
     "ipedsTuitionOutState": 8790,
     "ipedsName": "George C Wallace State Community College-Hanceville",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 240
   },
   {
     "id": "schoolcraft-mens",
@@ -17591,7 +18124,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 5982,
     "ipedsTuitionOutState": 7906,
     "ipedsName": "Schoolcraft Community College District",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 405
   },
   {
     "id": "heartland-mens",
@@ -17635,7 +18169,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 10440,
     "ipedsTuitionOutState": 15420,
     "ipedsName": "Heartland Community College",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 629
   },
   {
     "id": "bethelind-mens",
@@ -17681,7 +18216,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 33320,
     "ipedsTuitionOutState": 33320,
     "ipedsName": "Bethel University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 508
   },
   {
     "id": "bethelten-mens",
@@ -17727,7 +18263,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 18168,
     "ipedsTuitionOutState": 18168,
     "ipedsName": "Bethel University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 374
   },
   {
     "id": "carrollmt-mens",
@@ -17773,7 +18310,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 40352,
     "ipedsTuitionOutState": 40352,
     "ipedsName": "Carroll College",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 491
   },
   {
     "id": "concordianeb-mens",
@@ -17817,7 +18355,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 39330,
     "ipedsTuitionOutState": 39330,
     "ipedsName": "Concordia University-Nebraska",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 774
   },
   {
     "id": "daltonstate-mens",
@@ -17861,7 +18400,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 3283,
     "ipedsTuitionOutState": 10189,
     "ipedsName": "Dalton State College",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 282
   },
   {
     "id": "easternoregon-mens",
@@ -17905,7 +18445,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 10671,
     "ipedsTuitionOutState": 24621,
     "ipedsName": "Eastern Oregon University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 249
   },
   {
     "id": "grace-mens",
@@ -17951,7 +18492,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 30034,
     "ipedsTuitionOutState": 30034,
     "ipedsName": "Grace College and Theological Seminary",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 480
   },
   {
     "id": "harrisstowe-mens",
@@ -17995,7 +18537,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 6442,
     "ipedsTuitionOutState": 11074,
     "ipedsName": "Harris-Stowe State University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 558
   },
   {
     "id": "indianatech-mens",
@@ -18041,7 +18584,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 30446,
     "ipedsTuitionOutState": 30446,
     "ipedsName": "Indiana Institute of Technology",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 444
   },
   {
     "id": "johnbrown-mens",
@@ -18085,7 +18629,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 30832,
     "ipedsTuitionOutState": 30832,
     "ipedsName": "John Brown University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 430
   },
   {
     "id": "lasierra-mens",
@@ -18131,7 +18676,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 35910,
     "ipedsTuitionOutState": 35910,
     "ipedsName": "La Sierra University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 30
   },
   {
     "id": "life-mens",
@@ -18177,7 +18723,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 15036,
     "ipedsTuitionOutState": 15036,
     "ipedsName": "Life University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 231
   },
   {
     "id": "lsualexandria-mens",
@@ -18221,7 +18768,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 7050,
     "ipedsTuitionOutState": 14650,
     "ipedsName": "Louisiana State University-Alexandria",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 96
   },
   {
     "id": "lsushreveport-mens",
@@ -18263,7 +18811,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 7327,
     "ipedsTuitionOutState": 20481,
     "ipedsName": "Louisiana State University-Shreveport",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 169
   },
   {
     "id": "madonna-mens",
@@ -18309,7 +18858,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 27360,
     "ipedsTuitionOutState": 27360,
     "ipedsName": "Madonna University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 403
   },
   {
     "id": "milligan-mens",
@@ -18355,7 +18905,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 39350,
     "ipedsTuitionOutState": 39350,
     "ipedsName": "Milligan University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 262
   },
   {
     "id": "olivetnazarene-mens",
@@ -18399,7 +18950,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 37940,
     "ipedsTuitionOutState": 37940,
     "ipedsName": "Olivet Nazarene University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 579
   },
   {
     "id": "ottawa-mens",
@@ -18445,7 +18997,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 35300,
     "ipedsTuitionOutState": 35300,
     "ipedsName": "Ottawa University-Ottawa",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 600
   },
   {
     "id": "rockymountain-mens",
@@ -18491,7 +19044,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 33252,
     "ipedsTuitionOutState": 33252,
     "ipedsName": "Rocky Mountain College",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 672
   },
   {
     "id": "unioncommonwealth-mens",
@@ -18533,7 +19087,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 30946,
     "ipedsTuitionOutState": 30946,
     "ipedsName": "Union College",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 343
   },
   {
     "id": "warnerpacific-mens",
@@ -18579,7 +19134,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 21010,
     "ipedsTuitionOutState": 21010,
     "ipedsName": "Warner Pacific University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 54
   },
   {
     "id": "westcliff-mens",
@@ -18623,7 +19179,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 21000,
     "ipedsTuitionOutState": 21000,
     "ipedsName": "Westcliff University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 7
   },
   {
     "id": "wiley-mens",
@@ -18666,7 +19223,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 12500,
     "ipedsTuitionOutState": 12500,
     "ipedsName": "Wiley University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 179
   },
   {
     "id": "williampenn-mens",
@@ -18710,7 +19268,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 28750,
     "ipedsTuitionOutState": 28750,
     "ipedsName": "William Penn University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 765
   },
   {
     "id": "wvutech-mens",
@@ -18754,7 +19313,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 8064,
     "ipedsTuitionOutState": 20120,
     "ipedsName": "West Virginia University Institute of Technology",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 214
   },
   {
     "id": "xavierla-mens",
@@ -18800,7 +19360,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 27868,
     "ipedsTuitionOutState": 27868,
     "ipedsName": "Xavier University of Louisiana",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 5
   },
   {
     "id": "loyolauniversitychic-mens",
@@ -18849,7 +19410,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 51716,
     "ipedsTuitionOutState": 51716,
     "ipedsName": "Loyola University Chicago",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 583
   },
   {
     "id": "northwesternuniversi-mens",
@@ -18892,7 +19454,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 65997,
     "ipedsTuitionOutState": 65997,
     "ipedsName": "Northwestern University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 585
   },
   {
     "id": "merrimackcollege-mens",
@@ -18941,7 +19504,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 51786,
     "ipedsTuitionOutState": 51786,
     "ipedsName": "Merrimack College",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 15
   },
   {
     "id": "iuindy-mens",
@@ -18988,7 +19552,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 10449,
     "ipedsTuitionOutState": 33717,
     "ipedsName": "Indiana University-Indianapolis",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 477
   },
   {
     "id": "utahtechuniversity-mens",
@@ -19036,7 +19601,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 6074,
     "ipedsTuitionOutState": 17644,
     "ipedsName": "Utah Tech University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 339
   },
   {
     "id": "loyolamarymountunive-mens",
@@ -19086,7 +19652,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 58974,
     "ipedsTuitionOutState": 58974,
     "ipedsName": "Loyola Marymount University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 2
   },
   {
     "id": "indianhills-mens",
@@ -19129,7 +19696,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 4872,
     "ipedsTuitionOutState": 6120,
     "ipedsName": "Indian Hills Community College",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 745
   },
   {
     "id": "montgomery-mens",
@@ -19172,7 +19740,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 10398,
     "ipedsTuitionOutState": 14250,
     "ipedsName": "Montgomery College",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 14
   },
   {
     "id": "mohave-mens",
@@ -19215,7 +19784,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 2136,
     "ipedsTuitionOutState": 7248,
     "ipedsName": "Mohave Community College",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 235
   },
   {
     "id": "otero-mens",
@@ -19258,7 +19828,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 4418,
     "ipedsTuitionOutState": 7048,
     "ipedsName": "Otero College",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 699
   },
   {
     "id": "murraystate-mens",
@@ -19301,7 +19872,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 6630,
     "ipedsTuitionOutState": 10830,
     "ipedsName": "Murray State College",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 323
   },
   {
     "id": "blinn-mens",
@@ -19344,7 +19916,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 6350,
     "ipedsTuitionOutState": 11030,
     "ipedsName": "Blinn College District",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 86
   },
   {
     "id": "angelina-mens",
@@ -19387,7 +19960,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 4740,
     "ipedsTuitionOutState": 6150,
     "ipedsName": "Angelina College",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 104
   },
   {
     "id": "chowan-mens",
@@ -19432,7 +20006,10 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 27110,
     "ipedsTuitionOutState": 27110,
     "ipedsName": "Chowan University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "strengthLevel": 1,
+    "strengthNote": "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 名前なし。NCAA D2トーナメント2026にも不出場",
+    "beachMiles": 22
   },
   {
     "id": "coloradoschoolofmines-mens",
@@ -19477,7 +20054,10 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 21186,
     "ipedsTuitionOutState": 44376,
     "ipedsName": "Colorado School of Mines",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "strengthLevel": 1,
+    "strengthNote": "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 名前なし。NCAA D2トーナメント2026にも不出場",
+    "beachMiles": 723
   },
   {
     "id": "southernnazarene-mens",
@@ -19522,7 +20102,10 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 29600,
     "ipedsTuitionOutState": 29600,
     "ipedsName": "Southern Nazarene University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "strengthLevel": 3,
+    "strengthNote": "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 25位以内2回(最高19位) / 投票対象6回。最終ポール(2026-12-08)は圏外",
+    "beachMiles": 424
   },
   {
     "id": "tennesseesouthern-mens",
@@ -19569,7 +20152,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 10506,
     "ipedsTuitionOutState": 10506,
     "ipedsName": "The University of Tennessee Southern",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 314
   },
   {
     "id": "utrgv-discontinued-mens",
@@ -19612,7 +20196,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 9859,
     "ipedsTuitionOutState": 19939,
     "ipedsName": "The University of Texas Rio Grande Valley",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 45
   },
   {
     "id": "marianuniversity-indy-mens",
@@ -19652,7 +20237,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 39100,
     "ipedsTuitionOutState": 39100,
     "ipedsName": "Marian University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 479
   },
   {
     "id": "forthaysstate-mens",
@@ -19695,7 +20281,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 5633,
     "ipedsTuitionOutState": 16811,
     "ipedsName": "Fort Hays State University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 671
   },
   {
     "id": "lincolnuniversitymo-mens",
@@ -19738,7 +20325,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 9290,
     "ipedsTuitionOutState": 16882,
     "ipedsName": "Lincoln University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 575
   },
   {
     "id": "daviselkinscollege-mens",
@@ -19788,7 +20376,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 31270,
     "ipedsTuitionOutState": 31270,
     "ipedsName": "Davis & Elkins College",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 138
   },
   {
     "id": "emoryhenry-mens",
@@ -19839,7 +20428,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 35280,
     "ipedsTuitionOutState": 35280,
     "ipedsName": "Emory & Henry University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 255
   },
   {
     "id": "treveccanazarene-mens",
@@ -19888,7 +20478,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 29790,
     "ipedsTuitionOutState": 29790,
     "ipedsName": "Trevecca Nazarene University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 380
   },
   {
     "id": "uccs-mens",
@@ -19931,7 +20522,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 9712,
     "ipedsTuitionOutState": 20492,
     "ipedsName": "University of Colorado Colorado Springs",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 694
   },
   {
     "id": "leesmcrae-mens",
@@ -19980,7 +20572,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 31140,
     "ipedsTuitionOutState": 31140,
     "ipedsName": "Lees-McRae College",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 239
   },
   {
     "id": "westernoregon-mens",
@@ -20029,7 +20622,8 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 11025,
     "ipedsTuitionOutState": 30735,
     "ipedsName": "Western Oregon University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "beachMiles": 38
   },
   {
     "id": "utdallas-mens",
@@ -20048,7 +20642,7 @@ const INITIAL_COLLEGES = [
     "scholarshipMax": "Max 9.0 scholarships (D2)",
     "intlFriendlyRating": "Medium",
     "intlRosterPct": "8% (3/36名)",
-    "notes": "NCAA D2 / Lone Star。2025-07 に D3(American Southwest)から Lone Star に加盟し D2 へ移行中で、NCAA ポストシーズン出場資格は 2026-27 シーズンから(Wikipedia UT Dallas Comets)。United Soccer Coaches D2 ポール外のため強度は未評価。【費用】IPEDS 2023-24年度 州外学生の授業料+諸費$40,064(CHG3AY3)、寮費+食費$13,832(CHG5AY3)。最新の公式額は要確認。留学生の区分・保険料は未確認。ロスターは公式サイト(2026)で確認、守備位置は兼任を含む。出典 https://utdcomets.com/sports/mens-soccer/coaches ; https://utdcomets.com/sports/mens-soccer/roster",
+    "notes": "NCAA D2 / Lone Star。2025-07 に D3(American Southwest)から Lone Star に加盟し D2 へ移行中で、NCAA ポストシーズン出場資格は 2026-27 シーズンから(Wikipedia UT Dallas Comets)。強度は★1(2026年の D2 ポール・トーナメント実績から付与。根拠は strengthNote)。【費用】IPEDS 2023-24年度 州外学生の授業料+諸費$40,064(CHG3AY3)、寮費+食費$13,832(CHG5AY3)。最新の公式額は要確認。留学生の区分・保険料は未確認。ロスターは公式サイト(2026)で確認、守備位置は兼任を含む。出典 https://utdcomets.com/sports/mens-soccer/coaches ; https://utdcomets.com/sports/mens-soccer/roster",
     "tags": [
       "D2",
       "Lone Star",
@@ -20070,7 +20664,10 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 14564,
     "ipedsTuitionOutState": 40064,
     "ipedsName": "The University of Texas at Dallas",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "strengthLevel": 1,
+    "strengthNote": "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 名前なし。NCAA D2トーナメント2026にも不出場",
+    "beachMiles": 244
   },
   {
     "id": "westtexasam-mens",
@@ -20089,7 +20686,7 @@ const INITIAL_COLLEGES = [
     "scholarshipMax": "Max 9.0 scholarships (D2)",
     "intlFriendlyRating": "High",
     "intlRosterPct": "27% (12/45名)",
-    "notes": "NCAA D2 / Lone Star。男子サッカーは Lone Star の正式種目ではない時期があり、2016 年に Heartland のアフィリエイトとして参加(Wikipedia Lone Star Conference)。現在の男子サッカーの所属は要確認。United Soccer Coaches D2 ポール外のため強度は未評価。【費用】IPEDS 2023-24年度 州外学生の授業料+諸費$10,996(CHG3AY3)、寮費+食費$9,449(CHG5AY3)。最新の公式額は要確認。公式ロスター(2026)は4名の守備位置・出身地が未掲載のため、MFと留学生の人数は少なめの可能性あり。athletics ドメインは gobuffsgo.com(gobuffs.com ではない)。キャンプページは2025年版。入学時の要件は要確認。出典 https://gobuffsgo.com/sports/mens-soccer/coaches ; https://gobuffsgo.com/sports/mens-soccer/roster ; https://gobuffsgo.com/sports/2025/1/23/2025-camps.aspx",
+    "notes": "NCAA D2 / Lone Star。男子サッカーは Lone Star の正式種目ではない時期があり、2016 年に Heartland のアフィリエイトとして参加(Wikipedia Lone Star Conference)。現在の男子サッカーの所属は要確認。強度は★1(2026年の D2 ポール・トーナメント実績から付与。根拠は strengthNote)。【費用】IPEDS 2023-24年度 州外学生の授業料+諸費$10,996(CHG3AY3)、寮費+食費$9,449(CHG5AY3)。最新の公式額は要確認。公式ロスター(2026)は4名の守備位置・出身地が未掲載のため、MFと留学生の人数は少なめの可能性あり。athletics ドメインは gobuffsgo.com(gobuffs.com ではない)。キャンプページは2025年版。入学時の要件は要確認。出典 https://gobuffsgo.com/sports/mens-soccer/coaches ; https://gobuffsgo.com/sports/mens-soccer/roster ; https://gobuffsgo.com/sports/2025/1/23/2025-camps.aspx",
     "tags": [
       "D2",
       "Lone Star",
@@ -20111,7 +20708,10 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 9101,
     "ipedsTuitionOutState": 10996,
     "ipedsName": "West Texas A & M University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "strengthLevel": 1,
+    "strengthNote": "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 名前なし。NCAA D2トーナメント2026にも不出場",
+    "beachMiles": 525
   },
   {
     "id": "ucmerced-mens",
@@ -20130,7 +20730,7 @@ const INITIAL_COLLEGES = [
     "scholarshipMax": "Max 9.0 scholarships (D2)",
     "intlFriendlyRating": "Medium",
     "intlRosterPct": "0% (0/41名)",
-    "notes": "NCAA D2 / CCAA。United Soccer Coaches D2 ポール外のため強度は未評価。所属は Wikipedia で確認(公式ページでの再確認が望ましい)。【費用】IPEDS 2023-24年度 州外学生の授業料+諸費$44,944(CHG3AY3)、寮費+食費$20,293(CHG5AY3)。最新の公式額は要確認。留学生の区分・保険料は未確認。MFは兼任なしの表記(M)のみ数えた。出典 https://ucmercedbobcats.com/sports/mens-soccer/coaches ; https://ucmercedbobcats.com/sports/mens-soccer/roster",
+    "notes": "NCAA D2 / CCAA。強度は★1(2026年の D2 ポール・トーナメント実績から付与。根拠は strengthNote)。所属は Wikipedia で確認(公式ページでの再確認が望ましい)。【費用】IPEDS 2023-24年度 州外学生の授業料+諸費$44,944(CHG3AY3)、寮費+食費$20,293(CHG5AY3)。最新の公式額は要確認。留学生の区分・保険料は未確認。MFは兼任なしの表記(M)のみ数えた。出典 https://ucmercedbobcats.com/sports/mens-soccer/coaches ; https://ucmercedbobcats.com/sports/mens-soccer/roster",
     "tags": [
       "D2",
       "CCAA",
@@ -20152,7 +20752,10 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 14167,
     "ipedsTuitionOutState": 44944,
     "ipedsName": "University of California-Merced",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "strengthLevel": 1,
+    "strengthNote": "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 名前なし。NCAA D2トーナメント2026にも不出場",
+    "beachMiles": 71
   },
   {
     "id": "biola-mens",
@@ -20171,7 +20774,7 @@ const INITIAL_COLLEGES = [
     "scholarshipMax": "Max 9.0 scholarships (D2)",
     "intlFriendlyRating": "High",
     "intlRosterPct": "19% (6/31名)",
-    "notes": "NCAA D2 / PacWest(2017-18から。それ以前は NAIA の GSAC)。私立(キリスト教系)。United Soccer Coaches D2 ポール外のため強度は未評価。所属は Wikipedia で確認(公式ページでの再確認が望ましい)。【費用】IPEDS 2023-24年度 授業料+諸費$46,704(私立のため留学生も同額、CHG3AY3)、寮費+食費$11,234(CHG5AY3)。最新の公式額は要確認。ヘッドコーチ・アシスタントのメールはチーム共通アドレス(bu.men.soccer@biola.edu)で、個人アドレスは公式ページに載っていない(Dylan Memory のみ個人)。公式サイトは athletics.biola.edu(biolaeagles.com ではない)。守備位置の兼任(D/M、F/M)はMFに数えた。出典 https://athletics.biola.edu/sports/mens-soccer/coaches ; https://athletics.biola.edu/sports/mens-soccer/roster",
+    "notes": "NCAA D2 / PacWest(2017-18から。それ以前は NAIA の GSAC)。私立(キリスト教系)。強度は★1(2026年の D2 ポール・トーナメント実績から付与。根拠は strengthNote)。所属は Wikipedia で確認(公式ページでの再確認が望ましい)。【費用】IPEDS 2023-24年度 授業料+諸費$46,704(私立のため留学生も同額、CHG3AY3)、寮費+食費$11,234(CHG5AY3)。最新の公式額は要確認。ヘッドコーチ・アシスタントのメールはチーム共通アドレス(bu.men.soccer@biola.edu)で、個人アドレスは公式ページに載っていない(Dylan Memory のみ個人)。公式サイトは athletics.biola.edu(biolaeagles.com ではない)。守備位置の兼任(D/M、F/M)はMFに数えた。出典 https://athletics.biola.edu/sports/mens-soccer/coaches ; https://athletics.biola.edu/sports/mens-soccer/roster",
     "tags": [
       "D2",
       "PacWest",
@@ -20193,7 +20796,10 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 46704,
     "ipedsTuitionOutState": 46704,
     "ipedsName": "Biola University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "strengthLevel": 1,
+    "strengthNote": "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 名前なし。NCAA D2トーナメント2026にも不出場",
+    "beachMiles": 13
   },
   {
     "id": "thomasjefferson-mens",
@@ -20212,7 +20818,7 @@ const INITIAL_COLLEGES = [
     "scholarshipMax": "Max 9.0 scholarships (D2)",
     "intlFriendlyRating": "High",
     "intlRosterPct": "17% (6/35名)",
-    "notes": "NCAA D2 / CACC(2005-06から)。私立。United Soccer Coaches D2 ポール外のため強度は未評価。所属は Wikipedia で確認(公式ページでの再確認が望ましい)。【費用】IPEDS 2023-24年度 授業料+諸費$45,683(私立のため留学生も同額、CHG3AY3)、寮費+食費$17,246(CHG5AY3)。最新の公式額は要確認。公式サイトは jeffersonrams.com。守備位置の兼任(D/M、F/M)はMFに数えた。出典 https://jeffersonrams.com/sports/mens-soccer/coaches ; https://jeffersonrams.com/sports/mens-soccer/roster",
+    "notes": "NCAA D2 / CACC(2005-06から)。私立。強度は★1(2026年の D2 ポール・トーナメント実績から付与。根拠は strengthNote)。所属は Wikipedia で確認(公式ページでの再確認が望ましい)。【費用】IPEDS 2023-24年度 授業料+諸費$45,683(私立のため留学生も同額、CHG3AY3)、寮費+食費$17,246(CHG5AY3)。最新の公式額は要確認。公式サイトは jeffersonrams.com。守備位置の兼任(D/M、F/M)はMFに数えた。出典 https://jeffersonrams.com/sports/mens-soccer/coaches ; https://jeffersonrams.com/sports/mens-soccer/roster",
     "tags": [
       "D2",
       "CACC",
@@ -20234,7 +20840,10 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 45683,
     "ipedsTuitionOutState": 45683,
     "ipedsName": "Thomas Jefferson University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "strengthLevel": 1,
+    "strengthNote": "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 名前なし。NCAA D2トーナメント2026にも不出場",
+    "beachMiles": 1
   },
   {
     "id": "mckendree-mens",
@@ -20253,7 +20862,7 @@ const INITIAL_COLLEGES = [
     "scholarshipMax": "Max 9.0 scholarships (D2)",
     "intlFriendlyRating": "Extremely High",
     "intlRosterPct": "78% (28/36名)",
-    "notes": "NCAA D2 / GLVC。公式ロスターの留学生比率が高く(78%)、留学生の受入れ実績の目安になる。奨学金の実際の額・出やすさは公開データがないため、各校コーチに要確認(D2 の男子サッカーは上限9.0人分を分割して支給)。United Soccer Coaches D2 ポール外のため強度は未評価。【費用】IPEDS 2023-24年度 授業料+諸費$34,070(私立のため留学生も同額、CHG3AY3)、寮費+食費$12,270(CHG5AY3)。最新の公式額は要確認。出身地が空欄の選手が1名いるため、留学生数は28名以上。出典 https://mckbearcats.com/sports/mens-soccer/coaches ; https://mckbearcats.com/sports/mens-soccer/roster",
+    "notes": "NCAA D2 / GLVC。公式ロスターの留学生比率が高く(78%)、留学生の受入れ実績の目安になる。奨学金の実際の額・出やすさは公開データがないため、各校コーチに要確認(D2 の男子サッカーは上限9.0人分を分割して支給)。強度は★2(2026年の D2 ポール・トーナメント実績から付与。根拠は strengthNote)。【費用】IPEDS 2023-24年度 授業料+諸費$34,070(私立のため留学生も同額、CHG3AY3)、寮費+食費$12,270(CHG5AY3)。最新の公式額は要確認。出身地が空欄の選手が1名いるため、留学生数は28名以上。出典 https://mckbearcats.com/sports/mens-soccer/coaches ; https://mckbearcats.com/sports/mens-soccer/roster",
     "tags": [
       "D2",
       "GLVC",
@@ -20275,7 +20884,10 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 34070,
     "ipedsTuitionOutState": 34070,
     "ipedsName": "McKendree University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "strengthLevel": 2,
+    "strengthNote": "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 投票対象1回。最終ポール(2026-12-08)は圏外",
+    "beachMiles": 552
   },
   {
     "id": "mercy-mens",
@@ -20294,7 +20906,7 @@ const INITIAL_COLLEGES = [
     "scholarshipMax": "Max 9.0 scholarships (D2)",
     "intlFriendlyRating": "Extremely High",
     "intlRosterPct": "71% (22/31名)",
-    "notes": "NCAA D2 / ECC。公式ロスターの留学生比率が高く(71%)、留学生の受入れ実績の目安になる。奨学金の実際の額・出やすさは公開データがないため、各校コーチに要確認(D2 の男子サッカーは上限9.0人分を分割して支給)。質問票は専用フォームが見つからず(公式の Prospective Student-Athletes ページはあるが男子サッカー専用ではない)未登録。United Soccer Coaches D2 ポール25位圏外だが、2026年 NCAA D2トーナメントに出場したため強度は★3。【費用】IPEDS 2023-24年度 授業料+諸費$22,106(私立のため留学生も同額、CHG3AY3)、寮費+食費$14,700(CHG5AY3)。最新の公式額は要確認。出典 https://mercyathletics.com/sports/mens-soccer/coaches ; https://mercyathletics.com/sports/mens-soccer/roster",
+    "notes": "NCAA D2 / ECC。公式ロスターの留学生比率が高く(71%)、留学生の受入れ実績の目安になる。奨学金の実際の額・出やすさは公開データがないため、各校コーチに要確認(D2 の男子サッカーは上限9.0人分を分割して支給)。質問票は専用フォームが見つからず(公式の Prospective Student-Athletes ページはあるが男子サッカー専用ではない)未登録。強度は★4(2026年の D2 ポール・トーナメント実績から付与。根拠は strengthNote)。【費用】IPEDS 2023-24年度 授業料+諸費$22,106(私立のため留学生も同額、CHG3AY3)、寮費+食費$14,700(CHG5AY3)。最新の公式額は要確認。出典 https://mercyathletics.com/sports/mens-soccer/coaches ; https://mercyathletics.com/sports/mens-soccer/roster",
     "tags": [
       "D2",
       "ECC",
@@ -20317,8 +20929,9 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionOutState": 22106,
     "ipedsName": "Mercy University",
     "ipedsYear": "2023-24",
-    "strengthLevel": 3,
-    "strengthNote": "NCAA D2トーナメント2026出場(ポール25位圏外) / Super Region 1・9位、1回戦でFranklin Pierceに2-1で勝利、2回戦でCharleston(WV)に1-2で敗退"
+    "strengthLevel": 4,
+    "strengthNote": "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 25位以内5回(最高17位) / 投票対象2回。NCAA D2トーナメント2026出場(最終ポール25位圏外) / Super Region 1・9位、1回戦でFranklin Pierceに2-1で勝利、2回戦でCharleston(WV)に1-2で敗退",
+    "beachMiles": 0
   },
   {
     "id": "jamestown-mens",
@@ -20337,7 +20950,7 @@ const INITIAL_COLLEGES = [
     "scholarshipMax": "Max 9.0 scholarships (D2)",
     "intlFriendlyRating": "Extremely High",
     "intlRosterPct": "65% (26/40名)",
-    "notes": "NCAA D2 / Independent。公式ロスターの留学生比率が高く(65%)、留学生の受入れ実績の目安になる。奨学金の実際の額・出やすさは公開データがないため、各校コーチに要確認(D2 の男子サッカーは上限9.0人分を分割して支給)。所属は Wikipedia 上 Independent(主に Northern Sun、2027年から GNAC の男子サッカー準会員予定)。United Soccer Coaches D2 ポール外のため強度は未評価。【費用】IPEDS 2023-24年度 授業料+諸費$24,820(私立のため留学生も同額、CHG3AY3)、寮費+食費$8,920(CHG5AY3)。最新の公式額は要確認。出典 https://jimmiepride.com/sports/mens-soccer/coaches ; https://jimmiepride.com/sports/mens-soccer/roster",
+    "notes": "NCAA D2 / Independent。公式ロスターの留学生比率が高く(65%)、留学生の受入れ実績の目安になる。奨学金の実際の額・出やすさは公開データがないため、各校コーチに要確認(D2 の男子サッカーは上限9.0人分を分割して支給)。所属は Wikipedia 上 Independent(主に Northern Sun、2027年から GNAC の男子サッカー準会員予定)。強度は★1(2026年の D2 ポール・トーナメント実績から付与。根拠は strengthNote)。【費用】IPEDS 2023-24年度 授業料+諸費$24,820(私立のため留学生も同額、CHG3AY3)、寮費+食費$8,920(CHG5AY3)。最新の公式額は要確認。出典 https://jimmiepride.com/sports/mens-soccer/coaches ; https://jimmiepride.com/sports/mens-soccer/roster",
     "tags": [
       "D2",
       "Independent",
@@ -20359,7 +20972,10 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 24820,
     "ipedsTuitionOutState": 24820,
     "ipedsName": "University of Jamestown",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "strengthLevel": 1,
+    "strengthNote": "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 名前なし。NCAA D2トーナメント2026にも不出場",
+    "beachMiles": 743
   },
   {
     "id": "newman-mens",
@@ -20378,7 +20994,7 @@ const INITIAL_COLLEGES = [
     "scholarshipMax": "Max 9.0 scholarships (D2)",
     "intlFriendlyRating": "Extremely High",
     "intlRosterPct": "64% (25/39名)",
-    "notes": "NCAA D2 / GAC。公式ロスターの留学生比率が高く(64%)、留学生の受入れ実績の目安になる。奨学金の実際の額・出やすさは公開データがないため、各校コーチに要確認(D2 の男子サッカーは上限9.0人分を分割して支給)。所属は GAC(男子サッカーは GAC 準会員、本籍は MIAA。公式サイトの日程は MIAA/GAC 表記)。United Soccer Coaches D2 ポール外のため強度は未評価。【費用】IPEDS 2023-24年度 授業料+諸費$35,500(私立のため留学生も同額、CHG3AY3)、寮費+食費$10,279(CHG5AY3)。最新の公式額は要確認。出身地が空欄の選手が1名いるため、留学生数は25名以上。出典 https://newmanjets.com/sports/mens-soccer/coaches ; https://newmanjets.com/sports/mens-soccer/roster",
+    "notes": "NCAA D2 / GAC。公式ロスターの留学生比率が高く(64%)、留学生の受入れ実績の目安になる。奨学金の実際の額・出やすさは公開データがないため、各校コーチに要確認(D2 の男子サッカーは上限9.0人分を分割して支給)。所属は GAC(男子サッカーは GAC 準会員、本籍は MIAA。公式サイトの日程は MIAA/GAC 表記)。強度は★1(2026年の D2 ポール・トーナメント実績から付与。根拠は strengthNote)。【費用】IPEDS 2023-24年度 授業料+諸費$35,500(私立のため留学生も同額、CHG3AY3)、寮費+食費$10,279(CHG5AY3)。最新の公式額は要確認。出身地が空欄の選手が1名いるため、留学生数は25名以上。出典 https://newmanjets.com/sports/mens-soccer/coaches ; https://newmanjets.com/sports/mens-soccer/roster",
     "tags": [
       "D2",
       "GAC",
@@ -20400,7 +21016,10 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 35500,
     "ipedsTuitionOutState": 35500,
     "ipedsName": "Newman University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "strengthLevel": 1,
+    "strengthNote": "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 名前なし。NCAA D2トーナメント2026にも不出場",
+    "beachMiles": 562
   },
   {
     "id": "rogersstate-mens",
@@ -20419,7 +21038,7 @@ const INITIAL_COLLEGES = [
     "scholarshipMax": "Max 9.0 scholarships (D2)",
     "intlFriendlyRating": "Extremely High",
     "intlRosterPct": "56% (22/39名)",
-    "notes": "NCAA D2 / GAC。公式ロスターの留学生比率が高く(56%)、留学生の受入れ実績の目安になる。奨学金の実際の額・出やすさは公開データがないため、各校コーチに要確認(D2 の男子サッカーは上限9.0人分を分割して支給)。所属は GAC(男子サッカーは GAC 準会員、本籍は MIAA)。質問票・キャンプのページは2014年作成で、現行かは要確認。United Soccer Coaches D2 ポール外のため強度は未評価。【費用】IPEDS 2023-24年度 州外学生の授業料+諸費$15,176(CHG3AY3、州内は$7,392)、寮費+食費$10,722(CHG5AY3)。最新の公式額は要確認。出典 https://rsuhillcats.com/sports/mens-soccer/coaches ; https://rsuhillcats.com/sports/mens-soccer/roster",
+    "notes": "NCAA D2 / GAC。公式ロスターの留学生比率が高く(56%)、留学生の受入れ実績の目安になる。奨学金の実際の額・出やすさは公開データがないため、各校コーチに要確認(D2 の男子サッカーは上限9.0人分を分割して支給)。所属は GAC(男子サッカーは GAC 準会員、本籍は MIAA)。質問票・キャンプのページは2014年作成で、現行かは要確認。強度は★4(2026年の D2 ポール・トーナメント実績から付与。根拠は strengthNote)。【費用】IPEDS 2023-24年度 州外学生の授業料+諸費$15,176(CHG3AY3、州内は$7,392)、寮費+食費$10,722(CHG5AY3)。最新の公式額は要確認。出典 https://rsuhillcats.com/sports/mens-soccer/coaches ; https://rsuhillcats.com/sports/mens-soccer/roster",
     "tags": [
       "D2",
       "GAC",
@@ -20441,7 +21060,10 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 7392,
     "ipedsTuitionOutState": 15176,
     "ipedsName": "Rogers State University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "strengthLevel": 4,
+    "strengthNote": "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 25位以内8回(最高5位) / 投票対象4回。最終ポール(2026-12-08)は圏外",
+    "beachMiles": 449
   },
   {
     "id": "felician-mens",
@@ -20460,7 +21082,7 @@ const INITIAL_COLLEGES = [
     "scholarshipMax": "Max 9.0 scholarships (D2)",
     "intlFriendlyRating": "Extremely High",
     "intlRosterPct": "56% (31/55名)",
-    "notes": "NCAA D2 / CACC。公式ロスターの留学生比率が高く(56%)、留学生の受入れ実績の目安になる。奨学金の実際の額・出やすさは公開データがないため、各校コーチに要確認(D2 の男子サッカーは上限9.0人分を分割して支給)。ロスターは全55名と大所帯。United Soccer Coaches D2 ポール外のため強度は未評価。【費用】IPEDS 2023-24年度 授業料+諸費$37,830(私立のため留学生も同額、CHG3AY3)、寮費+食費$14,190(CHG5AY3)。最新の公式額は要確認。出身地が空欄の選手が1名いるため、留学生数は31名以上。出典 https://felicianuathletics.com/sports/mens-soccer/coaches ; https://felicianuathletics.com/sports/mens-soccer/roster",
+    "notes": "NCAA D2 / CACC。公式ロスターの留学生比率が高く(56%)、留学生の受入れ実績の目安になる。奨学金の実際の額・出やすさは公開データがないため、各校コーチに要確認(D2 の男子サッカーは上限9.0人分を分割して支給)。ロスターは全55名と大所帯。強度は★1(2026年の D2 ポール・トーナメント実績から付与。根拠は strengthNote)。【費用】IPEDS 2023-24年度 授業料+諸費$37,830(私立のため留学生も同額、CHG3AY3)、寮費+食費$14,190(CHG5AY3)。最新の公式額は要確認。出身地が空欄の選手が1名いるため、留学生数は31名以上。出典 https://felicianuathletics.com/sports/mens-soccer/coaches ; https://felicianuathletics.com/sports/mens-soccer/roster",
     "tags": [
       "D2",
       "CACC",
@@ -20482,7 +21104,10 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 37830,
     "ipedsTuitionOutState": 37830,
     "ipedsName": "Felician University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "strengthLevel": 1,
+    "strengthNote": "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 名前なし。NCAA D2トーナメント2026にも不出場",
+    "beachMiles": 7
   },
   {
     "id": "robertswesleyan-mens",
@@ -20501,7 +21126,7 @@ const INITIAL_COLLEGES = [
     "scholarshipMax": "Max 9.0 scholarships (D2)",
     "intlFriendlyRating": "Extremely High",
     "intlRosterPct": "56% (14/25名)",
-    "notes": "NCAA D2 / ECC。公式ロスターの留学生比率が高く(56%)、留学生の受入れ実績の目安になる。奨学金の実際の額・出やすさは公開データがないため、各校コーチに要確認(D2 の男子サッカーは上限9.0人分を分割して支給)。キリスト教系の私立。United Soccer Coaches D2 ポール外のため強度は未評価。【費用】IPEDS 2023-24年度 授業料+諸費$37,504(私立のため留学生も同額、CHG3AY3)、寮費+食費$12,996(CHG5AY3)。最新の公式額は要確認。出典 https://robertsredhawks.com/sports/mens-soccer/coaches ; https://robertsredhawks.com/sports/mens-soccer/roster",
+    "notes": "NCAA D2 / ECC。公式ロスターの留学生比率が高く(56%)、留学生の受入れ実績の目安になる。奨学金の実際の額・出やすさは公開データがないため、各校コーチに要確認(D2 の男子サッカーは上限9.0人分を分割して支給)。キリスト教系の私立。強度は★2(2026年の D2 ポール・トーナメント実績から付与。根拠は strengthNote)。【費用】IPEDS 2023-24年度 授業料+諸費$37,504(私立のため留学生も同額、CHG3AY3)、寮費+食費$12,996(CHG5AY3)。最新の公式額は要確認。出典 https://robertsredhawks.com/sports/mens-soccer/coaches ; https://robertsredhawks.com/sports/mens-soccer/roster",
     "tags": [
       "D2",
       "ECC",
@@ -20523,7 +21148,10 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 37504,
     "ipedsTuitionOutState": 37504,
     "ipedsName": "Roberts Wesleyan University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "strengthLevel": 2,
+    "strengthNote": "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 投票対象1回。最終ポール(2026-12-08)は圏外",
+    "beachMiles": 202
   },
   {
     "id": "andersonsc-mens",
@@ -20542,7 +21170,7 @@ const INITIAL_COLLEGES = [
     "scholarshipMax": "Max 9.0 scholarships (D2)",
     "intlFriendlyRating": "Extremely High",
     "intlRosterPct": "53% (18/34名)",
-    "notes": "NCAA D2 / SAC。公式ロスターの留学生比率が高く(53%)、留学生の受入れ実績の目安になる。奨学金の実際の額・出やすさは公開データがないため、各校コーチに要確認(D2 の男子サッカーは上限9.0人分を分割して支給)。サウスカロライナ州の Anderson University。インディアナ州の同名校とは別。United Soccer Coaches D2 ポール外のため強度は未評価。【費用】IPEDS 2023-24年度 授業料+諸費$33,580(私立のため留学生も同額、CHG3AY3)、寮費+食費$12,290(CHG5AY3)。最新の公式額は要確認。出典 https://autrojans.com/sports/mens-soccer/coaches ; https://autrojans.com/sports/mens-soccer/roster",
+    "notes": "NCAA D2 / SAC。公式ロスターの留学生比率が高く(53%)、留学生の受入れ実績の目安になる。奨学金の実際の額・出やすさは公開データがないため、各校コーチに要確認(D2 の男子サッカーは上限9.0人分を分割して支給)。サウスカロライナ州の Anderson University。インディアナ州の同名校とは別。強度は★4(2026年の D2 ポール・トーナメント実績から付与。根拠は strengthNote)。【費用】IPEDS 2023-24年度 授業料+諸費$33,580(私立のため留学生も同額、CHG3AY3)、寮費+食費$12,290(CHG5AY3)。最新の公式額は要確認。出典 https://autrojans.com/sports/mens-soccer/coaches ; https://autrojans.com/sports/mens-soccer/roster",
     "tags": [
       "D2",
       "SAC",
@@ -20564,7 +21192,10 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 33580,
     "ipedsTuitionOutState": 33580,
     "ipedsName": "Anderson University",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "strengthLevel": 4,
+    "strengthNote": "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 25位以内7回(最高6位) / 投票対象1回。最終ポール(2026-12-08)は圏外",
+    "beachMiles": 170
   },
   {
     "id": "bartoncollege-mens",
@@ -20583,7 +21214,7 @@ const INITIAL_COLLEGES = [
     "scholarshipMax": "Max 9.0 scholarships (D2)",
     "intlFriendlyRating": "Extremely High",
     "intlRosterPct": "50% (14/28名)",
-    "notes": "NCAA D2 / Conference Carolinas。公式ロスターの留学生比率が高く(50%)、留学生の受入れ実績の目安になる。奨学金の実際の額・出やすさは公開データがないため、各校コーチに要確認(D2 の男子サッカーは上限9.0人分を分割して支給)。NJCAA の Barton Community College(id: barton-mens)とは別校。United Soccer Coaches D2 ポール外のため強度は未評価。【費用】IPEDS 2023-24年度 授業料+諸費$35,600(私立のため留学生も同額、CHG3AY3)、寮費+食費$13,050(CHG5AY3)。最新の公式額は要確認。出典 https://bartonbulldogs.com/sports/mens-soccer/coaches ; https://bartonbulldogs.com/sports/mens-soccer/roster",
+    "notes": "NCAA D2 / Conference Carolinas。公式ロスターの留学生比率が高く(50%)、留学生の受入れ実績の目安になる。奨学金の実際の額・出やすさは公開データがないため、各校コーチに要確認(D2 の男子サッカーは上限9.0人分を分割して支給)。NJCAA の Barton Community College(id: barton-mens)とは別校。強度は★1(2026年の D2 ポール・トーナメント実績から付与。根拠は strengthNote)。【費用】IPEDS 2023-24年度 授業料+諸費$35,600(私立のため留学生も同額、CHG3AY3)、寮費+食費$13,050(CHG5AY3)。最新の公式額は要確認。出典 https://bartonbulldogs.com/sports/mens-soccer/coaches ; https://bartonbulldogs.com/sports/mens-soccer/roster",
     "tags": [
       "D2",
       "Conf Carolinas",
@@ -20605,7 +21236,10 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 35600,
     "ipedsTuitionOutState": 35600,
     "ipedsName": "Barton College",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "strengthLevel": 1,
+    "strengthNote": "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 名前なし。NCAA D2トーナメント2026にも不出場",
+    "beachMiles": 50
   },
   {
     "id": "montevallo-mens",
@@ -20624,7 +21258,7 @@ const INITIAL_COLLEGES = [
     "scholarshipMax": "Max 9.0 scholarships (D2)",
     "intlFriendlyRating": "Extremely High",
     "intlRosterPct": "50% (17/34名)",
-    "notes": "NCAA D2 / GSC。公式ロスターの留学生比率が高く(50%)、留学生の受入れ実績の目安になる。奨学金の実際の額・出やすさは公開データがないため、各校コーチに要確認(D2 の男子サッカーは上限9.0人分を分割して支給)。United Soccer Coaches D2 ポール外のため強度は未評価。【費用】IPEDS 2023-24年度 州外学生の授業料+諸費$26,730(CHG3AY3、州内は$13,710)、寮費+食費$10,768(CHG5AY3)。最新の公式額は要確認。出身地が空欄の選手が1名いるため、留学生数は17名以上。出典 https://montevallofalcons.com/sports/mens-soccer/coaches ; https://montevallofalcons.com/sports/mens-soccer/roster",
+    "notes": "NCAA D2 / GSC。公式ロスターの留学生比率が高く(50%)、留学生の受入れ実績の目安になる。奨学金の実際の額・出やすさは公開データがないため、各校コーチに要確認(D2 の男子サッカーは上限9.0人分を分割して支給)。強度は★1(2026年の D2 ポール・トーナメント実績から付与。根拠は strengthNote)。【費用】IPEDS 2023-24年度 州外学生の授業料+諸費$26,730(CHG3AY3、州内は$13,710)、寮費+食費$10,768(CHG5AY3)。最新の公式額は要確認。出身地が空欄の選手が1名いるため、留学生数は17名以上。出典 https://montevallofalcons.com/sports/mens-soccer/coaches ; https://montevallofalcons.com/sports/mens-soccer/roster",
     "tags": [
       "D2",
       "GSC",
@@ -20646,7 +21280,10 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 13710,
     "ipedsTuitionOutState": 26730,
     "ipedsName": "University of Montevallo",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "strengthLevel": 1,
+    "strengthNote": "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 名前なし。NCAA D2トーナメント2026にも不出場",
+    "beachMiles": 173
   },
   {
     "id": "embryriddle-mens",
@@ -20665,7 +21302,7 @@ const INITIAL_COLLEGES = [
     "scholarshipMax": "Max 9.0 scholarships (D2)",
     "intlFriendlyRating": "Extremely High",
     "intlRosterPct": "64% (16/25名)",
-    "notes": "NCAA D2 / Sunshine State。公式ロスターの留学生比率が高く(64%)、留学生の受入れ実績の目安になる。奨学金の実際の額・出やすさは公開データがないため、各校コーチに要確認(D2 の男子サッカーは上限9.0人分を分割して支給)。航空・宇宙系の工学部が中心の私立大学。質問票は専用フォームが見つからず未登録。United Soccer Coaches D2 ポール外・2026年 NCAA D2トーナメント不出場のため強度は未評価。【費用】IPEDS 2023-24年度 授業料+諸費$42,304(私立のため留学生も同額、CHG3AY3)、寮費+食費$13,670(CHG5AY3)。最新の公式額は要確認。出典 https://erauathletics.com/sports/mens-soccer/coaches ; https://erauathletics.com/sports/mens-soccer/roster",
+    "notes": "NCAA D2 / Sunshine State。公式ロスターの留学生比率が高く(64%)、留学生の受入れ実績の目安になる。奨学金の実際の額・出やすさは公開データがないため、各校コーチに要確認(D2 の男子サッカーは上限9.0人分を分割して支給)。航空・宇宙系の工学部が中心の私立大学。質問票は専用フォームが見つからず未登録。強度は★2(2026年の D2 ポール・トーナメント実績から付与。根拠は strengthNote)。【費用】IPEDS 2023-24年度 授業料+諸費$42,304(私立のため留学生も同額、CHG3AY3)、寮費+食費$13,670(CHG5AY3)。最新の公式額は要確認。出典 https://erauathletics.com/sports/mens-soccer/coaches ; https://erauathletics.com/sports/mens-soccer/roster",
     "tags": [
       "D2",
       "Sunshine State",
@@ -20687,7 +21324,10 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 42304,
     "ipedsTuitionOutState": 42304,
     "ipedsName": "Embry-Riddle Aeronautical University-Daytona Beach",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "strengthLevel": 2,
+    "strengthNote": "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 投票対象4回。最終ポール(2026-12-08)は圏外",
+    "beachMiles": 4
   },
   {
     "id": "hawaiihilo-mens",
@@ -20706,7 +21346,7 @@ const INITIAL_COLLEGES = [
     "scholarshipMax": "Max 9.0 scholarships (D2)",
     "intlFriendlyRating": "Very High",
     "intlRosterPct": "41% (13/32名)",
-    "notes": "NCAA D2 / PacWest。公式ロスターの留学生比率が高く(41%)、留学生の受入れ実績の目安になる。日本人選手が3名在籍。奨学金の実際の額・出やすさは公開データがないため、各校コーチに要確認(D2 の男子サッカーは上限9.0人分を分割して支給)。ハワイ大学システムの州立大学。ロスターの学年表記に R(レッドシャツ)が付く選手あり。キャンプページは2023年作成のため現行かは要確認。United Soccer Coaches D2 ポール外・2026年 NCAA D2トーナメント不出場のため強度は未評価。【費用】IPEDS 2023-24年度 州内授業料+諸費$7,838、州外$20,798(CHG1AY3 / CHG3AY3)。表示は州外額。寮費+食費$8,248(CHG5AY3)。最新の公式額は要確認。出典 https://hiloathletics.com/sports/mens-soccer/coaches ; https://hiloathletics.com/sports/mens-soccer/roster",
+    "notes": "NCAA D2 / PacWest。公式ロスターの留学生比率が高く(41%)、留学生の受入れ実績の目安になる。日本人選手が3名在籍。奨学金の実際の額・出やすさは公開データがないため、各校コーチに要確認(D2 の男子サッカーは上限9.0人分を分割して支給)。ハワイ大学システムの州立大学。ロスターの学年表記に R(レッドシャツ)が付く選手あり。キャンプページは2023年作成のため現行かは要確認。強度は★2(2026年の D2 ポール・トーナメント実績から付与。根拠は strengthNote)。【費用】IPEDS 2023-24年度 州内授業料+諸費$7,838、州外$20,798(CHG1AY3 / CHG3AY3)。表示は州外額。寮費+食費$8,248(CHG5AY3)。最新の公式額は要確認。出典 https://hiloathletics.com/sports/mens-soccer/coaches ; https://hiloathletics.com/sports/mens-soccer/roster",
     "tags": [
       "D2",
       "PacWest",
@@ -20728,7 +21368,10 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionInState": 7838,
     "ipedsTuitionOutState": 20798,
     "ipedsName": "University of Hawaii at Hilo",
-    "ipedsYear": "2023-24"
+    "ipedsYear": "2023-24",
+    "strengthLevel": 2,
+    "strengthNote": "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 投票対象2回。最終ポール(2026-12-08)は圏外",
+    "beachMiles": 2
   }
 ];
 
@@ -40958,11 +41601,11 @@ const COLLEGE_DATA_FIXES = {
     ],
     "strengthLevel": [
       null,
-      3
+      4
     ],
     "strengthNote": [
       null,
-      "NCAA D2トーナメント2026出場(ポール25位圏外) / Super Region 1・8位、1回戦でMercyに1-2で敗退(2022・2023年全米優勝校)"
+      "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 25位以内11回(最高3位) / 投票対象2回。NCAA D2トーナメント2026出場(最終ポール25位圏外) / Super Region 1・8位、1回戦でMercyに1-2で敗退(2022・2023年全米優勝校)"
     ],
     "localeCode": [
       null,
@@ -44340,6 +44983,14 @@ const COLLEGE_DATA_FIXES = {
     "ipedsYear": [
       null,
       "2023-24"
+    ],
+    "strengthLevel": [
+      null,
+      1
+    ],
+    "strengthNote": [
+      null,
+      "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 名前なし。NCAA D2トーナメント2026にも不出場"
     ]
   },
   "westmont-mens": {
@@ -44459,7 +45110,7 @@ const COLLEGE_DATA_FIXES = {
     ],
     "strengthNote": [
       null,
-      "NCAA D2トーナメント2026出場(ポール25位圏外) / Super Region 4・10位、1回戦でUCCSに1-1からPK戦で敗退"
+      "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 投票対象2回。NCAA D2トーナメント2026出場(最終ポール25位圏外) / Super Region 4・10位、1回戦でUCCSに1-1からPK戦で敗退"
     ]
   },
   "vanguard-mens": {
@@ -44568,6 +45219,14 @@ const COLLEGE_DATA_FIXES = {
     "ipedsYear": [
       null,
       "2023-24"
+    ],
+    "strengthLevel": [
+      null,
+      1
+    ],
+    "strengthNote": [
+      null,
+      "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 名前なし。NCAA D2トーナメント2026にも不出場"
     ]
   },
   "corban-mens": {
@@ -44756,6 +45415,14 @@ const COLLEGE_DATA_FIXES = {
     "ipedsYear": [
       null,
       "2023-24"
+    ],
+    "strengthLevel": [
+      null,
+      2
+    ],
+    "strengthNote": [
+      null,
+      "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 投票対象1回。最終ポール(2026-12-08)は圏外"
     ]
   },
   "novasoutheastern-mens": {
@@ -44826,6 +45493,14 @@ const COLLEGE_DATA_FIXES = {
     "ipedsYear": [
       null,
       "2023-24"
+    ],
+    "strengthLevel": [
+      null,
+      1
+    ],
+    "strengthNote": [
+      null,
+      "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 名前なし。NCAA D2トーナメント2026にも不出場"
     ]
   },
   "floridasouthern-mens": {
@@ -44858,12 +45533,12 @@ const COLLEGE_DATA_FIXES = {
       true
     ],
     "strengthLevel": [
-      4,
-      null
+      null,
+      4
     ],
     "strengthNote": [
-      "United Soccer Coaches D2ポール 16位 (2026-11-10)",
-      null
+      null,
+      "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 25位以内9回(最高4位) / 投票対象2回。最終ポール(2026-12-08)は圏外"
     ],
     "localeCode": [
       null,
@@ -44982,6 +45657,14 @@ const COLLEGE_DATA_FIXES = {
     "ipedsYear": [
       null,
       "2023-24"
+    ],
+    "strengthLevel": [
+      null,
+      1
+    ],
+    "strengthNote": [
+      null,
+      "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 名前なし。NCAA D2トーナメント2026にも不出場"
     ]
   },
   "flagler-mens": {
@@ -45280,6 +45963,14 @@ const COLLEGE_DATA_FIXES = {
     "ipedsYear": [
       null,
       "2023-24"
+    ],
+    "strengthLevel": [
+      null,
+      1
+    ],
+    "strengthNote": [
+      null,
+      "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 名前なし。NCAA D2トーナメント2026にも不出場"
     ]
   },
   "unionuniversity-mens": {
@@ -45350,6 +46041,14 @@ const COLLEGE_DATA_FIXES = {
     "ipedsYear": [
       null,
       "2023-24"
+    ],
+    "strengthLevel": [
+      null,
+      1
+    ],
+    "strengthNote": [
+      null,
+      "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 名前なし。NCAA D2トーナメント2026にも不出場"
     ]
   },
   "valdostastate-mens": {
@@ -45428,6 +46127,14 @@ const COLLEGE_DATA_FIXES = {
     "ipedsYear": [
       null,
       "2023-24"
+    ],
+    "strengthLevel": [
+      null,
+      1
+    ],
+    "strengthNote": [
+      null,
+      "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 名前なし。NCAA D2トーナメント2026にも不出場"
     ]
   },
   "columbusstate-mens": {
@@ -45506,6 +46213,14 @@ const COLLEGE_DATA_FIXES = {
     "ipedsYear": [
       null,
       "2023-24"
+    ],
+    "strengthLevel": [
+      null,
+      1
+    ],
+    "strengthNote": [
+      null,
+      "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 名前なし。NCAA D2トーナメント2026にも不出場"
     ]
   },
   "northgeorgia-mens": {
@@ -45710,6 +46425,14 @@ const COLLEGE_DATA_FIXES = {
     "ipedsYear": [
       null,
       "2023-24"
+    ],
+    "strengthLevel": [
+      null,
+      1
+    ],
+    "strengthNote": [
+      null,
+      "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 名前なし。NCAA D2トーナメント2026にも不出場"
     ]
   },
   "francismarion-mens": {
@@ -45876,6 +46599,14 @@ const COLLEGE_DATA_FIXES = {
     "ipedsYear": [
       null,
       "2023-24"
+    ],
+    "strengthLevel": [
+      null,
+      1
+    ],
+    "strengthNote": [
+      null,
+      "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 名前なし。NCAA D2トーナメント2026にも不出場"
     ]
   },
   "belmontabbey-mens": {
@@ -45946,6 +46677,14 @@ const COLLEGE_DATA_FIXES = {
     "ipedsYear": [
       null,
       "2023-24"
+    ],
+    "strengthLevel": [
+      null,
+      1
+    ],
+    "strengthNote": [
+      null,
+      "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 名前なし。NCAA D2トーナメント2026にも不出場"
     ]
   },
   "mountolive-mens": {
@@ -46016,6 +46755,14 @@ const COLLEGE_DATA_FIXES = {
     "ipedsYear": [
       null,
       "2023-24"
+    ],
+    "strengthLevel": [
+      null,
+      1
+    ],
+    "strengthNote": [
+      null,
+      "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 名前なし。NCAA D2トーナメント2026にも不出場"
     ]
   },
   "catawba-mens": {
@@ -46196,6 +46943,14 @@ const COLLEGE_DATA_FIXES = {
     "ipedsYear": [
       null,
       "2023-24"
+    ],
+    "strengthLevel": [
+      null,
+      3
+    ],
+    "strengthNote": [
+      null,
+      "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 25位以内1回(最高19位)。最終ポール(2026-12-08)は圏外"
     ]
   },
   "marshill-mens": {
@@ -46266,6 +47021,14 @@ const COLLEGE_DATA_FIXES = {
     "ipedsYear": [
       null,
       "2023-24"
+    ],
+    "strengthLevel": [
+      null,
+      1
+    ],
+    "strengthNote": [
+      null,
+      "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 名前なし。NCAA D2トーナメント2026にも不出場"
     ]
   },
   "newberry-mens": {
@@ -46324,6 +47087,14 @@ const COLLEGE_DATA_FIXES = {
     "ipedsYear": [
       null,
       "2023-24"
+    ],
+    "strengthLevel": [
+      null,
+      1
+    ],
+    "strengthNote": [
+      null,
+      "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 名前なし。NCAA D2トーナメント2026にも不出場"
     ]
   },
   "tusculum-mens": {
@@ -46374,6 +47145,14 @@ const COLLEGE_DATA_FIXES = {
     "ipedsYear": [
       null,
       "2023-24"
+    ],
+    "strengthLevel": [
+      null,
+      1
+    ],
+    "strengthNote": [
+      null,
+      "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 名前なし。NCAA D2トーナメント2026にも不出場"
     ]
   },
   "lincolnmemorial-mens": {
@@ -46476,6 +47255,14 @@ const COLLEGE_DATA_FIXES = {
     "ipedsYear": [
       null,
       "2023-24"
+    ],
+    "strengthLevel": [
+      null,
+      2
+    ],
+    "strengthNote": [
+      null,
+      "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 投票対象3回。最終ポール(2026-12-08)は圏外"
     ]
   },
   "lewisuniversity-mens": {
@@ -46570,6 +47357,14 @@ const COLLEGE_DATA_FIXES = {
     "ipedsYear": [
       null,
       "2023-24"
+    ],
+    "strengthLevel": [
+      null,
+      1
+    ],
+    "strengthNote": [
+      null,
+      "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 名前なし。NCAA D2トーナメント2026にも不出場"
     ]
   },
   "drury-mens": {
@@ -46643,11 +47438,11 @@ const COLLEGE_DATA_FIXES = {
     ],
     "strengthLevel": [
       null,
-      3
+      4
     ],
     "strengthNote": [
       null,
-      "NCAA D2トーナメント2026出場(ポール25位圏外) / Super Region 3・10位、1回戦でMaryville(MO)に1-3で敗退"
+      "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 25位以内7回(最高8位) / 投票対象1回。NCAA D2トーナメント2026出場(最終ポール25位圏外) / Super Region 3・10位、1回戦でMaryville(MO)に1-3で敗退"
     ]
   },
   "rockhurst-mens": {
@@ -46718,6 +47513,14 @@ const COLLEGE_DATA_FIXES = {
     "ipedsYear": [
       null,
       "2023-24"
+    ],
+    "strengthLevel": [
+      null,
+      3
+    ],
+    "strengthNote": [
+      null,
+      "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 25位以内1回(最高13位)。最終ポール(2026-12-08)は圏外"
     ]
   },
   "quincy-mens": {
@@ -46788,6 +47591,14 @@ const COLLEGE_DATA_FIXES = {
     "ipedsYear": [
       null,
       "2023-24"
+    ],
+    "strengthLevel": [
+      null,
+      1
+    ],
+    "strengthNote": [
+      null,
+      "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 名前なし。NCAA D2トーナメント2026にも不出場"
     ]
   },
   "trumanstate-mens": {
@@ -46874,6 +47685,14 @@ const COLLEGE_DATA_FIXES = {
     "ipedsYear": [
       null,
       "2023-24"
+    ],
+    "strengthLevel": [
+      null,
+      1
+    ],
+    "strengthNote": [
+      null,
+      "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 名前なし。NCAA D2トーナメント2026にも不出場"
     ]
   },
   "missouriST-mens": {
@@ -46964,6 +47783,14 @@ const COLLEGE_DATA_FIXES = {
     "ipedsYear": [
       null,
       "2023-24"
+    ],
+    "strengthLevel": [
+      null,
+      3
+    ],
+    "strengthNote": [
+      null,
+      "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 25位以内2回(最高13位) / 投票対象1回。最終ポール(2026-12-08)は圏外"
     ]
   },
   "kentuckywesleyan-mens": {
@@ -47080,6 +47907,14 @@ const COLLEGE_DATA_FIXES = {
     "ipedsYear": [
       null,
       "2023-24"
+    ],
+    "strengthLevel": [
+      null,
+      1
+    ],
+    "strengthNote": [
+      null,
+      "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 名前なし。NCAA D2トーナメント2026にも不出場"
     ]
   },
   "uwparkside-mens": {
@@ -47176,6 +48011,14 @@ const COLLEGE_DATA_FIXES = {
     "ipedsYear": [
       null,
       "2023-24"
+    ],
+    "strengthLevel": [
+      null,
+      1
+    ],
+    "strengthNote": [
+      null,
+      "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 名前なし。NCAA D2トーナメント2026にも不出場"
     ]
   },
   "illinoisspringfield-mens": {
@@ -47250,6 +48093,14 @@ const COLLEGE_DATA_FIXES = {
     "ipedsYear": [
       null,
       "2023-24"
+    ],
+    "strengthLevel": [
+      null,
+      1
+    ],
+    "strengthNote": [
+      null,
+      "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 名前なし。NCAA D2トーナメント2026にも不出場"
     ]
   },
   "walsh-mens": {
@@ -47348,6 +48199,14 @@ const COLLEGE_DATA_FIXES = {
     "ipedsYear": [
       null,
       "2023-24"
+    ],
+    "strengthLevel": [
+      null,
+      1
+    ],
+    "strengthNote": [
+      null,
+      "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 名前なし。NCAA D2トーナメント2026にも不出場"
     ]
   },
   "findlay-mens": {
@@ -47520,6 +48379,14 @@ const COLLEGE_DATA_FIXES = {
     "ipedsYear": [
       null,
       "2023-24"
+    ],
+    "strengthLevel": [
+      null,
+      1
+    ],
+    "strengthNote": [
+      null,
+      "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 名前なし。NCAA D2トーナメント2026にも不出場"
     ]
   },
   "waynestate-mens": {
@@ -47590,6 +48457,14 @@ const COLLEGE_DATA_FIXES = {
     "ipedsYear": [
       null,
       "2023-24"
+    ],
+    "strengthLevel": [
+      null,
+      1
+    ],
+    "strengthNote": [
+      null,
+      "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 名前なし。NCAA D2トーナメント2026にも不出場"
     ]
   },
   "northwood-mens": {
@@ -47686,6 +48561,14 @@ const COLLEGE_DATA_FIXES = {
     "ipedsYear": [
       null,
       "2023-24"
+    ],
+    "strengthLevel": [
+      null,
+      1
+    ],
+    "strengthNote": [
+      null,
+      "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 名前なし。NCAA D2トーナメント2026にも不出場"
     ]
   },
   "adelphi-mens": {
@@ -47780,6 +48663,14 @@ const COLLEGE_DATA_FIXES = {
     "ipedsYear": [
       null,
       "2023-24"
+    ],
+    "strengthLevel": [
+      null,
+      2
+    ],
+    "strengthNote": [
+      null,
+      "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 投票対象1回。最終ポール(2026-12-08)は圏外"
     ]
   },
   "bentley-mens": {
@@ -47874,6 +48765,14 @@ const COLLEGE_DATA_FIXES = {
     "ipedsYear": [
       null,
       "2023-24"
+    ],
+    "strengthLevel": [
+      null,
+      3
+    ],
+    "strengthNote": [
+      null,
+      "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 25位以内1回(最高19位)。最終ポール(2026-12-08)は圏外"
     ]
   },
   "saintanselm-mens": {
@@ -47928,6 +48827,14 @@ const COLLEGE_DATA_FIXES = {
     "ipedsYear": [
       null,
       "2023-24"
+    ],
+    "strengthLevel": [
+      null,
+      1
+    ],
+    "strengthNote": [
+      null,
+      "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 名前なし。NCAA D2トーナメント2026にも不出場"
     ]
   },
   "southernct-mens": {
@@ -48014,6 +48921,14 @@ const COLLEGE_DATA_FIXES = {
     "ipedsYear": [
       null,
       "2023-24"
+    ],
+    "strengthLevel": [
+      null,
+      1
+    ],
+    "strengthNote": [
+      null,
+      "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 名前なし。NCAA D2トーナメント2026にも不出場"
     ]
   },
   "newhaven-mens": {
@@ -48204,6 +49119,14 @@ const COLLEGE_DATA_FIXES = {
     "ipedsYear": [
       null,
       "2023-24"
+    ],
+    "strengthLevel": [
+      null,
+      1
+    ],
+    "strengthNote": [
+      null,
+      "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 名前なし。NCAA D2トーナメント2026にも不出場"
     ]
   },
   "pace-mens": {
@@ -48274,6 +49197,14 @@ const COLLEGE_DATA_FIXES = {
     "ipedsYear": [
       null,
       "2023-24"
+    ],
+    "strengthLevel": [
+      null,
+      1
+    ],
+    "strengthNote": [
+      null,
+      "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 名前なし。NCAA D2トーナメント2026にも不出場"
     ]
   },
   "saintmichaels-mens": {
@@ -48368,6 +49299,14 @@ const COLLEGE_DATA_FIXES = {
     "ipedsYear": [
       null,
       "2023-24"
+    ],
+    "strengthLevel": [
+      null,
+      1
+    ],
+    "strengthNote": [
+      null,
+      "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 名前なし。NCAA D2トーナメント2026にも不出場"
     ]
   },
   "nyit-mens": {
@@ -48442,6 +49381,14 @@ const COLLEGE_DATA_FIXES = {
     "ipedsYear": [
       null,
       "2023-24"
+    ],
+    "strengthLevel": [
+      null,
+      1
+    ],
+    "strengthNote": [
+      null,
+      "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 名前なし。NCAA D2トーナメント2026にも不出場"
     ]
   },
   "molloy-mens": {
@@ -48540,6 +49487,14 @@ const COLLEGE_DATA_FIXES = {
     "ipedsYear": [
       null,
       "2023-24"
+    ],
+    "strengthLevel": [
+      null,
+      1
+    ],
+    "strengthNote": [
+      null,
+      "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 名前なし。NCAA D2トーナメント2026にも不出場"
     ]
   },
   "westchester-mens": {
@@ -48626,6 +49581,14 @@ const COLLEGE_DATA_FIXES = {
     "ipedsYear": [
       null,
       "2023-24"
+    ],
+    "strengthLevel": [
+      null,
+      1
+    ],
+    "strengthNote": [
+      null,
+      "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 名前なし。NCAA D2トーナメント2026にも不出場"
     ]
   },
   "iup-mens": {
@@ -48692,6 +49655,14 @@ const COLLEGE_DATA_FIXES = {
     "ipedsYear": [
       null,
       "2023-24"
+    ],
+    "strengthLevel": [
+      null,
+      1
+    ],
+    "strengthNote": [
+      null,
+      "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 名前なし。NCAA D2トーナメント2026にも不出場"
     ]
   },
   "eaststroudsburg-mens": {
@@ -48778,6 +49749,14 @@ const COLLEGE_DATA_FIXES = {
     "ipedsYear": [
       null,
       "2023-24"
+    ],
+    "strengthLevel": [
+      null,
+      1
+    ],
+    "strengthNote": [
+      null,
+      "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 名前なし。NCAA D2トーナメント2026にも不出場"
     ]
   },
   "millersville-mens": {
@@ -48875,7 +49854,7 @@ const COLLEGE_DATA_FIXES = {
     ],
     "strengthNote": [
       null,
-      "NCAA D2トーナメント2026出場(ポール25位圏外) / Super Region 1・7位、1回戦でGeorgian Courtに0-2で敗退"
+      "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 25位以内1回(最高23位) / 投票対象7回。NCAA D2トーナメント2026出場(最終ポール25位圏外) / Super Region 1・7位、1回戦でGeorgian Courtに0-2で敗退"
     ]
   },
   "setonhill-mens": {
@@ -48942,6 +49921,14 @@ const COLLEGE_DATA_FIXES = {
     "ipedsYear": [
       null,
       "2023-24"
+    ],
+    "strengthLevel": [
+      null,
+      1
+    ],
+    "strengthNote": [
+      null,
+      "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 名前なし。NCAA D2トーナメント2026にも不出場"
     ]
   },
   "wvwesleyan-mens": {
@@ -48992,6 +49979,14 @@ const COLLEGE_DATA_FIXES = {
     "ipedsYear": [
       null,
       "2023-24"
+    ],
+    "strengthLevel": [
+      null,
+      1
+    ],
+    "strengthNote": [
+      null,
+      "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 名前なし。NCAA D2トーナメント2026にも不出場"
     ]
   },
   "wheeling-mens": {
@@ -49070,6 +50065,14 @@ const COLLEGE_DATA_FIXES = {
     "ipedsYear": [
       null,
       "2023-24"
+    ],
+    "strengthLevel": [
+      null,
+      1
+    ],
+    "strengthNote": [
+      null,
+      "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 名前なし。NCAA D2トーナメント2026にも不出場"
     ]
   },
   "concordwv-mens": {
@@ -49163,7 +50166,7 @@ const COLLEGE_DATA_FIXES = {
     ],
     "strengthNote": [
       null,
-      "NCAA D2トーナメント2026出場(ポール25位圏外) / Super Region 1・5位、2回戦でGannonに1-5で敗退"
+      "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 25位以内4回(最高18位) / 投票対象3回。NCAA D2トーナメント2026出場(最終ポール25位圏外) / Super Region 1・5位、2回戦でGannonに1-5で敗退"
     ]
   },
   "hawaiipacific-mens": {
@@ -49226,6 +50229,14 @@ const COLLEGE_DATA_FIXES = {
     "ipedsYear": [
       null,
       "2023-24"
+    ],
+    "strengthLevel": [
+      null,
+      1
+    ],
+    "strengthNote": [
+      null,
+      "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 名前なし。NCAA D2トーナメント2026にも不出場"
     ]
   },
   "chaminade-mens": {
@@ -49276,6 +50287,14 @@ const COLLEGE_DATA_FIXES = {
     "ipedsYear": [
       null,
       "2023-24"
+    ],
+    "strengthLevel": [
+      null,
+      1
+    ],
+    "strengthNote": [
+      null,
+      "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 名前なし。NCAA D2トーナメント2026にも不出場"
     ]
   },
   "fresnopacific-mens": {
@@ -49400,6 +50419,14 @@ const COLLEGE_DATA_FIXES = {
     "ipedsYear": [
       null,
       "2023-24"
+    ],
+    "strengthLevel": [
+      null,
+      1
+    ],
+    "strengthNote": [
+      null,
+      "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 名前なし。NCAA D2トーナメント2026にも不出場"
     ]
   },
   "dominicanca-mens": {
@@ -49514,6 +50541,14 @@ const COLLEGE_DATA_FIXES = {
     "ipedsYear": [
       null,
       "2023-24"
+    ],
+    "strengthLevel": [
+      null,
+      1
+    ],
+    "strengthNote": [
+      null,
+      "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 名前なし。NCAA D2トーナメント2026にも不出場"
     ]
   },
   "csudh-mens": {
@@ -49620,6 +50655,14 @@ const COLLEGE_DATA_FIXES = {
     "ipedsYear": [
       null,
       "2023-24"
+    ],
+    "strengthLevel": [
+      null,
+      3
+    ],
+    "strengthNote": [
+      null,
+      "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 25位以内1回(最高20位)。最終ポール(2026-12-08)は圏外"
     ]
   },
   "csueastbay-mens": {
@@ -49702,6 +50745,14 @@ const COLLEGE_DATA_FIXES = {
     "ipedsYear": [
       null,
       "2023-24"
+    ],
+    "strengthLevel": [
+      null,
+      1
+    ],
+    "strengthNote": [
+      null,
+      "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 名前なし。NCAA D2トーナメント2026にも不出場"
     ]
   },
   "csusanmarcos-mens": {
@@ -49804,6 +50855,14 @@ const COLLEGE_DATA_FIXES = {
     "ipedsYear": [
       null,
       "2023-24"
+    ],
+    "strengthLevel": [
+      null,
+      3
+    ],
+    "strengthNote": [
+      null,
+      "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 25位以内1回(最高25位)。最終ポール(2026-12-08)は圏外"
     ]
   },
   "sfstate-mens": {
@@ -49874,6 +50933,14 @@ const COLLEGE_DATA_FIXES = {
     "ipedsYear": [
       null,
       "2023-24"
+    ],
+    "strengthLevel": [
+      null,
+      1
+    ],
+    "strengthNote": [
+      null,
+      "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 名前なし。NCAA D2トーナメント2026にも不出場"
     ]
   },
   "westernwashington-mens": {
@@ -49976,6 +51043,14 @@ const COLLEGE_DATA_FIXES = {
     "ipedsYear": [
       null,
       "2023-24"
+    ],
+    "strengthLevel": [
+      null,
+      3
+    ],
+    "strengthNote": [
+      null,
+      "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 25位以内2回(最高14位) / 投票対象1回。最終ポール(2026-12-08)は圏外"
     ]
   },
   "saintmartins-mens": {
@@ -50082,6 +51157,14 @@ const COLLEGE_DATA_FIXES = {
     "ipedsYear": [
       null,
       "2023-24"
+    ],
+    "strengthLevel": [
+      null,
+      1
+    ],
+    "strengthNote": [
+      null,
+      "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 名前なし。NCAA D2トーナメント2026にも不出場"
     ]
   },
   "coloradomesa-mens": {
@@ -50164,6 +51247,14 @@ const COLLEGE_DATA_FIXES = {
     "ipedsYear": [
       null,
       "2023-24"
+    ],
+    "strengthLevel": [
+      null,
+      2
+    ],
+    "strengthNote": [
+      null,
+      "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 投票対象1回。最終ポール(2026-12-08)は圏外"
     ]
   },
   "regis-mens": {
@@ -50312,6 +51403,14 @@ const COLLEGE_DATA_FIXES = {
     "ipedsYear": [
       null,
       "2023-24"
+    ],
+    "strengthLevel": [
+      null,
+      2
+    ],
+    "strengthNote": [
+      null,
+      "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 投票対象1回。最終ポール(2026-12-08)は圏外"
     ]
   },
   "coloradochristian-mens": {
@@ -50370,6 +51469,14 @@ const COLLEGE_DATA_FIXES = {
     "ipedsYear": [
       null,
       "2023-24"
+    ],
+    "strengthLevel": [
+      null,
+      1
+    ],
+    "strengthNote": [
+      null,
+      "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 名前なし。NCAA D2トーナメント2026にも不出場"
     ]
   },
   "stedwards-mens": {
@@ -50468,6 +51575,14 @@ const COLLEGE_DATA_FIXES = {
     "ipedsYear": [
       null,
       "2023-24"
+    ],
+    "strengthLevel": [
+      null,
+      1
+    ],
+    "strengthNote": [
+      null,
+      "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 名前なし。NCAA D2トーナメント2026にも不出場"
     ]
   },
   "stmarystx-mens": {
@@ -50546,6 +51661,14 @@ const COLLEGE_DATA_FIXES = {
     "ipedsYear": [
       null,
       "2023-24"
+    ],
+    "strengthLevel": [
+      null,
+      1
+    ],
+    "strengthNote": [
+      null,
+      "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 名前なし。NCAA D2トーナメント2026にも不出場"
     ]
   },
   "uttyler-mens": {
@@ -50624,6 +51747,14 @@ const COLLEGE_DATA_FIXES = {
     "ipedsYear": [
       null,
       "2023-24"
+    ],
+    "strengthLevel": [
+      null,
+      1
+    ],
+    "strengthNote": [
+      null,
+      "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 名前なし。NCAA D2トーナメント2026にも不出場"
     ]
   },
   "utpb-mens": {
@@ -50694,6 +51825,14 @@ const COLLEGE_DATA_FIXES = {
     "ipedsYear": [
       null,
       "2023-24"
+    ],
+    "strengthLevel": [
+      null,
+      1
+    ],
+    "strengthNote": [
+      null,
+      "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 名前なし。NCAA D2トーナメント2026にも不出場"
     ]
   },
   "lubbockchristian-mens": {
@@ -50764,6 +51903,14 @@ const COLLEGE_DATA_FIXES = {
     "ipedsYear": [
       null,
       "2023-24"
+    ],
+    "strengthLevel": [
+      null,
+      1
+    ],
+    "strengthNote": [
+      null,
+      "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 名前なし。NCAA D2トーナメント2026にも不出場"
     ]
   },
   "barry-mens": {
@@ -50866,6 +52013,14 @@ const COLLEGE_DATA_FIXES = {
     "ipedsYear": [
       null,
       "2023-24"
+    ],
+    "strengthLevel": [
+      null,
+      1
+    ],
+    "strengthNote": [
+      null,
+      "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 名前なし。NCAA D2トーナメント2026にも不出場"
     ]
   },
   "calpolypomona-mens": {
@@ -50964,6 +52119,14 @@ const COLLEGE_DATA_FIXES = {
     "ipedsYear": [
       null,
       "2023-24"
+    ],
+    "strengthLevel": [
+      null,
+      1
+    ],
+    "strengthNote": [
+      null,
+      "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 名前なし。NCAA D2トーナメント2026にも不出場"
     ]
   },
   "chicostate-mens": {
@@ -51062,6 +52225,14 @@ const COLLEGE_DATA_FIXES = {
     "ipedsYear": [
       null,
       "2023-24"
+    ],
+    "strengthLevel": [
+      null,
+      1
+    ],
+    "strengthNote": [
+      null,
+      "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 名前なし。NCAA D2トーナメント2026にも不出場"
     ]
   },
   "csumontereybay-mens": {
@@ -51156,6 +52327,14 @@ const COLLEGE_DATA_FIXES = {
     "ipedsYear": [
       null,
       "2023-24"
+    ],
+    "strengthLevel": [
+      null,
+      3
+    ],
+    "strengthNote": [
+      null,
+      "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 25位以内2回(最高13位) / 投票対象3回。最終ポール(2026-12-08)は圏外"
     ]
   },
   "csupueblo-mens": {
@@ -51450,6 +52629,14 @@ const COLLEGE_DATA_FIXES = {
     "ipedsYear": [
       null,
       "2023-24"
+    ],
+    "strengthLevel": [
+      null,
+      3
+    ],
+    "strengthNote": [
+      null,
+      "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 25位以内4回(最高19位) / 投票対象3回。最終ポール(2026-12-08)は圏外"
     ]
   },
   "fortlewis-mens": {
@@ -51535,7 +52722,7 @@ const COLLEGE_DATA_FIXES = {
     ],
     "strengthNote": [
       null,
-      "NCAA D2トーナメント2026出場(ポール25位圏外) / Super Region 4・9位、1回戦でWestern Oregonに敗退"
+      "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 25位以内2回(最高12位) / 投票対象6回。NCAA D2トーナメント2026出場(最終ポール25位圏外) / Super Region 4・9位、1回戦でWestern Oregonに敗退"
     ]
   },
   "gannon-mens": {
@@ -51720,6 +52907,14 @@ const COLLEGE_DATA_FIXES = {
     "ipedsYear": [
       null,
       "2023-24"
+    ],
+    "strengthLevel": [
+      null,
+      1
+    ],
+    "strengthNote": [
+      null,
+      "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 名前なし。NCAA D2トーナメント2026にも不出場"
     ]
   },
   "lenoirrhyne-mens": {
@@ -51790,6 +52985,14 @@ const COLLEGE_DATA_FIXES = {
     "ipedsYear": [
       null,
       "2023-24"
+    ],
+    "strengthLevel": [
+      null,
+      1
+    ],
+    "strengthNote": [
+      null,
+      "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 名前なし。NCAA D2トーナメント2026にも不出場"
     ]
   },
   "maryville-mens": {
@@ -51938,6 +53141,14 @@ const COLLEGE_DATA_FIXES = {
     "ipedsYear": [
       null,
       "2023-24"
+    ],
+    "strengthLevel": [
+      null,
+      3
+    ],
+    "strengthNote": [
+      null,
+      "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 25位以内2回(最高12位)。最終ポール(2026-12-08)は圏外"
     ]
   },
   "rollins-mens": {
@@ -52000,6 +53211,14 @@ const COLLEGE_DATA_FIXES = {
     "ipedsYear": [
       null,
       "2023-24"
+    ],
+    "strengthLevel": [
+      null,
+      3
+    ],
+    "strengthNote": [
+      null,
+      "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 25位以内3回(最高1位)。最終ポール(2026-12-08)は圏外"
     ]
   },
   "saginawvalley-mens": {
@@ -52148,6 +53367,14 @@ const COLLEGE_DATA_FIXES = {
     "admissionsNote": [
       null,
       "TOEFL iBT 88 overall, no part below 20 (tests prior to Jan 21 2026; new-scale requirement not captured). Transfer min 2.00 GPA (60%). Admit GPA not published (see Historical Admission Grade Ranges)."
+    ],
+    "strengthLevel": [
+      null,
+      1
+    ],
+    "strengthNote": [
+      null,
+      "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 名前なし。NCAA D2トーナメント2026にも不出場"
     ]
   },
   "snhu-mens": {
@@ -52276,6 +53503,14 @@ const COLLEGE_DATA_FIXES = {
     "ipedsYear": [
       null,
       "2023-24"
+    ],
+    "strengthLevel": [
+      null,
+      4
+    ],
+    "strengthNote": [
+      null,
+      "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 25位以内5回(最高16位)。最終ポール(2026-12-08)は圏外"
     ]
   },
   "uindy-mens": {
@@ -52362,6 +53597,14 @@ const COLLEGE_DATA_FIXES = {
     "ipedsYear": [
       null,
       "2023-24"
+    ],
+    "strengthLevel": [
+      null,
+      2
+    ],
+    "strengthNote": [
+      null,
+      "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 投票対象1回。最終ポール(2026-12-08)は圏外"
     ]
   },
   "wingate-mens": {
@@ -52428,6 +53671,14 @@ const COLLEGE_DATA_FIXES = {
     "ipedsYear": [
       null,
       "2023-24"
+    ],
+    "strengthLevel": [
+      null,
+      1
+    ],
+    "strengthNote": [
+      null,
+      "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 名前なし。NCAA D2トーナメント2026にも不出場"
     ]
   },
   "youngharris-mens": {
@@ -52494,6 +53745,14 @@ const COLLEGE_DATA_FIXES = {
     "ipedsYear": [
       null,
       "2023-24"
+    ],
+    "strengthLevel": [
+      null,
+      3
+    ],
+    "strengthNote": [
+      null,
+      "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 25位以内1回(最高23位) / 投票対象1回。最終ポール(2026-12-08)は圏外"
     ]
   },
   "midwesternstate-mens": {
@@ -52854,6 +54113,14 @@ const COLLEGE_DATA_FIXES = {
     "ipedsYear": [
       null,
       "2023-24"
+    ],
+    "strengthLevel": [
+      null,
+      3
+    ],
+    "strengthNote": [
+      null,
+      "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 25位以内2回(最高4位) / 投票対象1回。最終ポール(2026-12-08)は圏外"
     ]
   },
   "ucla-mens": {
@@ -53084,6 +54351,14 @@ const COLLEGE_DATA_FIXES = {
     "ipedsYear": [
       null,
       "2023-24"
+    ],
+    "strengthLevel": [
+      null,
+      2
+    ],
+    "strengthNote": [
+      null,
+      "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 投票対象1回。最終ポール(2026-12-08)は圏外"
     ]
   },
   "madisoncollege-mens": {
@@ -56379,6 +57654,14 @@ const COLLEGE_DATA_FIXES = {
     "ipedsYear": [
       null,
       "2023-24"
+    ],
+    "strengthLevel": [
+      null,
+      1
+    ],
+    "strengthNote": [
+      null,
+      "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 名前なし。NCAA D2トーナメント2026にも不出場"
     ]
   },
   "southernnazarene-mens": {
@@ -56421,6 +57704,14 @@ const COLLEGE_DATA_FIXES = {
     "ipedsYear": [
       null,
       "2023-24"
+    ],
+    "strengthLevel": [
+      null,
+      3
+    ],
+    "strengthNote": [
+      null,
+      "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 25位以内2回(最高19位) / 投票対象6回。最終ポール(2026-12-08)は圏外"
     ]
   },
   "caldwell-mens": {
@@ -56483,6 +57774,14 @@ const COLLEGE_DATA_FIXES = {
     "ipedsYear": [
       null,
       "2023-24"
+    ],
+    "strengthLevel": [
+      null,
+      1
+    ],
+    "strengthNote": [
+      null,
+      "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 名前なし。NCAA D2トーナメント2026にも不出場"
     ]
   },
   "daltonstate-mens": {
@@ -56887,6 +58186,14 @@ const COLLEGE_DATA_FIXES = {
     "ipedsYear": [
       null,
       "2023-24"
+    ],
+    "strengthLevel": [
+      null,
+      1
+    ],
+    "strengthNote": [
+      null,
+      "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 名前なし。NCAA D2トーナメント2026にも不出場"
     ]
   },
   "tennesseesouthern-mens": {
@@ -57441,6 +58748,244 @@ const COLLEGE_DATA_FIXES = {
     "ipedsYear": [
       null,
       "2023-24"
+    ]
+  },
+  "utdallas-mens": {
+    "strengthLevel": [
+      null,
+      1
+    ],
+    "strengthNote": [
+      null,
+      "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 名前なし。NCAA D2トーナメント2026にも不出場"
+    ],
+    "notes": [
+      "NCAA D2 / Lone Star。2025-07 に D3(American Southwest)から Lone Star に加盟し D2 へ移行中で、NCAA ポストシーズン出場資格は 2026-27 シーズンから(Wikipedia UT Dallas Comets)。United Soccer Coaches D2 ポール外のため強度は未評価。【費用】IPEDS 2023-24年度 州外学生の授業料+諸費$40,064(CHG3AY3)、寮費+食費$13,832(CHG5AY3)。最新の公式額は要確認。留学生の区分・保険料は未確認。ロスターは公式サイト(2026)で確認、守備位置は兼任を含む。出典 https://utdcomets.com/sports/mens-soccer/coaches ; https://utdcomets.com/sports/mens-soccer/roster",
+      "NCAA D2 / Lone Star。2025-07 に D3(American Southwest)から Lone Star に加盟し D2 へ移行中で、NCAA ポストシーズン出場資格は 2026-27 シーズンから(Wikipedia UT Dallas Comets)。強度は★1(2026年の D2 ポール・トーナメント実績から付与。根拠は strengthNote)。【費用】IPEDS 2023-24年度 州外学生の授業料+諸費$40,064(CHG3AY3)、寮費+食費$13,832(CHG5AY3)。最新の公式額は要確認。留学生の区分・保険料は未確認。ロスターは公式サイト(2026)で確認、守備位置は兼任を含む。出典 https://utdcomets.com/sports/mens-soccer/coaches ; https://utdcomets.com/sports/mens-soccer/roster"
+    ]
+  },
+  "westtexasam-mens": {
+    "strengthLevel": [
+      null,
+      1
+    ],
+    "strengthNote": [
+      null,
+      "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 名前なし。NCAA D2トーナメント2026にも不出場"
+    ],
+    "notes": [
+      "NCAA D2 / Lone Star。男子サッカーは Lone Star の正式種目ではない時期があり、2016 年に Heartland のアフィリエイトとして参加(Wikipedia Lone Star Conference)。現在の男子サッカーの所属は要確認。United Soccer Coaches D2 ポール外のため強度は未評価。【費用】IPEDS 2023-24年度 州外学生の授業料+諸費$10,996(CHG3AY3)、寮費+食費$9,449(CHG5AY3)。最新の公式額は要確認。公式ロスター(2026)は4名の守備位置・出身地が未掲載のため、MFと留学生の人数は少なめの可能性あり。athletics ドメインは gobuffsgo.com(gobuffs.com ではない)。キャンプページは2025年版。入学時の要件は要確認。出典 https://gobuffsgo.com/sports/mens-soccer/coaches ; https://gobuffsgo.com/sports/mens-soccer/roster ; https://gobuffsgo.com/sports/2025/1/23/2025-camps.aspx",
+      "NCAA D2 / Lone Star。男子サッカーは Lone Star の正式種目ではない時期があり、2016 年に Heartland のアフィリエイトとして参加(Wikipedia Lone Star Conference)。現在の男子サッカーの所属は要確認。強度は★1(2026年の D2 ポール・トーナメント実績から付与。根拠は strengthNote)。【費用】IPEDS 2023-24年度 州外学生の授業料+諸費$10,996(CHG3AY3)、寮費+食費$9,449(CHG5AY3)。最新の公式額は要確認。公式ロスター(2026)は4名の守備位置・出身地が未掲載のため、MFと留学生の人数は少なめの可能性あり。athletics ドメインは gobuffsgo.com(gobuffs.com ではない)。キャンプページは2025年版。入学時の要件は要確認。出典 https://gobuffsgo.com/sports/mens-soccer/coaches ; https://gobuffsgo.com/sports/mens-soccer/roster ; https://gobuffsgo.com/sports/2025/1/23/2025-camps.aspx"
+    ]
+  },
+  "ucmerced-mens": {
+    "strengthLevel": [
+      null,
+      1
+    ],
+    "strengthNote": [
+      null,
+      "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 名前なし。NCAA D2トーナメント2026にも不出場"
+    ],
+    "notes": [
+      "NCAA D2 / CCAA。United Soccer Coaches D2 ポール外のため強度は未評価。所属は Wikipedia で確認(公式ページでの再確認が望ましい)。【費用】IPEDS 2023-24年度 州外学生の授業料+諸費$44,944(CHG3AY3)、寮費+食費$20,293(CHG5AY3)。最新の公式額は要確認。留学生の区分・保険料は未確認。MFは兼任なしの表記(M)のみ数えた。出典 https://ucmercedbobcats.com/sports/mens-soccer/coaches ; https://ucmercedbobcats.com/sports/mens-soccer/roster",
+      "NCAA D2 / CCAA。強度は★1(2026年の D2 ポール・トーナメント実績から付与。根拠は strengthNote)。所属は Wikipedia で確認(公式ページでの再確認が望ましい)。【費用】IPEDS 2023-24年度 州外学生の授業料+諸費$44,944(CHG3AY3)、寮費+食費$20,293(CHG5AY3)。最新の公式額は要確認。留学生の区分・保険料は未確認。MFは兼任なしの表記(M)のみ数えた。出典 https://ucmercedbobcats.com/sports/mens-soccer/coaches ; https://ucmercedbobcats.com/sports/mens-soccer/roster"
+    ]
+  },
+  "biola-mens": {
+    "strengthLevel": [
+      null,
+      1
+    ],
+    "strengthNote": [
+      null,
+      "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 名前なし。NCAA D2トーナメント2026にも不出場"
+    ],
+    "notes": [
+      "NCAA D2 / PacWest(2017-18から。それ以前は NAIA の GSAC)。私立(キリスト教系)。United Soccer Coaches D2 ポール外のため強度は未評価。所属は Wikipedia で確認(公式ページでの再確認が望ましい)。【費用】IPEDS 2023-24年度 授業料+諸費$46,704(私立のため留学生も同額、CHG3AY3)、寮費+食費$11,234(CHG5AY3)。最新の公式額は要確認。ヘッドコーチ・アシスタントのメールはチーム共通アドレス(bu.men.soccer@biola.edu)で、個人アドレスは公式ページに載っていない(Dylan Memory のみ個人)。公式サイトは athletics.biola.edu(biolaeagles.com ではない)。守備位置の兼任(D/M、F/M)はMFに数えた。出典 https://athletics.biola.edu/sports/mens-soccer/coaches ; https://athletics.biola.edu/sports/mens-soccer/roster",
+      "NCAA D2 / PacWest(2017-18から。それ以前は NAIA の GSAC)。私立(キリスト教系)。強度は★1(2026年の D2 ポール・トーナメント実績から付与。根拠は strengthNote)。所属は Wikipedia で確認(公式ページでの再確認が望ましい)。【費用】IPEDS 2023-24年度 授業料+諸費$46,704(私立のため留学生も同額、CHG3AY3)、寮費+食費$11,234(CHG5AY3)。最新の公式額は要確認。ヘッドコーチ・アシスタントのメールはチーム共通アドレス(bu.men.soccer@biola.edu)で、個人アドレスは公式ページに載っていない(Dylan Memory のみ個人)。公式サイトは athletics.biola.edu(biolaeagles.com ではない)。守備位置の兼任(D/M、F/M)はMFに数えた。出典 https://athletics.biola.edu/sports/mens-soccer/coaches ; https://athletics.biola.edu/sports/mens-soccer/roster"
+    ]
+  },
+  "thomasjefferson-mens": {
+    "strengthLevel": [
+      null,
+      1
+    ],
+    "strengthNote": [
+      null,
+      "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 名前なし。NCAA D2トーナメント2026にも不出場"
+    ],
+    "notes": [
+      "NCAA D2 / CACC(2005-06から)。私立。United Soccer Coaches D2 ポール外のため強度は未評価。所属は Wikipedia で確認(公式ページでの再確認が望ましい)。【費用】IPEDS 2023-24年度 授業料+諸費$45,683(私立のため留学生も同額、CHG3AY3)、寮費+食費$17,246(CHG5AY3)。最新の公式額は要確認。公式サイトは jeffersonrams.com。守備位置の兼任(D/M、F/M)はMFに数えた。出典 https://jeffersonrams.com/sports/mens-soccer/coaches ; https://jeffersonrams.com/sports/mens-soccer/roster",
+      "NCAA D2 / CACC(2005-06から)。私立。強度は★1(2026年の D2 ポール・トーナメント実績から付与。根拠は strengthNote)。所属は Wikipedia で確認(公式ページでの再確認が望ましい)。【費用】IPEDS 2023-24年度 授業料+諸費$45,683(私立のため留学生も同額、CHG3AY3)、寮費+食費$17,246(CHG5AY3)。最新の公式額は要確認。公式サイトは jeffersonrams.com。守備位置の兼任(D/M、F/M)はMFに数えた。出典 https://jeffersonrams.com/sports/mens-soccer/coaches ; https://jeffersonrams.com/sports/mens-soccer/roster"
+    ]
+  },
+  "mckendree-mens": {
+    "strengthLevel": [
+      null,
+      2
+    ],
+    "strengthNote": [
+      null,
+      "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 投票対象1回。最終ポール(2026-12-08)は圏外"
+    ],
+    "notes": [
+      "NCAA D2 / GLVC。公式ロスターの留学生比率が高く(78%)、留学生の受入れ実績の目安になる。奨学金の実際の額・出やすさは公開データがないため、各校コーチに要確認(D2 の男子サッカーは上限9.0人分を分割して支給)。United Soccer Coaches D2 ポール外のため強度は未評価。【費用】IPEDS 2023-24年度 授業料+諸費$34,070(私立のため留学生も同額、CHG3AY3)、寮費+食費$12,270(CHG5AY3)。最新の公式額は要確認。出身地が空欄の選手が1名いるため、留学生数は28名以上。出典 https://mckbearcats.com/sports/mens-soccer/coaches ; https://mckbearcats.com/sports/mens-soccer/roster",
+      "NCAA D2 / GLVC。公式ロスターの留学生比率が高く(78%)、留学生の受入れ実績の目安になる。奨学金の実際の額・出やすさは公開データがないため、各校コーチに要確認(D2 の男子サッカーは上限9.0人分を分割して支給)。強度は★2(2026年の D2 ポール・トーナメント実績から付与。根拠は strengthNote)。【費用】IPEDS 2023-24年度 授業料+諸費$34,070(私立のため留学生も同額、CHG3AY3)、寮費+食費$12,270(CHG5AY3)。最新の公式額は要確認。出身地が空欄の選手が1名いるため、留学生数は28名以上。出典 https://mckbearcats.com/sports/mens-soccer/coaches ; https://mckbearcats.com/sports/mens-soccer/roster"
+    ]
+  },
+  "mercy-mens": {
+    "strengthLevel": [
+      null,
+      4
+    ],
+    "strengthNote": [
+      null,
+      "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 25位以内5回(最高17位) / 投票対象2回。NCAA D2トーナメント2026出場(最終ポール25位圏外) / Super Region 1・9位、1回戦でFranklin Pierceに2-1で勝利、2回戦でCharleston(WV)に1-2で敗退"
+    ],
+    "notes": [
+      "NCAA D2 / ECC。公式ロスターの留学生比率が高く(71%)、留学生の受入れ実績の目安になる。奨学金の実際の額・出やすさは公開データがないため、各校コーチに要確認(D2 の男子サッカーは上限9.0人分を分割して支給)。質問票は専用フォームが見つからず(公式の Prospective Student-Athletes ページはあるが男子サッカー専用ではない)未登録。United Soccer Coaches D2 ポール25位圏外だが、2026年 NCAA D2トーナメントに出場したため強度は★3。【費用】IPEDS 2023-24年度 授業料+諸費$22,106(私立のため留学生も同額、CHG3AY3)、寮費+食費$14,700(CHG5AY3)。最新の公式額は要確認。出典 https://mercyathletics.com/sports/mens-soccer/coaches ; https://mercyathletics.com/sports/mens-soccer/roster",
+      "NCAA D2 / ECC。公式ロスターの留学生比率が高く(71%)、留学生の受入れ実績の目安になる。奨学金の実際の額・出やすさは公開データがないため、各校コーチに要確認(D2 の男子サッカーは上限9.0人分を分割して支給)。質問票は専用フォームが見つからず(公式の Prospective Student-Athletes ページはあるが男子サッカー専用ではない)未登録。強度は★4(2026年の D2 ポール・トーナメント実績から付与。根拠は strengthNote)。【費用】IPEDS 2023-24年度 授業料+諸費$22,106(私立のため留学生も同額、CHG3AY3)、寮費+食費$14,700(CHG5AY3)。最新の公式額は要確認。出典 https://mercyathletics.com/sports/mens-soccer/coaches ; https://mercyathletics.com/sports/mens-soccer/roster"
+    ]
+  },
+  "jamestown-mens": {
+    "strengthLevel": [
+      null,
+      1
+    ],
+    "strengthNote": [
+      null,
+      "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 名前なし。NCAA D2トーナメント2026にも不出場"
+    ],
+    "notes": [
+      "NCAA D2 / Independent。公式ロスターの留学生比率が高く(65%)、留学生の受入れ実績の目安になる。奨学金の実際の額・出やすさは公開データがないため、各校コーチに要確認(D2 の男子サッカーは上限9.0人分を分割して支給)。所属は Wikipedia 上 Independent(主に Northern Sun、2027年から GNAC の男子サッカー準会員予定)。United Soccer Coaches D2 ポール外のため強度は未評価。【費用】IPEDS 2023-24年度 授業料+諸費$24,820(私立のため留学生も同額、CHG3AY3)、寮費+食費$8,920(CHG5AY3)。最新の公式額は要確認。出典 https://jimmiepride.com/sports/mens-soccer/coaches ; https://jimmiepride.com/sports/mens-soccer/roster",
+      "NCAA D2 / Independent。公式ロスターの留学生比率が高く(65%)、留学生の受入れ実績の目安になる。奨学金の実際の額・出やすさは公開データがないため、各校コーチに要確認(D2 の男子サッカーは上限9.0人分を分割して支給)。所属は Wikipedia 上 Independent(主に Northern Sun、2027年から GNAC の男子サッカー準会員予定)。強度は★1(2026年の D2 ポール・トーナメント実績から付与。根拠は strengthNote)。【費用】IPEDS 2023-24年度 授業料+諸費$24,820(私立のため留学生も同額、CHG3AY3)、寮費+食費$8,920(CHG5AY3)。最新の公式額は要確認。出典 https://jimmiepride.com/sports/mens-soccer/coaches ; https://jimmiepride.com/sports/mens-soccer/roster"
+    ]
+  },
+  "newman-mens": {
+    "strengthLevel": [
+      null,
+      1
+    ],
+    "strengthNote": [
+      null,
+      "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 名前なし。NCAA D2トーナメント2026にも不出場"
+    ],
+    "notes": [
+      "NCAA D2 / GAC。公式ロスターの留学生比率が高く(64%)、留学生の受入れ実績の目安になる。奨学金の実際の額・出やすさは公開データがないため、各校コーチに要確認(D2 の男子サッカーは上限9.0人分を分割して支給)。所属は GAC(男子サッカーは GAC 準会員、本籍は MIAA。公式サイトの日程は MIAA/GAC 表記)。United Soccer Coaches D2 ポール外のため強度は未評価。【費用】IPEDS 2023-24年度 授業料+諸費$35,500(私立のため留学生も同額、CHG3AY3)、寮費+食費$10,279(CHG5AY3)。最新の公式額は要確認。出身地が空欄の選手が1名いるため、留学生数は25名以上。出典 https://newmanjets.com/sports/mens-soccer/coaches ; https://newmanjets.com/sports/mens-soccer/roster",
+      "NCAA D2 / GAC。公式ロスターの留学生比率が高く(64%)、留学生の受入れ実績の目安になる。奨学金の実際の額・出やすさは公開データがないため、各校コーチに要確認(D2 の男子サッカーは上限9.0人分を分割して支給)。所属は GAC(男子サッカーは GAC 準会員、本籍は MIAA。公式サイトの日程は MIAA/GAC 表記)。強度は★1(2026年の D2 ポール・トーナメント実績から付与。根拠は strengthNote)。【費用】IPEDS 2023-24年度 授業料+諸費$35,500(私立のため留学生も同額、CHG3AY3)、寮費+食費$10,279(CHG5AY3)。最新の公式額は要確認。出身地が空欄の選手が1名いるため、留学生数は25名以上。出典 https://newmanjets.com/sports/mens-soccer/coaches ; https://newmanjets.com/sports/mens-soccer/roster"
+    ]
+  },
+  "rogersstate-mens": {
+    "strengthLevel": [
+      null,
+      4
+    ],
+    "strengthNote": [
+      null,
+      "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 25位以内8回(最高5位) / 投票対象4回。最終ポール(2026-12-08)は圏外"
+    ],
+    "notes": [
+      "NCAA D2 / GAC。公式ロスターの留学生比率が高く(56%)、留学生の受入れ実績の目安になる。奨学金の実際の額・出やすさは公開データがないため、各校コーチに要確認(D2 の男子サッカーは上限9.0人分を分割して支給)。所属は GAC(男子サッカーは GAC 準会員、本籍は MIAA)。質問票・キャンプのページは2014年作成で、現行かは要確認。United Soccer Coaches D2 ポール外のため強度は未評価。【費用】IPEDS 2023-24年度 州外学生の授業料+諸費$15,176(CHG3AY3、州内は$7,392)、寮費+食費$10,722(CHG5AY3)。最新の公式額は要確認。出典 https://rsuhillcats.com/sports/mens-soccer/coaches ; https://rsuhillcats.com/sports/mens-soccer/roster",
+      "NCAA D2 / GAC。公式ロスターの留学生比率が高く(56%)、留学生の受入れ実績の目安になる。奨学金の実際の額・出やすさは公開データがないため、各校コーチに要確認(D2 の男子サッカーは上限9.0人分を分割して支給)。所属は GAC(男子サッカーは GAC 準会員、本籍は MIAA)。質問票・キャンプのページは2014年作成で、現行かは要確認。強度は★4(2026年の D2 ポール・トーナメント実績から付与。根拠は strengthNote)。【費用】IPEDS 2023-24年度 州外学生の授業料+諸費$15,176(CHG3AY3、州内は$7,392)、寮費+食費$10,722(CHG5AY3)。最新の公式額は要確認。出典 https://rsuhillcats.com/sports/mens-soccer/coaches ; https://rsuhillcats.com/sports/mens-soccer/roster"
+    ]
+  },
+  "felician-mens": {
+    "strengthLevel": [
+      null,
+      1
+    ],
+    "strengthNote": [
+      null,
+      "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 名前なし。NCAA D2トーナメント2026にも不出場"
+    ],
+    "notes": [
+      "NCAA D2 / CACC。公式ロスターの留学生比率が高く(56%)、留学生の受入れ実績の目安になる。奨学金の実際の額・出やすさは公開データがないため、各校コーチに要確認(D2 の男子サッカーは上限9.0人分を分割して支給)。ロスターは全55名と大所帯。United Soccer Coaches D2 ポール外のため強度は未評価。【費用】IPEDS 2023-24年度 授業料+諸費$37,830(私立のため留学生も同額、CHG3AY3)、寮費+食費$14,190(CHG5AY3)。最新の公式額は要確認。出身地が空欄の選手が1名いるため、留学生数は31名以上。出典 https://felicianuathletics.com/sports/mens-soccer/coaches ; https://felicianuathletics.com/sports/mens-soccer/roster",
+      "NCAA D2 / CACC。公式ロスターの留学生比率が高く(56%)、留学生の受入れ実績の目安になる。奨学金の実際の額・出やすさは公開データがないため、各校コーチに要確認(D2 の男子サッカーは上限9.0人分を分割して支給)。ロスターは全55名と大所帯。強度は★1(2026年の D2 ポール・トーナメント実績から付与。根拠は strengthNote)。【費用】IPEDS 2023-24年度 授業料+諸費$37,830(私立のため留学生も同額、CHG3AY3)、寮費+食費$14,190(CHG5AY3)。最新の公式額は要確認。出身地が空欄の選手が1名いるため、留学生数は31名以上。出典 https://felicianuathletics.com/sports/mens-soccer/coaches ; https://felicianuathletics.com/sports/mens-soccer/roster"
+    ]
+  },
+  "robertswesleyan-mens": {
+    "strengthLevel": [
+      null,
+      2
+    ],
+    "strengthNote": [
+      null,
+      "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 投票対象1回。最終ポール(2026-12-08)は圏外"
+    ],
+    "notes": [
+      "NCAA D2 / ECC。公式ロスターの留学生比率が高く(56%)、留学生の受入れ実績の目安になる。奨学金の実際の額・出やすさは公開データがないため、各校コーチに要確認(D2 の男子サッカーは上限9.0人分を分割して支給)。キリスト教系の私立。United Soccer Coaches D2 ポール外のため強度は未評価。【費用】IPEDS 2023-24年度 授業料+諸費$37,504(私立のため留学生も同額、CHG3AY3)、寮費+食費$12,996(CHG5AY3)。最新の公式額は要確認。出典 https://robertsredhawks.com/sports/mens-soccer/coaches ; https://robertsredhawks.com/sports/mens-soccer/roster",
+      "NCAA D2 / ECC。公式ロスターの留学生比率が高く(56%)、留学生の受入れ実績の目安になる。奨学金の実際の額・出やすさは公開データがないため、各校コーチに要確認(D2 の男子サッカーは上限9.0人分を分割して支給)。キリスト教系の私立。強度は★2(2026年の D2 ポール・トーナメント実績から付与。根拠は strengthNote)。【費用】IPEDS 2023-24年度 授業料+諸費$37,504(私立のため留学生も同額、CHG3AY3)、寮費+食費$12,996(CHG5AY3)。最新の公式額は要確認。出典 https://robertsredhawks.com/sports/mens-soccer/coaches ; https://robertsredhawks.com/sports/mens-soccer/roster"
+    ]
+  },
+  "andersonsc-mens": {
+    "strengthLevel": [
+      null,
+      4
+    ],
+    "strengthNote": [
+      null,
+      "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 25位以内7回(最高6位) / 投票対象1回。最終ポール(2026-12-08)は圏外"
+    ],
+    "notes": [
+      "NCAA D2 / SAC。公式ロスターの留学生比率が高く(53%)、留学生の受入れ実績の目安になる。奨学金の実際の額・出やすさは公開データがないため、各校コーチに要確認(D2 の男子サッカーは上限9.0人分を分割して支給)。サウスカロライナ州の Anderson University。インディアナ州の同名校とは別。United Soccer Coaches D2 ポール外のため強度は未評価。【費用】IPEDS 2023-24年度 授業料+諸費$33,580(私立のため留学生も同額、CHG3AY3)、寮費+食費$12,290(CHG5AY3)。最新の公式額は要確認。出典 https://autrojans.com/sports/mens-soccer/coaches ; https://autrojans.com/sports/mens-soccer/roster",
+      "NCAA D2 / SAC。公式ロスターの留学生比率が高く(53%)、留学生の受入れ実績の目安になる。奨学金の実際の額・出やすさは公開データがないため、各校コーチに要確認(D2 の男子サッカーは上限9.0人分を分割して支給)。サウスカロライナ州の Anderson University。インディアナ州の同名校とは別。強度は★4(2026年の D2 ポール・トーナメント実績から付与。根拠は strengthNote)。【費用】IPEDS 2023-24年度 授業料+諸費$33,580(私立のため留学生も同額、CHG3AY3)、寮費+食費$12,290(CHG5AY3)。最新の公式額は要確認。出典 https://autrojans.com/sports/mens-soccer/coaches ; https://autrojans.com/sports/mens-soccer/roster"
+    ]
+  },
+  "bartoncollege-mens": {
+    "strengthLevel": [
+      null,
+      1
+    ],
+    "strengthNote": [
+      null,
+      "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 名前なし。NCAA D2トーナメント2026にも不出場"
+    ],
+    "notes": [
+      "NCAA D2 / Conference Carolinas。公式ロスターの留学生比率が高く(50%)、留学生の受入れ実績の目安になる。奨学金の実際の額・出やすさは公開データがないため、各校コーチに要確認(D2 の男子サッカーは上限9.0人分を分割して支給)。NJCAA の Barton Community College(id: barton-mens)とは別校。United Soccer Coaches D2 ポール外のため強度は未評価。【費用】IPEDS 2023-24年度 授業料+諸費$35,600(私立のため留学生も同額、CHG3AY3)、寮費+食費$13,050(CHG5AY3)。最新の公式額は要確認。出典 https://bartonbulldogs.com/sports/mens-soccer/coaches ; https://bartonbulldogs.com/sports/mens-soccer/roster",
+      "NCAA D2 / Conference Carolinas。公式ロスターの留学生比率が高く(50%)、留学生の受入れ実績の目安になる。奨学金の実際の額・出やすさは公開データがないため、各校コーチに要確認(D2 の男子サッカーは上限9.0人分を分割して支給)。NJCAA の Barton Community College(id: barton-mens)とは別校。強度は★1(2026年の D2 ポール・トーナメント実績から付与。根拠は strengthNote)。【費用】IPEDS 2023-24年度 授業料+諸費$35,600(私立のため留学生も同額、CHG3AY3)、寮費+食費$13,050(CHG5AY3)。最新の公式額は要確認。出典 https://bartonbulldogs.com/sports/mens-soccer/coaches ; https://bartonbulldogs.com/sports/mens-soccer/roster"
+    ]
+  },
+  "montevallo-mens": {
+    "strengthLevel": [
+      null,
+      1
+    ],
+    "strengthNote": [
+      null,
+      "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 名前なし。NCAA D2トーナメント2026にも不出場"
+    ],
+    "notes": [
+      "NCAA D2 / GSC。公式ロスターの留学生比率が高く(50%)、留学生の受入れ実績の目安になる。奨学金の実際の額・出やすさは公開データがないため、各校コーチに要確認(D2 の男子サッカーは上限9.0人分を分割して支給)。United Soccer Coaches D2 ポール外のため強度は未評価。【費用】IPEDS 2023-24年度 州外学生の授業料+諸費$26,730(CHG3AY3、州内は$13,710)、寮費+食費$10,768(CHG5AY3)。最新の公式額は要確認。出身地が空欄の選手が1名いるため、留学生数は17名以上。出典 https://montevallofalcons.com/sports/mens-soccer/coaches ; https://montevallofalcons.com/sports/mens-soccer/roster",
+      "NCAA D2 / GSC。公式ロスターの留学生比率が高く(50%)、留学生の受入れ実績の目安になる。奨学金の実際の額・出やすさは公開データがないため、各校コーチに要確認(D2 の男子サッカーは上限9.0人分を分割して支給)。強度は★1(2026年の D2 ポール・トーナメント実績から付与。根拠は strengthNote)。【費用】IPEDS 2023-24年度 州外学生の授業料+諸費$26,730(CHG3AY3、州内は$13,710)、寮費+食費$10,768(CHG5AY3)。最新の公式額は要確認。出身地が空欄の選手が1名いるため、留学生数は17名以上。出典 https://montevallofalcons.com/sports/mens-soccer/coaches ; https://montevallofalcons.com/sports/mens-soccer/roster"
+    ]
+  },
+  "embryriddle-mens": {
+    "strengthLevel": [
+      null,
+      2
+    ],
+    "strengthNote": [
+      null,
+      "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 投票対象4回。最終ポール(2026-12-08)は圏外"
+    ],
+    "notes": [
+      "NCAA D2 / Sunshine State。公式ロスターの留学生比率が高く(64%)、留学生の受入れ実績の目安になる。奨学金の実際の額・出やすさは公開データがないため、各校コーチに要確認(D2 の男子サッカーは上限9.0人分を分割して支給)。航空・宇宙系の工学部が中心の私立大学。質問票は専用フォームが見つからず未登録。United Soccer Coaches D2 ポール外・2026年 NCAA D2トーナメント不出場のため強度は未評価。【費用】IPEDS 2023-24年度 授業料+諸費$42,304(私立のため留学生も同額、CHG3AY3)、寮費+食費$13,670(CHG5AY3)。最新の公式額は要確認。出典 https://erauathletics.com/sports/mens-soccer/coaches ; https://erauathletics.com/sports/mens-soccer/roster",
+      "NCAA D2 / Sunshine State。公式ロスターの留学生比率が高く(64%)、留学生の受入れ実績の目安になる。奨学金の実際の額・出やすさは公開データがないため、各校コーチに要確認(D2 の男子サッカーは上限9.0人分を分割して支給)。航空・宇宙系の工学部が中心の私立大学。質問票は専用フォームが見つからず未登録。強度は★2(2026年の D2 ポール・トーナメント実績から付与。根拠は strengthNote)。【費用】IPEDS 2023-24年度 授業料+諸費$42,304(私立のため留学生も同額、CHG3AY3)、寮費+食費$13,670(CHG5AY3)。最新の公式額は要確認。出典 https://erauathletics.com/sports/mens-soccer/coaches ; https://erauathletics.com/sports/mens-soccer/roster"
+    ]
+  },
+  "hawaiihilo-mens": {
+    "strengthLevel": [
+      null,
+      2
+    ],
+    "strengthNote": [
+      null,
+      "United Soccer Coaches D2ポール2026(プレシーズン+第1〜12週の13回): 投票対象2回。最終ポール(2026-12-08)は圏外"
+    ],
+    "notes": [
+      "NCAA D2 / PacWest。公式ロスターの留学生比率が高く(41%)、留学生の受入れ実績の目安になる。日本人選手が3名在籍。奨学金の実際の額・出やすさは公開データがないため、各校コーチに要確認(D2 の男子サッカーは上限9.0人分を分割して支給)。ハワイ大学システムの州立大学。ロスターの学年表記に R(レッドシャツ)が付く選手あり。キャンプページは2023年作成のため現行かは要確認。United Soccer Coaches D2 ポール外・2026年 NCAA D2トーナメント不出場のため強度は未評価。【費用】IPEDS 2023-24年度 州内授業料+諸費$7,838、州外$20,798(CHG1AY3 / CHG3AY3)。表示は州外額。寮費+食費$8,248(CHG5AY3)。最新の公式額は要確認。出典 https://hiloathletics.com/sports/mens-soccer/coaches ; https://hiloathletics.com/sports/mens-soccer/roster",
+      "NCAA D2 / PacWest。公式ロスターの留学生比率が高く(41%)、留学生の受入れ実績の目安になる。日本人選手が3名在籍。奨学金の実際の額・出やすさは公開データがないため、各校コーチに要確認(D2 の男子サッカーは上限9.0人分を分割して支給)。ハワイ大学システムの州立大学。ロスターの学年表記に R(レッドシャツ)が付く選手あり。キャンプページは2023年作成のため現行かは要確認。強度は★2(2026年の D2 ポール・トーナメント実績から付与。根拠は strengthNote)。【費用】IPEDS 2023-24年度 州内授業料+諸費$7,838、州外$20,798(CHG1AY3 / CHG3AY3)。表示は州外額。寮費+食費$8,248(CHG5AY3)。最新の公式額は要確認。出典 https://hiloathletics.com/sports/mens-soccer/coaches ; https://hiloathletics.com/sports/mens-soccer/roster"
     ]
   }
 };
