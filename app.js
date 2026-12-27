@@ -3331,13 +3331,16 @@ function exportDataJSON() {
     calculator: state.calculator
   };
 
-  const dataStr = "data:text/json;charset=utf-8," + encodeURIComponent(JSON.stringify(fullBackup, null, 2));
+  // Blob URL instead of a data: URL: the backup is several MB, which data: URLs cannot reliably carry (mobile / Chrome limits)
+  const blob = new Blob([JSON.stringify(fullBackup, null, 2)], { type: "application/json;charset=utf-8" });
+  const blobUrl = URL.createObjectURL(blob);
   const downloadAnchor = document.createElement("a");
-  downloadAnchor.setAttribute("href", dataStr);
+  downloadAnchor.setAttribute("href", blobUrl);
   downloadAnchor.setAttribute("download", `US_Soccer_Recruiting_Backup_${new Date().toISOString().split("T")[0]}.json`);
   document.body.appendChild(downloadAnchor);
   downloadAnchor.click();
   downloadAnchor.remove();
+  setTimeout(() => URL.revokeObjectURL(blobUrl), 10000);
 
   showToast("バックアップJSONファイルをダウンロードしました");
 }
