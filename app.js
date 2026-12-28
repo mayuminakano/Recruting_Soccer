@@ -474,6 +474,11 @@ function loadState() {
           existing.financialRisk = initCol.financialRisk;
           existing.financialNote = initCol.financialNote;
         }
+        // Strength (★) is also derived from public rankings and is not user-editable
+        if (initCol.strengthLevel !== undefined) {
+          existing.strengthLevel = initCol.strengthLevel;
+          existing.strengthNote = initCol.strengthNote;
+        }
       }
     });
     migrateCollegeData(savedColleges);

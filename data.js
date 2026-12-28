@@ -10775,7 +10775,8 @@ const INITIAL_COLLEGES = [
       "Iowa",
       "High Scholarships",
       "Japan Friendly",
-      "NAIA 2025 全米大会出場"
+      "NAIA 2025 全米大会出場",
+      "NAIA 2026 全米大会出場"
     ],
     "japanesePlayers": "4名 (公式ロスター確認)",
     "rosterStats": "公式ロスター全34名 / 留学生21名 / MF 11名 (Sr・Gr 3名)",
@@ -10788,7 +10789,7 @@ const INITIAL_COLLEGES = [
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2021-22～2023-24",
     "strengthLevel": 5,
-    "strengthNote": "NAIA全米優勝 (2025)",
+    "strengthNote": "NAIA全米大会2026出場 / 最終Top25 6位 (2026-12) / 全米優勝 (2025) / 2026は準決勝敗退",
     "localeCode": 12,
     "enrollmentTotal": 1796,
     "enrollmentUndergrad": 1483,
@@ -10823,7 +10824,8 @@ const INITIAL_COLLEGES = [
       "Florida",
       "High Scholarships",
       "Japanese Friendly",
-      "NAIA 2025 全米大会出場"
+      "NAIA 2025 全米大会出場",
+      "NAIA 2026 全米大会出場"
     ],
     "japanesePlayers": "0名 (公式ロスター確認 / 出身地不明1名)",
     "rosterStats": "公式ロスター全31名 / 留学生28名 / MF 15名 (Sr・Gr 0名) / 出身地不明1名",
@@ -10835,8 +10837,8 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://kuseahawks.com/sports/mens-soccer",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2021-22～2023-24",
-    "strengthLevel": 5,
-    "strengthNote": "NAIA全米優勝 (2021)",
+    "strengthLevel": 3,
+    "strengthNote": "NAIA全米大会2026出場 (最終Top25圏外) / 全米優勝 (2021)",
     "localeCode": 12,
     "enrollmentTotal": 20102,
     "enrollmentUndergrad": 17634,
@@ -10870,7 +10872,8 @@ const INITIAL_COLLEGES = [
       "9x NAIA Champion",
       "Pro Development",
       "High International",
-      "NAIA 2025 全米大会出場"
+      "NAIA 2025 全米大会出場",
+      "NAIA 2026 全米大会出場"
     ],
     "japanesePlayers": "0名 (公式ロスター確認 / 出身地不明2名)",
     "rosterStats": "公式ロスター全25名 / 留学生21名 / MF 7名 (Sr・Gr 1名) / 出身地不明2名",
@@ -10883,7 +10886,7 @@ const INITIAL_COLLEGES = [
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2021-22～2023-24",
     "strengthLevel": 5,
-    "strengthNote": "NAIA全米優勝9回 (最新2011) / 2025全米大会出場",
+    "strengthNote": "NAIA全米大会2026出場 / 最終Top25 2位 (2026-12) / 2026準優勝 / 全米優勝9回 (最新2011)",
     "localeCode": 33,
     "enrollmentTotal": 4055,
     "enrollmentUndergrad": 1783,
@@ -10917,7 +10920,8 @@ const INITIAL_COLLEGES = [
       "2023 NAIA Champion",
       "Kansas City Area",
       "Japanese Roster",
-      "NAIA 2025 全米大会出場"
+      "NAIA 2025 全米大会出場",
+      "NAIA 2026 全米大会出場"
     ],
     "japanesePlayers": "0名 (公式ロスター確認)",
     "rosterStats": "公式ロスター全52名 / 留学生18名 / MF 20名 (Sr・Gr 3名)",
@@ -10929,8 +10933,8 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://mnusports.com/sports/mens-soccer",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2021-22～2023-24",
-    "strengthLevel": 5,
-    "strengthNote": "NAIA全米優勝 (2023)",
+    "strengthLevel": 3,
+    "strengthNote": "NAIA全米大会2026出場 (最終Top25圏外) / 全米優勝 (2023)",
     "localeCode": 21,
     "enrollmentTotal": 1539,
     "enrollmentUndergrad": 1185,
@@ -10964,7 +10968,8 @@ const INITIAL_COLLEGES = [
       "NAIA Elite",
       "Oklahoma",
       "High Scholarships",
-      "NAIA 2025 全米大会出場"
+      "NAIA 2025 全米大会出場",
+      "NAIA 2026 全米大会出場"
     ],
     "japanesePlayers": "1名 (公式ロスター確認: Eguzki Hashimoto Jr. 兵庫 / 出身地不明10名)",
     "rosterStats": "公式ロスター全35名 / 留学生15名 / MF 8名 (Sr・Gr 2名) / 出身地不明10名",
@@ -10973,8 +10978,8 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://okwueagles.com/sports/mens-soccer",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2021-22～2023-24",
-    "strengthLevel": 4,
-    "strengthNote": "NAIA 2025 全米大会出場校",
+    "strengthLevel": 5,
+    "strengthNote": "NAIA全米大会2026出場 / 最終Top25 5位 (2026-12)",
     "localeCode": 32,
     "enrollmentTotal": 947,
     "enrollmentUndergrad": 824,
@@ -11008,7 +11013,8 @@ const INITIAL_COLLEGES = [
       "2x NAIA Champion",
       "Ohio",
       "High International",
-      "NAIA 2025 全米大会出場"
+      "NAIA 2025 全米大会出場",
+      "NAIA 2026 全米大会出場"
     ],
     "japanesePlayers": "3名 (公式ロスター確認: Ren Nishida So. 神奈川、Doshin Nakayama So. 神奈川、Riku Okimoto Fr. 神奈川)",
     "rosterStats": "公式ロスター全27名 / 留学生26名 / MF 12名 (Sr・Gr 1名)",
@@ -11019,7 +11025,7 @@ const INITIAL_COLLEGES = [
     "coachVerified": true,
     "siteUrl": "https://rioredstorm.com/sports/msoc/2026-27",
     "strengthLevel": 5,
-    "strengthNote": "NAIA全米優勝2回 (2003, 2015) / 2025全米大会出場",
+    "strengthNote": "NAIA全米大会2026出場 / 最終Top25 7位 (2026-12) / 全米優勝2回 (2003, 2015)",
     "localeCode": 42,
     "enrollmentTotal": 2168,
     "enrollmentUndergrad": 2030,
@@ -12503,7 +12509,9 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionOutState": 31732,
     "ipedsName": "Southeastern University",
     "ipedsYear": "2023-24",
-    "beachMiles": 32
+    "beachMiles": 32,
+    "strengthLevel": 1,
+    "strengthNote": "NAIA全米大会2025・2026とも不出場"
   },
   {
     "id": "warner-mens",
@@ -12546,7 +12554,9 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionOutState": 28160,
     "ipedsName": "Warner University",
     "ipedsYear": "2023-24",
-    "beachMiles": 48
+    "beachMiles": 48,
+    "strengthLevel": 1,
+    "strengthNote": "NAIA全米大会2025・2026とも不出場"
   },
   {
     "id": "avemaria-mens",
@@ -12589,7 +12599,9 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionOutState": 28222,
     "ipedsName": "Ave Maria University",
     "ipedsYear": "2023-24",
-    "beachMiles": 24
+    "beachMiles": 24,
+    "strengthLevel": 1,
+    "strengthNote": "NAIA全米大会2025・2026とも不出場"
   },
   {
     "id": "floridamemorial-mens",
@@ -12632,7 +12644,9 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionOutState": 19110,
     "ipedsName": "Florida Memorial University",
     "ipedsYear": "2023-24",
-    "beachMiles": 7
+    "beachMiles": 7,
+    "strengthLevel": 1,
+    "strengthNote": "NAIA全米大会2025・2026とも不出場"
   },
   {
     "id": "georgiagwinnett-mens",
@@ -12657,7 +12671,8 @@ const INITIAL_COLLEGES = [
       "Continental Athletic",
       "Georgia",
       "Needs Verification",
-      "NAIA 2025 全米大会出場"
+      "NAIA 2025 全米大会出場",
+      "NAIA 2026 全米大会出場"
     ],
     "japanesePlayers": "0名 (公式ロスター確認)",
     "rosterStats": "公式ロスター全30名 / 留学生18名 / MF 14名 (Sr・Gr 1名)",
@@ -12666,7 +12681,7 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://ggcathletics.com/sports/mens-soccer",
     "coachVerified": true,
     "strengthLevel": 4,
-    "strengthNote": "NAIA 2025 全米大会出場校",
+    "strengthNote": "NAIA全米大会2026出場 / 最終Top25 17位 (2026-12)",
     "localeCode": 21,
     "enrollmentTotal": 11907,
     "enrollmentUndergrad": 11907,
@@ -12719,7 +12734,9 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionOutState": 11640,
     "ipedsName": "Thomas University",
     "ipedsYear": "2023-24",
-    "beachMiles": 49
+    "beachMiles": 49,
+    "strengthLevel": 1,
+    "strengthNote": "NAIA全米大会2025・2026とも不出場"
   },
   {
     "id": "pointuniversity-mens",
@@ -12760,7 +12777,9 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionOutState": 22300,
     "ipedsName": "Point University",
     "ipedsYear": "2023-24",
-    "beachMiles": 174
+    "beachMiles": 174,
+    "strengthLevel": 1,
+    "strengthNote": "NAIA全米大会2025・2026とも不出場"
   },
   {
     "id": "cumberlands-mens",
@@ -12795,8 +12814,8 @@ const INITIAL_COLLEGES = [
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2021-22～2023-24",
     "coachVerified": true,
-    "strengthLevel": 4,
-    "strengthNote": "NAIA 2025 全米大会出場校",
+    "strengthLevel": 2,
+    "strengthNote": "NAIA全米大会2025のみ出場 (2026は不出場)",
     "localeCode": 33,
     "enrollmentTotal": 20327,
     "enrollmentUndergrad": 6091,
@@ -12831,7 +12850,8 @@ const INITIAL_COLLEGES = [
       "Mid-South",
       "Tennessee",
       "Needs Verification",
-      "NAIA 2025 全米大会出場"
+      "NAIA 2025 全米大会出場",
+      "NAIA 2026 全米大会出場"
     ],
     "japanesePlayers": "0名 (公式ロスター確認)",
     "rosterStats": "公式ロスター全26名 / 留学生20名 / MF 9名 (Sr・Gr 3名)",
@@ -12842,7 +12862,7 @@ const INITIAL_COLLEGES = [
     "financialNote": "指標上は問題なし / IPEDS 2021-22～2023-24",
     "coachVerified": true,
     "strengthLevel": 4,
-    "strengthNote": "NAIA 2025 全米大会出場校",
+    "strengthNote": "NAIA全米大会2026出場 / 最終Top25 15位 (2026-12)",
     "localeCode": 31,
     "enrollmentTotal": 3072,
     "enrollmentUndergrad": 2652,
@@ -12895,7 +12915,9 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionOutState": 26990,
     "ipedsName": "Campbellsville University",
     "ipedsYear": "2023-24",
-    "beachMiles": 414
+    "beachMiles": 414,
+    "strengthLevel": 1,
+    "strengthNote": "NAIA全米大会2025・2026とも不出場"
   },
   {
     "id": "georgetowncollege-mens",
@@ -12938,7 +12960,9 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionOutState": 42010,
     "ipedsName": "Georgetown College",
     "ipedsYear": "2023-24",
-    "beachMiles": 391
+    "beachMiles": 391,
+    "strengthLevel": 1,
+    "strengthNote": "NAIA全米大会2025・2026とも不出場"
   },
   {
     "id": "faulkner-mens",
@@ -12963,7 +12987,8 @@ const INITIAL_COLLEGES = [
       "SSAC",
       "Alabama",
       "Needs Verification",
-      "NAIA 2025 全米大会出場"
+      "NAIA 2025 全米大会出場",
+      "NAIA 2026 全米大会出場"
     ],
     "japanesePlayers": "0名 (公式ロスター確認)",
     "rosterStats": "公式ロスター全36名 / 留学生33名 / MF 9名 (Sr・Gr 4名)",
@@ -12975,8 +13000,8 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://faulknereagles.com/sports/mens-soccer",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2021-22～2023-24",
-    "strengthLevel": 4,
-    "strengthNote": "NAIA 2025 全米大会出場校",
+    "strengthLevel": 5,
+    "strengthNote": "NAIA全米大会2026出場 / 最終Top25 3位 (2026-12) / 2026準決勝敗退",
     "localeCode": 12,
     "enrollmentTotal": 2933,
     "enrollmentUndergrad": 1793,
@@ -13011,7 +13036,8 @@ const INITIAL_COLLEGES = [
       "SSAC",
       "Mississippi",
       "Needs Verification",
-      "NAIA 2025 全米大会出場"
+      "NAIA 2025 全米大会出場",
+      "NAIA 2026 全米大会出場"
     ],
     "japanesePlayers": "0名 (公式ロスター確認)",
     "rosterStats": "公式ロスター全31名 / 留学生27名 / MF 12名 (Sr・Gr 4名)",
@@ -13021,8 +13047,8 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://careyathletics.com/sports/mens-soccer",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2021-22～2023-24",
-    "strengthLevel": 4,
-    "strengthNote": "NAIA 2025 全米大会出場校",
+    "strengthLevel": 5,
+    "strengthNote": "NAIA全米大会2026出場 / 最終Top25 4位 (2026-12)",
     "localeCode": 13,
     "enrollmentTotal": 5448,
     "enrollmentUndergrad": 3113,
@@ -13075,7 +13101,9 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionOutState": 29264,
     "ipedsName": "Tennessee Wesleyan University",
     "ipedsYear": "2023-24",
-    "beachMiles": 291
+    "beachMiles": 291,
+    "strengthLevel": 1,
+    "strengthNote": "NAIA全米大会2025・2026とも不出場"
   },
   {
     "id": "reinhardt-mens",
@@ -13118,7 +13146,9 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionOutState": 28420,
     "ipedsName": "Reinhardt University",
     "ipedsYear": "2023-24",
-    "beachMiles": 244
+    "beachMiles": 244,
+    "strengthLevel": 1,
+    "strengthNote": "NAIA全米大会2025・2026とも不出場"
   },
   {
     "id": "texaswesleyan-mens",
@@ -13161,7 +13191,9 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionOutState": 37934,
     "ipedsName": "Texas Wesleyan University",
     "ipedsYear": "2023-24",
-    "beachMiles": 243
+    "beachMiles": 243,
+    "strengthLevel": 1,
+    "strengthNote": "NAIA全米大会2025・2026とも不出場"
   },
   {
     "id": "oklahomacity-mens",
@@ -13198,8 +13230,8 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://www.ocusports.com/sports/mens-soccer",
     "financialRisk": 1,
     "financialNote": "運営収支がやや赤字(収入が支出の92%)、授業料収入への依存72% / IPEDS 2021-22～2023-24",
-    "strengthLevel": 4,
-    "strengthNote": "NAIA 2025 全米大会出場校",
+    "strengthLevel": 2,
+    "strengthNote": "NAIA全米大会2025のみ出場 (2026は不出場)",
     "localeCode": 11,
     "enrollmentTotal": 2763,
     "enrollmentUndergrad": 1447,
@@ -13233,7 +13265,8 @@ const INITIAL_COLLEGES = [
       "NAIA",
       "Frontier",
       "Nebraska",
-      "Needs Verification"
+      "Needs Verification",
+      "NAIA 2026 全米大会出場"
     ],
     "japanesePlayers": "0名 (公式ロスター確認)",
     "rosterStats": "公式ロスター全31名 / 留学生10名 / MF 11名 (Sr・Gr 3名)",
@@ -13252,7 +13285,9 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionOutState": 8886,
     "ipedsName": "Bellevue University",
     "ipedsYear": "2023-24",
-    "beachMiles": 779
+    "beachMiles": 779,
+    "strengthLevel": 4,
+    "strengthNote": "NAIA全米大会2026出場 / 最終Top25 16位 (2026-12)"
   },
   {
     "id": "benedictine-mens",
@@ -13276,7 +13311,8 @@ const INITIAL_COLLEGES = [
       "NAIA",
       "Heart of America",
       "Kansas",
-      "Needs Verification"
+      "Needs Verification",
+      "NAIA 2026 全米大会出場"
     ],
     "japanesePlayers": "0名 (公式ロスター確認 / 出身地不明1名)",
     "rosterStats": "公式ロスター全41名 / 留学生15名 / MF 13名 (Sr・Gr 4名) / 出身地不明1名",
@@ -13295,7 +13331,9 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionOutState": 34800,
     "ipedsName": "Benedictine College",
     "ipedsYear": "2023-24",
-    "beachMiles": 666
+    "beachMiles": 666,
+    "strengthLevel": 3,
+    "strengthNote": "NAIA全米大会2026出場 (最終Top25圏外)"
   },
   {
     "id": "baker-mens",
@@ -13330,8 +13368,8 @@ const INITIAL_COLLEGES = [
     "financialRisk": 1,
     "financialNote": "運営収支が赤字(収入が支出の89%) / IPEDS 2021-22～2023-24",
     "coachVerified": true,
-    "strengthLevel": 4,
-    "strengthNote": "NAIA 2025 全米大会出場校",
+    "strengthLevel": 2,
+    "strengthNote": "NAIA全米大会2025のみ出場 (2026は不出場)",
     "localeCode": 42,
     "enrollmentTotal": 1945,
     "enrollmentUndergrad": 1457,
@@ -13384,7 +13422,9 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionOutState": 38672,
     "ipedsName": "Avila University",
     "ipedsYear": "2023-24",
-    "beachMiles": 618
+    "beachMiles": 618,
+    "strengthLevel": 1,
+    "strengthNote": "NAIA全米大会2025・2026とも不出場"
   },
   {
     "id": "columbiacollegemo-mens",
@@ -13408,7 +13448,8 @@ const INITIAL_COLLEGES = [
       "NAIA",
       "American Midwest",
       "Missouri",
-      "Needs Verification"
+      "Needs Verification",
+      "NAIA 2026 全米大会出場"
     ],
     "japanesePlayers": "0名 (公式ロスター確認)",
     "rosterStats": "公式ロスター全30名 / 留学生9名 / MF 11名 (Sr・Gr 5名)",
@@ -13427,7 +13468,9 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionOutState": 24326,
     "ipedsName": "Columbia College",
     "ipedsYear": "2023-24",
-    "beachMiles": 603
+    "beachMiles": 603,
+    "strengthLevel": 3,
+    "strengthNote": "NAIA全米大会2026出場 (最終Top25圏外)"
   },
   {
     "id": "indianawesleyan-mens",
@@ -13452,7 +13495,8 @@ const INITIAL_COLLEGES = [
       "Crossroads League",
       "Indiana",
       "Needs Verification",
-      "NAIA 2025 全米大会出場"
+      "NAIA 2025 全米大会出場",
+      "NAIA 2026 全米大会出場"
     ],
     "japanesePlayers": "0名 (公式ロスター確認)",
     "rosterStats": "公式ロスター全29名 / 留学生12名 / MF 10名 (Sr・Gr 5名)",
@@ -13462,8 +13506,8 @@ const INITIAL_COLLEGES = [
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2021-22～2023-24",
     "coachVerified": true,
-    "strengthLevel": 4,
-    "strengthNote": "NAIA 2025 全米大会出場校",
+    "strengthLevel": 5,
+    "strengthNote": "NAIA全米大会2026出場 / 最終Top25 9位 (2026-12)",
     "localeCode": 32,
     "enrollmentTotal": 2207,
     "enrollmentUndergrad": 2079,
@@ -13516,7 +13560,9 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionOutState": 24150,
     "ipedsName": "University of Pikeville",
     "ipedsYear": "2023-24",
-    "beachMiles": 288
+    "beachMiles": 288,
+    "strengthLevel": 1,
+    "strengthNote": "NAIA全米大会2025・2026とも不出場"
   },
   {
     "id": "shawneestate-mens",
@@ -13702,7 +13748,9 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionOutState": 37208,
     "ipedsName": "Corban University",
     "ipedsYear": "2023-24",
-    "beachMiles": 52
+    "beachMiles": 52,
+    "strengthLevel": 1,
+    "strengthNote": "NAIA全米大会2025・2026とも不出場"
   },
   {
     "id": "saintleo-mens",
@@ -18195,7 +18243,8 @@ const INITIAL_COLLEGES = [
       "NAIA",
       "Crossroads League",
       "Indiana",
-      "NAIA 2025 全米大会出場"
+      "NAIA 2025 全米大会出場",
+      "NAIA 2026 全米大会出場"
     ],
     "japanesePlayers": "0名 (公式ロスター確認)",
     "rosterStats": "公式ロスター全30名 / 留学生24名 / MF 13名 (Sr・Gr 3名)",
@@ -18207,8 +18256,8 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://bupilots.com/sports/mens-soccer",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2021-22～2023-24",
-    "strengthLevel": 5,
-    "strengthNote": "NAIA全米優勝 (2022)",
+    "strengthLevel": 4,
+    "strengthNote": "NAIA全米大会2026出場 / 最終Top25 20位 (2026-12) / 全米優勝 (2022)",
     "localeCode": 13,
     "enrollmentTotal": 1222,
     "enrollmentUndergrad": 1107,
@@ -18242,7 +18291,8 @@ const INITIAL_COLLEGES = [
       "NAIA",
       "Mid-South",
       "Tennessee",
-      "NAIA 2025 全米大会出場"
+      "NAIA 2025 全米大会出場",
+      "NAIA 2026 全米大会出場"
     ],
     "japanesePlayers": "0名 (公式ロスター確認)",
     "rosterStats": "公式ロスター全33名 / 留学生30名 / MF 11名 (Sr・Gr 1名)",
@@ -18255,7 +18305,7 @@ const INITIAL_COLLEGES = [
     "financialRisk": 2,
     "financialNote": "純資産が支出の0.9年分と薄い、純資産が3年で19%減、負債が総資産の64% / IPEDS 2021-22～2023-24",
     "strengthLevel": 4,
-    "strengthNote": "NAIA 2025 全米大会出場校",
+    "strengthNote": "NAIA全米大会2026出場 / 最終Top25 25位 (2026-12)",
     "localeCode": 32,
     "enrollmentTotal": 2974,
     "enrollmentUndergrad": 2719,
@@ -18301,8 +18351,8 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://carrollathletics.com/sports/mens-soccer",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2021-22～2023-24",
-    "strengthLevel": 4,
-    "strengthNote": "NAIA 2025 全米大会出場校",
+    "strengthLevel": 2,
+    "strengthNote": "NAIA全米大会2025のみ出場 (2026は不出場)",
     "localeCode": 13,
     "enrollmentTotal": 1103,
     "enrollmentUndergrad": 1062,
@@ -18336,7 +18386,8 @@ const INITIAL_COLLEGES = [
       "NAIA",
       "Great Plains Athletic",
       "Nebraska",
-      "NAIA 2025 全米大会出場"
+      "NAIA 2025 全米大会出場",
+      "NAIA 2026 全米大会出場"
     ],
     "japanesePlayers": "0名 (公式ロスター確認)",
     "rosterStats": "公式ロスター全27名 / 留学生14名 / MF 3名 (Sr・Gr 2名)",
@@ -18347,7 +18398,7 @@ const INITIAL_COLLEGES = [
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2021-22～2023-24",
     "strengthLevel": 4,
-    "strengthNote": "NAIA 2025 全米大会出場校",
+    "strengthNote": "NAIA全米大会2026出場 / 最終Top25 22位 (2026-12)",
     "localeCode": 32,
     "enrollmentTotal": 3423,
     "enrollmentUndergrad": 2934,
@@ -18381,7 +18432,8 @@ const INITIAL_COLLEGES = [
       "NAIA",
       "SSAC",
       "Georgia",
-      "NAIA 2025 全米大会出場"
+      "NAIA 2025 全米大会出場",
+      "NAIA 2026 全米大会出場"
     ],
     "japanesePlayers": "0名 (公式ロスター確認)",
     "rosterStats": "公式ロスター全32名 / 留学生21名 / MF 11名 (Sr・Gr 1名)",
@@ -18391,8 +18443,8 @@ const INITIAL_COLLEGES = [
     "assistantCoachEmail": "ralvarez2@daltonstate.edu",
     "coachVerified": true,
     "siteUrl": "https://dsroadrunners.com/sports/mens-soccer",
-    "strengthLevel": 5,
-    "strengthNote": "NAIA全米優勝 (2024)",
+    "strengthLevel": 3,
+    "strengthNote": "NAIA全米大会2026出場 (最終Top25圏外) / 全米優勝 (2024)",
     "localeCode": 13,
     "enrollmentTotal": 4902,
     "enrollmentUndergrad": 4902,
@@ -18426,7 +18478,8 @@ const INITIAL_COLLEGES = [
       "NAIA",
       "Cascade Collegiate",
       "Oregon",
-      "NAIA 2025 全米大会出場"
+      "NAIA 2025 全米大会出場",
+      "NAIA 2026 全米大会出場"
     ],
     "japanesePlayers": "0名 (公式ロスター確認)",
     "rosterStats": "公式ロスター全31名 / 留学生2名 / MF 10名 (Sr・Gr 2名)",
@@ -18436,8 +18489,8 @@ const INITIAL_COLLEGES = [
     "assistantCoachEmail": "oalegria@eou.edu",
     "coachVerified": true,
     "siteUrl": "https://eousports.com/sports/mens-soccer",
-    "strengthLevel": 4,
-    "strengthNote": "NAIA 2025 全米大会出場校",
+    "strengthLevel": 3,
+    "strengthNote": "NAIA全米大会2026出場 (最終Top25圏外)",
     "localeCode": 33,
     "enrollmentTotal": 2798,
     "enrollmentUndergrad": 2515,
@@ -18483,8 +18536,8 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://gclancers.com/sports/mens-soccer",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2021-22～2023-24",
-    "strengthLevel": 4,
-    "strengthNote": "NAIA 2025 全米大会出場校",
+    "strengthLevel": 2,
+    "strengthNote": "NAIA全米大会2025のみ出場 (2026は不出場)",
     "localeCode": 32,
     "enrollmentTotal": 2271,
     "enrollmentUndergrad": 1817,
@@ -18528,8 +18581,8 @@ const INITIAL_COLLEGES = [
     "assistantCoachEmail": "",
     "coachVerified": true,
     "siteUrl": "https://hornetsathletics.com/sports/mens-soccer",
-    "strengthLevel": 4,
-    "strengthNote": "NAIA 2025 全米大会出場校",
+    "strengthLevel": 2,
+    "strengthNote": "NAIA全米大会2025のみ出場 (2026は不出場)",
     "localeCode": 11,
     "enrollmentTotal": 1098,
     "enrollmentUndergrad": 1098,
@@ -18563,7 +18616,8 @@ const INITIAL_COLLEGES = [
       "NAIA",
       "Wolverine-Hoosier Athletic",
       "Indiana",
-      "NAIA 2025 全米大会出場"
+      "NAIA 2025 全米大会出場",
+      "NAIA 2026 全米大会出場"
     ],
     "japanesePlayers": "1名 (公式ロスター確認)",
     "rosterStats": "公式ロスター全35名 / 留学生34名 / MF 12名 (Sr・Gr 4名)",
@@ -18576,7 +18630,7 @@ const INITIAL_COLLEGES = [
     "financialRisk": 1,
     "financialNote": "運営収支が赤字(収入が支出の89%) / IPEDS 2021-22～2023-24",
     "strengthLevel": 4,
-    "strengthNote": "NAIA 2025 全米大会出場校",
+    "strengthNote": "NAIA全米大会2026出場 / 最終Top25 21位 (2026-12)",
     "localeCode": 11,
     "enrollmentTotal": 2862,
     "enrollmentUndergrad": 1642,
@@ -18610,7 +18664,8 @@ const INITIAL_COLLEGES = [
       "NAIA",
       "Sooner Athletic",
       "Arkansas",
-      "NAIA 2025 全米大会出場"
+      "NAIA 2025 全米大会出場",
+      "NAIA 2026 全米大会出場"
     ],
     "japanesePlayers": "0名 (公式ロスター確認)",
     "rosterStats": "公式ロスター全27名 / 留学生20名 / MF 不明(ポジション記載なし)",
@@ -18621,7 +18676,7 @@ const INITIAL_COLLEGES = [
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2021-22～2023-24",
     "strengthLevel": 4,
-    "strengthNote": "NAIA 2025 全米大会出場校",
+    "strengthNote": "NAIA全米大会2026出場 / 最終Top25 19位 (2026-12)",
     "localeCode": 32,
     "enrollmentTotal": 2341,
     "enrollmentUndergrad": 1882,
@@ -18667,8 +18722,8 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://lsugoldeneagles.com/sports/mens-soccer",
     "financialRisk": 1,
     "financialNote": "運営収支がやや赤字(収入が支出の92%) / IPEDS 2021-22～2023-24",
-    "strengthLevel": 4,
-    "strengthNote": "NAIA 2025 全米大会出場校",
+    "strengthLevel": 2,
+    "strengthNote": "NAIA全米大会2025のみ出場 (2026は不出場)",
     "localeCode": 11,
     "enrollmentTotal": 1611,
     "enrollmentUndergrad": 1244,
@@ -18702,7 +18757,8 @@ const INITIAL_COLLEGES = [
       "NAIA",
       "SSAC",
       "Georgia",
-      "NAIA 2025 全米大会出場"
+      "NAIA 2025 全米大会出場",
+      "NAIA 2026 全米大会出場"
     ],
     "japanesePlayers": "2名 (公式ロスター確認)",
     "rosterStats": "公式ロスター全51名 / 留学生45名 / MF 18名 (Sr・Gr 2名)",
@@ -18714,8 +18770,8 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://liferunningeagles.com/sports/mens-soccer",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2021-22～2023-24",
-    "strengthLevel": 4,
-    "strengthNote": "NAIA 2025 全米大会出場校",
+    "strengthLevel": 5,
+    "strengthNote": "NAIA全米大会2026出場 / 最終Top25 1位 (2026-12) / 2026全米優勝(初優勝)",
     "localeCode": 13,
     "enrollmentTotal": 2711,
     "enrollmentUndergrad": 873,
@@ -18749,7 +18805,8 @@ const INITIAL_COLLEGES = [
       "NAIA",
       "Red River Athletic",
       "Louisiana",
-      "NAIA 2025 全米大会出場"
+      "NAIA 2025 全米大会出場",
+      "NAIA 2026 全米大会出場"
     ],
     "japanesePlayers": "1名 (公式ロスター確認)",
     "rosterStats": "公式ロスター全31名 / 留学生28名 / MF 10名 (Sr・Gr 4名)",
@@ -18760,7 +18817,7 @@ const INITIAL_COLLEGES = [
     "coachVerified": true,
     "siteUrl": "https://lsuagenerals.com/sports/mens-soccer",
     "strengthLevel": 4,
-    "strengthNote": "NAIA 2025 全米大会出場校",
+    "strengthNote": "NAIA全米大会2026出場 / 最終Top25 14位 (2026-12)",
     "localeCode": 41,
     "enrollmentTotal": 5330,
     "enrollmentUndergrad": 5330,
@@ -18794,7 +18851,8 @@ const INITIAL_COLLEGES = [
       "NAIA",
       "Red River Athletic",
       "Louisiana",
-      "NAIA 2025 全米大会出場"
+      "NAIA 2025 全米大会出場",
+      "NAIA 2026 全米大会出場"
     ],
     "japanesePlayers": "1名 (公式ロスター確認)",
     "rosterStats": "公式ロスター全25名 / 留学生23名 / MF 9名 (Sr・Gr 2名)",
@@ -18802,8 +18860,8 @@ const INITIAL_COLLEGES = [
     "campUrl": "https://www.google.com/search?q=Louisiana+State+University+Shreveport+Soccer+ID+Camp",
     "siteUrl": "https://lsusathletics.com/sports/msoc/2026-27",
     "coachVerified": true,
-    "strengthLevel": 4,
-    "strengthNote": "NAIA 2025 全米大会出場校",
+    "strengthLevel": 3,
+    "strengthNote": "NAIA全米大会2026出場 (最終Top25圏外)",
     "localeCode": 12,
     "enrollmentTotal": 9736,
     "enrollmentUndergrad": 2548,
@@ -18849,8 +18907,8 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://madonnacrusaders.com/sports/mens-soccer",
     "financialRisk": 2,
     "financialNote": "運営収支が赤字(収入が支出の82%)、純資産が3年で15%減、授業料収入への依存74% / IPEDS 2021-22～2023-24",
-    "strengthLevel": 4,
-    "strengthNote": "NAIA 2025 全米大会出場校",
+    "strengthLevel": 2,
+    "strengthNote": "NAIA全米大会2025のみ出場 (2026は不出場)",
     "localeCode": 13,
     "enrollmentTotal": 2054,
     "enrollmentUndergrad": 1740,
@@ -18896,8 +18954,8 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://milliganbuffs.com/sports/mens-soccer",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2021-22～2023-24",
-    "strengthLevel": 4,
-    "strengthNote": "NAIA 2025 全米大会出場校",
+    "strengthLevel": 2,
+    "strengthNote": "NAIA全米大会2025のみ出場 (2026は不出場)",
     "localeCode": 22,
     "enrollmentTotal": 1200,
     "enrollmentUndergrad": 834,
@@ -18931,7 +18989,8 @@ const INITIAL_COLLEGES = [
       "NAIA",
       "Chicagoland Collegiate Athletic",
       "Illinois",
-      "NAIA 2025 全米大会出場"
+      "NAIA 2025 全米大会出場",
+      "NAIA 2026 全米大会出場"
     ],
     "japanesePlayers": "0名 (公式ロスター確認)",
     "rosterStats": "公式ロスター全27名 / 留学生22名 / MF 8名 (Sr・Gr 7名)",
@@ -18941,8 +19000,8 @@ const INITIAL_COLLEGES = [
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2021-22～2023-24",
     "coachVerified": true,
-    "strengthLevel": 4,
-    "strengthNote": "NAIA 2025 全米大会出場校",
+    "strengthLevel": 5,
+    "strengthNote": "NAIA全米大会2026出場 / 最終Top25 8位 (2026-12)",
     "localeCode": 23,
     "enrollmentTotal": 3275,
     "enrollmentUndergrad": 2569,
@@ -18976,7 +19035,8 @@ const INITIAL_COLLEGES = [
       "NAIA",
       "KCAC",
       "Kansas",
-      "NAIA 2025 全米大会出場"
+      "NAIA 2025 全米大会出場",
+      "NAIA 2026 全米大会出場"
     ],
     "japanesePlayers": "0名 (公式ロスター確認)",
     "rosterStats": "公式ロスター全64名 / 留学生27名 / MF 25名 (Sr・Gr 3名)",
@@ -18989,7 +19049,7 @@ const INITIAL_COLLEGES = [
     "financialRisk": 2,
     "financialNote": "純資産が支出の0.4年分しかない、純資産が3年で13%減、負債が総資産の85% / IPEDS 2021-22～2023-24",
     "strengthLevel": 4,
-    "strengthNote": "NAIA 2025 全米大会出場校",
+    "strengthNote": "NAIA全米大会2026出場 / 最終Top25 23位 (2026-12)",
     "localeCode": 32,
     "enrollmentTotal": 1055,
     "enrollmentUndergrad": 936,
@@ -19023,7 +19083,8 @@ const INITIAL_COLLEGES = [
       "NAIA",
       "Frontier",
       "Montana",
-      "NAIA 2025 全米大会出場"
+      "NAIA 2025 全米大会出場",
+      "NAIA 2026 全米大会出場"
     ],
     "japanesePlayers": "0名 (公式ロスター確認)",
     "rosterStats": "公式ロスター全33名 / 留学生18名 / MF 9名 (Sr・Gr 1名)",
@@ -19035,8 +19096,8 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://gobattlinbears.com/sports/mens-soccer",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2021-22～2023-24",
-    "strengthLevel": 4,
-    "strengthNote": "NAIA 2025 全米大会出場校",
+    "strengthLevel": 5,
+    "strengthNote": "NAIA全米大会2026出場 / 最終Top25 10位 (2026-12)",
     "localeCode": 12,
     "enrollmentTotal": 991,
     "enrollmentUndergrad": 794,
@@ -19070,7 +19131,8 @@ const INITIAL_COLLEGES = [
       "NAIA",
       "Appalachian Athletic",
       "Kentucky",
-      "NAIA 2025 全米大会出場"
+      "NAIA 2025 全米大会出場",
+      "NAIA 2026 全米大会出場"
     ],
     "japanesePlayers": "0名 (公式ロスター確認)",
     "rosterStats": "公式ロスター全44名 / 留学生42名 / MF 不明(ポジション記載なし)",
@@ -19078,8 +19140,8 @@ const INITIAL_COLLEGES = [
     "campUrl": "https://www.google.com/search?q=Union+Commonwealth+University+Soccer+ID+Camp",
     "siteUrl": "https://gounionbulldogs.com/sports/msoc/2026-27",
     "coachVerified": true,
-    "strengthLevel": 4,
-    "strengthNote": "NAIA 2025 全米大会出場校",
+    "strengthLevel": 3,
+    "strengthNote": "NAIA全米大会2026出場 (最終Top25圏外)",
     "localeCode": 33,
     "enrollmentTotal": 1129,
     "enrollmentUndergrad": 737,
@@ -19127,8 +19189,8 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://wpuknights.com/sports/mens-soccer",
     "financialRisk": 3,
     "financialNote": "運営収支が赤字(収入が支出の79%)、純資産が支出の0.7年分しかない、純資産が3年で27%減 / IPEDS 2021-22～2023-24 / 【最新情報】2026-08に認証機関(NWCCU)が財務面の審査(Spring 2026 Financial Resources Review)で「Warning(警告)」の制裁を継続(同大学が公開した通知文)",
-    "strengthLevel": 4,
-    "strengthNote": "NAIA 2025 全米大会出場校",
+    "strengthLevel": 2,
+    "strengthNote": "NAIA全米大会2025のみ出場 (2026は不出場)",
     "localeCode": 11,
     "enrollmentTotal": 350,
     "enrollmentUndergrad": 350,
@@ -19172,8 +19234,8 @@ const INITIAL_COLLEGES = [
     "assistantCoachEmail": "",
     "coachVerified": true,
     "siteUrl": "https://westcliffathletics.com/sports/msoc/2026-27",
-    "strengthLevel": 4,
-    "strengthNote": "NAIA 2025 全米大会出場校",
+    "strengthLevel": 2,
+    "strengthNote": "NAIA全米大会2025のみ出場 (2026は不出場)",
     "localeCode": 11,
     "enrollmentTotal": 6532,
     "enrollmentUndergrad": 2037,
@@ -19216,8 +19278,8 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://wileyathletics.com/sports/msoc/2026-27",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2021-22～2023-24",
-    "strengthLevel": 4,
-    "strengthNote": "NAIA 2025 全米大会出場校",
+    "strengthLevel": 2,
+    "strengthNote": "NAIA全米大会2025のみ出場 (2026は不出場)",
     "localeCode": 32,
     "enrollmentTotal": 636,
     "enrollmentUndergrad": 636,
@@ -19251,7 +19313,8 @@ const INITIAL_COLLEGES = [
       "NAIA",
       "Heart of America",
       "Iowa",
-      "NAIA 2025 全米大会出場"
+      "NAIA 2025 全米大会出場",
+      "NAIA 2026 全米大会出場"
     ],
     "japanesePlayers": "3名 (公式ロスター確認)",
     "rosterStats": "公式ロスター全36名 / 留学生34名 / MF 13名 (Sr・Gr 4名)",
@@ -19262,7 +19325,7 @@ const INITIAL_COLLEGES = [
     "financialNote": "指標上は問題なし / IPEDS 2021-22～2023-24",
     "coachVerified": true,
     "strengthLevel": 4,
-    "strengthNote": "NAIA 2025 全米大会出場校",
+    "strengthNote": "NAIA全米大会2026出場 / 最終Top25 13位 (2026-12)",
     "localeCode": 33,
     "enrollmentTotal": 1536,
     "enrollmentUndergrad": 1449,
@@ -19296,7 +19359,8 @@ const INITIAL_COLLEGES = [
       "NAIA",
       "River States",
       "West Virginia",
-      "NAIA 2025 全米大会出場"
+      "NAIA 2025 全米大会出場",
+      "NAIA 2026 全米大会出場"
     ],
     "japanesePlayers": "0名 (公式ロスター確認)",
     "rosterStats": "公式ロスター全58名 / 留学生51名 / MF 22名 (学年記載なしのためSr/Gr不明)",
@@ -19306,8 +19370,8 @@ const INITIAL_COLLEGES = [
     "assistantCoachEmail": "diego.jaramillovilla@wvu.edu",
     "coachVerified": true,
     "siteUrl": "https://goldenbearathletics.com/sports/mens-soccer",
-    "strengthLevel": 4,
-    "strengthNote": "NAIA 2025 全米大会出場校",
+    "strengthLevel": 3,
+    "strengthNote": "NAIA全米大会2026出場 (最終Top25圏外)",
     "localeCode": 13,
     "enrollmentTotal": 1448,
     "enrollmentUndergrad": 1448,
@@ -19353,8 +19417,8 @@ const INITIAL_COLLEGES = [
     "siteUrl": "https://xulagold.com/sports/mens-soccer",
     "financialRisk": 1,
     "financialNote": "指標上は問題なし / IPEDS 2021-22～2023-24",
-    "strengthLevel": 4,
-    "strengthNote": "NAIA 2025 全米大会出場校",
+    "strengthLevel": 2,
+    "strengthNote": "NAIA全米大会2025のみ出場 (2026は不出場)",
     "localeCode": 11,
     "enrollmentTotal": 3181,
     "enrollmentUndergrad": 2591,
@@ -20160,7 +20224,9 @@ const INITIAL_COLLEGES = [
     "ipedsTuitionOutState": 10506,
     "ipedsName": "The University of Tennessee Southern",
     "ipedsYear": "2023-24",
-    "beachMiles": 314
+    "beachMiles": 314,
+    "strengthLevel": 1,
+    "strengthNote": "NAIA全米大会2025・2026とも不出場"
   },
   {
     "id": "utrgv-discontinued-mens",
@@ -20229,7 +20295,8 @@ const INITIAL_COLLEGES = [
       "MC3",
       "Indiana",
       "Midwest",
-      "Needs Verification"
+      "Needs Verification",
+      "NAIA 2026 全米大会出場"
     ],
     "japanesePlayers": "未確認 (要問合せ)",
     "rosterStats": "要確認",
@@ -20247,7 +20314,9 @@ const INITIAL_COLLEGES = [
     "ipedsYear": "2023-24",
     "beachMiles": 479,
     "financialRisk": 1,
-    "financialNote": "指標上は問題なし / IPEDS 2021-22～2023-24"
+    "financialNote": "指標上は問題なし / IPEDS 2021-22～2023-24",
+    "strengthLevel": 4,
+    "strengthNote": "NAIA全米大会2026出場 / 最終Top25 11位 (2026-12)"
   },
   {
     "id": "forthaysstate-mens",
