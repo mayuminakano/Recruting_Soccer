@@ -469,6 +469,11 @@ function loadState() {
         if (!existing.stadium && initCol.stadium) existing.stadium = initCol.stadium;
         if (!existing.siteUrl && initCol.siteUrl) existing.siteUrl = initCol.siteUrl;
         if (existing.beachMiles === undefined && initCol.beachMiles !== undefined) existing.beachMiles = initCol.beachMiles;
+        // Financial risk is derived from public data (not user-entered), so saved copies always follow the latest dataset
+        if (initCol.financialRisk !== undefined) {
+          existing.financialRisk = initCol.financialRisk;
+          existing.financialNote = initCol.financialNote;
+        }
       }
     });
     migrateCollegeData(savedColleges);
@@ -1409,10 +1414,24 @@ function saveProfileFromForm() {
   syncProfileFromForm(true, true);
 }
 
+// Height / weight for the scout sheet: US units first (feet'inches" / lbs), metric in parentheses. Returns "-" when not entered.
+function formatHeightWeightUS(heightCm, weightKg) {
+  const cm = Number(heightCm), kg = Number(weightKg);
+  const height = cm > 0
+    ? (() => { const totalIn = Math.round(cm / 2.54); return { us: `${Math.floor(totalIn / 12)}'${totalIn % 12}"`, metric: `${cm} cm` }; })()
+    : null;
+  const weight = kg > 0 ? { us: `${Math.round(kg * 2.20462)} lbs`, metric: `${kg} kg` } : null;
+  return {
+    us: `${height ? height.us : "-"} / ${weight ? weight.us : "-"}`,
+    metric: `${height ? height.metric : "-"} / ${weight ? weight.metric : "-"}`
+  };
+}
+
 function renderResumePreview() {
   const preview = document.getElementById("resume-sheet-preview");
   if (!preview) return;
   const p = state.profile;
+  const hw = formatHeightWeightUS(p.heightCm, p.weightKg);
 
   preview.innerHTML = `
     <div class="bg-white text-slate-900 p-8 rounded-xl shadow-xl max-w-4xl mx-auto border border-slate-300 font-sans printable-resume">
@@ -1444,7 +1463,8 @@ function renderResumePreview() {
       <div class="grid grid-cols-4 gap-3 my-4 bg-slate-100 p-3 rounded-lg text-center border border-slate-200">
         <div>
           <span class="text-xs uppercase text-slate-700 font-bold block">Height / Weight</span>
-          <span class="text-sm font-extrabold text-slate-800">${esc(p.heightCm)} cm / ${esc(p.weightKg)} kg</span>
+          <span class="text-sm font-extrabold text-slate-800">${esc(hw.us)}</span>
+          <span class="text-[11px] text-slate-600 block">(${esc(hw.metric)})</span>
         </div>
         <div>
           <span class="text-xs uppercase text-slate-700 font-bold block">Dominant Foot</span>
@@ -3050,8 +3070,17 @@ function updateEmailPreview() {
   const coachNameParts = (col.headCoach || "").split(" ");
   const coachLastName = coachNameParts.length > 1 ? coachNameParts[coachNameParts.length - 1] : col.headCoach;
 
+  // US units for the English email: height as feet'inches" and weight in lbs (profile stores cm / kg)
+  const heightUS = (() => {
+    const totalIn = Math.round((Number(p.heightCm) || 175) / 2.54);
+    return `${Math.floor(totalIn / 12)}'${totalIn % 12}"`;
+  })();
+  const weightLbs = `${Math.round((Number(p.weightKg) || 70) * 2.20462)} lbs`;
+
   const replaceTokens = (text) => {
     return text
+      .replaceAll("{{heightUS}}", heightUS)
+      .replaceAll("{{weightLbs}}", weightLbs)
       .replaceAll("{{fullNameEng}}", p.fullNameEng || "Athlete Name")
       .replaceAll("{{fullNameJp}}", p.fullNameJp || "")
       .replaceAll("{{transferTerm}}", p.transferTerm || "Fall 2027")
