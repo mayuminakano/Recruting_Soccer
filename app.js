@@ -7,7 +7,8 @@ const STORAGE_KEYS = {
   COLLEGES: "us_soccer_colleges",
   PIPELINE: "us_soccer_pipeline",
   ROADMAP: "us_soccer_roadmap",
-  CALCULATOR: "us_soccer_calculator"
+  CALCULATOR: "us_soccer_calculator",
+  FAVORITES: "us_soccer_favorites"
 };
 
 // Global App State
@@ -16,6 +17,8 @@ let state = {
   profile: null,
   colleges: [],
   pipeline: [],
+  // College ids marked "超気になる" (♥); independent of the pipeline
+  favorites: [],
   roadmap: [],
   calculator: {
     tuitionUSD: 35000,
@@ -35,6 +38,7 @@ let state = {
     minJapanese: "ALL",
     pipeline: "ALL",
     chance: "ALL",
+    favorite: "ALL",
     setting: "ALL",
     beach: "ALL",
     gender: "ALL",
@@ -517,6 +521,9 @@ function loadState() {
     if (isLegacyRoadmap) saveState("roadmap");
   }
 
+  const savedFavorites = readStored(STORAGE_KEYS.FAVORITES);
+  state.favorites = Array.isArray(savedFavorites) ? savedFavorites.filter(id => typeof id === "string") : [];
+
   const savedCalc = readStored(STORAGE_KEYS.CALCULATOR);
   if (savedCalc && typeof savedCalc === "object" && !Array.isArray(savedCalc)) {
     state.calculator = { ...state.calculator, ...savedCalc };
@@ -568,6 +575,7 @@ function saveState(key) {
     if (key === "colleges" || !key) localStorage.setItem(STORAGE_KEYS.COLLEGES, JSON.stringify(state.colleges));
     if (key === "pipeline" || !key) localStorage.setItem(STORAGE_KEYS.PIPELINE, JSON.stringify(state.pipeline));
     if (key === "roadmap" || !key) localStorage.setItem(STORAGE_KEYS.ROADMAP, JSON.stringify(state.roadmap));
+    if (key === "favorites" || !key) localStorage.setItem(STORAGE_KEYS.FAVORITES, JSON.stringify(state.favorites));
     if (key === "calculator" || !key) localStorage.setItem(STORAGE_KEYS.CALCULATOR, JSON.stringify(state.calculator));
     return true;
   } catch (e) {
@@ -583,6 +591,7 @@ function resetToDemoData() {
     state.profile = JSON.parse(JSON.stringify(DEFAULT_ATHLETE_PROFILE));
     state.colleges = JSON.parse(JSON.stringify(INITIAL_COLLEGES));
     state.pipeline = JSON.parse(JSON.stringify(INITIAL_PIPELINE));
+    state.favorites = [];
     state.roadmap = JSON.parse(JSON.stringify(RECRUITING_ROADMAP));
     saveState();
     renderAll();
@@ -771,6 +780,14 @@ function setupEventListeners() {
     });
   }
 
+  const favoriteFilter = document.getElementById("filter-favorite");
+  if (favoriteFilter) {
+    favoriteFilter.addEventListener("change", (e) => {
+      state.filters.favorite = e.target.value;
+      renderExplorer();
+    });
+  }
+
   const pipelineFilter = document.getElementById("filter-pipeline");
   if (pipelineFilter) {
     pipelineFilter.addEventListener("change", (e) => {
@@ -872,6 +889,7 @@ const EXPLORER_FILTER_CONTROLS = {
   minJapanese: "filter-minjapanese",
   pipeline: "filter-pipeline",
   chance: "filter-chance",
+  favorite: "filter-favorite",
   setting: "filter-setting",
   beach: "filter-beach",
   sort: "sort-college"
@@ -1631,6 +1649,7 @@ function renderExplorer() {
     if (pipelineFilterValue === "HIDE" && managedIds.has(col.id)) return false;
     if (pipelineFilterValue === "UNCONTACTED" && contactedIds.has(col.id)) return false;
     if (pipelineFilterValue === "ONLY" && !managedIds.has(col.id)) return false;
+    if (state.filters.favorite === "ONLY" && !isFavorite(col.id)) return false;
     if (division !== "ALL" && col.division !== division) return false;
     if (region !== "ALL" && col.region !== region) return false;
     if (strength === "NONE") {
@@ -1744,11 +1763,16 @@ function renderExplorer() {
   if (!costSort) filtered.sort((a, b) => a.name.localeCompare(b.name));
 
   const pipelineCountInFiltered = filtered.filter(c => state.pipeline.some(p => p.collegeId === c.id)).length;
+  const favoriteCountInFiltered = filtered.filter(c => isFavorite(c.id)).length;
   const countEl = document.getElementById("explorer-match-count");
   if (countEl) {
     countEl.innerHTML = `${filtered.length} 校がヒット ${
       pipelineCountInFiltered > 0
         ? `<span class="ml-1.5 px-2 py-0.5 rounded bg-sky-500/20 text-sky-300 border border-sky-500/30 font-bold text-[10px]">⭐ パイプライン中 ${pipelineCountInFiltered} 校</span>`
+        : ''
+    }${
+      favoriteCountInFiltered > 0
+        ? `<span class="ml-1.5 px-2 py-0.5 rounded bg-rose-500/20 text-rose-300 border border-rose-500/40 font-bold text-[10px]">♥ 超気になる ${favoriteCountInFiltered} 校</span>`
         : ''
     }`;
     if (closedHidden > 0) {
@@ -1783,9 +1807,10 @@ function renderExplorer() {
                      col.division.includes("NAIA") ? "bg-purple-950 text-purple-300 border-purple-700" :
                      "bg-teal-950 text-teal-300 border-teal-700";
 
-    const cardBorderClass = inPipeline
+    const fav = isFavorite(col.id);
+    const cardBorderClass = (inPipeline
       ? "bg-gradient-to-b from-sky-950/40 via-slate-800 to-slate-800/90 border-sky-500/80 hover:border-sky-400 shadow-xl ring-1 ring-sky-500/40"
-      : "bg-slate-800/90 hover:bg-slate-800 border-slate-700 hover:border-sky-500/60 shadow-lg";
+      : "bg-slate-800/90 hover:bg-slate-800 border-slate-700 hover:border-sky-500/60 shadow-lg") + (fav ? " ring-2 ring-rose-500/70" : "");
 
     const pipeStatusBadge = inPipeline ? `
       <span class="px-2.5 py-0.5 text-[11px] font-black rounded-full border bg-sky-500/20 text-sky-300 border-sky-400 flex items-center gap-1 shadow animate-pulse">
@@ -1803,6 +1828,7 @@ function renderExplorer() {
                 ${esc(col.division)}
               </span>
               ${pipeStatusBadge}
+              <button onclick="toggleFavorite(${jsArg(col.id)})" aria-pressed="${fav}" class="px-2 py-0.5 text-[11px] font-bold rounded-full border transition ${fav ? 'bg-rose-600 text-white border-rose-300' : 'text-rose-300 hover:text-white bg-rose-950/50 hover:bg-rose-800 border-rose-700/60'}" title="${fav ? '「超気になる」を解除' : '「超気になる」に登録（ハートで目印を付けます）'}">${fav ? '♥ 超気になる' : '♡ 超気になる'}</button>
             </div>
             <div class="flex items-center gap-1.5">
               ${discontinuedBadge(col)}
@@ -2016,6 +2042,23 @@ function renderExplorer() {
 // ==========================================
 // College comparison (up to COMPARE_MAX colleges side by side)
 // ==========================================
+function isFavorite(collegeId) {
+  return state.favorites.includes(collegeId);
+}
+
+// "超気になる" mark (♥): toggled from the college card or the detail modal
+function toggleFavorite(collegeId) {
+  const idx = state.favorites.indexOf(collegeId);
+  if (idx >= 0) state.favorites.splice(idx, 1);
+  else state.favorites.push(collegeId);
+  if (!saveState("favorites")) showToast("保存に失敗しました。「バックアップ」で書き出してください", "error");
+  renderExplorer();
+  // Refresh the detail modal if it is showing this college
+  const modal = document.getElementById("college-detail-modal");
+  if (modal && !modal.classList.contains("hidden") && modal.dataset.collegeId === collegeId) openCollegeDetailModal(collegeId);
+  lucide.createIcons();
+}
+
 function toggleCompare(collegeId) {
   const idx = state.compareIds.indexOf(collegeId);
   if (idx >= 0) {
@@ -2150,6 +2193,7 @@ function openCollegeDetailModal(collegeId) {
   const modal = document.getElementById("college-detail-modal");
   const content = document.getElementById("college-detail-content");
   if (!modal || !content) return;
+  modal.dataset.collegeId = collegeId;
 
   content.innerHTML = `
     <div class="space-y-5" id="modal-view-mode">
@@ -2159,6 +2203,7 @@ function openCollegeDetailModal(collegeId) {
             <span class="px-2.5 py-0.5 text-xs font-bold rounded bg-sky-950 text-sky-300 border border-sky-800">${esc(col.division)}</span>
             <span class="text-xs text-slate-400">${esc(col.gender)} Soccer</span>
             ${inPipeline ? `<span class="px-2 py-0.5 text-[10px] font-bold rounded bg-emerald-950 text-emerald-300 border border-emerald-700">★ パイプライン管理中 (${esc(inPipeline.status)})</span>` : ''}
+            <button onclick="toggleFavorite(${jsArg(col.id)})" aria-pressed="${isFavorite(col.id)}" class="px-2 py-0.5 text-[11px] font-bold rounded-full border transition ${isFavorite(col.id) ? 'bg-rose-600 text-white border-rose-300' : 'text-rose-300 hover:text-white bg-rose-950/50 hover:bg-rose-800 border-rose-700/60'}">${isFavorite(col.id) ? '♥ 超気になる' : '♡ 超気になる'}</button>
           </div>
           <h2 class="text-2xl font-bold text-white mt-1">${collegeNameLink(col)}</h2>
           <p class="text-sm text-slate-300">${esc(col.location)} | ${esc(col.conference || 'Independent')}</p>
@@ -3361,6 +3406,7 @@ function exportDataJSON() {
     profile: state.profileBypassed ? null : state.profile,
     colleges: state.colleges,
     pipeline: state.pipeline,
+    favorites: state.favorites,
     roadmap: state.roadmap,
     calculator: state.calculator
   };
@@ -3534,6 +3580,7 @@ function importDataJSON(event) {
         remapPipelineCollegeIds(state.pipeline);
         migrateContactedFollowUps(state.pipeline);
       }
+      if (Array.isArray(data.favorites)) state.favorites = data.favorites.filter(id => typeof id === "string");
       if (Array.isArray(data.roadmap)) state.roadmap = data.roadmap;
       if (isPlainObject(data.calculator)) state.calculator = { ...state.calculator, ...data.calculator };
 
