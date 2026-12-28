@@ -621,17 +621,24 @@
             <div id="explorer-filters" class="hidden md:grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-3">
               <!-- Division -->
               <div>
-                <label class="text-[11px] font-bold text-slate-400 block mb-1">所属ディビジョン (Division)</label>
-                <select id="filter-division" class="w-full bg-slate-800 border border-slate-700 rounded-lg p-2 text-xs text-white">
-                  <option value="ALL">すべてのディビジョン (全表示)</option>
-                  <option value="NCAA D1">NCAA Division 1 (最高峰・特待生)</option>
-                  <option value="NCAA D2">NCAA Division 2 (留学生多数・強豪)</option>
-                  <option value="NCAA D3">NCAA Division 3 (学業最優先・給付奨学金)</option>
-                  <option value="NAIA">NAIA (手厚い奨学金・柔軟規定)</option>
-                  <option value="NJCAA D1">NJCAA D1 / JUCO (2年制・D1編入ルート)</option>
-                  <option value="NJCAA D2">NJCAA D2 / JUCO (2年制・学費のみ奨学金)</option>
-                  <option value="Discontinued">🚫 廃部・クラブ移行予定 (参考のみ)</option>
-                </select>
+                <label class="text-[11px] font-bold text-slate-400 block mb-1" title="チェックを入れたディビジョンだけを表示します（複数選択可）。何も選ばないと全表示です">所属ディビジョン (Division) <span class="font-normal text-slate-500">複数選択可</span></label>
+                <div id="filter-division" class="bg-slate-800 border border-slate-700 rounded-lg p-2 text-xs text-white space-y-1.5">
+                  <div class="grid grid-cols-2 gap-x-2 gap-y-1">
+                    <label class="flex items-center gap-1.5 cursor-pointer"><input type="checkbox" value="NCAA D1" class="accent-sky-500"> NCAA D1</label>
+                    <label class="flex items-center gap-1.5 cursor-pointer"><input type="checkbox" value="NCAA D2" class="accent-sky-500"> NCAA D2</label>
+                    <label class="flex items-center gap-1.5 cursor-pointer"><input type="checkbox" value="NCAA D3" class="accent-sky-500"> NCAA D3</label>
+                    <label class="flex items-center gap-1.5 cursor-pointer"><input type="checkbox" value="NAIA" class="accent-sky-500"> NAIA</label>
+                    <label class="flex items-center gap-1.5 cursor-pointer" title="2年制・D1編入ルート"><input type="checkbox" value="NJCAA D1" class="accent-sky-500"> JUCO D1</label>
+                    <label class="flex items-center gap-1.5 cursor-pointer" title="2年制・学費のみ奨学金"><input type="checkbox" value="NJCAA D2" class="accent-sky-500"> JUCO D2</label>
+                    <label class="flex items-center gap-1.5 cursor-pointer col-span-2" title="廃部・クラブ移行予定（参考のみ）"><input type="checkbox" value="Discontinued" class="accent-sky-500"> 🚫 廃部・クラブ移行予定</label>
+                  </div>
+                  <div class="flex flex-wrap gap-1 pt-1 border-t border-slate-700">
+                    <button type="button" data-division-preset="NCAA D1,NCAA D2,NCAA D3" class="px-1.5 py-0.5 text-[10px] rounded bg-slate-700 hover:bg-slate-600 text-slate-200">NCAAのみ</button>
+                    <button type="button" data-division-preset="NCAA D1,NCAA D2" class="px-1.5 py-0.5 text-[10px] rounded bg-slate-700 hover:bg-slate-600 text-slate-200">D1+D2</button>
+                    <button type="button" data-division-preset="NCAA D1,NCAA D2,NCAA D3,NAIA" class="px-1.5 py-0.5 text-[10px] rounded bg-slate-700 hover:bg-slate-600 text-slate-200">JUCOを除く</button>
+                    <button type="button" data-division-preset="" class="px-1.5 py-0.5 text-[10px] rounded bg-slate-700 hover:bg-slate-600 text-slate-200">全部</button>
+                  </div>
+                </div>
               </div>
 
               <!-- Region -->
@@ -1288,7 +1295,7 @@
   </div>
 
   <!-- Scripts -->
-  <script src="data.js?v=20261220t"></script>
-  <script src="app.js?v=20261220t"></script>
+  <script src="data.js?v=20261220v"></script>
+  <script src="app.js?v=20261220v"></script>
 </body>
 </html>

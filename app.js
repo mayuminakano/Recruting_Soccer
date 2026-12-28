@@ -700,11 +700,23 @@ function switchTab(tabId) {
 // Setup Global Event Listeners
 function setupEventListeners() {
   // Explorer filters
+  // Division: a group of checkboxes (any combination). "ALL" = nothing checked or every box checked
   const divisionFilter = document.getElementById("filter-division");
   if (divisionFilter) {
-    divisionFilter.addEventListener("change", (e) => {
-      state.filters.division = e.target.value;
+    const boxes = () => Array.from(divisionFilter.querySelectorAll("input[type=checkbox]"));
+    const apply = () => {
+      const checked = boxes().filter(b => b.checked).map(b => b.value);
+      state.filters.division = checked.length === 0 || checked.length === boxes().length ? "ALL" : checked.join(",");
       renderExplorer();
+    };
+    divisionFilter.addEventListener("change", apply);
+    // Presets: tick a ready-made combination
+    document.querySelectorAll("[data-division-preset]").forEach(btn => {
+      btn.addEventListener("click", () => {
+        const wanted = btn.getAttribute("data-division-preset").split(",").filter(Boolean);
+        boxes().forEach(b => { b.checked = wanted.includes(b.value); });
+        apply();
+      });
     });
   }
 
@@ -899,8 +911,9 @@ function resetExplorerFilters() {
   Object.keys(EXPLORER_FILTER_CONTROLS).forEach(key => {
     state.filters[key] = key === "sort" ? "DEFAULT" : "ALL";
     const el = document.getElementById(EXPLORER_FILTER_CONTROLS[key]);
-    if (el) el.value = state.filters[key];
+    if (el && key !== "division") el.value = state.filters[key];
   });
+  document.querySelectorAll("#filter-division input[type=checkbox]").forEach(b => { b.checked = false; });
   state.filters.search = "";
   const searchEl = document.getElementById("search-college");
   if (searchEl) searchEl.value = "";
@@ -1650,12 +1663,8 @@ function renderExplorer() {
     if (pipelineFilterValue === "UNCONTACTED" && contactedIds.has(col.id)) return false;
     if (pipelineFilterValue === "ONLY" && !managedIds.has(col.id)) return false;
     if (state.filters.favorite === "ONLY" && !isFavorite(col.id)) return false;
-    // Group choices: "NO_JUCO" hides the two-year NJCAA colleges; "NCAA_ONLY" keeps D1/D2/D3 only
-    if (division === "NO_JUCO") {
-      if (col.division.startsWith("NJCAA")) return false;
-    } else if (division === "NCAA_ONLY") {
-      if (!col.division.startsWith("NCAA")) return false;
-    } else if (division !== "ALL" && col.division !== division) return false;
+    // Division: "ALL" or a comma-separated list of divisions to keep (e.g. "NCAA D1,NCAA D2")
+    if (division !== "ALL" && !division.split(",").includes(col.division)) return false;
     if (region !== "ALL" && col.region !== region) return false;
     if (strength === "NONE") {
       if (Number.isFinite(col.strengthLevel)) return false;
