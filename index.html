@@ -162,6 +162,12 @@
 
         <!-- Quick Top Actions (hidden on small screens; available from sidebar tabs) -->
         <div class="hidden md:flex items-center gap-2 shrink-0">
+          <button onclick="exportDataJSON()" class="px-3 py-1.5 text-xs font-bold bg-slate-800 hover:bg-slate-700 text-emerald-300 border border-emerald-700/60 rounded-lg transition flex items-center gap-1.5" title="全データ（管理中の大学・メモ・プロフィールなど）をJSONファイルに保存します。別の端末への移行やシェアに使えます">
+            <i data-lucide="download" class="w-3.5 h-3.5"></i> データ保存
+          </button>
+          <button onclick="document.getElementById('file-import-json').click()" class="px-3 py-1.5 text-xs font-bold bg-slate-800 hover:bg-slate-700 text-sky-300 border border-slate-700 rounded-lg transition flex items-center gap-1.5" title="保存したJSONファイルを読み込みます（現在の内容を上書きします）">
+            <i data-lucide="upload" class="w-3.5 h-3.5"></i> データ復元
+          </button>
           <button onclick="exportToExcel()" class="px-3 py-1.5 text-xs font-bold bg-emerald-700 hover:bg-emerald-600 text-white rounded-lg shadow transition flex items-center gap-1.5" title="全データをExcelファイルとしてエクスポート">
             <i data-lucide="file-spreadsheet" class="w-3.5 h-3.5"></i> Excel出力 (.xlsx)
           </button>
@@ -196,6 +202,26 @@
             </div>
             <div class="absolute -right-6 -bottom-6 opacity-10 pointer-events-none">
               <i data-lucide="trophy" class="w-64 h-64 text-white"></i>
+            </div>
+          </div>
+
+          <!-- Backup / restore (same actions as the sidebar buttons, shown here so they are easy to find) -->
+          <div class="bg-slate-900 border border-slate-800 rounded-2xl p-4 shadow flex flex-wrap items-center justify-between gap-3">
+            <div class="min-w-0">
+              <h3 class="text-sm font-bold text-white flex items-center gap-2">
+                <i data-lucide="save" class="w-4 h-4 text-emerald-400"></i> データの保存・復元（PC ⇄ スマホ・共有）
+              </h3>
+              <p class="text-[11px] text-slate-400 mt-1 leading-relaxed">
+                管理中の大学・メモ・プロフィールなどはこのブラウザにだけ保存されています。「ファイルに保存」でJSONをダウンロードし、別の端末やブラウザで「ファイルから復元」すると同じ状態になります（復元は現在の内容を上書きします）。ファイルには個人情報が含まれるので、GitHubには上げないでください。
+              </p>
+            </div>
+            <div class="flex flex-wrap gap-2 shrink-0">
+              <button type="button" onclick="exportDataJSON()" class="px-3.5 py-2 text-xs font-bold bg-emerald-700 hover:bg-emerald-600 text-white rounded-lg shadow transition flex items-center gap-1.5">
+                <i data-lucide="download" class="w-4 h-4"></i> ファイルに保存
+              </button>
+              <button type="button" onclick="document.getElementById('file-import-json').click()" class="px-3.5 py-2 text-xs font-bold bg-slate-800 hover:bg-slate-700 text-sky-300 border border-slate-700 rounded-lg transition flex items-center gap-1.5">
+                <i data-lucide="upload" class="w-4 h-4"></i> ファイルから復元
+              </button>
             </div>
           </div>
 
@@ -1253,7 +1279,7 @@
   </div>
 
   <!-- Scripts -->
-  <script src="data.js?v=20261220j"></script>
-  <script src="app.js?v=20261220j"></script>
+  <script src="data.js?v=20261220l"></script>
+  <script src="app.js?v=20261220l"></script>
 </body>
 </html>
