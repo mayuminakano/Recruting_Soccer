@@ -1650,7 +1650,12 @@ function renderExplorer() {
     if (pipelineFilterValue === "UNCONTACTED" && contactedIds.has(col.id)) return false;
     if (pipelineFilterValue === "ONLY" && !managedIds.has(col.id)) return false;
     if (state.filters.favorite === "ONLY" && !isFavorite(col.id)) return false;
-    if (division !== "ALL" && col.division !== division) return false;
+    // Group choices: "NO_JUCO" hides the two-year NJCAA colleges; "NCAA_ONLY" keeps D1/D2/D3 only
+    if (division === "NO_JUCO") {
+      if (col.division.startsWith("NJCAA")) return false;
+    } else if (division === "NCAA_ONLY") {
+      if (!col.division.startsWith("NCAA")) return false;
+    } else if (division !== "ALL" && col.division !== division) return false;
     if (region !== "ALL" && col.region !== region) return false;
     if (strength === "NONE") {
       if (Number.isFinite(col.strengthLevel)) return false;
